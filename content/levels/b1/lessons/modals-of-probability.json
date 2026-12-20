@@ -1,0 +1,720 @@
+{
+  "slug": "modals-of-probability",
+  "level": "b1",
+  "unit": "possibilities",
+  "order": 7,
+  "title": {
+    "en": "Might, Must, Can't"
+  },
+  "description": "Guess and draw conclusions like a native speaker: `She must be tired`, `He might be late`, `That can't be true`, and the past forms `must have`, `might have`, `can't have`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Say how sure you are about the present: `must`, `might`, `may`, `could`, `can't`.",
+    "Use `must` for logical conclusions: `You must be hungry.`",
+    "Use `can't` (not `mustn't`) when you are sure something is impossible.",
+    "Make guesses about the past: `She must have left`, `He might have forgotten`.",
+    "Talk about a mystery and give reasons for your guesses."
+  ],
+  "grammar": {
+    "intro": "We often don't know the facts, so we **guess**. English uses modal verbs to show **how sure** we are.\n\n`must` = I'm almost sure it's true.\n`might / may / could` = it's possible (about 50%).\n`can't` = I'm almost sure it's **not** true.\n\nThese modals are followed by the **base form** of the verb (no `to`, no `-s`): `She must be`, not `She must is` or `She musts be`.",
+    "steps": [
+      {
+        "title": "The certainty scale",
+        "body": "Think of a line from 100% sure to 0% sure. Choose the modal that matches your feeling.\n\nUse **evidence**: something you see, hear or know gives you a reason for your guess.",
+        "table": [
+          [
+            "How sure?",
+            "Modal",
+            "Example"
+          ],
+          [
+            "about 95% yes",
+            "must",
+            "The lights are on. They must be at home."
+          ],
+          [
+            "about 50%",
+            "might / may / could",
+            "They might be at home. I'm not sure."
+          ],
+          [
+            "about 30%",
+            "might not / may not",
+            "They may not be at home. Their car is gone."
+          ],
+          [
+            "about 95% no",
+            "can't / couldn't",
+            "They can't be at home. They're on holiday in Spain."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "You've been travelling all day. You must be exhausted.",
+            "note": "Evidence: a long journey → a logical conclusion."
+          },
+          {
+            "en": "Take an umbrella. It might rain later."
+          },
+          {
+            "en": "That can't be Sara. She's in London this week."
+          }
+        ]
+      },
+      {
+        "title": "can't, not mustn't, for impossibility",
+        "body": "The opposite of `must` (= sure it's true) is **`can't`** (= sure it's not true).\n\n`mustn't` has a different meaning: it means something is **forbidden** (`You mustn't smoke here`). So never use `mustn't` to guess.\n\nAlso, `could` and `might` express possibility, but `can` usually does **not** in this meaning: say `It might be true`, not `It can be true` for a specific situation.",
+        "examples": [
+          {
+            "en": "He can't be the manager. He's only nineteen."
+          },
+          {
+            "en": "You mustn't park here.",
+            "note": "A rule, not a guess."
+          },
+          {
+            "en": "The phone is ringing. It could be your mum."
+          }
+        ],
+        "tip": "If you can add 'I'm sure that... isn't true', use `can't`."
+      },
+      {
+        "title": "Continuous forms: must be doing",
+        "body": "To guess about an action happening **now**, use modal + `be` + `-ing`.",
+        "examples": [
+          {
+            "en": "Don't call him now. He might be sleeping."
+          },
+          {
+            "en": "She isn't answering. She must be driving."
+          },
+          {
+            "en": "They can't be working. The office is closed today."
+          }
+        ]
+      },
+      {
+        "title": "Guessing about the past: modal + have + past participle",
+        "body": "To guess about something that **already happened**, use modal + `have` + past participle (`been`, `left`, `forgotten`).\n\nThe meaning of each modal stays the same, only the time changes.",
+        "table": [
+          [
+            "Present",
+            "Past"
+          ],
+          [
+            "He must be at work.",
+            "He must have been at work."
+          ],
+          [
+            "She might know.",
+            "She might have known."
+          ],
+          [
+            "It can't be true.",
+            "It can't have been true."
+          ],
+          [
+            "They could be lost.",
+            "They could have got lost."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "The ground is wet. It must have rained last night."
+          },
+          {
+            "en": "Ali isn't here yet. He might have missed the bus."
+          },
+          {
+            "en": "She can't have seen me. She didn't say hello."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Weak have in past modals",
+      "sound": "/əv/",
+      "body": "In `must have`, `might have` and `can't have`, the word `have` is weak and sounds like /əv/ or even just /ə/: `must've`, `might've`. This is why some people wrongly write `must of`. In writing, always use `have`.",
+      "examples": [
+        {
+          "en": "She must have left early."
+        },
+        {
+          "en": "They might have forgotten."
+        }
+      ]
+    },
+    {
+      "title": "Stress for certainty",
+      "body": "When we are sure, we often stress the modal: `It MUST be him!` When we are unsure, the voice is softer and often rises a little at the end: `It might be...`",
+      "examples": [
+        {
+          "en": "That must be the answer!"
+        },
+        {
+          "en": "Well, it might be true."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He mustn't be at home. His car isn't there.",
+      "right": "He can't be at home. His car isn't there.",
+      "why": "For a negative guess, use `can't`. `mustn't` means something is not allowed."
+    },
+    {
+      "wrong": "She must to be tired.",
+      "right": "She must be tired.",
+      "why": "Modal verbs are followed by the base form without `to`."
+    },
+    {
+      "wrong": "Maybe he is might be late.",
+      "right": "He might be late. / Maybe he is late.",
+      "why": "`maybe` and `might` both show possibility. Use one of them, not both with an extra `is`."
+    },
+    {
+      "wrong": "He must went home.",
+      "right": "He must have gone home.",
+      "why": "For the past, use modal + `have` + past participle. Never put a past simple verb after a modal."
+    },
+    {
+      "wrong": "She must of forgotten.",
+      "right": "She must have forgotten.",
+      "why": "`must've` sounds like 'must of', but the correct written word is `have`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "noun",
+      "emoji": "🔍",
+      "example": {
+        "en": "There's no evidence that he was there."
+      },
+      "definition": "facts or signs that show something is true"
+    },
+    {
+      "word": "clue",
+      "ipa": "/kluː/",
+      "pos": "noun",
+      "emoji": "🧩",
+      "example": {
+        "en": "The muddy shoes were an important clue."
+      },
+      "definition": "a piece of information that helps you solve a problem or mystery"
+    },
+    {
+      "word": "mystery",
+      "ipa": "/ˈmɪstəri/",
+      "pos": "noun",
+      "emoji": "❓",
+      "example": {
+        "en": "Where my keys went is still a mystery."
+      },
+      "definition": "something strange that nobody can explain or understand"
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪkli/",
+      "pos": "adj",
+      "emoji": "📈",
+      "example": {
+        "en": "It's likely to rain this afternoon."
+      },
+      "definition": "probably going to happen or probably true"
+    },
+    {
+      "word": "impossible",
+      "ipa": "/ɪmˈpɒsəbl/",
+      "pos": "adj",
+      "emoji": "🚫",
+      "example": {
+        "en": "It's impossible to finish all this work today."
+      },
+      "definition": "not able to happen or be true"
+    },
+    {
+      "word": "suspect",
+      "ipa": "/səˈspekt/",
+      "pos": "verb",
+      "emoji": "🕵️",
+      "example": {
+        "en": "I suspect she already knows the answer."
+      },
+      "definition": "to think that something is probably true, without being sure"
+    },
+    {
+      "word": "explanation",
+      "ipa": "/ˌekspləˈneɪʃn/",
+      "pos": "noun",
+      "emoji": "💬",
+      "example": {
+        "en": "There must be a simple explanation."
+      },
+      "definition": "a reason that makes something clear or easy to understand"
+    },
+    {
+      "word": "jump to conclusions",
+      "ipa": "/dʒʌmp tə kənˈkluːʒnz/",
+      "pos": "phrase",
+      "emoji": "🦘",
+      "example": {
+        "en": "Don't jump to conclusions. Wait until you know the facts."
+      },
+      "definition": "to decide something is true too quickly, before you have all the information"
+    }
+  ],
+  "listening": {
+    "title": "The missing parcel",
+    "intro": "Omar and his flatmate Lina are trying to work out what happened to a parcel. Listen to how sure each of them is.",
+    "lines": [
+      {
+        "speaker": "Omar",
+        "en": "My parcel still hasn't arrived. The website says it was delivered at ten o'clock."
+      },
+      {
+        "speaker": "Lina",
+        "en": "That can't be right. I was at home all morning and nobody rang the bell."
+      },
+      {
+        "speaker": "Omar",
+        "en": "Maybe they left it with a neighbour. It might be next door."
+      },
+      {
+        "speaker": "Lina",
+        "en": "It could be. Mrs Patel is usually in during the day."
+      },
+      {
+        "speaker": "Omar",
+        "en": "Or the driver might have taken it to the wrong building."
+      },
+      {
+        "speaker": "Lina",
+        "en": "Look, there's a card under the door. 'Sorry we missed you.' The driver must have come when I was in the shower!"
+      },
+      {
+        "speaker": "Omar",
+        "en": "So the parcel must be at the post office. I'll pick it up after work."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Lina say 'That can't be right'?",
+        "options": [
+          "Because the website is broken",
+          "Because she was at home and heard nothing",
+          "Because Omar didn't order anything",
+          "Because the parcel is too big"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What evidence helps them solve the mystery?",
+        "options": [
+          "A phone call from the driver",
+          "A message from Mrs Patel",
+          "A card under the door",
+          "An email from the website"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "In the end, where do they think the parcel is?",
+        "options": [
+          "Next door",
+          "In the wrong building",
+          "In the driver's van",
+          "At the post office"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  "reading": {
+    "title": "The empty village",
+    "intro": "Read the travel story. Notice how the writer makes guesses about what happened.",
+    "paragraphs": [
+      {
+        "en": "Last spring, while hiking in the mountains, my friend and I found a small village with nobody in it. The doors were open, and there were plates on the tables."
+      },
+      {
+        "en": "At first we were scared. 'Something terrible must have happened,' my friend whispered. But there were no signs of damage, so a disaster couldn't have been the reason."
+      },
+      {
+        "en": "Then we noticed that the shops were closed and decorated with flowers. 'There might be a festival somewhere,' I said. 'Everyone could be in the next valley.'"
+      },
+      {
+        "en": "An hour later, we heard music. The whole village was at a wedding on the hill. The bride's family invited us to join them. It was one of the best days of the trip."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why did the friend think something terrible had happened?",
+        "options": [
+          "Because the houses were damaged",
+          "Because the village was empty but the doors were open",
+          "Because they heard screaming",
+          "Because it was dark"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why did the writer decide that a disaster 'couldn't have been the reason'?",
+        "options": [
+          "There was no damage",
+          "There was music",
+          "The shops were open",
+          "A villager told them"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Where were the villagers?",
+        "options": [
+          "At a festival in the next valley",
+          "At a market",
+          "At a wedding on the hill",
+          "At home, hiding"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Give at least two guesses and say how sure you are. Explain your evidence with `because` or `so`.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Your friend hasn't answered your messages all day. What might be the reason?"
+        },
+        "model": {
+          "en": "He might be busy at work, or his phone could be broken. He can't be angry with me, because we had a great time yesterday. He's probably just forgotten to charge his phone."
+        }
+      },
+      {
+        "question": {
+          "en": "Look around you. Guess something about a person near you or in a photo."
+        },
+        "model": {
+          "en": "The man in this photo must be a runner, because he's wearing sports clothes and he looks fit. He might be training for a marathon. He can't be a beginner. He looks very professional."
+        }
+      },
+      {
+        "question": {
+          "en": "Think of a famous mystery. What do you think happened?"
+        },
+        "model": {
+          "en": "Nobody knows exactly how the pyramids were built. The workers must have used ramps, and they might have moved the stones on the river. It can't have been easy without modern machines."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It must be..., because..."
+      },
+      {
+        "en": "I'm not sure, but it might be..."
+      },
+      {
+        "en": "That can't be true!"
+      },
+      {
+        "en": "There must be a simple explanation."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Focus on the weak `have` in `must have` (/ˈmʌstəv/) and the stressed modal when the speaker is sure.",
+    "lines": [
+      {
+        "en": "That can't be right."
+      },
+      {
+        "en": "It might be next door."
+      },
+      {
+        "en": "The driver must have come when I was in the shower."
+      },
+      {
+        "en": "There must be a simple explanation."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** about a strange or surprising situation (real or imagined): a strange noise at night, an empty classroom, a message from an unknown number. Describe the evidence and make at least **five guesses** with `must`, `might`, `could` and `can't`, including at least two about the past (`must have`, `might have`). End with the real explanation.",
+    "model": [
+      {
+        "en": "When I got home last night, the front door was open and the lights were off."
+      },
+      {
+        "en": "My first thought was that someone must have broken in. But nothing was missing, so it can't have been a burglar."
+      },
+      {
+        "en": "Then I saw a bag of shopping on the table. My brother might have come back early, I thought, or my mother could have forgotten to lock the door."
+      },
+      {
+        "en": "In the end, my little sister came out of her room. She had come home early and fallen asleep!"
+      }
+    ],
+    "checklist": [
+      "Used `can't`, not `mustn't`, for impossible things.",
+      "No `to` after the modal (`must be`, not `must to be`).",
+      "Past guesses use modal + `have` + past participle.",
+      "Gave evidence for each guess (`because`, `so`)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the best modal.",
+      "question": "She's been working for twelve hours. She ___ be tired.",
+      "options": [
+        "can't",
+        "must",
+        "mustn't",
+        "might not"
+      ],
+      "answer": 1,
+      "explanation": "Twelve hours of work is strong evidence, so we are almost sure."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the best modal.",
+      "question": "That ___ be Karim at the door. He's in Canada this month.",
+      "options": [
+        "must",
+        "might",
+        "can't",
+        "mustn't"
+      ],
+      "answer": 2,
+      "explanation": "We are sure it is impossible, so we use `can't`."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with must, might or can't.",
+      "sentence": "I'm not sure where Nour is. She ___ be in the library.",
+      "answers": [
+        "might"
+      ],
+      "bank": [
+        "must",
+        "might",
+        "can't"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "The streets are wet. It must have ___ (rain) during the night.",
+      "answers": [
+        "rained"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "He didn't say hello. He can't ___ seen me.",
+      "answers": [
+        "have"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with how sure the speaker is.",
+      "pairs": [
+        {
+          "left": "It must be true.",
+          "right": "almost sure it's true"
+        },
+        {
+          "left": "It might be true.",
+          "right": "possibly true"
+        },
+        {
+          "left": "It can't be true.",
+          "right": "almost sure it's false"
+        },
+        {
+          "left": "It is true.",
+          "right": "a fact, 100% sure"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "They might have missed the train."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He mustn't be at home. The lights are off.",
+        "He must to be at home.",
+        "He can't be at home. The lights are off.",
+        "He can't is at home."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "You've just run ten kilometres. You ___ be thirsty.",
+      "options": [
+        "must",
+        "can't",
+        "mustn't",
+        "couldn't"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I can't find my wallet. I ___ it on the bus.",
+      "options": [
+        "might leave",
+        "might have left",
+        "might left",
+        "might to leave"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with must, might or can't.",
+      "sentence": "This ___ be the right address. There's no house number 45 on this street.",
+      "answers": [
+        "can't",
+        "cannot"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "Don't phone her now. She might be ___ (sleep).",
+      "answers": [
+        "sleeping"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "She must have forgotten about the meeting.",
+      "options": [
+        "She must forget about the meeting.",
+        "She might have forgotten about the meeting.",
+        "She must have forgotten about the meeting.",
+        "She can't have forgotten about the meeting."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Ahmed got 100% in the exam. He ___ very hard.",
+      "options": [
+        "can't have studied",
+        "must have studied",
+        "must study",
+        "mustn't have studied"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "There must be a simple explanation."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "'Is that Maya's car?' 'It ___ be. She has a red car like that, but I'm not sure.'",
+      "options": [
+        "can't",
+        "must",
+        "might",
+        "mustn't"
+      ],
+      "answer": 2,
+      "explanation": "'I'm not sure' tells us the speaker thinks it's only possible."
+    }
+  ],
+  "summary": {
+    "points": [
+      "`must` = almost sure it's true. `might / may / could` = possible. `can't` = almost sure it's false.",
+      "Use `can't`, never `mustn't`, for impossible things. `mustn't` means 'not allowed'.",
+      "Modal + base form, no `to`: `She must be`, `He might know`.",
+      "Now in progress: modal + `be` + `-ing`: `He must be driving`.",
+      "Past guesses: modal + `have` + past participle: `She must have left`, `He can't have seen me`."
+    ],
+    "phrases": [
+      {
+        "en": "You must be tired."
+      },
+      {
+        "en": "It might rain later."
+      },
+      {
+        "en": "That can't be true!"
+      },
+      {
+        "en": "She must have forgotten."
+      }
+    ]
+  }
+}

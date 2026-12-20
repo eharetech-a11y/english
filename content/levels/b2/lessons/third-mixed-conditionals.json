@@ -1,0 +1,800 @@
+{
+  "slug": "third-mixed-conditionals",
+  "level": "b2",
+  "unit": "hypotheticals",
+  "order": 1,
+  "title": {
+    "en": "Third & Mixed Conditionals"
+  },
+  "description": "Imagine a different past and its consequences: `If I had known, I would have come` and `If I had studied medicine, I would be a doctor now`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Form the third conditional to talk about an unreal past: `If she had left earlier, she would have caught the train.`",
+    "Use `could have` and `might have` to express possible past results.",
+    "Build mixed conditionals that link a past condition to a present result: `If I had saved more, I would be rich now.`",
+    "Build mixed conditionals that link a present state to a past result: `If I were braver, I would have spoken up.`",
+    "Talk about regrets, turning points and lucky escapes in a natural, fluent way."
+  ],
+  "grammar": {
+    "intro": "Conditionals let us step outside reality. The **third conditional** imagines a past that never happened and its imaginary result in the past: the train left, you missed it, and nothing can change that now.\n\n**Mixed conditionals** combine two time frames. They let you say that a past event changed your present (`If I hadn't moved to Dubai, I wouldn't know my wife`) or that a permanent present fact explains a past event (`If I weren't so shy, I would have asked her out`).\n\nThe key idea: every clause is pushed **one step back in time** to show that it is unreal.",
+    "steps": [
+      {
+        "title": "Third conditional: form",
+        "body": "**If + past perfect**, **would have + past participle**.\n\nThe `if` clause can come first or second. When it comes first, put a comma after it. Both clauses describe things that did **not** happen.",
+        "table": [
+          [
+            "",
+            "If clause (condition)",
+            "Main clause (result)"
+          ],
+          [
+            "+",
+            "If I had known,",
+            "I would have helped."
+          ],
+          [
+            "–",
+            "If he hadn't missed the bus,",
+            "he wouldn't have been late."
+          ],
+          [
+            "?",
+            "If you had seen it,",
+            "would you have bought it?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "If we had booked earlier, we would have got cheaper tickets.",
+            "note": "Reality: we didn't book early, and the tickets were expensive."
+          },
+          {
+            "en": "She wouldn't have failed if she had revised properly."
+          }
+        ]
+      },
+      {
+        "title": "Could have and might have",
+        "body": "Replace `would have` with `could have` (= it would have been possible) or `might have` (= it was a possibility, but not certain).\n\nThis gives you a range of certainty about the imaginary past.",
+        "examples": [
+          {
+            "en": "If you had asked me, I could have lent you the money.",
+            "note": "I had the ability, but you never asked."
+          },
+          {
+            "en": "If the referee had seen the foul, we might have won.",
+            "note": "Winning was possible, not certain."
+          },
+          {
+            "en": "If it hadn't rained, the match would have gone ahead.",
+            "note": "Certain result."
+          }
+        ],
+        "tip": "In speech, `would have` becomes `would've` /ˈwʊdəv/. Never write `would of`: it is a common spelling mistake even among native speakers."
+      },
+      {
+        "title": "Mixed conditional 1: past condition, present result",
+        "body": "Use **If + past perfect**, **would + infinitive** when a past event (that didn't happen) would have changed the present situation.\n\nLook for time words like `now`, `today` or `still` in the result clause.",
+        "examples": [
+          {
+            "en": "If I had taken that job in London, I would be living there now."
+          },
+          {
+            "en": "If she hadn't broken her leg, she would be in the team today."
+          },
+          {
+            "en": "We wouldn't be lost if you had brought the map."
+          }
+        ]
+      },
+      {
+        "title": "Mixed conditional 2: present state, past result",
+        "body": "Use **If + past simple**, **would have + past participle** when a general or permanent truth explains (or would have changed) a past event.\n\nThe `if` clause describes who you are or what is generally true, not a single past action. With `be`, formal English prefers `were` for all persons.",
+        "table": [
+          [
+            "Type",
+            "If clause",
+            "Main clause",
+            "Time link"
+          ],
+          [
+            "Third",
+            "had + p.p.",
+            "would have + p.p.",
+            "past → past"
+          ],
+          [
+            "Mixed 1",
+            "had + p.p.",
+            "would + verb",
+            "past → present"
+          ],
+          [
+            "Mixed 2",
+            "past simple",
+            "would have + p.p.",
+            "present → past"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "If I were more organised, I wouldn't have forgotten her birthday.",
+            "note": "I'm generally disorganised, so I forgot."
+          },
+          {
+            "en": "If he spoke French, he would have understood the announcement."
+          },
+          {
+            "en": "If they didn't trust you, they wouldn't have given you the keys."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Weak forms in would have",
+      "sound": "/ˈwʊdəv/",
+      "body": "Native speakers rarely pronounce `would have` in full. It becomes `would've` /ˈwʊdəv/, and in fast speech even /ˈwʊdə/. The negative `wouldn't have` sounds like /ˈwʊdntəv/. Practise these chunks so you can recognise them at natural speed.",
+      "examples": [
+        {
+          "en": "I would've called you."
+        },
+        {
+          "en": "She wouldn't have known."
+        },
+        {
+          "en": "We could've won."
+        }
+      ]
+    },
+    {
+      "title": "Contracted had: I'd",
+      "body": "`I'd` can mean `I had` or `I would`. Use the next word to decide: `I'd known` (had + participle) versus `I'd go` (would + infinitive). In a third conditional you may hear both in one sentence.",
+      "examples": [
+        {
+          "en": "If I'd known, I'd have told you."
+        },
+        {
+          "en": "If you'd listened, you'd understand."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I would have come.",
+      "right": "If I had known, I would have come.",
+      "why": "Never put `would` in the `if` clause. The condition takes the past perfect: `if I had known`."
+    },
+    {
+      "wrong": "If I knew about the meeting yesterday, I would come.",
+      "right": "If I had known about the meeting yesterday, I would have come.",
+      "why": "Arabic often uses the same simple form for real and unreal past situations. In English, an unreal past event needs `had + participle` and `would have + participle`."
+    },
+    {
+      "wrong": "If she had studied, she would passed the exam.",
+      "right": "If she had studied, she would have passed the exam.",
+      "why": "`would` must be followed by `have` + past participle in the result clause. Don't drop `have`."
+    },
+    {
+      "wrong": "If I had took the bus, I would have arrived on time.",
+      "right": "If I had taken the bus, I would have arrived on time.",
+      "why": "After `had` you need the past participle, not the past simple: `take – took – taken`."
+    },
+    {
+      "wrong": "If I didn't move to Canada, I wouldn't speak English so well.",
+      "right": "If I hadn't moved to Canada, I wouldn't speak English so well.",
+      "why": "The move happened in the past, so the condition needs the past perfect. The result is about now, so `would + verb` is correct: this is a mixed conditional."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "turning point",
+      "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+      "pos": "noun",
+      "emoji": "🔀",
+      "example": {
+        "en": "Losing that job was a turning point in my life."
+      },
+      "definition": "a moment when an important change happens"
+    },
+    {
+      "word": "in hindsight",
+      "ipa": "/ɪn ˈhaɪndsaɪt/",
+      "pos": "phrase",
+      "emoji": "🔙",
+      "example": {
+        "en": "In hindsight, I would have chosen a different university."
+      },
+      "definition": "when you look back at a past event with the understanding you have now"
+    },
+    {
+      "word": "narrow escape",
+      "ipa": "/ˈnæroʊ ɪˈskeɪp/",
+      "pos": "noun",
+      "emoji": "😮‍💨",
+      "example": {
+        "en": "It was a narrow escape: if the driver hadn't braked, he would have hit us."
+      },
+      "definition": "a situation in which you only just avoid danger or disaster"
+    },
+    {
+      "word": "consequence",
+      "ipa": "/ˈkɑːnsəkwens/",
+      "pos": "noun",
+      "emoji": "➡️",
+      "example": {
+        "en": "He didn't think about the consequences of his decision."
+      },
+      "definition": "a result of an action or situation, often a bad one"
+    },
+    {
+      "word": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pos": "verb",
+      "emoji": "😔",
+      "example": {
+        "en": "I regret not travelling more when I was younger."
+      },
+      "definition": "to feel sorry or sad about something you did or did not do"
+    },
+    {
+      "word": "make a difference",
+      "ipa": "/meɪk ə ˈdɪfrəns/",
+      "pos": "phrase",
+      "emoji": "✨",
+      "example": {
+        "en": "Five more minutes would have made a big difference."
+      },
+      "definition": "to have an important effect on a situation"
+    },
+    {
+      "word": "by chance",
+      "ipa": "/baɪ tʃæns/",
+      "pos": "phrase",
+      "emoji": "🎲",
+      "example": {
+        "en": "We met by chance at a friend's wedding."
+      },
+      "definition": "without being planned; by luck"
+    },
+    {
+      "word": "pursue",
+      "ipa": "/pərˈsuː/",
+      "pos": "verb",
+      "emoji": "🎯",
+      "example": {
+        "en": "If she had pursued music, she might be famous now."
+      },
+      "definition": "to follow a plan or activity, such as a career, over a long period"
+    },
+    {
+      "word": "inevitable",
+      "ipa": "/ɪnˈevɪtəbl/",
+      "pos": "adj",
+      "emoji": "⏳",
+      "example": {
+        "en": "Some mistakes are inevitable when you start a new job."
+      },
+      "definition": "certain to happen and impossible to avoid"
+    }
+  ],
+  "listening": {
+    "title": "The flight I missed",
+    "intro": "Karim tells his colleague Sophie about a day that changed his life. Listen for third and mixed conditionals, and decide which time each clause refers to.",
+    "lines": [
+      {
+        "speaker": "Sophie",
+        "en": "So how did you and Leila actually meet? You never told me the full story."
+      },
+      {
+        "speaker": "Karim",
+        "en": "Honestly, it was pure chance. Six years ago I was flying to Istanbul for a conference, and I missed my connection in Doha."
+      },
+      {
+        "speaker": "Sophie",
+        "en": "Oh no. Why did you miss it?"
+      },
+      {
+        "speaker": "Karim",
+        "en": "The first flight was delayed by two hours. If it had left on time, I would have caught the connection without any problem."
+      },
+      {
+        "speaker": "Sophie",
+        "en": "And Leila was on the same flight?"
+      },
+      {
+        "speaker": "Karim",
+        "en": "No, she worked at the airline desk. She rebooked me and we started chatting because the next flight wasn't until the morning."
+      },
+      {
+        "speaker": "Sophie",
+        "en": "That's incredible. So if the plane hadn't been delayed, you wouldn't be married now."
+      },
+      {
+        "speaker": "Karim",
+        "en": "Exactly. And to be fair, if I weren't such a talkative person, I would never have asked for her number. I'm usually terrible at planning, but that day my bad luck turned into the best thing that ever happened to me."
+      },
+      {
+        "speaker": "Sophie",
+        "en": "In hindsight, then, you should be grateful to that airline!"
+      },
+      {
+        "speaker": "Karim",
+        "en": "I am. We still fly with them every year."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why did Karim miss his connecting flight?",
+        "options": [
+          "He overslept.",
+          "His first flight was delayed.",
+          "He went to the wrong gate.",
+          "He lost his passport."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who is Leila?",
+        "options": [
+          "A passenger on his flight",
+          "A colleague from the conference",
+          "An airline employee he met at the airport",
+          "Sophie's sister"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"If the plane hadn't been delayed, you wouldn't be married now.\" What kind of sentence is this?",
+        "options": [
+          "A third conditional: past condition, past result",
+          "A mixed conditional: past condition, present result",
+          "A second conditional: present condition, present result",
+          "A first conditional: real future possibility"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does \"if I weren't such a talkative person\" tell us about Karim?",
+        "options": [
+          "He used to be talkative but changed.",
+          "He is generally a talkative person.",
+          "He was quiet on that particular day.",
+          "He doesn't like talking to strangers."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "The butterfly effect in everyday life",
+    "intro": "Read the opinion piece. Notice how the writer uses conditionals to explore how small events shape our lives.",
+    "paragraphs": [
+      {
+        "en": "Scientists use the term \"butterfly effect\" to describe how a tiny change, like the flap of a butterfly's wings, can eventually lead to enormous consequences. Most of us never think about it, yet our own lives are full of these invisible turning points."
+      },
+      {
+        "en": "Consider Alexander Fleming. If he hadn't left a dish of bacteria uncovered before going on holiday in 1928, mould would never have grown on it, and he might not have discovered penicillin. Millions of people who survived infections in the following decades owe their lives, in part, to one scientist's untidiness."
+      },
+      {
+        "en": "On a smaller scale, the same is true for ordinary people. A friend of mine only became a teacher because she agreed, reluctantly, to cover a colleague's class for one afternoon. If she hadn't said yes, she would probably still be working in insurance, and she admits she would be far less happy."
+      },
+      {
+        "en": "Of course, it is easy to become obsessed with these \"what ifs\". Psychologists warn that constantly replaying the past can fuel anxiety and regret. If we were able to see every consequence in advance, we would have made perfect choices; but we aren't, and nobody does."
+      },
+      {
+        "en": "Perhaps the healthiest approach is to treat hindsight as a teacher rather than a judge. We cannot rewrite the past, but by understanding how small decisions have shaped who we are, we can make today's choices a little more carefully."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What led to the discovery of penicillin?",
+        "options": [
+          "A carefully planned experiment",
+          "A dish of bacteria left uncovered",
+          "A conversation with a colleague",
+          "A butterfly in the laboratory"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How does the writer's friend feel about her career change?",
+        "options": [
+          "She regrets leaving insurance.",
+          "She is much happier as a teacher.",
+          "She wants to return to her old job.",
+          "She has no strong feelings about it."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What do psychologists warn about?",
+        "options": [
+          "Making decisions too quickly",
+          "Ignoring the advice of experts",
+          "Thinking too much about what might have happened",
+          "Taking jobs we don't enjoy"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does the writer mean by treating hindsight \"as a teacher rather than a judge\"?",
+        "options": [
+          "We should punish ourselves for past mistakes.",
+          "We should learn from the past instead of blaming ourselves.",
+          "We should ask teachers for advice about our decisions.",
+          "We should forget the past completely."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 1–2 minutes. Describe what really happened (past simple), then imagine the alternative with third or mixed conditionals. Give reasons and add a reflection at the end.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Describe a decision that changed the direction of your life."
+        },
+        "model": {
+          "en": "The biggest decision I've made was switching from engineering to marketing in my second year at university. If I hadn't changed, I would probably be working on a construction site now, which really isn't me. I would have finished my degree, but I don't think I would have enjoyed my career half as much."
+        }
+      },
+      {
+        "question": {
+          "en": "Tell me about a time when you were lucky."
+        },
+        "model": {
+          "en": "A few years ago I left my phone in a taxi. Luckily, the driver found it and drove all the way back to my hotel. If he hadn't been so honest, I would have lost all my photos from the trip, and I might have missed my flight because my boarding pass was on it."
+        }
+      },
+      {
+        "question": {
+          "en": "Is there anything about your personality that has affected your past choices?"
+        },
+        "model": {
+          "en": "Definitely. I'm quite a cautious person. If I were more adventurous, I would have studied abroad when I had the chance. On the other hand, if I weren't so careful with money, I wouldn't have been able to buy my first car so young."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Looking back, I think I would have…"
+      },
+      {
+        "en": "If things had turned out differently, …"
+      },
+      {
+        "en": "It could easily have gone the other way."
+      },
+      {
+        "en": "I'm glad it happened, because otherwise I wouldn't be…"
+      },
+      {
+        "en": "In hindsight, it was the best thing that could have happened."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow phrase by phrase, 4) shadow the whole line at natural speed, 5) record yourself and compare. Focus on the weak forms `would've` /ˈwʊdəv/ and `hadn't`, and keep the main stress on the content words (`left`, `caught`, `married`).",
+    "lines": [
+      {
+        "en": "If it had left on time, I would have caught the connection."
+      },
+      {
+        "en": "If the plane hadn't been delayed, you wouldn't be married now."
+      },
+      {
+        "en": "If I weren't such a talkative person, I would never have asked for her number."
+      },
+      {
+        "en": "It could easily have gone the other way."
+      },
+      {
+        "en": "In hindsight, it was the best thing that ever happened to me."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short essay of **180–220 words** titled \"A moment that changed everything\". Describe a real turning point in your life or in history. Use at least **three third conditionals** and **two mixed conditionals**, plus at least one `could have` or `might have`. Finish with a reflection on what you learned.",
+    "model": [
+      {
+        "en": "When I was seventeen, I failed my driving test for the third time, and I was furious."
+      },
+      {
+        "en": "However, if I had passed, I would never have taken the bus to college, and I wouldn't have met the friend who introduced me to programming."
+      },
+      {
+        "en": "If she hadn't shown me her coding projects, I might have stayed in my business course, and I certainly wouldn't be working as a software developer today."
+      },
+      {
+        "en": "Of course, if I were a more patient person, I would have accepted the failure calmly, but at the time it felt like a disaster."
+      },
+      {
+        "en": "In hindsight, that failed test taught me that bad luck is sometimes just good luck in disguise."
+      }
+    ],
+    "checklist": [
+      "No `would` in the `if` clause.",
+      "Third conditionals use `had + participle` and `would have + participle`.",
+      "Mixed conditionals clearly connect two different times (past → present or present → past).",
+      "Irregular past participles are correct (`taken`, `known`, `met`).",
+      "A comma follows the `if` clause when it comes first.",
+      "The essay ends with a reflection."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If you ___ me, I would have picked you up from the station.",
+      "options": [
+        "called",
+        "had called",
+        "would call",
+        "would have called"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: the if clause takes the past perfect."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If she hadn't missed the interview, she ___ a manager now.",
+      "options": [
+        "would be",
+        "would have been",
+        "will be",
+        "had been"
+      ],
+      "answer": 0,
+      "explanation": "Past condition, present result (now): mixed conditional with would + infinitive."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "If we had left earlier, we wouldn't have ___ (get) stuck in traffic.",
+      "answers": [
+        "got",
+        "gotten"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets (use the past perfect).",
+      "sentence": "If I ___ (know) you were vegetarian, I would have cooked something else.",
+      "answers": [
+        "had known",
+        "'d known"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Choose the best modal from the bank.",
+      "sentence": "If the weather had been better, we ___ have gone to the beach, but we're not sure.",
+      "answers": [
+        "might"
+      ],
+      "bank": [
+        "might",
+        "would",
+        "will"
+      ],
+      "explanation": "\"We're not sure\" shows possibility, so might have is the best choice."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence beginning with its correct ending.",
+      "pairs": [
+        {
+          "left": "If he had trained harder,",
+          "right": "he would have won yesterday's race."
+        },
+        {
+          "left": "If he were taller,",
+          "right": "he would have reached the top shelf without a chair."
+        },
+        {
+          "left": "If he hadn't broken his glasses this morning,",
+          "right": "he would be able to read the menu now."
+        },
+        {
+          "left": "If he trains hard,",
+          "right": "he will win next month's race."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "If I had saved more money, I would be travelling now."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "If I would have seen him, I would have said hello.",
+        "If I had seen him, I would have said hello.",
+        "If I saw him, I would have say hello.",
+        "If I had saw him, I would said hello."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the sentence with the same meaning.",
+      "question": "I didn't know the answer, so I didn't put my hand up.",
+      "options": [
+        "If I knew the answer, I would put my hand up.",
+        "If I had known the answer, I would have put my hand up.",
+        "If I know the answer, I will put my hand up.",
+        "If I hadn't known the answer, I would have put my hand up."
+      ],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If they ___ the warning signs, the accident wouldn't have happened.",
+      "options": [
+        "noticed",
+        "had noticed",
+        "would notice",
+        "have noticed"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If I weren't so afraid of heights, I ___ the bungee jump on holiday last summer.",
+      "options": [
+        "would try",
+        "will try",
+        "would have tried",
+        "had tried"
+      ],
+      "answer": 2,
+      "explanation": "Present state (I'm afraid of heights) explains a past event: would have + participle."
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "If she had ___ (take) the medicine, she would have recovered faster.",
+      "answers": [
+        "taken"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "If you had told me about the problem, I ___ have helped you. I had plenty of time.",
+      "answers": [
+        "could",
+        "would"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "If I'd known, I would've come.",
+      "options": [
+        "If I know, I will come.",
+        "If I knew, I would come.",
+        "If I'd known, I would've come.",
+        "If I'd known, I would come."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If he had accepted the offer from Google, he ___ in California now.",
+      "options": [
+        "would live",
+        "would have lived",
+        "will live",
+        "lived"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "We would have won if the referee had seen the foul."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "What really happened?",
+      "question": "\"If it hadn't snowed, the flight wouldn't have been cancelled.\"",
+      "options": [
+        "It didn't snow, and the flight left on time.",
+        "It snowed, and the flight was cancelled.",
+        "It snowed, but the flight left on time.",
+        "It might snow, so the flight might be cancelled."
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Third conditional = unreal past: `If + had + participle`, `would have + participle`.",
+      "Use `could have` for a possible ability and `might have` for an uncertain result.",
+      "Mixed (past → present): `If I had moved, I would live there now.`",
+      "Mixed (present → past): `If I were braver, I would have said something.`",
+      "Never put `would` in the `if` clause, and never write `would of`."
+    ],
+    "phrases": [
+      {
+        "en": "If I had known, I would have come."
+      },
+      {
+        "en": "It could easily have gone the other way."
+      },
+      {
+        "en": "If I hadn't moved here, I wouldn't know you."
+      },
+      {
+        "en": "In hindsight, I would have done things differently."
+      }
+    ]
+  }
+}

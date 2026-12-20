@@ -1,0 +1,725 @@
+{
+  "slug": "future-forms",
+  "level": "b1",
+  "unit": "possibilities",
+  "order": 5,
+  "title": {
+    "en": "Future Forms"
+  },
+  "description": "Choose the right future: `will` for instant decisions and predictions, `going to` for plans and evidence, the present continuous for arrangements, and the present simple for timetables.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `will` for decisions made at the moment of speaking, offers and promises: `I'll help you.`",
+    "Use `going to` for plans and intentions: `I'm going to study medicine.`",
+    "Use `will` and `going to` for predictions, with and without present evidence.",
+    "Use the present continuous for fixed arrangements: `I'm meeting Sara at six.`",
+    "Use the present simple for timetables, and after `when`, `as soon as`, `before` and `after`."
+  ],
+  "grammar": {
+    "intro": "English has no single future tense. Instead, we choose a form depending on **how we see** the future event.\n\nIs it a **decision** I'm making right now? A **plan** I already have? An **arrangement** with another person? A **timetable**? A **prediction**?\n\nIn this lesson you'll learn the four most common future forms and when to use each one.",
+    "steps": [
+      {
+        "title": "will: instant decisions, offers, promises",
+        "body": "**will + base verb** (contracted: `I'll`, `you'll`, `she'll`; negative: `won't`).\n\nUse `will` when you **decide at the moment of speaking**, and for **offers**, **promises** and **requests**.",
+        "examples": [
+          {
+            "en": "\"The phone's ringing.\" \"I'll answer it.\"",
+            "note": "Decision made now."
+          },
+          {
+            "en": "That bag looks heavy. I'll carry it for you.",
+            "note": "Offer."
+          },
+          {
+            "en": "I won't tell anyone. I promise.",
+            "note": "Promise."
+          },
+          {
+            "en": "Will you help me with this box?",
+            "note": "Request."
+          }
+        ]
+      },
+      {
+        "title": "going to: plans and intentions",
+        "body": "**be + going to + base verb**.\n\nUse `going to` for something you **decided before** the moment of speaking: a plan or intention.",
+        "table": [
+          [
+            "",
+            "going to"
+          ],
+          [
+            "+",
+            "I'm going to buy a car."
+          ],
+          [
+            "–",
+            "She isn't going to come."
+          ],
+          [
+            "?",
+            "Are you going to apply for the job?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I'm going to start a new course in September.",
+            "note": "I decided this last month."
+          },
+          {
+            "en": "\"We need some milk.\" \"I know. I'm going to buy some after work.\"",
+            "note": "Compare: if I didn't know, I'd say `I'll buy some.`"
+          }
+        ],
+        "tip": "Ask yourself: did I decide this **before** or **now**? Before → `going to`. Now → `will`."
+      },
+      {
+        "title": "Predictions: will or going to?",
+        "body": "Both forms can make predictions.\nUse `going to` when there is **evidence now** (you can see it).\nUse `will` for predictions based on **opinion, belief or experience**, often with `I think`, `probably`, `I'm sure`, `I don't think`.",
+        "table": [
+          [
+            "going to (evidence)",
+            "will (opinion)"
+          ],
+          [
+            "Look at those clouds! It's going to rain.",
+            "I think it'll rain tomorrow."
+          ],
+          [
+            "Be careful! You're going to fall!",
+            "You'll love this film."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I don't think he'll pass the exam.",
+            "note": "Say `I don't think he'll…`, not `I think he won't…`."
+          }
+        ]
+      },
+      {
+        "title": "Present continuous: arrangements",
+        "body": "Use the **present continuous** (`am/is/are + -ing`) for **fixed arrangements**: plans with a time and place, often with other people. It's like something written in your diary.",
+        "examples": [
+          {
+            "en": "I'm meeting my manager at 10 tomorrow."
+          },
+          {
+            "en": "We're flying to Dubai on Saturday. We've already booked the tickets."
+          },
+          {
+            "en": "What are you doing this weekend?",
+            "note": "A very common way to ask about someone's plans."
+          }
+        ],
+        "tip": "For arrangements, `going to` is usually possible too: `I'm going to meet my manager at 10.` The present continuous sounds more fixed."
+      },
+      {
+        "title": "Present simple: timetables and time clauses",
+        "body": "Use the **present simple** for **timetables** and schedules (trains, flights, classes, films).\n\nAlso use the present simple (not `will`) after **time words** that refer to the future: `when`, `as soon as`, `before`, `after`, `until`.",
+        "examples": [
+          {
+            "en": "The train leaves at 7:45 tomorrow morning."
+          },
+          {
+            "en": "The film starts at nine."
+          },
+          {
+            "en": "I'll call you when I arrive.",
+            "note": "Not `when I will arrive`."
+          },
+          {
+            "en": "As soon as I get the results, I'll tell you."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "gonna",
+      "sound": "/ˈɡʌnə/",
+      "body": "In fast, informal speech, `going to` + verb often sounds like `gonna` /ˈɡʌnə/: `I'm gonna call her`. Understand it when you hear it, but write `going to` in exams and formal writing. Note: `I'm going to the shop` (go + place) is not reduced.",
+      "examples": [
+        {
+          "en": "I'm going to call her later."
+        },
+        {
+          "en": "It's going to be a long day."
+        }
+      ]
+    },
+    {
+      "title": "Hearing 'll and won't",
+      "body": "`I'll` sounds very close to `I`, so listen for the dark /l/ at the end: `I'll go` vs `I go`. `won't` /wəʊnt/ has a different vowel from `want` /wɒnt/: `I won't go` (future negative) vs `I want to go`.",
+      "examples": [
+        {
+          "en": "I'll see you tomorrow."
+        },
+        {
+          "en": "I won't be late, I promise."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I will call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "why": "After `when`, `as soon as`, `before`, `after` and `until`, use the present simple for the future."
+    },
+    {
+      "wrong": "I help you with your bags.",
+      "right": "I'll help you with your bags.",
+      "why": "For an offer made at the moment of speaking, use `will`. The present simple doesn't express offers."
+    },
+    {
+      "wrong": "Tomorrow I go to visit my uncle.",
+      "right": "Tomorrow I'm going to visit my uncle. / Tomorrow I'm visiting my uncle.",
+      "why": "For personal plans and arrangements, use `going to` or the present continuous. The present simple is for timetables only."
+    },
+    {
+      "wrong": "I'm going to answer it! (when the doorbell suddenly rings)",
+      "right": "I'll answer it!",
+      "why": "A decision made at the moment of speaking takes `will`, not `going to`."
+    },
+    {
+      "wrong": "I think it won't rain.",
+      "right": "I don't think it'll rain.",
+      "why": "In English we usually make `think` negative: `I don't think + will`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "pos": "noun",
+      "emoji": "🗒️",
+      "example": {
+        "en": "Do you have any plans for the weekend?"
+      },
+      "definition": "something you have decided to do in the future"
+    },
+    {
+      "word": "arrangement",
+      "ipa": "/əˈreɪndʒmənt/",
+      "pos": "noun",
+      "emoji": "📅",
+      "example": {
+        "en": "I've made an arrangement to meet the landlord on Friday."
+      },
+      "definition": "a plan you have agreed with someone, with a time and place"
+    },
+    {
+      "word": "intend",
+      "ipa": "/ɪnˈtend/",
+      "pos": "verb",
+      "emoji": "🎯",
+      "example": {
+        "en": "I intend to finish my degree next year."
+      },
+      "definition": "to plan or want to do something"
+    },
+    {
+      "word": "look forward to",
+      "ipa": "/lʊk ˈfɔːwəd tə/",
+      "pos": "phrase",
+      "emoji": "😊",
+      "example": {
+        "en": "I'm really looking forward to the holidays."
+      },
+      "definition": "to feel happy and excited about something that is going to happen"
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "verb",
+      "emoji": "🎟️",
+      "example": {
+        "en": "We've booked a table for eight o'clock."
+      },
+      "definition": "to arrange to have a seat, room, ticket or appointment in advance"
+    },
+    {
+      "word": "probably",
+      "ipa": "/ˈprɒbəbli/",
+      "pos": "adv",
+      "emoji": "🤔",
+      "example": {
+        "en": "I'll probably stay at home tonight."
+      },
+      "definition": "very likely, but not certain"
+    },
+    {
+      "word": "forecast",
+      "ipa": "/ˈfɔːkɑːst/",
+      "pos": "noun",
+      "emoji": "🌦️",
+      "example": {
+        "en": "The forecast says it's going to be sunny tomorrow."
+      },
+      "definition": "a statement about what is likely to happen, especially about the weather"
+    },
+    {
+      "word": "postpone",
+      "ipa": "/pəˈspəʊn/",
+      "pos": "verb",
+      "emoji": "⏸️",
+      "example": {
+        "en": "They've postponed the meeting until next week."
+      },
+      "definition": "to change an event to a later time"
+    }
+  ],
+  "listening": {
+    "title": "Weekend plans",
+    "intro": "Rania and Karim are colleagues. It's Friday afternoon. Listen and notice which future form each speaker chooses.",
+    "lines": [
+      {
+        "speaker": "Karim",
+        "en": "So, what are you doing this weekend?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "I'm flying to Marrakech tomorrow morning. My cousin's getting married on Sunday."
+      },
+      {
+        "speaker": "Karim",
+        "en": "How exciting! What time does your flight leave?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "It leaves at six thirty, so I'm going to go to bed really early tonight."
+      },
+      {
+        "speaker": "Karim",
+        "en": "Do you need a lift to the airport?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "That's kind, but my brother is taking me. What about you?"
+      },
+      {
+        "speaker": "Karim",
+        "en": "Nothing special. I'm going to paint my living room. Oh, look at the sky. It's going to rain any minute."
+      },
+      {
+        "speaker": "Rania",
+        "en": "And I haven't got an umbrella! I'll take a taxi home. Have a good weekend, and I'll send you some photos!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why is Rania going to Marrakech?",
+        "options": [
+          "For work",
+          "For a holiday",
+          "For her cousin's wedding",
+          "To visit her brother"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who is taking Rania to the airport?",
+        "options": [
+          "Karim",
+          "Her brother",
+          "Her cousin",
+          "A taxi driver"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Rania say 'I'll take a taxi home' and not 'I'm going to take a taxi home'?",
+        "options": [
+          "Because it's a timetable",
+          "Because she decides at the moment of speaking",
+          "Because she arranged it last week",
+          "Because she is making a prediction"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "A message from the course organiser",
+    "intro": "Read the email about a weekend English course. Notice the different future forms.",
+    "paragraphs": [
+      {
+        "en": "Dear students, thank you for joining our weekend speaking course. Here is some important information for Saturday."
+      },
+      {
+        "en": "The bus to the conference centre leaves at 8:15 from the main entrance, and the first session starts at 9:30. Please don't be late, because the bus won't wait."
+      },
+      {
+        "en": "In the morning, we're going to focus on giving presentations. In the afternoon, a guest speaker, Dr Lee, is joining us to talk about public speaking. We're sure you'll find her talk very useful."
+      },
+      {
+        "en": "The forecast says it's going to be cold, so bring a warm jacket. When you arrive, our team will give you a name badge. If you have any questions, reply to this email and I'll get back to you as soon as I can."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What time does the first session start?",
+        "options": [
+          "8:15",
+          "9:00",
+          "9:30",
+          "In the afternoon"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why does the writer use the present simple in 'The bus leaves at 8:15'?",
+        "options": [
+          "Because it's a decision made now",
+          "Because it's a timetable",
+          "Because it's a prediction",
+          "Because it's a promise"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What should students bring?",
+        "options": [
+          "A name badge",
+          "An umbrella",
+          "A warm jacket",
+          "A presentation"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Use `going to` for plans, the present continuous for arrangements, and `will` for predictions and decisions.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What are you doing this weekend?"
+        },
+        "model": {
+          "en": "On Saturday morning I'm meeting a friend for breakfast. In the afternoon I'm going to clean my flat, and in the evening I'll probably watch a film."
+        }
+      },
+      {
+        "question": {
+          "en": "What are your plans for the next year?"
+        },
+        "model": {
+          "en": "I'm going to take the B2 exam in June, so I'm going to study every day. I'm also going to look for a new job, but I don't think I'll find one before the summer."
+        }
+      },
+      {
+        "question": {
+          "en": "How do you think your city will change in the next twenty years?"
+        },
+        "model": {
+          "en": "I think it'll get much bigger. There will probably be more electric cars, and I'm sure the metro will reach the suburbs. I don't think the traffic will disappear, though!"
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'm thinking of… / I'm planning to…"
+      },
+      {
+        "en": "I'll probably…, but I'm not sure yet."
+      },
+      {
+        "en": "I'm really looking forward to it."
+      },
+      {
+        "en": "I'll let you know as soon as I can."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Practise the reduced `going to` (/ˈɡʌnə/) and the dark /l/ in `I'll`.",
+    "lines": [
+      {
+        "en": "What are you doing this weekend?"
+      },
+      {
+        "en": "It's going to rain any minute."
+      },
+      {
+        "en": "I'll take a taxi home."
+      },
+      {
+        "en": "I'll let you know as soon as I can."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write an email of **120–150 words** to a friend who is coming to visit you next month. Tell them about the arrangements you've made (present continuous), your plans for the visit (`going to`), the times of any transport or events (present simple), and make some predictions (`will`). Use at least one time clause with `when` or `as soon as`.",
+    "model": [
+      {
+        "en": "Hi Leila, I can't wait to see you! Your train arrives at 4 p.m. on Friday, and I'm meeting you at the station."
+      },
+      {
+        "en": "On Saturday we're going to visit the old city. I think you'll love the food there."
+      },
+      {
+        "en": "When you get here, I'll show you my new flat. Text me as soon as you leave!"
+      }
+    ],
+    "checklist": [
+      "Used the present continuous for arrangements with a time.",
+      "Used `going to` for plans decided before.",
+      "Used the present simple for timetables and after `when` / `as soon as`.",
+      "Used `will` for predictions, offers or promises."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the best form.",
+      "question": "\"There's someone at the door.\" \"OK, I ___ it.\"",
+      "options": [
+        "'m going to open",
+        "'ll open",
+        "open",
+        "'m opening"
+      ],
+      "answer": 1,
+      "explanation": "A decision made at the moment of speaking: `will`."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the best form.",
+      "question": "Look at that man on the ladder! He ___ fall!",
+      "options": [
+        "will",
+        "is going to",
+        "falls",
+        "is falling to"
+      ],
+      "answer": 1,
+      "explanation": "A prediction based on evidence we can see now: `going to`."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "I'll phone you as soon as I ___ (get) home.",
+      "answers": [
+        "get"
+      ],
+      "explanation": "After `as soon as`, use the present simple for the future."
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "prompt": "Choose the best form.",
+      "question": "Our flight ___ at 6:40 tomorrow morning, according to the timetable.",
+      "options": [
+        "leaves",
+        "will be leaving",
+        "is going to leave",
+        "left"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete the arrangement with the present continuous of the verb in brackets.",
+      "sentence": "I ___ (see) the dentist at three o'clock tomorrow.",
+      "answers": [
+        "am seeing",
+        "'m seeing",
+        "I'm seeing"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with its use.",
+      "pairs": [
+        {
+          "left": "I'll carry that for you.",
+          "right": "an offer"
+        },
+        {
+          "left": "I'm going to learn to drive this year.",
+          "right": "a plan or intention"
+        },
+        {
+          "left": "I'm having lunch with Ali on Monday.",
+          "right": "a fixed arrangement"
+        },
+        {
+          "left": "The museum opens at 10.",
+          "right": "a timetable"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What are you doing this weekend?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I'll tell him when I will see him.",
+        "I think it won't snow.",
+        "I don't think she'll come.",
+        "I help you, don't worry."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the best option.",
+      "question": "\"Why have you bought all that paint?\" \"I ___ my bedroom.\"",
+      "options": [
+        "'ll paint",
+        "'m going to paint",
+        "paint",
+        "painted"
+      ],
+      "answer": 1,
+      "explanation": "The decision was made before (that's why I bought the paint)."
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the best option.",
+      "question": "\"I'm so thirsty.\" \"Wait, I ___ you a glass of water.\"",
+      "options": [
+        "'m getting",
+        "get",
+        "'ll get",
+        "'m going to get"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "Before you ___ (leave), please turn off the lights.",
+      "answers": [
+        "leave"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "I don't think it ___ be very difficult.",
+      "answers": [
+        "will"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I won't be late.",
+      "options": [
+        "I want to be late.",
+        "I won't be late.",
+        "I wasn't late.",
+        "I'll be late."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the best option.",
+      "question": "We ___ dinner with my parents tonight. They booked a table last week.",
+      "options": [
+        "have",
+        "'re having",
+        "'ll have",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I'll call you when I arrive."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the best option.",
+      "question": "The concert ___ at 8 p.m., so let's meet at 7:30.",
+      "options": [
+        "starts",
+        "is going to starting",
+        "will starting",
+        "started"
+      ],
+      "answer": 0
+    }
+  ],
+  "summary": {
+    "points": [
+      "`will`: decisions at the moment of speaking, offers, promises, and opinion-based predictions (`I think…will`).",
+      "`going to`: plans decided before, and predictions with present evidence (`Look! It's going to rain.`).",
+      "Present continuous: fixed arrangements with a time or place: `I'm meeting Sara at six.`",
+      "Present simple: timetables (`The train leaves at 7.`) and after `when`, `as soon as`, `before`, `after`.",
+      "Say `I don't think it'll…`, not `I think it won't…`."
+    ],
+    "phrases": [
+      {
+        "en": "What are you doing this weekend?"
+      },
+      {
+        "en": "I'm going to…"
+      },
+      {
+        "en": "I'll let you know as soon as I can."
+      },
+      {
+        "en": "I'm really looking forward to it."
+      }
+    ]
+  }
+}

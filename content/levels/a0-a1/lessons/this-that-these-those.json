@@ -1,0 +1,302 @@
+{
+  "slug": "this-that-these-those",
+  "level": "a0-a1",
+  "unit": "my-world",
+  "order": 6,
+  "title": { "en": "This, That, These, Those", "ar": "أسماء الإشارة" },
+  "description": "كيف تشير إلى الأشياء والأشخاص؟ تعلّم `this` و `that` و `these` و `those`، وكيف تسأل `What are these?`، وكيف تقدّم شخصًا: `This is my friend`.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تختار اسم الإشارة حسب **العدد** (مفرد/جمع) و**المسافة** (قريب/بعيد).",
+    "تستخدم `is` مع `this/that` و `are` مع `these/those`.",
+    "تسأل وتجيب: `What's that? It's a bus.` و `What are these? They're keys.`",
+    "تقدّم شخصًا: `This is my friend, Sami.`",
+    "تنطق صوت `th` في `this` و `that` مثل حرف «ذ» العربي."
+  ],
+  "grammar": {
+    "intro": "في الدرس السابق تعلمنا `What's this?` و `What's that?`. اليوم نكمل الصورة: الإنجليزية فيها **أربعة** أسماء إشارة فقط، ونختار بينها بسؤالين:\n\n1. هل الشيء **مفرد أم جمع**؟\n2. هل هو **قريب أم بعيد**؟\n\nوالخبر السار: لا فرق بين المذكر والمؤنث! `this` تعني «هذا» و«هذه» معًا.",
+    "steps": [
+      {
+        "title": "الجدول الكامل",
+        "body": "احفظ هذا الجدول، فهو الدرس كله في أربع كلمات:\n\n• **قريب + مفرد** ← `this`\n• **بعيد + مفرد** ← `that`\n• **قريب + جمع** ← `these`\n• **بعيد + جمع** ← `those`\n\nلاحظ أن الجمع في الإنجليزية يكون غالبًا بإضافة `s` إلى الاسم: `book` ← `books`. سنتعلم قواعد الجمع بالتفصيل في الدرس القادم.",
+        "table": [
+          ["", "قريب (here)", "بعيد (there)"],
+          ["مفرد", "this = هذا / هذه", "that = ذلك / تلك"],
+          ["جمع", "these = هؤلاء / هذه", "those = أولئك / تلك"]
+        ],
+        "examples": [
+          { "en": "This is a pen.", "ar": "هذا قلم.", "note": "القلم في يدي: قريب ومفرد." },
+          { "en": "That is a car.", "ar": "تلك سيارة.", "note": "السيارة في الشارع: بعيدة ومفردة." },
+          { "en": "These are keys.", "ar": "هذه مفاتيح.", "note": "المفاتيح في يدي: قريبة وجمع." },
+          { "en": "Those are houses.", "ar": "تلك بيوت.", "note": "البيوت بعيدة: بعيدة وجمع." }
+        ]
+      },
+      {
+        "title": "is مع المفرد، و are مع الجمع",
+        "body": "تذكّر فعل الكينونة من الدرس الثالث:\n\n• `this` و `that` مفردان، فنستخدم معهما `is`: `This is…` و `That is…`\n• `these` و `those` جمع، فنستخدم معهما `are`: `These are…` و `Those are…`\n\nالاختصار: `that is` ← `that's` (شائع جدًا). أما `this is` فلا نكتبها مختصرة، ولا نختصر `these are` و `those are` في الكتابة.\n\n**انتبه:** في العربية نقول «هذه كتب» بلفظ المفرد المؤنث لأن الكتب غير عاقلة. أما في الإنجليزية فالجمع دائمًا `these`: `These are books`، وليس `This are books`.",
+        "table": [
+          ["Singular", "Plural"],
+          ["This is a key.", "These are keys."],
+          ["That's a bag.", "Those are bags."],
+          ["Is this your pen?", "Are these your pens?"],
+          ["That isn't my car.", "Those aren't my cars."]
+        ],
+        "examples": [
+          { "en": "That's my house.", "ar": "ذلك بيتي." },
+          { "en": "These are my books.", "ar": "هذه كتبي.", "note": "الكتب جمع، فنقول `these` و `are`." },
+          { "en": "Those aren't my keys.", "ar": "تلك ليست مفاتيحي." }
+        ]
+      },
+      {
+        "title": "اسم الإشارة قبل الاسم مباشرة",
+        "body": "يمكن أن يأتي اسم الإشارة **وحده** في بداية الجملة: `This is a book.` (هذا كتاب).\n\nويمكن أن يأتي **قبل الاسم مباشرة** ليحدده: `This book is new.` (هذا الكتاب جديد).\n\nلاحظ الفرق المهم مع العربية: في «هذا الكتاب» نضع «الـ»، أما في الإنجليزية فلا نضع `the` ولا `a` بعد اسم الإشارة: `this book` وليس `this the book`.\n\nويجب أن يتطابق العدد: `this book` (مفرد) و `these books` (جمع).",
+        "examples": [
+          { "en": "This bag is big.", "ar": "هذه الحقيبة كبيرة." },
+          { "en": "That chair is old.", "ar": "ذلك الكرسي قديم." },
+          { "en": "These apples are good.", "ar": "هذا التفاح جيد.", "note": "`these` + جمع `apples` + `are`." },
+          { "en": "Those cars are new.", "ar": "تلك السيارات جديدة." }
+        ],
+        "tip": "قارن: `This is a new phone.` (هذا هاتف جديد) و `This phone is new.` (هذا الهاتف جديد). كلاهما صحيح، والمعنى متقارب."
+      },
+      {
+        "title": "الأسئلة والإجابات",
+        "body": "للسؤال عن الأشياء:\n• مفرد: `What's this?` / `What's that?` والإجابة: `It's a…`\n• جمع: `What are these?` / `What are those?` والإجابة: `They're…`\n\n**مهم:** في الإجابة لا نكرر اسم الإشارة غالبًا، بل نستخدم الضمير `it` للمفرد و `they` للجمع.\n\nوفي سؤال نعم/لا نقدّم الفعل كما تعلمنا: `Is this your bag?` ← `Yes, it is.` / `No, it isn't.`\n`Are these your keys?` ← `Yes, they are.` / `No, they aren't.`",
+        "examples": [
+          { "en": "What are these? They're eggs.", "ar": "ما هذه؟ إنها بيض." },
+          { "en": "What are those? They're buses.", "ar": "ما تلك؟ إنها حافلات." },
+          { "en": "Is that your car? Yes, it is.", "ar": "هل تلك سيارتك؟ نعم." },
+          { "en": "Are these your pens? No, they aren't.", "ar": "هل هذه أقلامك؟ لا." }
+        ]
+      },
+      {
+        "title": "تقديم الأشخاص: This is…",
+        "body": "نستخدم `This is…` لتقديم شخص إلى شخص آخر، حتى لو كان رجلًا أو امرأة: `This is my friend, Sami.` (هذا صديقي سامي).\n\nوفي الجمع: `These are my friends, Ali and Huda.`\n\nوعلى الهاتف نقول: `Hello, this is Omar.` (مرحبًا، معك عمر).\n\nوالرد المهذب عند التعارف: `Nice to meet you.` (تشرفت بلقائك).",
+        "examples": [
+          { "en": "This is my teacher, Mr Brown.", "ar": "هذا معلمي، السيد براون." },
+          { "en": "This is Sara. She's from Jordan.", "ar": "هذه سارة. هي من الأردن." },
+          { "en": "These are my classmates.", "ar": "هؤلاء زملائي في الصف." },
+          { "en": "Hello, this is Omar.", "ar": "مرحبًا، معك عمر.", "note": "على الهاتف نقول `this is` وليس `I am`." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "صوت th في this و that",
+      "sound": "/ð/",
+      "body": "عندك ميزة كبيرة: هذا الصوت موجود في العربية! إنه حرف **«ذ»** تمامًا كما في «ذلك» و«هذا». ضع طرف لسانك بين أسنانك وقل «ذِس»، «ذات»، «ذيز»، «ذوز».\n\nلا تقل «دِس» ولا «زِس»: هذا خطأ شائع عند من اعتاد اللهجة العامية التي تقلب «ذ» إلى «د» أو «ز».",
+      "examples": [
+        { "en": "this, that, these, those", "ar": "هذا، ذلك، هؤلاء، أولئك" },
+        { "en": "This is that.", "ar": "هذا هو ذاك." },
+        { "en": "These and those.", "ar": "هذه وتلك." }
+      ]
+    },
+    {
+      "title": "this قصيرة و these طويلة",
+      "sound": "/ɪ/ – /iː/",
+      "body": "الفرق بين `this` و `these` في **طول الصوت** ونهاية الكلمة:\n\n• `this` /ðɪs/: كسرة **قصيرة** وتنتهي بصوت «س».\n• `these` /ðiːz/: ياء **طويلة** «ذييييز» وتنتهي بصوت «ز».\n\nإذا قلت `this` بصوت طويل فسيسمعها الناس `these`!",
+      "examples": [
+        { "en": "This is a key.", "ar": "هذا مفتاح." },
+        { "en": "These are keys.", "ar": "هذه مفاتيح." },
+        { "en": "this pen, these pens", "ar": "هذا القلم، هذه الأقلام" }
+      ]
+    },
+    {
+      "title": "that و those",
+      "sound": "/æ/ – /oʊ/",
+      "body": "`that` تُنطق بفتحة مفتوحة واسعة «ذات»، و `those` تُنطق «ذووز» وتنتهي بصوت «ز». وفي `that's` نربط الكلمتين: «ذاتس».",
+      "examples": [
+        { "en": "That's my car.", "ar": "تلك سيارتي." },
+        { "en": "Those are my cars.", "ar": "تلك سياراتي." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This are my books.",
+      "right": "These are my books.",
+      "why": "في العربية نقول «هذه كتب» بلفظ المفرد لغير العاقل، أما في الإنجليزية فالجمع دائمًا `these` أو `those`."
+    },
+    {
+      "wrong": "These is my key.",
+      "right": "This is my key.",
+      "why": "`these` للجمع فقط. للمفرد نستخدم `this` مع `is`."
+    },
+    {
+      "wrong": "This books are new.",
+      "right": "These books are new.",
+      "why": "اسم الإشارة يتطابق مع الاسم في العدد: `this book` و `these books`."
+    },
+    {
+      "wrong": "This the bag is big.",
+      "right": "This bag is big.",
+      "why": "لا نضع `the` بعد اسم الإشارة، رغم أننا نقول في العربية «هذه **الـ**حقيبة»."
+    },
+    {
+      "wrong": "What is these?",
+      "right": "What are these?",
+      "why": "`these` جمع، فالفعل `are`."
+    },
+    {
+      "wrong": "Is this your bag? Yes, this is.",
+      "right": "Is this your bag? Yes, it is.",
+      "why": "في الإجابة القصيرة نستخدم الضمير `it` للمفرد و `they` للجمع."
+    },
+    {
+      "wrong": "Those are a cars.",
+      "right": "Those are cars.",
+      "why": "لا نستخدم `a/an` مع الجمع."
+    },
+    {
+      "wrong": "«دِس إز» / «زِس إز»",
+      "right": "«ذِس إز» This is",
+      "why": "صوت `th` في `this` هو حرف «ذ» العربي، لا «د» ولا «ز»."
+    }
+  ],
+  "vocabulary": [
+    { "word": "this", "ipa": "/ðɪs/", "ar": "هذا / هذه", "pos": "det", "emoji": "👇", "example": { "en": "This is my phone.", "ar": "هذا هاتفي." } },
+    { "word": "that", "ipa": "/ðæt/", "ar": "ذلك / تلك", "pos": "det", "emoji": "👉", "example": { "en": "That is a big house.", "ar": "ذلك بيت كبير." } },
+    { "word": "these", "ipa": "/ðiːz/", "ar": "هؤلاء / هذه (للجمع)", "pos": "det", "emoji": "🫴", "example": { "en": "These are my keys.", "ar": "هذه مفاتيحي." } },
+    { "word": "those", "ipa": "/ðoʊz/", "ar": "أولئك / تلك (للجمع)", "pos": "det", "emoji": "🫱", "example": { "en": "Those are my friends.", "ar": "أولئك أصدقائي." } },
+    { "word": "here", "ipa": "/hɪr/", "ar": "هنا", "pos": "adv", "emoji": "📍", "example": { "en": "My bag is here.", "ar": "حقيبتي هنا." } },
+    { "word": "there", "ipa": "/ðer/", "ar": "هناك", "pos": "adv", "emoji": "🗺️", "example": { "en": "Your car is over there.", "ar": "سيارتك هناك." } },
+    { "word": "bus", "ipa": "/bʌs/", "ar": "حافلة", "pos": "noun", "emoji": "🚌", "example": { "en": "That's a school bus.", "ar": "تلك حافلة مدرسية." } },
+    { "word": "bird", "ipa": "/bɜːrd/", "ar": "طائر", "pos": "noun", "emoji": "🐦", "example": { "en": "Look! That's a bird.", "ar": "انظر! ذلك طائر." } },
+    { "word": "tree", "ipa": "/triː/", "ar": "شجرة", "pos": "noun", "emoji": "🌳", "example": { "en": "That tree is very big.", "ar": "تلك الشجرة كبيرة جدًا." } },
+    { "word": "door", "ipa": "/dɔːr/", "ar": "باب", "pos": "noun", "emoji": "🚪", "example": { "en": "This door is open.", "ar": "هذا الباب مفتوح." } },
+    { "word": "window", "ipa": "/ˈwɪndoʊ/", "ar": "نافذة", "pos": "noun", "emoji": "🪟", "example": { "en": "That window is small.", "ar": "تلك النافذة صغيرة." } },
+    { "word": "glasses", "ipa": "/ˈɡlæsɪz/", "ar": "نظارة", "pos": "noun", "emoji": "👓", "example": { "en": "Are these your glasses?", "ar": "هل هذه نظارتك؟", "note": "`glasses` جمع دائمًا في الإنجليزية، لذلك نقول `these`." } },
+    { "word": "friend", "ipa": "/frend/", "ar": "صديق / صديقة", "pos": "noun", "emoji": "🧑‍🤝‍🧑", "example": { "en": "This is my friend, Huda.", "ar": "هذه صديقتي هدى." } },
+    { "word": "classmate", "ipa": "/ˈklæsmeɪt/", "ar": "زميل في الصف", "pos": "noun", "emoji": "🎒", "example": { "en": "These are my classmates.", "ar": "هؤلاء زملائي في الصف." } }
+  ],
+  "listening": {
+    "title": "Is this your bag?",
+    "intro": "بعد الدرس، يجد المعلم أشياء منسية في الصف ويسأل الطالبة مريم. استمع ولاحظ: متى يقول `this` ومتى يقول `those`؟",
+    "lines": [
+      { "speaker": "Teacher", "en": "Maryam, is this your bag?", "ar": "مريم، هل هذه حقيبتك؟" },
+      { "speaker": "Maryam", "en": "No, it isn't. My bag is black. This bag is red.", "ar": "لا. حقيبتي سوداء. هذه الحقيبة حمراء." },
+      { "speaker": "Teacher", "en": "OK. And are these your keys?", "ar": "حسنًا. وهل هذه مفاتيحك؟" },
+      { "speaker": "Maryam", "en": "Yes, they are! Thank you.", "ar": "نعم! شكرًا لك." },
+      { "speaker": "Teacher", "en": "And what are those on the table?", "ar": "وما تلك على الطاولة؟" },
+      { "speaker": "Maryam", "en": "They're my glasses. Oh, and that's my notebook, too.", "ar": "إنها نظارتي. آه، وذلك دفتري أيضًا." },
+      { "speaker": "Teacher", "en": "Here you are.", "ar": "تفضّلي." },
+      { "speaker": "Maryam", "en": "Thank you very much.", "ar": "شكرًا جزيلًا." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "هل الحقيبة الأولى حقيبة مريم؟", "options": ["نعم، هي حقيبتها.", "لا، حقيبة مريم سوداء.", "لا، حقيبة مريم حمراء.", "لا، إنها حقيبة المعلم."], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "ما الأشياء التي تخص مريم؟", "options": ["Keys, glasses and a notebook", "A bag and keys", "A phone and glasses", "A pen and a notebook"], "answer": 0 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where are the glasses?", "options": ["In the bag", "On the chair", "On the table", "At home"], "answer": 2 },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What colour is the first bag?", "options": ["Black", "White", "Red", "Blue"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "At the market",
+    "intro": "يوسف في سوق مدينته مع صديقه الإنجليزي توم. اقرأ النص وحدد كل اسم إشارة: هل الشيء قريب أم بعيد؟ مفرد أم جمع؟",
+    "paragraphs": [
+      { "en": "Hi, Tom! This is the old market in my city. It's very big.", "ar": "مرحبًا يا توم! هذا هو السوق القديم في مدينتي. إنه كبير جدًا." },
+      { "en": "Look! These are oranges from a farm near my city. They're very good. And this is an apple. It's red and sweet.", "ar": "انظر! هذا برتقال من مزرعة قريبة من مدينتي. إنه جيد جدًا. وهذه تفاحة. إنها حمراء وحلوة." },
+      { "en": "What are those over there? Those are bags. They're new and they're beautiful.", "ar": "ما تلك هناك؟ تلك حقائب. إنها جديدة وجميلة." },
+      { "en": "And that man over there is my uncle. He's very nice. Come on, Tom!", "ar": "وذلك الرجل هناك هو عمي. إنه لطيف جدًا. هيا يا توم!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Where are the oranges from?", "options": ["From London", "From a farm near the city", "From a big shop", "From England"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Are the bags near or far?", "options": ["Near: these bags", "Far: those bags", "Near: this bag", "Far: that bag"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Who is the man over there?", "options": ["صديق توم", "والد يوسف", "عمّ يوسف", "معلّم"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "How is the apple?", "options": ["Green and small", "Red and sweet", "Big and old", "Yellow and new"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "قف في غرفتك وأشر إلى الأشياء: شيء في يدك (`this`)، شيء بعيد (`that`)، أشياء في يدك (`these`)، وأشياء بعيدة (`those`). قل جملة كاملة لكل واحد بصوت عالٍ.",
+    "prompts": [
+      { "question": { "en": "What's this? (🔑 in your hand)", "ar": "ما هذا؟ (🔑 في يدك)" }, "model": { "en": "It's a key.", "ar": "إنه مفتاح." } },
+      { "question": { "en": "What are those? (🌳🌳 far away)", "ar": "ما تلك؟ (🌳🌳 بعيدة)" }, "model": { "en": "They're trees.", "ar": "إنها أشجار." } },
+      { "question": { "en": "Are these your glasses?", "ar": "هل هذه نظارتك؟" }, "model": { "en": "Yes, they are. Thank you!", "ar": "نعم. شكرًا لك!" } },
+      { "question": { "en": "Introduce your friend.", "ar": "قدّم صديقك." }, "model": { "en": "This is my friend, Karim. He's from Tunisia.", "ar": "هذا صديقي كريم. هو من تونس." } }
+    ],
+    "phrases": [
+      { "en": "What's that in English?", "ar": "ما ذلك بالإنجليزية؟" },
+      { "en": "What are these?", "ar": "ما هذه؟" },
+      { "en": "This is my friend.", "ar": "هذا صديقي." },
+      { "en": "Nice to meet you.", "ar": "تشرفت بلقائك." },
+      { "en": "Here you are.", "ar": "تفضّل." }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وركّز على صوت «ذ» في بداية كل اسم إشارة، وعلى الفرق بين `this` القصيرة و `these` الطويلة. كرّر كل سطر 5 مرات ثم سجّل صوتك وقارن.",
+    "lines": [
+      { "en": "Is this your bag?", "ar": "هل هذه حقيبتك؟" },
+      { "en": "No, it isn't. That's my bag.", "ar": "لا. تلك حقيبتي." },
+      { "en": "Are these your keys?", "ar": "هل هذه مفاتيحك؟" },
+      { "en": "Yes, they are. Thank you!", "ar": "نعم. شكرًا لك!" },
+      { "en": "What are those over there?", "ar": "ما تلك هناك؟" }
+    ]
+  },
+  "writing": {
+    "task": "انظر حولك في غرفتك واكتب **6 جمل** عن الأشياء التي تراها. استخدم كل اسم من أسماء الإشارة الأربعة مرة واحدة على الأقل، وجملة واحدة تقدّم فيها شخصًا (`This is my…`).",
+    "model": [
+      { "en": "This is my room. It's small.", "ar": "هذه غرفتي. إنها صغيرة." },
+      { "en": "This is my phone. It's new.", "ar": "هذا هاتفي. إنه جديد." },
+      { "en": "These are my books.", "ar": "هذه كتبي." },
+      { "en": "That window is big.", "ar": "تلك النافذة كبيرة." },
+      { "en": "Those are trees. They're very old.", "ar": "تلك أشجار. إنها قديمة جدًا." },
+      { "en": "This is my brother, Adam. He's nine.", "ar": "هذا أخي آدم. هو في التاسعة." }
+    ],
+    "checklist": [
+      "استخدمت `this/that` مع المفرد و `these/those` مع الجمع.",
+      "استخدمت `is` بعد `this/that` و `are` بعد `these/those`.",
+      "لم أضع `the` بعد اسم الإشارة: `this book` وليس `this the book`.",
+      "لم أضع `a/an` قبل الجمع.",
+      "كل جملة تبدأ بحرف كبير وتنتهي بنقطة."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "الشيء في يدك (قريب ومفرد)", "sentence": "___ is my pen.", "answers": ["This"], "bank": ["This", "That", "These", "Those"], "translation": "هذا قلمي." },
+    { "id": "p2", "type": "fill", "prompt": "الأشياء في يدك (قريبة وجمع)", "sentence": "___ are my keys.", "answers": ["These"], "bank": ["This", "That", "These", "Those"], "translation": "هذه مفاتيحي." },
+    { "id": "p3", "type": "fill", "prompt": "اختر اسم الإشارة المناسب", "sentence": "___ house over there is very big.", "answers": ["That"], "bank": ["This", "That", "These", "Those"], "translation": "ذلك البيت هناك كبير جدًا.", "explanation": "`over there` تعني «هناك» (بعيد)، و `house` مفرد، فنختار `that`." },
+    { "id": "p4", "type": "fill", "prompt": "اختر اسم الإشارة المناسب", "sentence": "___ cars over there are new.", "answers": ["Those"], "bank": ["This", "That", "These", "Those"], "translation": "تلك السيارات هناك جديدة.", "explanation": "بعيد (`over there`) وجمع (`cars`) ← `those`." },
+    { "id": "p5", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "These ___ my classmates.", "answers": ["are"], "bank": ["is", "are"], "translation": "هؤلاء زملائي في الصف." },
+    { "id": "p6", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "That ___ my friend, Sami.", "answers": ["is"], "bank": ["is", "are"], "translation": "ذلك صديقي سامي." },
+    { "id": "p7", "type": "match", "prompt": "صِل اسم الإشارة بوصفه", "pairs": [
+      { "left": "this", "right": "قريب + مفرد" },
+      { "left": "that", "right": "بعيد + مفرد" },
+      { "left": "these", "right": "قريب + جمع" },
+      { "left": "those", "right": "بعيد + جمع" }
+    ] },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["This books are new.", "These book is new.", "These books are new.", "These books is new."], "answer": 2 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "What's that?", "options": ["They're umbrellas.", "It's an umbrella.", "These are umbrella.", "It's umbrella."], "answer": 1 },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Are these your glasses?", "options": ["Yes, it is.", "Yes, these are.", "Yes, they are.", "Yes, they're."], "answer": 2, "explanation": "الإجابة القصيرة مع الجمع: `Yes, they are.` ولا نختصر في نهاية الإجابة القصيرة." },
+    { "id": "p11", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هذه الحقيبة كبيرة»:", "options": ["This the bag is big.", "This bag is big.", "This is bag big.", "These bag is big."], "answer": 1 },
+    { "id": "p12", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Are those your keys?", "translation": "هل تلك مفاتيحك؟" },
+    { "id": "p13", "type": "order", "prompt": "رتّب الكلمات", "sentence": "This is my friend, Sami.", "translation": "هذا صديقي سامي." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "قريب ومفرد", "sentence": "___ is my notebook.", "answers": ["This"] },
+    { "id": "t2", "type": "fill", "prompt": "بعيد وجمع", "sentence": "___ are trees.", "answers": ["Those"] },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "What ___ these?", "answers": ["are"], "translation": "ما هذه؟" },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "«هذه كتب»:", "options": ["This is books.", "This are books.", "These are books.", "These is books."], "answer": 2 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "What are those?", "options": ["It's a bus.", "They're buses.", "Those is buses.", "It's buses."], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "These are my glasses.", "options": ["هذه نظارتي.", "تلك نظارتي.", "هذا هاتفي.", "هذه مفاتيحي."], "answer": 0 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Is that your car?", "options": ["Yes, that is.", "Yes, it is.", "Yes, it's.", "Yes, they are."], "answer": 1 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "That window is small.", "translation": "تلك النافذة صغيرة." },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "تقدّم صديقتك هدى:", "options": ["This is my friend, Huda.", "These are my friend, Huda.", "That my friend, Huda.", "It's my friend Huda is."], "answer": 0 }
+  ],
+  "summary": {
+    "points": [
+      "`this` (قريب مفرد)، `that` (بعيد مفرد)، `these` (قريب جمع)، `those` (بعيد جمع).",
+      "`this/that` + `is`، و `these/those` + `are`.",
+      "الجمع في الإنجليزية دائمًا `these/those`، حتى للأشياء: `These are books` (لا `This are books`).",
+      "لا `the` بعد اسم الإشارة: `this bag` = «هذه الحقيبة».",
+      "الإجابة بالضمير: `What's this? It's…` و `What are these? They're…`",
+      "نقدّم الأشخاص بـ `This is my friend…`، و `th` تُنطق «ذ»."
+    ],
+    "phrases": [
+      { "en": "What's that?", "ar": "ما ذلك؟" },
+      { "en": "What are these? They're keys.", "ar": "ما هذه؟ إنها مفاتيح." },
+      { "en": "Is this your bag? Yes, it is.", "ar": "هل هذه حقيبتك؟ نعم." },
+      { "en": "This is my friend.", "ar": "هذا صديقي." }
+    ]
+  }
+}

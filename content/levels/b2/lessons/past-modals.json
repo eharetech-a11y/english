@@ -1,0 +1,780 @@
+{
+  "slug": "past-modals",
+  "level": "b2",
+  "unit": "hypotheticals",
+  "order": 3,
+  "title": {
+    "en": "Should Have, Could Have"
+  },
+  "description": "Criticise, regret and speculate about the past: `You should have told me`, `She could have been hurt` and `They must have forgotten`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `should have` / `shouldn't have` to express criticism and regret about the past.",
+    "Use `could have` for past possibilities and options that were not taken.",
+    "Use `must have`, `might have` and `can't have` to make deductions about the past.",
+    "Distinguish `couldn't have` (impossible) from `didn't need to` and `needn't have`.",
+    "Discuss mistakes and mysteries naturally, choosing the right level of certainty."
+  ],
+  "grammar": {
+    "intro": "Modal verbs like `should`, `could`, `must` and `might` normally refer to the present or future. To talk about the **past**, we add **have + past participle**: `should have gone`, `must have been`.\n\nThese structures do two big jobs. First, they let us **judge** the past: what was a good idea, what was a mistake, and what other options existed. Second, they let us **guess** about the past when we don't know exactly what happened.\n\nThe form never changes: **modal + have + past participle** for every person. There is no `has`, and no `-s`.",
+    "steps": [
+      {
+        "title": "Criticism and regret: should have / shouldn't have",
+        "body": "Use **should have + participle** to say that something was the right thing to do, but it didn't happen. Use **shouldn't have + participle** for something that happened but was a mistake.\n\nWith `I` or `we`, this expresses regret. With `you`, `he` or `they`, it expresses criticism.",
+        "table": [
+          [
+            "Sentence",
+            "Reality"
+          ],
+          [
+            "I should have saved the file.",
+            "I didn't save it (regret)."
+          ],
+          [
+            "You shouldn't have shouted at him.",
+            "You shouted (criticism)."
+          ],
+          [
+            "Should I have called the police?",
+            "Asking for a judgement."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "We should have left earlier. Now we're going to miss the start."
+          },
+          {
+            "en": "He shouldn't have spent all his money on that phone."
+          }
+        ],
+        "tip": "`ought to have` has the same meaning as `should have` but is more formal: `You ought to have informed us.`"
+      },
+      {
+        "title": "Possibilities not taken: could have",
+        "body": "Use **could have + participle** to talk about a possibility or option in the past that didn't happen. It can also express a gentle criticism (`You could have told me!`) or relief that something bad didn't happen (`You could have been killed!`).",
+        "examples": [
+          {
+            "en": "We could have taken a taxi, but we decided to walk.",
+            "note": "An option that wasn't chosen."
+          },
+          {
+            "en": "You could have warned me about the traffic!",
+            "note": "Mild criticism."
+          },
+          {
+            "en": "That was dangerous. You could have fallen.",
+            "note": "Relief: the bad thing didn't happen."
+          }
+        ]
+      },
+      {
+        "title": "Deduction: must have, might have, can't have",
+        "body": "When we look at evidence and guess what happened, we choose a modal according to how sure we are.\n\n**must have** = I'm almost sure it happened.\n**might have / may have / could have** = it's possible.\n**can't have / couldn't have** = I'm almost sure it didn't happen.",
+        "table": [
+          [
+            "Certainty",
+            "Modal",
+            "Example"
+          ],
+          [
+            "about 95% yes",
+            "must have",
+            "The streets are wet. It must have rained."
+          ],
+          [
+            "about 50%",
+            "might / may / could have",
+            "She's late. She might have missed the bus."
+          ],
+          [
+            "about 95% no",
+            "can't / couldn't have",
+            "He can't have finished already. He only started ten minutes ago."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "You must have been exhausted after such a long flight."
+          },
+          {
+            "en": "I can't find my keys. I may have left them at the office."
+          },
+          {
+            "en": "She can't have seen us, or she would have waved."
+          }
+        ],
+        "tip": "The opposite of `must have` in deduction is `can't have`, not `mustn't have`."
+      },
+      {
+        "title": "Necessity: needn't have vs didn't need to",
+        "body": "**needn't have + participle** means you did something, but it wasn't necessary (wasted effort).\n**didn't need to + infinitive** usually means it wasn't necessary, so you probably didn't do it.",
+        "examples": [
+          {
+            "en": "I needn't have cooked so much food. Only four people came.",
+            "note": "I cooked, but it was unnecessary."
+          },
+          {
+            "en": "I didn't need to cook because we went to a restaurant.",
+            "note": "I didn't cook."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Reduced have: should've, could've, must've",
+      "sound": "/ʃʊdəv/",
+      "body": "In natural speech, `have` after a modal is reduced to a weak /əv/ or even /ə/: `should've` /ˈʃʊdəv/, `could've` /ˈkʊdəv/, `must've` /ˈmʌstəv/. Because `should've` sounds like `should of`, many people write it that way, but `should of` is always wrong in writing.",
+      "examples": [
+        {
+          "en": "You should've told me."
+        },
+        {
+          "en": "It must've been difficult."
+        },
+        {
+          "en": "We could've won."
+        }
+      ]
+    },
+    {
+      "title": "Stress for criticism",
+      "body": "When `should have` or `could have` expresses criticism, the modal often carries strong stress and the voice rises and falls on it. This tells the listener that the speaker is annoyed.",
+      "examples": [
+        {
+          "en": "You COULD have called!"
+        },
+        {
+          "en": "You SHOULD have asked me first."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You should told me earlier.",
+      "right": "You should have told me earlier.",
+      "why": "A modal about the past needs `have + past participle`. Arabic shows past time with a single word for \"was\" before the verb, so learners sometimes forget `have`."
+    },
+    {
+      "wrong": "She must has forgotten the meeting.",
+      "right": "She must have forgotten the meeting.",
+      "why": "After a modal, always use the base form `have`, never `has`, even with he, she or it."
+    },
+    {
+      "wrong": "He mustn't have seen the message, or he would have replied.",
+      "right": "He can't have seen the message, or he would have replied.",
+      "why": "For negative deductions about the past, use `can't have` or `couldn't have`. `mustn't` is about prohibition."
+    },
+    {
+      "wrong": "I should have went to the doctor.",
+      "right": "I should have gone to the doctor.",
+      "why": "After `have`, use the past participle (`gone`), not the past simple (`went`)."
+    },
+    {
+      "wrong": "You should of asked me.",
+      "right": "You should have asked me.",
+      "why": "`should've` sounds like `should of`, but the correct written form is `should have` or `should've`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "blame",
+      "ipa": "/bleɪm/",
+      "pos": "verb",
+      "emoji": "👉",
+      "example": {
+        "en": "Don't blame yourself. You couldn't have known."
+      },
+      "definition": "to say or think that someone is responsible for something bad"
+    },
+    {
+      "word": "oversight",
+      "ipa": "/ˈoʊvərsaɪt/",
+      "pos": "noun",
+      "emoji": "🙈",
+      "example": {
+        "en": "Forgetting to send the invoice was a simple oversight."
+      },
+      "definition": "a mistake made because you did not notice or do something"
+    },
+    {
+      "word": "careless",
+      "ipa": "/ˈkerləs/",
+      "pos": "adj",
+      "emoji": "🫤",
+      "example": {
+        "en": "It was careless of me to leave the door unlocked."
+      },
+      "definition": "not giving enough attention to what you are doing, so that you make mistakes"
+    },
+    {
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "noun",
+      "emoji": "🔍",
+      "example": {
+        "en": "There was no evidence that anyone had broken in."
+      },
+      "definition": "facts or signs that show something is true"
+    },
+    {
+      "word": "jump to conclusions",
+      "ipa": "/dʒʌmp tə kənˈkluːʒnz/",
+      "pos": "phrase",
+      "emoji": "🦘",
+      "example": {
+        "en": "Let's not jump to conclusions. He might have had a good reason."
+      },
+      "definition": "to decide something is true too quickly, without knowing all the facts"
+    },
+    {
+      "word": "foresee",
+      "ipa": "/fɔːrˈsiː/",
+      "pos": "verb",
+      "emoji": "🔮",
+      "example": {
+        "en": "Nobody could have foreseen the storm."
+      },
+      "definition": "to know or guess that something will happen before it happens"
+    },
+    {
+      "word": "get away with",
+      "ipa": "/ɡet əˈweɪ wɪð/",
+      "pos": "phrase",
+      "emoji": "🏃",
+      "example": {
+        "en": "He cheated in the exam and thought he had got away with it."
+      },
+      "definition": "to do something wrong without being punished or caught"
+    },
+    {
+      "word": "baffled",
+      "ipa": "/ˈbæfld/",
+      "pos": "adj",
+      "emoji": "😵‍💫",
+      "example": {
+        "en": "The police were baffled by the disappearance."
+      },
+      "definition": "completely unable to understand or explain something"
+    }
+  ],
+  "listening": {
+    "title": "The missing laptop",
+    "intro": "Two colleagues, Rania and James, arrive at the office and discover that a laptop is missing. Listen to how they criticise, speculate and draw conclusions.",
+    "lines": [
+      {
+        "speaker": "Rania",
+        "en": "James, have you seen the presentation laptop? It was on this desk on Friday evening."
+      },
+      {
+        "speaker": "James",
+        "en": "No, I haven't. Someone must have taken it over the weekend."
+      },
+      {
+        "speaker": "Rania",
+        "en": "But the office was locked. Nobody could have got in without a key card."
+      },
+      {
+        "speaker": "James",
+        "en": "Maybe the cleaners moved it. They might have put it in the cupboard to clean the desk."
+      },
+      {
+        "speaker": "Rania",
+        "en": "I already looked in the cupboard. It can't have been the cleaners. They never touch electronics."
+      },
+      {
+        "speaker": "James",
+        "en": "Wait a minute. Didn't Omar have a client meeting in Manchester this morning? He may have taken it home on Friday."
+      },
+      {
+        "speaker": "Rania",
+        "en": "Oh, that's possible. But he should have told someone! The whole team needs it for the ten o'clock pitch."
+      },
+      {
+        "speaker": "James",
+        "en": "Let's not jump to conclusions. I'll message him now."
+      },
+      {
+        "speaker": "Rania",
+        "en": "Any reply?"
+      },
+      {
+        "speaker": "James",
+        "en": "Yes, he's got it. He says sorry, he meant to leave a note. He's sending us the files right now, so we needn't have panicked."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Rania think nobody could have got in?",
+        "options": [
+          "Because there was a security guard",
+          "Because the office was locked and you need a key card",
+          "Because the cleaners were there all weekend",
+          "Because the laptop was in a safe"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why is Rania sure the cleaners didn't move it?",
+        "options": [
+          "They didn't come at the weekend.",
+          "They never touch electronics.",
+          "She asked them on Friday.",
+          "They don't have a key card."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"He should have told someone!\" What does Rania mean?",
+        "options": [
+          "Omar told everyone, which was good.",
+          "Omar didn't tell anyone, and that was wrong.",
+          "Omar is going to tell someone later.",
+          "Omar wasn't allowed to tell anyone."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"We needn't have panicked.\" What does this tell us?",
+        "options": [
+          "They didn't panic, which was good.",
+          "They panicked, but it wasn't necessary.",
+          "They should panic now.",
+          "They were not allowed to panic."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "The mystery of the Mary Celeste",
+    "intro": "Read the article about a famous unsolved mystery of the sea. Notice how the writer uses past modals to present different theories.",
+    "paragraphs": [
+      {
+        "en": "In December 1872, the crew of a British ship spotted another vessel drifting in the Atlantic Ocean between the Azores and Portugal. It was the Mary Celeste, an American merchant ship that had left New York about a month earlier. When the sailors climbed aboard, they found it completely deserted."
+      },
+      {
+        "en": "Strangely, the ship was in reasonable condition. There was a six months' supply of food and water on board, and the crew's personal belongings had been left behind. However, the only lifeboat was missing, which suggests that the captain, his family and the seven crew members must have abandoned the ship deliberately."
+      },
+      {
+        "en": "But why would experienced sailors leave a seaworthy ship for a small open boat? One popular theory is that the cargo, which consisted of barrels of industrial alcohol, may have leaked and released strong fumes. The captain might have feared an explosion and ordered everyone into the lifeboat as a precaution, intending to return once the danger had passed."
+      },
+      {
+        "en": "Other explanations are less convincing. Some people claimed that pirates could have attacked the ship, but this seems unlikely: nothing valuable was taken. Others suggested a sea monster, a theory that cannot have been taken seriously by anyone with knowledge of the sea."
+      },
+      {
+        "en": "Whatever happened, the captain should probably have tied the lifeboat securely to the ship with a long rope. If he had, the crew could have climbed back on board when they realised the danger was over. Instead, they were never seen again, and the mystery has baffled historians for more than 150 years."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did the sailors find when they boarded the Mary Celeste?",
+        "options": [
+          "A damaged ship with no food",
+          "An empty ship in reasonable condition",
+          "A ship full of pirates",
+          "The captain alone on board"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why does the writer think the crew left deliberately?",
+        "options": [
+          "Because the lifeboat was missing",
+          "Because the captain left a note",
+          "Because the cargo was stolen",
+          "Because the ship had sunk"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why does the writer reject the pirate theory?",
+        "options": [
+          "There were no pirates in the Atlantic.",
+          "Nothing valuable was taken.",
+          "The crew were too strong.",
+          "The ship was too fast."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does the writer think the captain should have done?",
+        "options": [
+          "Thrown the alcohol into the sea",
+          "Stayed on the ship alone",
+          "Tied the lifeboat to the ship with a long rope",
+          "Sailed back to New York"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 1–2 minutes. Describe the situation in the past simple, then evaluate it with `should have`, `could have` or `needn't have`, and speculate with `must have` or `might have`.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Describe a mistake you made and what you should have done instead."
+        },
+        "model": {
+          "en": "Last year I accepted a job offer without reading the contract carefully. It turned out that I had to work every second Saturday. I really should have asked more questions at the interview, and I shouldn't have been in such a hurry to sign. I could have negotiated better conditions if I'd been more careful."
+        }
+      },
+      {
+        "question": {
+          "en": "Think of a friend who suddenly stopped replying to your messages. What might have happened?"
+        },
+        "model": {
+          "en": "A friend of mine went silent for about two weeks once. At first I thought she must have been angry with me, but I couldn't think of anything I'd done. Then I thought she might have lost her phone. In the end, it turned out she had been in hospital. I needn't have worried about upsetting her, but I wish I'd called her sooner."
+        }
+      },
+      {
+        "question": {
+          "en": "Talk about a time when something worked out better than expected."
+        },
+        "model": {
+          "en": "I was terrified before my driving test, so I spent the whole night revising the rules. In the end, the examiner didn't ask a single theory question, so I needn't have stayed up so late. I passed first time, which I honestly hadn't expected, given how nervous I was."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Looking back, I should have…"
+      },
+      {
+        "en": "It must have been really frustrating."
+      },
+      {
+        "en": "You couldn't have known."
+      },
+      {
+        "en": "Let's not jump to conclusions."
+      },
+      {
+        "en": "It could have been much worse."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the stressed words, 3) shadow phrase by phrase, 4) shadow at natural speed, 5) record and compare. Focus on the reduced forms `must've`, `could've` and `should've`, and put strong stress on the modal when you criticise.",
+    "lines": [
+      {
+        "en": "Someone must have taken it over the weekend."
+      },
+      {
+        "en": "Nobody could have got in without a key card."
+      },
+      {
+        "en": "It can't have been the cleaners."
+      },
+      {
+        "en": "But he should have told someone!"
+      },
+      {
+        "en": "We needn't have panicked."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short story or report of **180–220 words** about a day when something went wrong (at work, on a trip, or at a family event). Describe what happened, then analyse it using at least **two** examples of `should(n't) have`, **one** of `could have`, **two** deductions (`must have`, `might have`, `can't have`) and **one** `needn't have`.",
+    "model": [
+      {
+        "en": "Last summer, my family and I set off on a road trip to the mountains, but almost everything went wrong."
+      },
+      {
+        "en": "Half an hour after we left, my sister realised that the tent wasn't in the car; we must have left it on the driveway."
+      },
+      {
+        "en": "We should have made a checklist, and I definitely shouldn't have packed the car in such a rush."
+      },
+      {
+        "en": "We could have driven back, but we decided to rent a cabin instead."
+      },
+      {
+        "en": "When we arrived, the cabin was cold and dusty, so it can't have been used for months."
+      },
+      {
+        "en": "In the end, we needn't have worried so much, because the views were spectacular and it became one of our favourite holidays."
+      }
+    ],
+    "checklist": [
+      "Every past modal is followed by `have` + past participle.",
+      "`must have` and `can't have` are used for deduction, not `mustn't have`.",
+      "`needn't have` describes something that was done but was unnecessary.",
+      "Participles are correct (`gone`, `taken`, `forgotten`).",
+      "The text moves logically from events to evaluation.",
+      "No `should of` or `could of`."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I failed the test. I ___ more.",
+      "options": [
+        "should study",
+        "should have studied",
+        "must have studied",
+        "can't have studied"
+      ],
+      "answer": 1,
+      "explanation": "Regret about the past: should have + participle."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The lights are off and nobody is answering. They ___ out.",
+      "options": [
+        "must have gone",
+        "should have gone",
+        "can't have gone",
+        "needn't have gone"
+      ],
+      "answer": 0,
+      "explanation": "Strong deduction from evidence: must have."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "She can't ___ written this essay herself. It's far too advanced for her level.",
+      "answers": [
+        "have"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "You shouldn't have ___ (eat) that whole cake. No wonder you feel sick.",
+      "answers": [
+        "eaten"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Choose the correct modal from the bank.",
+      "sentence": "I ___ have bought so much bread. There's plenty left in the freezer.",
+      "answers": [
+        "needn't"
+      ],
+      "bank": [
+        "needn't",
+        "must",
+        "can't"
+      ],
+      "explanation": "I bought the bread, but it wasn't necessary: needn't have."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with its meaning.",
+      "pairs": [
+        {
+          "left": "She must have left.",
+          "right": "I'm almost sure she left."
+        },
+        {
+          "left": "She might have left.",
+          "right": "Perhaps she left."
+        },
+        {
+          "left": "She can't have left.",
+          "right": "I'm almost sure she didn't leave."
+        },
+        {
+          "left": "She should have left.",
+          "right": "Leaving was the right thing, but she didn't."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "You could have told me about the change."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He must has missed the train.",
+        "He must have missed the train.",
+        "He must have miss the train.",
+        "He must had missed the train."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the best response.",
+      "question": "\"I walked home alone at 3 a.m. through the park.\"",
+      "options": [
+        "You must have walked faster.",
+        "You could have been attacked!",
+        "You needn't have walked.",
+        "You can't have walked home."
+      ],
+      "answer": 1,
+      "explanation": "could have + participle expresses a dangerous possibility that didn't happen."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Ahmed's car is still outside his house. He ___ to work by car today.",
+      "options": [
+        "must have gone",
+        "can't have gone",
+        "should have gone",
+        "needn't have gone"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "You ___ me you were coming! I would have cooked something special.",
+      "options": [
+        "must have told",
+        "should have told",
+        "can't have told",
+        "needn't have told"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "I'm not sure where my wallet is. I might have ___ (leave) it in the restaurant.",
+      "answers": [
+        "left"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one modal verb.",
+      "sentence": "You look exhausted. You ___ have had a very long day.",
+      "answers": [
+        "must"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "You should've asked me first.",
+      "options": [
+        "You should ask me first.",
+        "You should've asked me first.",
+        "You shouldn't ask me first.",
+        "You could've asked me first."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "We ___ a taxi, but it was a lovely evening, so we walked.",
+      "options": [
+        "could have taken",
+        "must have taken",
+        "can't have taken",
+        "should take"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "She must have forgotten about our meeting."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "What is the reality?",
+      "question": "\"I needn't have taken an umbrella.\"",
+      "options": [
+        "I didn't take an umbrella, and it rained.",
+        "I took an umbrella, but it didn't rain.",
+        "I didn't take an umbrella because it was sunny.",
+        "I should take an umbrella next time."
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Form: modal + `have` + past participle, the same for all persons.",
+      "`should have` / `shouldn't have` = regret or criticism about the past.",
+      "`could have` = an option not taken, mild criticism, or a danger avoided.",
+      "Deduction: `must have` (almost sure yes), `might / may / could have` (possible), `can't have` (almost sure no).",
+      "`needn't have done` = you did it, but it wasn't necessary."
+    ],
+    "phrases": [
+      {
+        "en": "You should have told me."
+      },
+      {
+        "en": "It must have been difficult."
+      },
+      {
+        "en": "You couldn't have known."
+      },
+      {
+        "en": "It could have been much worse."
+      }
+    ]
+  }
+}

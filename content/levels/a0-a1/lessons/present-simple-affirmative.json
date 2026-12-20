@@ -1,0 +1,298 @@
+{
+  "slug": "present-simple-affirmative",
+  "level": "a0-a1",
+  "unit": "daily-life",
+  "order": 11,
+  "title": { "en": "Present Simple: I work, she works", "ar": "المضارع البسيط: الإثبات" },
+  "description": "أول زمن حقيقي في الإنجليزية! تعلّم كيف تتكلم عن العادات والحقائق والعمل والسكن بالمضارع البسيط، ولماذا نقول `I work` لكن `she works`، وقواعد إضافة `-s` و `-es` و `-ies`.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تعرف متى نستخدم المضارع البسيط: للعادات والحقائق والأشياء الثابتة.",
+    "تستخدم الفعل كما هو مع `I, you, we, they`: `I work` ، `they live`.",
+    "تضيف `-s` مع `he, she, it`: `he works` ، `she lives`.",
+    "تكتب الفعل صحيحًا: `watches` ، `goes` ، `studies` ، `plays`.",
+    "تستخدم `has` بدل `haves`، وتنطق `-s` بأصواتها الثلاثة."
+  ],
+  "grammar": {
+    "intro": "في العربية يتغيّر أول الفعل المضارع حسب الفاعل: «أعمل، تعمل، يعمل، نعمل، يعملون». أما في الإنجليزية فالأمر **أسهل بكثير**: الفعل يبقى كما هو تقريبًا، ولا يتغيّر إلا مع `he` و `she` و `it`، فنضيف له **`-s`** في آخره.\n\n«أنا أعمل» = `I work`، و«هي تعمل» = `She works`.\n\nهذا الحرف الصغير `s` هو **أكثر شيء ينساه المتعلمون**، لذلك سنتدرّب عليه كثيرًا اليوم.",
+    "steps": [
+      {
+        "title": "متى نستخدم المضارع البسيط؟",
+        "body": "نستخدم المضارع البسيط (Present Simple) في ثلاث حالات رئيسية:\n\n• **العادات والروتين:** أشياء نفعلها دائمًا أو كل يوم.\n• **الحقائق:** أشياء صحيحة دائمًا.\n• **الأشياء الثابتة:** أين تسكن، وأين تعمل، وماذا تحب.\n\n**انتبه:** المضارع البسيط **ليس** لما يحدث الآن في هذه اللحظة، فلذلك زمن آخر ستتعلمه لاحقًا.",
+        "examples": [
+          { "en": "I drink tea every morning.", "ar": "أشرب الشاي كل صباح.", "note": "عادة يومية." },
+          { "en": "Cats like fish.", "ar": "القطط تحب السمك.", "note": "حقيقة عامة." },
+          { "en": "My father works in a bank.", "ar": "أبي يعمل في بنك.", "note": "شيء ثابت: مكان عمله." },
+          { "en": "We live in Rabat.", "ar": "نسكن في الرباط." }
+        ]
+      },
+      {
+        "title": "مع I / you / we / they: الفعل كما هو",
+        "body": "مع الضمائر `I` و `you` و `we` و `they` نستخدم الفعل **كما هو في القاموس**، دون أي إضافة.\n\nوالاسم الجمع مثل `my parents` أو `the students` يعامل معاملة `they`، فلا نضيف `-s` للفعل.",
+        "table": [
+          ["Subject", "Verb", "مثال", "الترجمة"],
+          ["I", "work", "I work in an office.", "أعمل في مكتب."],
+          ["you", "speak", "You speak English.", "أنت تتكلم الإنجليزية."],
+          ["we", "live", "We live in a small house.", "نسكن في بيت صغير."],
+          ["they", "play", "They play football.", "هم يلعبون كرة القدم."]
+        ],
+        "examples": [
+          { "en": "My parents live in Tunis.", "ar": "والداي يسكنان في تونس.", "note": "`my parents` = `they`، فالفعل دون `-s`." },
+          { "en": "I read books in English.", "ar": "أقرأ كتبًا بالإنجليزية." },
+          { "en": "You and Ali study at the same school.", "ar": "أنت وعلي تدرسان في المدرسة نفسها." }
+        ],
+        "tip": "لا نضع `am` أو `is` أو `are` قبل فعل آخر: نقول `I work` وليس `I am work`."
+      },
+      {
+        "title": "مع he / she / it: نضيف -s",
+        "body": "هذه هي **القاعدة الذهبية** في هذا الدرس: مع `he` و `she` و `it` نضيف **`-s`** إلى آخر الفعل.\n\nوكل اسم مفرد يعامل مثلها: الأسماء مثل `Sara` و `Omar`، والكلمات مثل `my brother` و `the cat`.\n\n**تذكير:** `s` هنا لا تعني الجمع! هي علامة الفاعل المفرد الغائب فقط.",
+        "table": [
+          ["Subject", "Verb", "مثال", "الترجمة"],
+          ["he", "works", "He works in a hospital.", "هو يعمل في مستشفى."],
+          ["she", "lives", "She lives in Oran.", "هي تسكن في وهران."],
+          ["it", "eats", "It eats fish.", "هو يأكل السمك. (حيوان)"],
+          ["my sister", "speaks", "My sister speaks French.", "أختي تتكلم الفرنسية."]
+        ],
+        "examples": [
+          { "en": "Omar drinks coffee.", "ar": "عمر يشرب القهوة." },
+          { "en": "My brother reads a lot.", "ar": "أخي يقرأ كثيرًا." },
+          { "en": "The cat sleeps on my bed.", "ar": "القطة تنام على سريري.", "note": "`the cat` = `it`، فنقول `sleeps`." }
+        ],
+        "tip": "قل لنفسك قبل كل فعل: هل الفاعل `he` أو `she` أو `it`؟ إذا كان الجواب نعم، أضف `-s`."
+      },
+      {
+        "title": "قواعد الكتابة: -s أم -es أم -ies؟",
+        "body": "أغلب الأفعال نضيف لها `-s` فقط، لكن هناك ثلاث حالات خاصة:\n\n• إذا انتهى الفعل بـ `s, ss, sh, ch, x, o` نضيف **`-es`**: `watch` ← `watches`، `go` ← `goes`.\n• إذا انتهى الفعل بـ **حرف ساكن + y** نحذف `y` ونضيف **`-ies`**: `study` ← `studies`.\n• إذا انتهى الفعل بـ **حرف متحرك + y** نضيف `-s` فقط: `play` ← `plays`.",
+        "table": [
+          ["آخر الفعل", "القاعدة", "أمثلة"],
+          ["أغلب الأفعال", "+ s", "work → works, live → lives, read → reads"],
+          ["s, ss, sh, ch, x, o", "+ es", "watch → watches, wash → washes, fix → fixes, go → goes, do → does"],
+          ["حرف ساكن + y", "y → ies", "study → studies, carry → carries, cry → cries"],
+          ["حرف متحرك + y", "+ s", "play → plays, buy → buys, say → says"]
+        ],
+        "examples": [
+          { "en": "He watches TV in the evening.", "ar": "هو يشاهد التلفاز في المساء." },
+          { "en": "She goes to school by bus.", "ar": "هي تذهب إلى المدرسة بالحافلة." },
+          { "en": "My brother studies English.", "ar": "أخي يدرس الإنجليزية." },
+          { "en": "Sami plays football.", "ar": "سامي يلعب كرة القدم.", "note": "`play` قبل `y` حرف متحرك `a`، فنضيف `s` فقط." }
+        ]
+      },
+      {
+        "title": "الفعل الشاذ: have ← has",
+        "body": "الفعل `have` (يملك / عنده) لا يأخذ `-s` بل يتغيّر كله: مع `he / she / it` يصبح **`has`**.\n\nونستخدم `have` كثيرًا أيضًا في عبارات مثل `have breakfast` (يتناول الفطور).\n\n**تذكير مهم:** فعل `be` له أشكاله الخاصة التي تعلمتها: `I am` و `he is` و `they are`. لا تخلط بينه وبين قاعدة `-s`.",
+        "table": [
+          ["Subject", "have", "مثال", "الترجمة"],
+          ["I / you / we / they", "have", "I have two brothers.", "عندي أخَوان."],
+          ["he / she / it", "has", "She has a red car.", "عندها سيارة حمراء."]
+        ],
+        "examples": [
+          { "en": "We have a big family.", "ar": "عندنا عائلة كبيرة." },
+          { "en": "My uncle has three children.", "ar": "عمّي عنده ثلاثة أطفال." },
+          { "en": "He has breakfast at home.", "ar": "هو يتناول الفطور في البيت." }
+        ],
+        "tip": "لا يوجد في الإنجليزية `haves` أبدًا. احفظها: `he has`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "الأصوات الثلاثة لـ -s",
+      "sound": "/s/ /z/ /ɪz/",
+      "body": "حرف `-s` في آخر الفعل يُنطق بثلاث طرق:\n• **«س» /s/** بعد الأصوات المهموسة مثل `k, p, t`: `works` ، `eats` ، `drinks`.\n• **«ز» /z/** بعد أغلب الأصوات الأخرى: `lives` ، `plays` ، `reads` ، `goes`.\n• **«إز» /ɪz/** (مقطع إضافي) بعد `s, sh, ch, x`: `watches` ، `washes` ، `fixes`.",
+      "examples": [
+        { "en": "He works. She eats.", "ar": "صوت «س»" },
+        { "en": "He lives. She plays.", "ar": "صوت «ز»" },
+        { "en": "He watches. She washes.", "ar": "صوت «إز»: مقطع إضافي" }
+      ]
+    },
+    {
+      "title": "does و says: نطق خاص",
+      "sound": "/dʌz/ /sez/",
+      "body": "انتبه إلى فعلين يتغيّر نطقهما مع `-s`:\n• `do` «دو» ← `does` «دَز» وليس «دوز».\n• `say` «سَيْ» ← `says` «سِز» وليس «سَيْز».",
+      "examples": [
+        { "en": "She does her homework.", "ar": "هي تؤدي واجبها." },
+        { "en": "He says hello.", "ar": "هو يقول مرحبًا." }
+      ]
+    },
+    {
+      "title": "لا تُسقط صوت -s",
+      "body": "كثير من المتعلمين يكتبون `-s` لكن **لا ينطقونها**، فيسمعها الناس `She work`. اضغط قليلًا على آخر الفعل، واربطه بالكلمة التالية إذا بدأت بحرف متحرك: `works in` ← «ووركسِن».",
+      "examples": [
+        { "en": "She works in a bank.", "ar": "هي تعمل في بنك." },
+        { "en": "He lives in Amman.", "ar": "هو يسكن في عمّان." },
+        { "en": "My mother speaks English.", "ar": "أمي تتكلم الإنجليزية." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She work in a hospital.",
+      "right": "She works in a hospital.",
+      "why": "أشهر خطأ على الإطلاق! مع `he / she / it` نضيف `-s` دائمًا في الإثبات."
+    },
+    {
+      "wrong": "I works every day.",
+      "right": "I work every day.",
+      "why": "`-s` فقط مع `he / she / it`. مع `I` و `you` و `we` و `they` يبقى الفعل كما هو."
+    },
+    {
+      "wrong": "I am work in a bank.",
+      "right": "I work in a bank.",
+      "why": "لا نضع `am / is / are` قبل فعل عادي. الفعل `work` يكفي وحده."
+    },
+    {
+      "wrong": "He haves two brothers.",
+      "right": "He has two brothers.",
+      "why": "`have` فعل شاذ: مع `he / she / it` يصبح `has`."
+    },
+    {
+      "wrong": "She studys English.",
+      "right": "She studies English.",
+      "why": "الفعل `study` ينتهي بحرف ساكن + `y`، فنحذف `y` ونضيف `-ies`."
+    },
+    {
+      "wrong": "My parents lives in Amman.",
+      "right": "My parents live in Amman.",
+      "why": "`my parents` جمع = `they`، فلا نضيف `-s` للفعل. وجود `s` في الاسم لا يعني `s` في الفعل."
+    }
+  ],
+  "vocabulary": [
+    { "word": "work", "ipa": "/wɜːrk/", "ar": "يعمل", "pos": "verb", "emoji": "💼", "example": { "en": "My mother works in a school.", "ar": "أمي تعمل في مدرسة." } },
+    { "word": "live", "ipa": "/lɪv/", "ar": "يسكن / يعيش", "pos": "verb", "emoji": "🏠", "example": { "en": "We live in Algiers.", "ar": "نسكن في الجزائر العاصمة." } },
+    { "word": "speak", "ipa": "/spiːk/", "ar": "يتكلم (لغة)", "pos": "verb", "emoji": "🗣️", "example": { "en": "She speaks three languages.", "ar": "هي تتكلم ثلاث لغات." } },
+    { "word": "drink", "ipa": "/drɪŋk/", "ar": "يشرب", "pos": "verb", "emoji": "🥤", "example": { "en": "He drinks a lot of water.", "ar": "هو يشرب الكثير من الماء." } },
+    { "word": "eat", "ipa": "/iːt/", "ar": "يأكل", "pos": "verb", "emoji": "🍽️", "example": { "en": "They eat fish on Fridays.", "ar": "هم يأكلون السمك أيام الجمعة." } },
+    { "word": "read", "ipa": "/riːd/", "ar": "يقرأ", "pos": "verb", "emoji": "📖", "example": { "en": "My father reads the newspaper.", "ar": "أبي يقرأ الجريدة." } },
+    { "word": "watch", "ipa": "/wɑːtʃ/", "ar": "يشاهد", "pos": "verb", "emoji": "📺", "example": { "en": "She watches TV every evening.", "ar": "هي تشاهد التلفاز كل مساء." } },
+    { "word": "study", "ipa": "/ˈstʌdi/", "ar": "يدرس", "pos": "verb", "emoji": "📚", "example": { "en": "My sister studies at university.", "ar": "أختي تدرس في الجامعة." } },
+    { "word": "play", "ipa": "/pleɪ/", "ar": "يلعب", "pos": "verb", "emoji": "⚽", "example": { "en": "He plays football with his friends.", "ar": "هو يلعب كرة القدم مع أصدقائه." } },
+    { "word": "go", "ipa": "/ɡoʊ/", "ar": "يذهب", "pos": "verb", "emoji": "🚶", "example": { "en": "She goes to school by bus.", "ar": "هي تذهب إلى المدرسة بالحافلة." } },
+    { "word": "teach", "ipa": "/tiːtʃ/", "ar": "يُدرِّس / يعلّم", "pos": "verb", "emoji": "👩‍🏫", "example": { "en": "Mr Karim teaches maths.", "ar": "الأستاذ كريم يدرّس الرياضيات." } },
+    { "word": "have", "ipa": "/hæv/", "ar": "يملك / عنده", "pos": "verb", "emoji": "🤲", "example": { "en": "My uncle has a big car.", "ar": "عمّي عنده سيارة كبيرة." } }
+  ],
+  "listening": {
+    "title": "Tell me about your family",
+    "intro": "ليلى تحكي لصديقها عمر عن عائلتها. استمع وركّز على الأفعال مع `-s`: **أين يعمل كل شخص؟ وماذا يفعل؟**",
+    "lines": [
+      { "speaker": "Omar", "en": "Tell me about your family, Laila.", "ar": "حدّثيني عن عائلتك يا ليلى." },
+      { "speaker": "Laila", "en": "Well, my brother Khaled lives in Dubai. He works in a hotel.", "ar": "حسنًا، أخي خالد يسكن في دبي. يعمل في فندق." },
+      { "speaker": "Omar", "en": "Nice! And your sister?", "ar": "جميل! وأختك؟" },
+      { "speaker": "Laila", "en": "My sister Nour is a teacher. She teaches English at a school in Amman.", "ar": "أختي نور معلّمة. تدرّس الإنجليزية في مدرسة في عمّان." },
+      { "speaker": "Omar", "en": "My sister teaches too! She teaches maths.", "ar": "أختي تدرّس أيضًا! تدرّس الرياضيات." },
+      { "speaker": "Laila", "en": "My parents live in Irbid. My dad has a small shop.", "ar": "والداي يسكنان في إربد. أبي عنده متجر صغير." },
+      { "speaker": "Omar", "en": "And your mom?", "ar": "وأمك؟" },
+      { "speaker": "Laila", "en": "She stays at home. She reads a lot, and she watches TV in the evening.", "ar": "تبقى في البيت. تقرأ كثيرًا، وتشاهد التلفاز في المساء." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Khaled works in…", "options": ["a school", "a hotel", "a shop", "a hospital"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Nour teaches…", "options": ["maths", "Arabic", "English", "French"], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Laila's dad has…", "options": ["a hotel", "a small shop", "a school", "a big car"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My neighbour, Mr Hassan",
+    "intro": "اقرأ النص عن الجار السيد حسن. ضع خطًا تحت كل فعل ينتهي بـ `-s` أو `-es`. كم فعلًا وجدت؟",
+    "paragraphs": [
+      { "en": "Mr Hassan is my neighbour. He is sixty. He lives in a big house with his wife, Mrs Huda.", "ar": "السيد حسن جاري. عمره ستون عامًا. يسكن في بيت كبير مع زوجته السيدة هدى." },
+      { "en": "Mr Hassan teaches history at a university. He speaks three languages: Arabic, English and French.", "ar": "السيد حسن يدرّس التاريخ في جامعة. يتكلم ثلاث لغات: العربية والإنجليزية والفرنسية." },
+      { "en": "Every morning, he drinks coffee and reads the newspaper. Mrs Huda is a doctor. She works in a hospital, and she goes to work by bus.", "ar": "كل صباح يشرب القهوة ويقرأ الجريدة. السيدة هدى طبيبة. تعمل في مستشفى، وتذهب إلى العمل بالحافلة." },
+      { "en": "They have two children and a cat. The children study in Cairo. The cat sleeps all day!", "ar": "عندهما طفلان وقطة. الطفلان يدرسان في القاهرة. والقطة تنام طوال اليوم!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Mr Hassan teaches…", "options": ["Arabic", "history", "French", "English"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Mr Hassan speaks … languages.", "options": ["two", "three", "four", "five"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Mrs Huda works in…", "options": ["a university", "a school", "a hospital", "a bank"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "Who sleeps all day?", "options": ["Mr Hassan", "Mrs Huda", "The children", "The cat"], "answer": 3 }
+    ]
+  },
+  "speaking": {
+    "intro": "تكلّم عن نفسك وعن عائلتك بالمضارع البسيط. انتبه جيدًا إلى `-s` عندما تتكلم عن شخص آخر، ثم سجّل صوتك وقارن.",
+    "prompts": [
+      { "question": { "en": "Tell me about your job or your school.", "ar": "حدّثني عن عملك أو مدرستك." }, "model": { "en": "I'm a student. I study English and maths.", "ar": "أنا طالب. أدرس الإنجليزية والرياضيات." } },
+      { "question": { "en": "Tell me about your mother or your father.", "ar": "حدّثني عن أمك أو أبيك." }, "model": { "en": "My father is an engineer. He works in Riyadh.", "ar": "أبي مهندس. يعمل في الرياض." } },
+      { "question": { "en": "Tell me about your best friend.", "ar": "حدّثني عن أعز أصدقائك." }, "model": { "en": "My best friend is Yasmin. She lives in Tunis and she speaks French.", "ar": "أعز صديقاتي ياسمين. تسكن في تونس وتتكلم الفرنسية." } },
+      { "question": { "en": "Say two things you do every day.", "ar": "اذكر شيئين تفعلهما كل يوم." }, "model": { "en": "I drink tea every morning, and I read in the evening.", "ar": "أشرب الشاي كل صباح، وأقرأ في المساء." } }
+    ],
+    "phrases": [
+      { "en": "I live in…", "ar": "أسكن في…" },
+      { "en": "I work in…", "ar": "أعمل في…" },
+      { "en": "She speaks English.", "ar": "هي تتكلم الإنجليزية." },
+      { "en": "He has two children.", "ar": "عنده طفلان." }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وبالغ قليلًا في نطق `-s` في آخر الأفعال: «س» و«ز» و«إز». كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "My brother lives in Dubai. He works in a hotel.", "ar": "أخي يسكن في دبي. يعمل في فندق." },
+      { "en": "She teaches English at a school.", "ar": "هي تدرّس الإنجليزية في مدرسة." },
+      { "en": "My dad has a small shop.", "ar": "أبي عنده متجر صغير." },
+      { "en": "She watches TV in the evening.", "ar": "هي تشاهد التلفاز في المساء." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن نفسك وعن شخص من عائلتك: أين يسكن؟ أين يعمل أو يدرس؟ ماذا يحب؟ استخدم جملتين على الأقل مع `he` أو `she` وانتبه إلى `-s`.",
+    "model": [
+      { "en": "I live in Sfax with my family.", "ar": "أسكن في صفاقس مع عائلتي." },
+      { "en": "I study English at a language school.", "ar": "أدرس الإنجليزية في مدرسة لغات." },
+      { "en": "My sister Amira is a nurse.", "ar": "أختي أميرة ممرّضة." },
+      { "en": "She works in a big hospital.", "ar": "تعمل في مستشفى كبير." },
+      { "en": "She has a cat, and she watches films in the evening.", "ar": "عندها قطة، وتشاهد الأفلام في المساء." }
+    ],
+    "checklist": [
+      "أضفت `-s` أو `-es` للفعل مع `he / she / it` والأسماء المفردة.",
+      "لم أضف `-s` مع `I / you / we / they`.",
+      "استخدمت `has` وليس `haves`.",
+      "لم أضع `am / is / are` قبل فعل عادي."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اختر الشكل الصحيح للفعل", "sentence": "She ___ in a bank.", "answers": ["works"], "bank": ["work", "works"], "translation": "هي تعمل في بنك." },
+    { "id": "p2", "type": "fill", "prompt": "اختر الشكل الصحيح للفعل", "sentence": "They ___ in Cairo.", "answers": ["live"], "bank": ["live", "lives"], "translation": "هم يسكنون في القاهرة." },
+    { "id": "p3", "type": "fill", "prompt": "اختر الكتابة الصحيحة للفعل watch", "sentence": "My brother ___ TV every evening.", "answers": ["watches"], "bank": ["watch", "watchs", "watches"], "translation": "أخي يشاهد التلفاز كل مساء.", "explanation": "`watch` ينتهي بـ `ch`، فنضيف `-es`." },
+    { "id": "p4", "type": "fill", "prompt": "اختر الكتابة الصحيحة للفعل study", "sentence": "Sara ___ English at university.", "answers": ["studies"], "bank": ["study", "studys", "studies"], "translation": "سارة تدرس الإنجليزية في الجامعة.", "explanation": "حرف ساكن + `y` ← نحذف `y` ونضيف `-ies`." },
+    { "id": "p5", "type": "mcq", "prompt": "اختر الكلمة الصحيحة", "question": "He ___ two sisters.", "options": ["have", "has", "haves", "is have"], "answer": 1, "explanation": "`have` مع `he` تصبح `has`." },
+    { "id": "p6", "type": "match", "prompt": "صِل الفعل بشكله مع he / she", "pairs": [
+      { "left": "go", "right": "goes" },
+      { "left": "play", "right": "plays" },
+      { "left": "teach", "right": "teaches" },
+      { "left": "study", "right": "studies" },
+      { "left": "have", "right": "has" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«أعمل في مستشفى» بالإنجليزية:", "options": ["I am work in a hospital.", "I work in a hospital.", "I works in a hospital.", "I working in a hospital."], "answer": 1 },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "My father works in an office.", "translation": "أبي يعمل في مكتب." },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "We drink tea every morning.", "translation": "نشرب الشاي كل صباح." },
+    { "id": "p10", "type": "mcq", "prompt": "النطق", "question": "في أي فعل تُنطق النهاية «إز» /ɪz/؟", "options": ["works", "plays", "watches", "reads"], "answer": 2, "explanation": "بعد `ch` نضيف مقطعًا كاملًا: «واتشِز»." },
+    { "id": "p11", "type": "fill", "prompt": "اكتب الفعل speak بالشكل الصحيح", "sentence": "My parents ___ French.", "answers": ["speak"], "translation": "والداي يتكلمان الفرنسية.", "explanation": "`my parents` جمع = `they`، فالفعل دون `-s`." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "اكتب الفعل play بالشكل الصحيح", "sentence": "Omar ___ football every day.", "answers": ["plays"], "translation": "عمر يلعب كرة القدم كل يوم." },
+    { "id": "t2", "type": "fill", "prompt": "اكتب الفعل read بالشكل الصحيح", "sentence": "I ___ a book every night.", "answers": ["read"], "translation": "أقرأ كتابًا كل ليلة." },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الصحيح", "question": "Mona ___ to school by bus.", "options": ["go", "goes", "gos", "is go"], "answer": 1, "explanation": "`go` ينتهي بـ `o`، فنضيف `-es`." },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«هو يعمل في مستشفى» بالإنجليزية:", "options": ["He work in a hospital.", "He is work in a hospital.", "He works in a hospital.", "He workes in a hospital."], "answer": 2 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر ما سمعت", "question": "🔊 استمع إلى الجملة:", "audioText": "She teaches English.", "options": ["She teach English.", "She teaches English.", "They teach English.", "She is teach English."], "answer": 1 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My sister has a new car.", "translation": "أختي عندها سيارة جديدة." },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "They live in a small house.", "translation": "هم يسكنون في بيت صغير." },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الصحيح", "question": "My cat ___ fish.", "options": ["like", "likes", "liking", "are like"], "answer": 1, "explanation": "`my cat` = `it` ← `likes`." },
+    { "id": "t9", "type": "fill", "prompt": "اكتب الفعل do بالشكل الصحيح", "sentence": "Ali ___ his homework every evening.", "answers": ["does"], "translation": "علي يؤدي واجبه كل مساء." }
+  ],
+  "summary": {
+    "points": [
+      "المضارع البسيط للعادات والحقائق والأشياء الثابتة: `I drink tea every morning`.",
+      "مع `I / you / we / they` الفعل كما هو: `I work` ، `they live`.",
+      "مع `he / she / it` والاسم المفرد نضيف `-s`: `she works` ، `Omar plays`.",
+      "`-es` بعد `s, sh, ch, x, o`: `watches` ، `goes`. وحرف ساكن + `y` ← `-ies`: `studies`.",
+      "`have` ← `has` مع `he / she / it`.",
+      "لا تقل `I am work`، بل `I work`."
+    ],
+    "phrases": [
+      { "en": "I live in Rabat.", "ar": "أسكن في الرباط." },
+      { "en": "She works in a hospital.", "ar": "هي تعمل في مستشفى." },
+      { "en": "He watches TV every evening.", "ar": "هو يشاهد التلفاز كل مساء." },
+      { "en": "My sister studies English.", "ar": "أختي تدرس الإنجليزية." },
+      { "en": "My uncle has three children.", "ar": "عمّي عنده ثلاثة أطفال." }
+    ]
+  }
+}

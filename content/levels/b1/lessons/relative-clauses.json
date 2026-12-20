@@ -1,0 +1,730 @@
+{
+  "slug": "relative-clauses",
+  "level": "b1",
+  "unit": "information",
+  "order": 10,
+  "title": {
+    "en": "Who, Which, That, Where"
+  },
+  "description": "Join ideas into longer, clearer sentences: `the woman who lives next door`, `the book that I bought`, `the city where I was born`. The final lesson of B1.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `who` for people, `which` for things, and `that` for both.",
+    "Use `where` for places and `whose` for possession.",
+    "Never repeat the pronoun inside the relative clause: `the man who I saw`, not `the man who I saw him`.",
+    "Leave out the relative pronoun when it is the object: `the film (that) we watched`.",
+    "Use non-defining clauses with commas to add extra information."
+  ],
+  "grammar": {
+    "intro": "A **relative clause** gives more information about a noun. It helps us join two short sentences into one longer, more natural sentence.\n\n`I have a friend. She speaks five languages.` → `I have a friend **who** speaks five languages.`\n\nThe relative pronoun (`who`, `which`, `that`, `where`, `whose`) comes **directly after** the noun it describes and **replaces** a pronoun like `she`, `it` or `him`.",
+    "steps": [
+      {
+        "title": "Choosing the relative pronoun",
+        "body": "Choose the pronoun by asking: what kind of noun am I describing?",
+        "table": [
+          [
+            "Pronoun",
+            "Used for",
+            "Example"
+          ],
+          [
+            "who",
+            "people",
+            "the doctor who helped me"
+          ],
+          [
+            "which",
+            "things, animals",
+            "the phone which I bought"
+          ],
+          [
+            "that",
+            "people or things (informal, defining only)",
+            "the car that broke down"
+          ],
+          [
+            "where",
+            "places",
+            "the café where we met"
+          ],
+          [
+            "whose",
+            "possession (his / her / their)",
+            "the boy whose bike was stolen"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "A pilot is a person who flies planes."
+          },
+          {
+            "en": "This is the restaurant where we had our first date."
+          },
+          {
+            "en": "I know a woman whose son plays for the national team."
+          }
+        ]
+      },
+      {
+        "title": "Don't repeat the pronoun",
+        "body": "The relative pronoun **replaces** the subject or object. So we must **not** add another pronoun (`him`, `her`, `it`, `there`) inside the clause.\n\nIn some languages, including Arabic, this extra pronoun is normal. In English it is a mistake.",
+        "examples": [
+          {
+            "en": "The man who I saw was very tall.",
+            "note": "Not `the man who I saw him`: `who` already means `him`."
+          },
+          {
+            "en": "The book that you gave me is excellent.",
+            "note": "Not `that you gave it to me`."
+          },
+          {
+            "en": "The town where I grew up is very small.",
+            "note": "Not `where I grew up there`."
+          }
+        ],
+        "tip": "After writing a relative clause, check: is there a `him / her / it / them / there` that repeats the noun? If yes, delete it."
+      },
+      {
+        "title": "Subject or object? Leaving out the pronoun",
+        "body": "If the relative pronoun is the **subject** of the clause (a verb comes next), you **must** keep it: `the girl **who won** the prize`.\n\nIf it is the **object** (a new subject + verb comes next), you **can leave it out**. This is very common in spoken English: `the girl (who) **I met**`.",
+        "examples": [
+          {
+            "en": "The bus that goes to the airport leaves every hour.",
+            "note": "Subject: `that` must stay."
+          },
+          {
+            "en": "The film we watched last night was boring.",
+            "note": "Object: `that` is left out."
+          },
+          {
+            "en": "Is this the key you were looking for?"
+          }
+        ]
+      },
+      {
+        "title": "Defining and non-defining clauses",
+        "body": "A **defining** clause tells us **which** person or thing we mean. It is necessary, and it has no commas: `The students who passed got a certificate.` (only those students)\n\nA **non-defining** clause adds **extra** information about something we already know. It goes between **commas**, and you **cannot** use `that` or leave out the pronoun: `My brother, who lives in Dubai, is an engineer.`",
+        "examples": [
+          {
+            "en": "Paris, which is the capital of France, has over two million people."
+          },
+          {
+            "en": "My mother, who is a teacher, loves reading."
+          },
+          {
+            "en": "The phone that I bought last week has stopped working.",
+            "note": "Defining: it tells us which phone."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Pauses in non-defining clauses",
+      "body": "The commas around a non-defining clause are pauses in speech. The voice often drops a little for the extra information: `My brother | who lives in Dubai | is an engineer.` A defining clause has no pause.",
+      "examples": [
+        {
+          "en": "My brother, who lives in Dubai, is an engineer."
+        },
+        {
+          "en": "The man who called you is here."
+        }
+      ]
+    },
+    {
+      "title": "Weak that",
+      "sound": "/ðət/",
+      "body": "As a relative pronoun, `that` is almost always weak: /ðət/, not /ðæt/. It links quickly to the next word: `the film that_I saw`.",
+      "examples": [
+        {
+          "en": "It's the best film that I've ever seen."
+        },
+        {
+          "en": "This is the bag that I lost."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The man who I saw him was very tall.",
+      "right": "The man who I saw was very tall.",
+      "why": "`who` already replaces `him`. Do not repeat the pronoun inside the relative clause."
+    },
+    {
+      "wrong": "This is the city where I was born there.",
+      "right": "This is the city where I was born.",
+      "why": "`where` already means `there`, so delete `there`."
+    },
+    {
+      "wrong": "I have a friend which lives in Canada.",
+      "right": "I have a friend who lives in Canada.",
+      "why": "Use `who` (or `that`) for people, not `which`."
+    },
+    {
+      "wrong": "My father, that is a doctor, works in Cairo.",
+      "right": "My father, who is a doctor, works in Cairo.",
+      "why": "Non-defining clauses with commas cannot use `that`."
+    },
+    {
+      "wrong": "The girl won the competition is my cousin.",
+      "right": "The girl who won the competition is my cousin.",
+      "why": "When the pronoun is the subject of the clause, you cannot leave it out."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "neighbour",
+      "ipa": "/ˈneɪbə/",
+      "pos": "noun",
+      "emoji": "🏘️",
+      "example": {
+        "en": "My neighbour, who is a nurse, works at night."
+      },
+      "definition": "a person who lives very near you"
+    },
+    {
+      "word": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pos": "noun",
+      "emoji": "💼",
+      "example": {
+        "en": "The colleague who sits next to me is very helpful."
+      },
+      "definition": "a person who works with you"
+    },
+    {
+      "word": "hometown",
+      "ipa": "/ˈhəʊmtaʊn/",
+      "pos": "noun",
+      "emoji": "🏠",
+      "example": {
+        "en": "Tetouan is the town where I grew up. It's my hometown."
+      },
+      "definition": "the town or city where you were born or grew up"
+    },
+    {
+      "word": "landmark",
+      "ipa": "/ˈlændmɑːk/",
+      "pos": "noun",
+      "emoji": "🗼",
+      "example": {
+        "en": "The tower, which is 300 metres tall, is the city's most famous landmark."
+      },
+      "definition": "a building or place that is easy to recognise and helps you know where you are"
+    },
+    {
+      "word": "inspire",
+      "ipa": "/ɪnˈspaɪə/",
+      "pos": "verb",
+      "emoji": "✨",
+      "example": {
+        "en": "She's a teacher who inspires all her students."
+      },
+      "definition": "to make someone want to do something good or creative"
+    },
+    {
+      "word": "role model",
+      "ipa": "/ˈrəʊl ˌmɒdl/",
+      "pos": "phrase",
+      "emoji": "🌟",
+      "example": {
+        "en": "My grandmother is the person who has been my role model."
+      },
+      "definition": "a person whose behaviour others admire and try to copy"
+    },
+    {
+      "word": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pos": "verb",
+      "emoji": "🖼️",
+      "example": {
+        "en": "Can you describe the man who took your bag?"
+      },
+      "definition": "to say what someone or something is like"
+    },
+    {
+      "word": "unforgettable",
+      "ipa": "/ˌʌnfəˈɡetəbl/",
+      "pos": "adj",
+      "emoji": "💫",
+      "example": {
+        "en": "It was an unforgettable trip that changed my life."
+      },
+      "definition": "so special or strong that you will always remember it"
+    }
+  ],
+  "listening": {
+    "title": "Old photos",
+    "intro": "Rania is showing her friend Tom some old family photos. Listen to how she uses relative clauses to explain who and what is in each photo.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Who's the man in this photo?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "That's my uncle Samir, the one who lives in Canada now."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And where was this taken?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "That's the house where my grandparents lived. We spent every summer there."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Who's the little girl with the dog?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "That's me! And that's Lucky, the dog that followed me everywhere."
+      },
+      {
+        "speaker": "Tom",
+        "en": "And this woman?"
+      },
+      {
+        "speaker": "Rania",
+        "en": "That's my aunt Mona, whose cooking was famous in the whole village. The cake she's holding was her own recipe."
+      },
+      {
+        "speaker": "Tom",
+        "en": "These photos are wonderful. You should make an album."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where does uncle Samir live now?",
+        "options": [
+          "In the village",
+          "In Canada",
+          "In his parents' house",
+          "With Rania"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What was aunt Mona famous for?",
+        "options": [
+          "Her dog",
+          "Her photos",
+          "Her cooking",
+          "Her house"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "In 'The cake she's holding was her own recipe', which word has been left out?",
+        "options": [
+          "where",
+          "whose",
+          "who",
+          "that"
+        ],
+        "answer": 3,
+        "explanation": "The full clause is `the cake that she's holding`. `that` is the object, so it can be left out."
+      }
+    ]
+  },
+  "reading": {
+    "title": "A person who changed my life",
+    "intro": "Read the competition entry. Notice the relative clauses and how they join the ideas.",
+    "paragraphs": [
+      {
+        "en": "The person who has influenced me most is Mr Belkadi, the English teacher who taught me when I was fifteen."
+      },
+      {
+        "en": "Before his classes, English was a subject that I hated. I couldn't understand the grammar, and the books we used were boring."
+      },
+      {
+        "en": "Mr Belkadi, who had lived in London for ten years, made everything different. He brought songs, films and stories which made us laugh, and he always found a way to help students whose English was weak."
+      },
+      {
+        "en": "Today I work as a tour guide in Marrakech, the city where I was born. Every day I speak English with visitors from all over the world, and I often think of the teacher who made it possible."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How did the writer feel about English before Mr Belkadi's classes?",
+        "options": [
+          "They loved it.",
+          "They hated it.",
+          "They thought it was easy.",
+          "They had never studied it."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which clause gives extra (non-defining) information?",
+        "options": [
+          "who has influenced me most",
+          "that I hated",
+          "who had lived in London for ten years",
+          "who made it possible"
+        ],
+        "answer": 2,
+        "explanation": "It is between commas and adds extra information about Mr Belkadi."
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does the writer do now?",
+        "options": [
+          "They teach English in London.",
+          "They work as a tour guide.",
+          "They write books.",
+          "They study in Marrakech."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Use at least three relative clauses in each answer. Check that you don't repeat the pronoun.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Describe a person who has inspired you."
+        },
+        "model": {
+          "en": "The person who has inspired me most is my aunt. She's a doctor who works in a small village where there is no hospital. She's someone that never gives up, and she's the reason I want to study medicine."
+        }
+      },
+      {
+        "question": {
+          "en": "Describe your hometown to a visitor."
+        },
+        "model": {
+          "en": "My hometown is a small city which is famous for its old market. There's a square where people meet in the evenings, and a café that serves the best mint tea in the country. It's a place that you'll never forget."
+        }
+      },
+      {
+        "question": {
+          "en": "Explain these words to someone: a librarian, a kitchen, a passport."
+        },
+        "model": {
+          "en": "A librarian is a person who works in a library. A kitchen is a room where you cook. A passport is a document that you need when you travel abroad."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "He's the kind of person who..."
+      },
+      {
+        "en": "It's a place where..."
+      },
+      {
+        "en": "It's something that you use to..."
+      },
+      {
+        "en": "The thing I like most about it is..."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Focus on the weak `that` (/ðət/) and the pauses around non-defining clauses.",
+    "lines": [
+      {
+        "en": "That's my uncle Samir, the one who lives in Canada now."
+      },
+      {
+        "en": "That's the house where my grandparents lived."
+      },
+      {
+        "en": "Mr Belkadi, who had lived in London for ten years, made everything different."
+      },
+      {
+        "en": "I often think of the teacher who made it possible."
+      }
+    ]
+  },
+  "writing": {
+    "task": "This is the last writing task of B1, so show everything you've learned. Write **150–180 words** about a person or a place that is important to you. Use at least **five relative clauses** (`who`, `which`, `that`, `where`, `whose`), including one non-defining clause with commas. Try to include other B1 grammar too: the present perfect, the past simple, a passive and a modal of probability.",
+    "model": [
+      {
+        "en": "The place that means most to me is my grandfather's farm, which is about an hour from Fez."
+      },
+      {
+        "en": "It's the place where I spent every summer as a child, and where I learned to ride a horse."
+      },
+      {
+        "en": "My grandfather, who has worked on the land for sixty years, knows the name of every tree. The olives that are grown there are sold in the local market."
+      },
+      {
+        "en": "I haven't been back for two years, but I'm sure the farm must look exactly the same."
+      }
+    ],
+    "checklist": [
+      "No repeated pronoun inside the clause (`the man who I saw`, not `who I saw him`).",
+      "`who` for people, `which` for things, `where` for places.",
+      "Non-defining clauses have commas and never use `that`.",
+      "Used at least one other B1 structure (present perfect, passive, modal)."
+    ],
+    "minSentences": 7
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct relative pronoun.",
+      "question": "A dentist is a person ___ looks after your teeth.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct relative pronoun.",
+      "question": "This is the hotel ___ we stayed last summer.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with who, which, where or whose.",
+      "sentence": "That's the boy ___ father is a famous singer.",
+      "answers": [
+        "whose"
+      ],
+      "bank": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with who, which, where or whose.",
+      "sentence": "My laptop, ___ I bought in 2019, is still working perfectly.",
+      "answers": [
+        "which"
+      ],
+      "bank": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "explanation": "Non-defining clause about a thing: `which`, not `that`."
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with who, which, where or whose.",
+      "sentence": "Cairo is the city ___ my parents met.",
+      "answers": [
+        "where"
+      ],
+      "bank": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each beginning with the correct ending.",
+      "pairs": [
+        {
+          "left": "A chef is a person",
+          "right": "who cooks in a restaurant."
+        },
+        {
+          "left": "A library is a place",
+          "right": "where you can borrow books."
+        },
+        {
+          "left": "A key is a thing",
+          "right": "which opens a door."
+        },
+        {
+          "left": "An orphan is a child",
+          "right": "whose parents have died."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "The woman who lives next door is a doctor."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The man who I met him at the party is Egyptian.",
+        "The man which I met at the party is Egyptian.",
+        "The man I met at the party is Egyptian.",
+        "The man who I met at the party he is Egyptian."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I've lost the ring ___ my grandmother gave me.",
+      "options": [
+        "who",
+        "where",
+        "that",
+        "whose"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The village ___ is very beautiful.",
+      "options": [
+        "where I grew up there",
+        "where I grew up",
+        "which I grew up",
+        "who I grew up in"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with one relative pronoun.",
+      "sentence": "Do you know anyone ___ speaks Japanese?",
+      "answers": [
+        "who",
+        "that"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one relative pronoun.",
+      "sentence": "I met a man ___ car had broken down in the desert.",
+      "answers": [
+        "whose"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "My sister, who lives in Dubai, is coming to visit.",
+      "options": [
+        "My sister who lives in Dubai is coming to visit.",
+        "My sister, who lives in Dubai, is coming to visit.",
+        "My sister lives in Dubai and is coming to visit.",
+        "My sister, whose home is in Dubai, is coming to visit."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "In which sentence can the relative pronoun be left out?",
+      "question": "Choose one:",
+      "options": [
+        "The train that leaves at six is the fastest.",
+        "The student who won the prize is from Tunisia.",
+        "The book that I'm reading is really exciting.",
+        "My father, who is sixty, still plays football."
+      ],
+      "answer": 2,
+      "explanation": "In `the book (that) I'm reading`, `that` is the object, so it can be left out."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "This is the café where we first met."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Dubai, ___ is in the United Arab Emirates, has the tallest building in the world.",
+      "options": [
+        "that",
+        "where",
+        "which",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "Non-defining clause (with commas) about a thing, and the pronoun is the subject: `which`."
+    }
+  ],
+  "summary": {
+    "points": [
+      "`who` = people, `which` = things, `that` = people or things (defining only), `where` = places, `whose` = possession.",
+      "Never repeat the pronoun: `the man who I saw`, not `the man who I saw him`; `the city where I was born`, not `where I was born there`.",
+      "You can leave out the pronoun when it is the object: `the film (that) we watched`.",
+      "Non-defining clauses add extra information between commas and never use `that`.",
+      "Congratulations, you have finished B1! You can now describe experiences, tell stories, talk about plans and possibilities, and report news and information. Keep reading, listening and speaking every day, and you'll be ready for B2."
+    ],
+    "phrases": [
+      {
+        "en": "He's the person who..."
+      },
+      {
+        "en": "It's the place where..."
+      },
+      {
+        "en": "The thing that I like most is..."
+      },
+      {
+        "en": "My brother, who lives in Dubai, ..."
+      }
+    ]
+  }
+}

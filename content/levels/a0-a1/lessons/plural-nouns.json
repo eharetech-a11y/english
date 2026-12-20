@@ -1,0 +1,333 @@
+{
+  "slug": "plural-nouns",
+  "level": "a0-a1",
+  "unit": "my-world",
+  "order": 7,
+  "title": { "en": "Plural Nouns", "ar": "جمع الأسماء" },
+  "description": "الجمع في الإنجليزية أسهل بكثير من العربية: لا مثنى، ولا جمع تكسير معقد. تعلّم قواعد `-s` و `-es` و `-ies`، والكلمات الشاذة مثل `children` و `people`، وكيف تقول `two books` بشكل صحيح.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تجمع الأسماء بإضافة `-s`: `book` ← `books`.",
+    "تعرف متى نضيف `-es`: `box` ← `boxes`، ومتى نغيّر `y` إلى `ies`: `city` ← `cities`.",
+    "تحفظ الجموع الشاذة الأكثر شيوعًا: `man/men`، `woman/women`، `child/children`، `person/people`.",
+    "تستخدم الجمع بعد كل رقم أكبر من واحد: `two books`، `twenty books`.",
+    "تنطق نهاية الجمع الثلاث: /s/ و /z/ و /ɪz/."
+  ],
+  "grammar": {
+    "intro": "في العربية عندنا مفرد ومثنى وجمع، وعندنا جمع مذكر وجمع مؤنث وجمع تكسير: «كتاب ← كتابان ← كتب».\n\nأما الإنجليزية فأسهل: **مفرد وجمع فقط**. والقاعدة العامة: نضيف `s` إلى آخر الاسم.\n\n`one book` (كتاب واحد) ← `two books` (كتابان) ← `ten books` (عشرة كتب).\n\nلاحظ: كلمة واحدة `books` تكفي للمثنى والجمع معًا!",
+    "steps": [
+      {
+        "title": "القاعدة العامة: أضف s",
+        "body": "معظم الأسماء نجمعها بإضافة `s` فقط، دون أي تغيير آخر في الكلمة.\n\nوتذكّر من الدرسين السابقين:\n• لا نستخدم `a/an` مع الجمع: `a book` ← `books` (وليس `a books`).\n• مع الجمع نستخدم `these/those` و `are`: `These are books.`",
+        "table": [
+          ["Singular", "Plural"],
+          ["a book", "books"],
+          ["a pen", "pens"],
+          ["a car", "cars"],
+          ["an apple", "apples"],
+          ["a student", "students"],
+          ["a key", "keys"]
+        ],
+        "examples": [
+          { "en": "I have two pens.", "ar": "لديّ قلمان." },
+          { "en": "These are apples.", "ar": "هذا تفاح." },
+          { "en": "They're students.", "ar": "هم طلاب." },
+          { "en": "The cars are new.", "ar": "السيارات جديدة." }
+        ]
+      },
+      {
+        "title": "es بعد s و x و sh و ch",
+        "body": "إذا انتهى الاسم بأحد هذه الأصوات: `s` ، `ss` ، `x` ، `sh` ، `ch` نضيف `es`.\n\nالسبب: لا نستطيع نطق `s` مباشرة بعدها، فنضيف مقطعًا صغيرًا «إز». جرّب: `box` ← `boxes` «بوكسِز».\n\nوبعض الكلمات المنتهية بـ `o` تأخذ `es` أيضًا: `tomato` ← `tomatoes` و `potato` ← `potatoes`. لكن `photo` ← `photos` و `piano` ← `pianos`.",
+        "table": [
+          ["Ending", "Singular", "Plural"],
+          ["-s", "bus", "buses"],
+          ["-ss", "class", "classes"],
+          ["-x", "box", "boxes"],
+          ["-sh", "dish", "dishes"],
+          ["-ch", "watch", "watches"],
+          ["-o", "tomato", "tomatoes"]
+        ],
+        "examples": [
+          { "en": "Two buses are here.", "ar": "حافلتان هنا." },
+          { "en": "These watches are new.", "ar": "هذه الساعات جديدة." },
+          { "en": "The dishes are in the kitchen.", "ar": "الأطباق في المطبخ." },
+          { "en": "I have three classes today.", "ar": "لديّ ثلاث حصص اليوم." }
+        ]
+      },
+      {
+        "title": "y ← ies (أحيانًا)",
+        "body": "إذا انتهى الاسم بـ `y` فانظر إلى الحرف **الذي قبلها**:\n\n• حرف **ساكن** + `y` ← نحذف `y` ونضيف `ies`: `baby` ← `babies` و `city` ← `cities` و `country` ← `countries`.\n• حرف **متحرك** (`a e i o u`) + `y` ← نضيف `s` فقط: `key` ← `keys` و `boy` ← `boys` و `day` ← `days`.",
+        "table": [
+          ["Consonant + y → ies", "Vowel + y → s"],
+          ["baby → babies", "boy → boys"],
+          ["city → cities", "key → keys"],
+          ["country → countries", "day → days"],
+          ["family → families", "toy → toys"]
+        ],
+        "examples": [
+          { "en": "Cairo and Dubai are big cities.", "ar": "القاهرة ودبي مدينتان كبيرتان." },
+          { "en": "The babies are asleep.", "ar": "الأطفال الرضّع نائمون." },
+          { "en": "These are my keys.", "ar": "هذه مفاتيحي.", "note": "قبل `y` حرف متحرك `e`، فنضيف `s` فقط." }
+        ]
+      },
+      {
+        "title": "f / fe ← ves",
+        "body": "بعض الكلمات المنتهية بـ `f` أو `fe` نحوّلها إلى `ves`. هي قليلة، فاحفظها:\n\n`knife` ← `knives` (سكاكين)\n`wife` ← `wives` (زوجات)\n`leaf` ← `leaves` (أوراق شجر)\n`half` ← `halves` (أنصاف)\n\nلاحظ أن `k` في `knife` **صامتة**: «نايف».",
+        "examples": [
+          { "en": "The knives are on the table.", "ar": "السكاكين على الطاولة." },
+          { "en": "The leaves are green.", "ar": "أوراق الشجر خضراء." }
+        ]
+      },
+      {
+        "title": "الجموع الشاذة (مثل جمع التكسير)",
+        "body": "هذه الكلمات **لا تأخذ** `s`، بل تتغير الكلمة نفسها، تمامًا مثل جمع التكسير في العربية («رجل ← رجال»). هي قليلة لكنها **شائعة جدًا**، فاحفظها جيدًا.\n\nوبعض الكلمات **لا تتغير** أبدًا: `one fish` ← `two fish` و `one sheep` ← `ten sheep`.\n\n**تنبيه مهم:** `people` جمع بنفسه، فنقول `people are` ولا نقول `peoples`.",
+        "table": [
+          ["Singular", "Plural", "المعنى"],
+          ["man", "men", "رجل ← رجال"],
+          ["woman", "women", "امرأة ← نساء"],
+          ["child", "children", "طفل ← أطفال"],
+          ["person", "people", "شخص ← أشخاص / ناس"],
+          ["tooth", "teeth", "سن ← أسنان"],
+          ["foot", "feet", "قدم ← أقدام"],
+          ["mouse", "mice", "فأر ← فئران"],
+          ["fish", "fish", "سمكة ← أسماك"]
+        ],
+        "examples": [
+          { "en": "Those men are doctors.", "ar": "أولئك الرجال أطباء." },
+          { "en": "The children are at school.", "ar": "الأطفال في المدرسة." },
+          { "en": "Five people are here.", "ar": "خمسة أشخاص هنا." },
+          { "en": "These women are teachers.", "ar": "هؤلاء النساء معلمات.", "note": "`women` تُنطق «ويمِن»، والكتابة غريبة قليلًا." }
+        ]
+      },
+      {
+        "title": "الجمع بعد الأرقام",
+        "body": "في العربية يتغير شكل المعدود حسب الرقم: «ثلاثة كتب» لكن «أحد عشر كتابًا» و«عشرون كتابًا» بالمفرد. لذلك يقول كثير من المتعلمين خطأً `twenty book`.\n\nفي الإنجليزية القاعدة واحدة وبسيطة: **رقم واحد فقط مع المفرد، وكل رقم آخر مع الجمع**.\n\n`one book` ، `two books` ، `eleven books` ، `twenty books`.\n\nوللسؤال عن العدد: `How many…?` + جمع: `How many books?` (كم كتابًا؟).",
+        "examples": [
+          { "en": "one student, eleven students", "ar": "طالب واحد، أحد عشر طالبًا" },
+          { "en": "I have twenty books.", "ar": "لديّ عشرون كتابًا.", "note": "`books` بالجمع، رغم أن العربية تقول «كتابًا» بالمفرد." },
+          { "en": "How many children? Three children.", "ar": "كم طفلًا؟ ثلاثة أطفال." },
+          { "en": "How many students are in the class?", "ar": "كم طالبًا في الصف؟" }
+        ],
+        "tip": "اسأل نفسك: هل العدد **واحد** بالضبط؟ إذا لم يكن كذلك فأضف `s`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "نهاية الجمع: /s/",
+      "sound": "/s/",
+      "body": "بعد الأصوات المهموسة مثل `p` ، `t` ، `k` ، `f` تُنطق `s` «س» خفيفة واضحة.",
+      "examples": [
+        { "en": "books, cats, cups", "ar": "كتب، قطط، أكواب" },
+        { "en": "These are my books.", "ar": "هذه كتبي." }
+      ]
+    },
+    {
+      "title": "نهاية الجمع: /z/",
+      "sound": "/z/",
+      "body": "بعد الأصوات المجهورة والمتحركة (مثل `n` ، `l` ، `g` ، `r` والحروف المتحركة) تُنطق `s` مثل **«ز»**. هذه هي الحالة الأكثر شيوعًا، وكثير من المتعلمين ينطقونها «س» خطأً.",
+      "examples": [
+        { "en": "pens, keys, cars, boys", "ar": "أقلام، مفاتيح، سيارات، أولاد" },
+        { "en": "Those are my keys.", "ar": "تلك مفاتيحي.", "note": "«كيز» لا «كيس»." }
+      ]
+    },
+    {
+      "title": "نهاية الجمع: /ɪz/",
+      "sound": "/ɪz/",
+      "body": "بعد أصوات `s` ، `z` ، `sh` ، `ch` ، `x` ، `dge` نضيف مقطعًا كاملًا **«إز»**، فتزيد الكلمة مقطعًا: `bus` (مقطع واحد) ← `buses` «باسِز» (مقطعان).",
+      "examples": [
+        { "en": "buses, boxes, watches, dishes", "ar": "حافلات، صناديق، ساعات، أطباق" },
+        { "en": "oranges, classes, pages", "ar": "برتقال، حصص، صفحات" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have twenty book.",
+      "right": "I have twenty books.",
+      "why": "في العربية نقول «عشرون كتابًا» بالمفرد، أما في الإنجليزية فكل رقم أكبر من واحد يأخذ الجمع."
+    },
+    {
+      "wrong": "two childs / three mans",
+      "right": "two children / three men",
+      "why": "هذه جموع شاذة لا تأخذ `s`."
+    },
+    {
+      "wrong": "Many peoples are here.",
+      "right": "Many people are here.",
+      "why": "`people` جمع بنفسها (مفردها `person`)."
+    },
+    {
+      "wrong": "boxs / watchs",
+      "right": "boxes / watches",
+      "why": "بعد `x` و `ch` و `sh` و `s` نضيف `es`."
+    },
+    {
+      "wrong": "citys / babys",
+      "right": "cities / babies",
+      "why": "حرف ساكن + `y` ← `ies`."
+    },
+    {
+      "wrong": "keies / boies",
+      "right": "keys / boys",
+      "why": "حرف متحرك + `y` ← نضيف `s` فقط."
+    },
+    {
+      "wrong": "I have a books.",
+      "right": "I have books. / I have a book.",
+      "why": "`a/an` للمفرد فقط."
+    },
+    {
+      "wrong": "The children is at school.",
+      "right": "The children are at school.",
+      "why": "`children` جمع، فالفعل `are`، رغم أنها لا تنتهي بـ `s`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "box", "ipa": "/bɑːks/", "ar": "صندوق", "pos": "noun", "emoji": "📦", "example": { "en": "These boxes are heavy.", "ar": "هذه الصناديق ثقيلة." } },
+    { "word": "dish", "ipa": "/dɪʃ/", "ar": "طبق", "pos": "noun", "emoji": "🍽️", "example": { "en": "The dishes are clean.", "ar": "الأطباق نظيفة." } },
+    { "word": "class", "ipa": "/klæs/", "ar": "صف / حصة", "pos": "noun", "emoji": "🏫", "example": { "en": "I have two classes today.", "ar": "لديّ حصتان اليوم." } },
+    { "word": "city", "ipa": "/ˈsɪti/", "ar": "مدينة", "pos": "noun", "emoji": "🏙️", "example": { "en": "Rabat and Tunis are cities.", "ar": "الرباط وتونس مدينتان." } },
+    { "word": "country", "ipa": "/ˈkʌntri/", "ar": "بلد", "pos": "noun", "emoji": "🌍", "example": { "en": "Egypt and Oman are Arab countries.", "ar": "مصر وعُمان بلدان عربيان." } },
+    { "word": "baby", "ipa": "/ˈbeɪbi/", "ar": "طفل رضيع", "pos": "noun", "emoji": "👶", "example": { "en": "The babies are asleep.", "ar": "الأطفال الرضّع نائمون." } },
+    { "word": "boy", "ipa": "/bɔɪ/", "ar": "ولد", "pos": "noun", "emoji": "👦", "example": { "en": "Three boys are in the garden.", "ar": "ثلاثة أولاد في الحديقة." } },
+    { "word": "girl", "ipa": "/ɡɜːrl/", "ar": "بنت", "pos": "noun", "emoji": "👧", "example": { "en": "The girls are students.", "ar": "البنات طالبات." } },
+    { "word": "man", "ipa": "/mæn/", "ar": "رجل (الجمع: men)", "pos": "noun", "emoji": "👨", "example": { "en": "Two men are at the door.", "ar": "رجلان عند الباب." } },
+    { "word": "woman", "ipa": "/ˈwʊmən/", "ar": "امرأة (الجمع: women)", "pos": "noun", "emoji": "👩", "example": { "en": "Those women are nurses.", "ar": "أولئك النساء ممرضات." } },
+    { "word": "child", "ipa": "/tʃaɪld/", "ar": "طفل (الجمع: children)", "pos": "noun", "emoji": "🧒", "example": { "en": "The children are happy.", "ar": "الأطفال سعداء." } },
+    { "word": "person", "ipa": "/ˈpɜːrsn/", "ar": "شخص (الجمع: people)", "pos": "noun", "emoji": "🧑", "example": { "en": "Ten people are in the room.", "ar": "عشرة أشخاص في الغرفة." } },
+    { "word": "tooth", "ipa": "/tuːθ/", "ar": "سن (الجمع: teeth)", "pos": "noun", "emoji": "🦷", "example": { "en": "Your teeth are white.", "ar": "أسنانك بيضاء." } },
+    { "word": "knife", "ipa": "/naɪf/", "ar": "سكين (الجمع: knives)", "pos": "noun", "emoji": "🔪", "example": { "en": "The knives are sharp.", "ar": "السكاكين حادة." } },
+    { "word": "tomato", "ipa": "/təˈmeɪtoʊ/", "ar": "طماطم", "pos": "noun", "emoji": "🍅", "example": { "en": "These tomatoes are red.", "ar": "هذه الطماطم حمراء." } },
+    { "word": "fish", "ipa": "/fɪʃ/", "ar": "سمكة (الجمع: fish)", "pos": "noun", "emoji": "🐟", "example": { "en": "Two fish are in the water.", "ar": "سمكتان في الماء." } }
+  ],
+  "listening": {
+    "title": "How many?",
+    "intro": "فاطمة وزميلها جون يجهّزان الصف لحفلة صغيرة. استمع ولاحظ نهايات الجمع: «س»، «ز»، أو «إز».",
+    "lines": [
+      { "speaker": "John", "en": "Fatima, how many people are in the class?", "ar": "فاطمة، كم شخصًا في الصف؟" },
+      { "speaker": "Fatima", "en": "Fifteen people: eight women and seven men.", "ar": "خمسة عشر شخصًا: ثماني نساء وسبعة رجال." },
+      { "speaker": "John", "en": "OK. And the children?", "ar": "حسنًا. والأطفال؟" },
+      { "speaker": "Fatima", "en": "Four children. Two boys and two girls.", "ar": "أربعة أطفال. ولدان وبنتان." },
+      { "speaker": "John", "en": "Great. These boxes are for the party. What's in them?", "ar": "رائع. هذه الصناديق للحفلة. ماذا فيها؟" },
+      { "speaker": "Fatima", "en": "Cups, dishes and knives.", "ar": "أكواب وأطباق وسكاكين." },
+      { "speaker": "John", "en": "How many dishes?", "ar": "كم طبقًا؟" },
+      { "speaker": "Fatima", "en": "Twenty dishes. That's enough.", "ar": "عشرون طبقًا. هذا يكفي." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many people are in the class?", "options": ["Five", "Fifteen", "Fifty", "Eight"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many children are there?", "options": ["Two", "Three", "Four", "Seven"], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What's in the boxes?", "options": ["Books and pens", "Cups, dishes and knives", "Apples and oranges", "Watches and phones"], "answer": 1 },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many dishes are there?", "options": ["Twelve", "Twenty", "Two", "Seventeen"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My school",
+    "intro": "اقرأ ما كتبه نادر عن مدرسته. ابحث عن كل اسم جمع، وحدد قاعدته: `-s` أو `-es` أو `-ies` أو جمع شاذ.",
+    "paragraphs": [
+      { "en": "My name is Nader. I'm a student at a big school in Amman.", "ar": "اسمي نادر. أنا طالب في مدرسة كبيرة في عمّان." },
+      { "en": "My school is very big: twenty classes and forty teachers. The teachers are men and women.", "ar": "مدرستي كبيرة جدًا: عشرون صفًا وأربعون معلمًا. المعلمون رجال ونساء." },
+      { "en": "My class is small. We are eighteen students: ten boys and eight girls. The students are from three countries: Jordan, Syria and Iraq.", "ar": "صفّي صغير. نحن ثمانية عشر طالبًا: عشرة أولاد وثماني بنات. الطلاب من ثلاثة بلدان: الأردن وسوريا والعراق." },
+      { "en": "The school buses are yellow. Five buses are at the school gate now.", "ar": "حافلات المدرسة صفراء. خمس حافلات عند بوابة المدرسة الآن." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "How many classes are in the school?", "options": ["Eighteen", "Twenty", "Forty", "Ten"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "How many girls are in the class?", "options": ["Ten", "Eight", "Eighteen", "Three"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "The students are from…", "options": ["one country", "two countries", "three countries", "five countries"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "What colour are the buses?", "options": ["White", "Red", "Yellow", "Blue"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "عدّ الأشياء من حولك بصوت عالٍ! أجب عن الأسئلة بجمل كاملة، وانتبه إلى نطق نهاية الجمع.",
+    "prompts": [
+      { "question": { "en": "How many books are on your table?", "ar": "كم كتابًا على طاولتك؟" }, "model": { "en": "Three books are on my table.", "ar": "ثلاثة كتب على طاولتي." } },
+      { "question": { "en": "How many people are in your class?", "ar": "كم شخصًا في صفك؟" }, "model": { "en": "Twelve people. Five men and seven women.", "ar": "اثنا عشر شخصًا. خمسة رجال وسبع نساء." } },
+      { "question": { "en": "What are these? (📦📦)", "ar": "ما هذه؟ (📦📦)" }, "model": { "en": "They're boxes.", "ar": "إنها صناديق." } },
+      { "question": { "en": "Name two Arab cities.", "ar": "اذكر مدينتين عربيتين." }, "model": { "en": "Beirut and Muscat are Arab cities.", "ar": "بيروت ومسقط مدينتان عربيتان." } }
+    ],
+    "phrases": [
+      { "en": "How many?", "ar": "كم؟" },
+      { "en": "How many people?", "ar": "كم شخصًا؟" },
+      { "en": "That's enough.", "ar": "هذا يكفي." },
+      { "en": "What's the plural of «child»?", "ar": "ما جمع كلمة «child»؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وبالغ قليلًا في نهايات الجمع: «بوكس»، «كيز»، «بوكسِز». كرّر كل سطر 5 مرات.",
+    "lines": [
+      { "en": "How many people are in the class?", "ar": "كم شخصًا في الصف؟" },
+      { "en": "Eight women and seven men.", "ar": "ثماني نساء وسبعة رجال." },
+      { "en": "Four children: two boys and two girls.", "ar": "أربعة أطفال: ولدان وبنتان." },
+      { "en": "Cups, dishes and knives.", "ar": "أكواب وأطباق وسكاكين." },
+      { "en": "Twenty dishes. That's enough.", "ar": "عشرون طبقًا. هذا يكفي." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن صفك أو مدرستك أو مكان عملك. استخدم الأرقام مع الجمع، وكلمة شاذة واحدة على الأقل (`men` ، `women` ، `children` ، `people`).",
+    "model": [
+      { "en": "My office is in Riyadh.", "ar": "مكتبي في الرياض." },
+      { "en": "Twelve people are in my office.", "ar": "اثنا عشر شخصًا في مكتبي." },
+      { "en": "Seven men and five women.", "ar": "سبعة رجال وخمس نساء." },
+      { "en": "Two boxes and eleven chairs are in the room.", "ar": "صندوقان وأحد عشر كرسيًا في الغرفة." },
+      { "en": "The windows are big.", "ar": "النوافذ كبيرة." }
+    ],
+    "checklist": [
+      "أضفت `s` بعد كل رقم أكبر من واحد: `eleven chairs`.",
+      "استخدمت `es` بعد `s, x, sh, ch`: `boxes`.",
+      "غيّرت `y` إلى `ies` بعد الحرف الساكن: `cities`.",
+      "كتبت الجموع الشاذة صحيحة: `men` ، `women` ، `children` ، `people`.",
+      "استخدمت `are` مع الجمع."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one pen → two ___", "answers": ["pens"], "translation": "قلم واحد ← قلمان" },
+    { "id": "p2", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one box → three ___", "answers": ["boxes"], "translation": "صندوق واحد ← ثلاثة صناديق" },
+    { "id": "p3", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one city → two ___", "answers": ["cities"], "translation": "مدينة واحدة ← مدينتان" },
+    { "id": "p4", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one key → four ___", "answers": ["keys"], "translation": "مفتاح واحد ← أربعة مفاتيح", "explanation": "قبل `y` حرف متحرك `e`، فنضيف `s` فقط." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one child → five ___", "answers": ["children"], "translation": "طفل واحد ← خمسة أطفال" },
+    { "id": "p6", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one watch → two ___", "answers": ["watches"], "translation": "ساعة واحدة ← ساعتان" },
+    { "id": "p7", "type": "match", "prompt": "صِل المفرد بجمعه", "pairs": [
+      { "left": "man", "right": "men" },
+      { "left": "woman", "right": "women" },
+      { "left": "person", "right": "people" },
+      { "left": "tooth", "right": "teeth" },
+      { "left": "knife", "right": "knives" }
+    ] },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«لديّ عشرون كتابًا»:", "options": ["I have twenty book.", "I have twenty books.", "I have a twenty books.", "I have twenty bookes."], "answer": 1 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الجمع الصحيح", "question": "baby →", "options": ["babys", "babyes", "babies", "babis"], "answer": 2 },
+    { "id": "p10", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["The children is happy.", "The childs are happy.", "The children are happy.", "The childrens are happy."], "answer": 2 },
+    { "id": "p11", "type": "mcq", "prompt": "كيف تُنطق نهاية الكلمة؟", "question": "buses", "options": ["/s/ «س»", "/z/ «ز»", "/ɪz/ «إز»"], "answer": 2 },
+    { "id": "p12", "type": "order", "prompt": "رتّب الكلمات", "sentence": "These women are teachers.", "translation": "هؤلاء النساء معلمات." },
+    { "id": "p13", "type": "order", "prompt": "رتّب الكلمات", "sentence": "How many people are here?", "translation": "كم شخصًا هنا؟" }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one dish → six ___", "answers": ["dishes"] },
+    { "id": "t2", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one country → three ___", "answers": ["countries"] },
+    { "id": "t3", "type": "fill", "prompt": "اكتب الجمع", "sentence": "one man → two ___", "answers": ["men"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "Many ___ are here.", "options": ["peoples", "people", "persons is", "person"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الجمع الصحيح", "question": "boy →", "options": ["boies", "boyes", "boys", "bois"], "answer": 2 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "Four children are in the garden.", "options": ["طفل واحد في الحديقة.", "أربعة أطفال في الحديقة.", "أربعة رجال في الحديقة.", "أربع نساء في الحديقة."], "answer": 1 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«أحد عشر طالبًا»:", "options": ["eleven student", "eleven students", "an eleven students", "eleven studentes"], "answer": 1 },
+    { "id": "t8", "type": "mcq", "prompt": "أي كلمة جمعها صحيح؟", "question": "اختر:", "options": ["knifes", "tomatos", "watchs", "leaves"], "answer": 3 },
+    { "id": "t9", "type": "order", "prompt": "رتّب الكلمات", "sentence": "The boxes are very heavy.", "translation": "الصناديق ثقيلة جدًا." }
+  ],
+  "summary": {
+    "points": [
+      "القاعدة العامة: أضف `s`: `book` ← `books`. ولا مثنى في الإنجليزية: `two books`.",
+      "بعد `s, ss, x, sh, ch` (وبعض `o`) أضف `es`: `boxes` ، `watches` ، `tomatoes`.",
+      "ساكن + `y` ← `ies`: `city` ← `cities`؛ متحرك + `y` ← `s`: `key` ← `keys`.",
+      "`f/fe` ← `ves` في كلمات قليلة: `knife` ← `knives` ، `leaf` ← `leaves`.",
+      "احفظ الجموع الشاذة: `men` ، `women` ، `children` ، `people` ، `teeth` ، `feet`.",
+      "كل رقم أكبر من واحد يأخذ الجمع: `twenty books`، والفعل `are`."
+    ],
+    "phrases": [
+      { "en": "How many people?", "ar": "كم شخصًا؟" },
+      { "en": "Two men and three women.", "ar": "رجلان وثلاث نساء." },
+      { "en": "The children are at school.", "ar": "الأطفال في المدرسة." },
+      { "en": "These boxes are heavy.", "ar": "هذه الصناديق ثقيلة." }
+    ]
+  }
+}

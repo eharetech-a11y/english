@@ -1,0 +1,741 @@
+{
+  "slug": "first-second-conditionals",
+  "level": "b1",
+  "unit": "possibilities",
+  "order": 6,
+  "title": {
+    "en": "First & Second Conditionals"
+  },
+  "description": "Talk about real and imaginary possibilities: `If it rains, we'll stay at home` (real future) and `If I won the lottery, I'd travel the world` (imagined situation).",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Form the first conditional: `If + present simple, will + verb`.",
+    "Form the second conditional: `If + past simple, would + verb`.",
+    "Choose between the first and second conditional depending on how likely something is.",
+    "Use `unless`, `as long as` and `If I were you…` for advice.",
+    "Avoid `will` and `would` in the if-clause."
+  ],
+  "grammar": {
+    "intro": "Conditional sentences have two parts: the **if-clause** (the condition) and the **main clause** (the result).\n\nThe **first conditional** is for **real** possibilities in the future: things that may really happen.\n\nThe **second conditional** is for **imaginary** or **unlikely** situations, in the present or future: things that are not true or probably won't happen.",
+    "steps": [
+      {
+        "title": "First conditional: form",
+        "body": "**If + present simple, will / won't + base verb**\n\nEven though the if-clause is about the future, it uses the **present simple**. You can also put the main clause first: then there is no comma.",
+        "table": [
+          [
+            "If-clause",
+            "Main clause"
+          ],
+          [
+            "If it rains,",
+            "we'll stay at home."
+          ],
+          [
+            "If you don't hurry,",
+            "you'll miss the bus."
+          ],
+          [
+            "If she calls,",
+            "will you tell me?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "If I finish work early, I'll come to the party."
+          },
+          {
+            "en": "You'll feel better if you get some sleep.",
+            "note": "Main clause first: no comma."
+          }
+        ],
+        "tip": "Never put `will` in the if-clause: `If it will rain` is wrong."
+      },
+      {
+        "title": "First conditional: use",
+        "body": "Use the first conditional for situations that are **possible and realistic**: warnings, promises, plans that depend on something, and threats.\n\nIn the main clause you can also use `can`, `might`, `should` or an imperative.",
+        "examples": [
+          {
+            "en": "If you touch that, you'll burn yourself.",
+            "note": "Warning."
+          },
+          {
+            "en": "If you pass your exams, we'll buy you a new phone.",
+            "note": "Promise."
+          },
+          {
+            "en": "If you see Ahmed, tell him to call me.",
+            "note": "Imperative in the main clause."
+          },
+          {
+            "en": "If the weather is nice, we might go to the beach."
+          }
+        ]
+      },
+      {
+        "title": "unless and as long as",
+        "body": "`unless` means **if not**. `as long as` means **only if**. Both are followed by the present simple in first-conditional sentences.",
+        "examples": [
+          {
+            "en": "You won't pass unless you study.",
+            "note": "= You won't pass if you don't study."
+          },
+          {
+            "en": "I'll lend you my car as long as you drive carefully."
+          },
+          {
+            "en": "Unless it stops raining, we'll cancel the match."
+          }
+        ],
+        "tip": "Don't use a negative verb after `unless`: `unless you study`, not `unless you don't study`."
+      },
+      {
+        "title": "Second conditional: form and use",
+        "body": "**If + past simple, would / wouldn't + base verb** (contracted: `I'd`, `she'd`).\n\nThe past simple here does **not** mean past time. It shows that the situation is **imaginary** or **unlikely**, now or in the future. You can also use `could` or `might` in the main clause.",
+        "table": [
+          [
+            "If-clause",
+            "Main clause"
+          ],
+          [
+            "If I won the lottery,",
+            "I'd buy a house by the sea."
+          ],
+          [
+            "If I had more time,",
+            "I'd learn to play the oud."
+          ],
+          [
+            "If you lived abroad,",
+            "would you miss your family?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "If I knew his number, I'd call him.",
+            "note": "I don't know his number (present situation that isn't true)."
+          },
+          {
+            "en": "If I could fly, I would never take a bus again."
+          }
+        ]
+      },
+      {
+        "title": "If I were you… and first or second?",
+        "body": "With the verb `be`, we often use `were` for all persons in the second conditional: `If I were rich…`, `If she were here…`. (`was` is common in informal speech.)\n\n`If I were you, I'd…` is a very common way to **give advice**.\n\nTo choose between the conditionals, ask: **is this realistic?**",
+        "table": [
+          [
+            "First (real, possible)",
+            "Second (imaginary, unlikely)"
+          ],
+          [
+            "If I get the job, I'll move to Doha.",
+            "If I got the job, I'd move to Doha."
+          ],
+          [
+            "(I've had an interview. It's possible.)",
+            "(I don't think I'll get it.)"
+          ],
+          [
+            "If it's sunny tomorrow, we'll go out.",
+            "If I were the president, I'd change the law."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "If I were you, I'd talk to your manager.",
+            "note": "Advice."
+          },
+          {
+            "en": "If she were taller, she'd play basketball."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Contracted 'll and 'd",
+      "body": "In conditionals, `will` and `would` are almost always contracted: `I'll`, `you'll`, `I'd`, `you'd`. The difference between `I'll go` and `I'd go` is just one small sound, but it changes the meaning from a real possibility to an imaginary one.",
+      "examples": [
+        {
+          "en": "If it's free, I'll go."
+        },
+        {
+          "en": "If it were free, I'd go."
+        }
+      ]
+    },
+    {
+      "title": "Intonation in two-part sentences",
+      "body": "When the if-clause comes first, your voice usually **rises** or stays level at the comma, then **falls** at the end of the main clause. This tells the listener the sentence isn't finished yet.",
+      "examples": [
+        {
+          "en": "If you're hungry, there's some soup in the fridge."
+        },
+        {
+          "en": "If I had a car, I'd drive to work."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If it will rain tomorrow, we will stay at home.",
+      "right": "If it rains tomorrow, we will stay at home.",
+      "why": "Use the present simple in the if-clause of the first conditional, even for the future."
+    },
+    {
+      "wrong": "If I would have money, I would buy a car.",
+      "right": "If I had money, I would buy a car.",
+      "why": "Use the past simple in the if-clause of the second conditional. `would` goes only in the main clause."
+    },
+    {
+      "wrong": "If I am you, I will take the job.",
+      "right": "If I were you, I'd take the job.",
+      "why": "I can't be you, so the situation is imaginary: use the second conditional, `If I were you, I'd…`."
+    },
+    {
+      "wrong": "Unless you don't hurry, you'll be late.",
+      "right": "Unless you hurry, you'll be late.",
+      "why": "`unless` already means `if not`, so don't add another negative."
+    },
+    {
+      "wrong": "If I win the lottery, I will buy an island.",
+      "right": "If I won the lottery, I would buy an island.",
+      "why": "Winning the lottery and buying an island is very unlikely, so the second conditional sounds more natural."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "unless",
+      "ipa": "/ənˈles/",
+      "emoji": "🚫",
+      "example": {
+        "en": "I won't go unless you come with me."
+      },
+      "definition": "except if; if not"
+    },
+    {
+      "word": "as long as",
+      "ipa": "/əz ˈlɒŋ əz/",
+      "pos": "phrase",
+      "emoji": "🤝",
+      "example": {
+        "en": "You can borrow my laptop as long as you're careful with it."
+      },
+      "definition": "only if; on the condition that"
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːd/",
+      "pos": "verb",
+      "emoji": "💰",
+      "example": {
+        "en": "If I could afford it, I'd buy a new car."
+      },
+      "definition": "to have enough money to pay for something"
+    },
+    {
+      "word": "lottery",
+      "ipa": "/ˈlɒtəri/",
+      "pos": "noun",
+      "emoji": "🎰",
+      "example": {
+        "en": "What would you do if you won the lottery?"
+      },
+      "definition": "a game where people buy tickets with numbers and the winning numbers get a prize"
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "pos": "noun",
+      "emoji": "🚪",
+      "example": {
+        "en": "If you get the opportunity, you should study abroad."
+      },
+      "definition": "a chance to do something good or useful"
+    },
+    {
+      "word": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pos": "verb",
+      "emoji": "😔",
+      "example": {
+        "en": "If you don't apply, you'll regret it."
+      },
+      "definition": "to feel sorry or sad about something you did or didn't do"
+    },
+    {
+      "word": "take a risk",
+      "ipa": "/teɪk ə rɪsk/",
+      "pos": "phrase",
+      "emoji": "🎲",
+      "example": {
+        "en": "If I were braver, I'd take more risks."
+      },
+      "definition": "to do something that could have a bad result"
+    },
+    {
+      "word": "make a difference",
+      "ipa": "/meɪk ə ˈdɪfrəns/",
+      "pos": "phrase",
+      "emoji": "🌟",
+      "example": {
+        "en": "If everyone recycled, it would make a big difference."
+      },
+      "definition": "to have an important or good effect on a situation"
+    }
+  ],
+  "listening": {
+    "title": "A difficult decision",
+    "intro": "Dina has a job offer in another city. She is talking to her friend Tariq. Listen for real possibilities (first conditional) and imaginary situations (second conditional).",
+    "lines": [
+      {
+        "speaker": "Dina",
+        "en": "I got an email this morning. They've offered me the job in Dubai!"
+      },
+      {
+        "speaker": "Tariq",
+        "en": "Congratulations! Are you going to accept it?"
+      },
+      {
+        "speaker": "Dina",
+        "en": "I don't know. If I take it, I'll earn much more money. But I'll be far from my family."
+      },
+      {
+        "speaker": "Tariq",
+        "en": "If I were you, I'd accept it. It's a great opportunity."
+      },
+      {
+        "speaker": "Dina",
+        "en": "Maybe. If my parents were younger, it would be easier. My mum needs help at home."
+      },
+      {
+        "speaker": "Tariq",
+        "en": "It's only a three-hour flight. If you go, you can visit every month."
+      },
+      {
+        "speaker": "Dina",
+        "en": "That's true. And unless I try, I'll never know."
+      },
+      {
+        "speaker": "Tariq",
+        "en": "Exactly. If you don't take it, you'll regret it."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is the main advantage of the new job?",
+        "options": [
+          "It is near her family.",
+          "She will earn more money.",
+          "It has shorter hours.",
+          "Her friend works there."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What advice does Tariq give?",
+        "options": [
+          "To refuse the job",
+          "To wait for a better offer",
+          "To accept the job",
+          "To ask her parents"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Dina say 'If my parents were younger, it would be easier'?",
+        "options": [
+          "Because her parents will be younger in the future",
+          "Because it's an imaginary situation: her parents are not young",
+          "Because she is talking about the past",
+          "Because it's a timetable"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "What would you change?",
+    "intro": "Read the answers from an online forum. The question was: 'If you could change one thing about your city, what would it be?'",
+    "paragraphs": [
+      {
+        "en": "Layla, 24: If I could change one thing, I'd improve public transport. If there were more buses, fewer people would drive, and the air would be cleaner."
+      },
+      {
+        "en": "Hamza, 31: I'd build more parks. My children have nowhere to play. If we had a park nearby, they would spend less time on screens."
+      },
+      {
+        "en": "Mona, 45: Actually, the city council is voting on a new bike lane next month. If they approve it, I'll start cycling to work. If they don't, I'll keep taking the bus."
+      },
+      {
+        "en": "Youssef, 19: If I were the mayor, I'd make museums free for students. Many young people would visit them if they didn't have to pay."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What would Layla change?",
+        "options": [
+          "Parks",
+          "Public transport",
+          "Museums",
+          "Bike lanes"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why does Mona use the first conditional ('If they approve it, I'll start cycling')?",
+        "options": [
+          "Because it is an imaginary situation",
+          "Because the vote is real and the result is possible",
+          "Because it happened in the past",
+          "Because she is giving advice"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Who would make museums free for students?",
+        "options": [
+          "Layla",
+          "Hamza",
+          "Mona",
+          "Youssef"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Decide whether the situation is realistic (first conditional) or imaginary (second conditional).",
+    "prompts": [
+      {
+        "question": {
+          "en": "What will you do if the weather is nice this weekend?"
+        },
+        "model": {
+          "en": "If it's sunny on Saturday, I'll go to the beach with my friends. If it rains, we'll probably stay at home and watch a film."
+        }
+      },
+      {
+        "question": {
+          "en": "What would you do if you won a lot of money?"
+        },
+        "model": {
+          "en": "If I won a lot of money, I'd buy my parents a new house first. Then I'd travel around the world. I wouldn't stop working, though, because I'd get bored."
+        }
+      },
+      {
+        "question": {
+          "en": "If you could live in any country, where would you live and why?"
+        },
+        "model": {
+          "en": "If I could live anywhere, I'd live in New Zealand. The nature is amazing, and if I lived there, I'd go hiking every weekend."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "If I were you, I'd…"
+      },
+      {
+        "en": "It depends on…"
+      },
+      {
+        "en": "What would you do if…?"
+      },
+      {
+        "en": "That would be a dream come true."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Pause briefly at the comma after the if-clause and keep `'ll` and `'d` light.",
+    "lines": [
+      {
+        "en": "If I take it, I'll earn much more money."
+      },
+      {
+        "en": "If I were you, I'd accept it."
+      },
+      {
+        "en": "If you don't take it, you'll regret it."
+      },
+      {
+        "en": "What would you do if you won the lottery?"
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** answering this question: *If you could change one thing about your life, what would it be?* Use the second conditional at least four times. Then add two sentences about a real plan using the first conditional (`If I…, I'll…`). Use `unless` or `as long as` at least once.",
+    "model": [
+      {
+        "en": "If I could change one thing about my life, I'd have more free time. If I didn't work so many hours, I'd spend more time with my children."
+      },
+      {
+        "en": "I would also learn to play the guitar if I had a free evening every week."
+      },
+      {
+        "en": "In fact, my company is offering flexible hours. If my manager agrees, I'll finish work at four, as long as I start earlier."
+      }
+    ],
+    "checklist": [
+      "No `will` or `would` in the if-clause.",
+      "First conditional: present simple + `will`. Second conditional: past simple + `would`.",
+      "Used `were` in `If I were…`.",
+      "Used a comma when the if-clause comes first."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "If it ___ tomorrow, we'll cancel the picnic.",
+      "options": [
+        "will rain",
+        "rains",
+        "rained",
+        "would rain"
+      ],
+      "answer": 1,
+      "explanation": "First conditional: present simple in the if-clause."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "If I ___ more money, I would buy a bigger flat.",
+      "options": [
+        "have",
+        "will have",
+        "had",
+        "would have"
+      ],
+      "answer": 2,
+      "explanation": "Second conditional: past simple in the if-clause."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "If you study hard, you ___ (pass) the exam.",
+      "answers": [
+        "will pass",
+        "'ll pass",
+        "you'll pass"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete the advice with one word.",
+      "sentence": "If I ___ you, I'd see a doctor.",
+      "answers": [
+        "were",
+        "was"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with unless or if.",
+      "sentence": "You'll be late ___ you leave now.",
+      "answers": [
+        "unless"
+      ],
+      "bank": [
+        "unless",
+        "if"
+      ],
+      "explanation": "= You'll be late if you don't leave now."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match the beginnings and endings.",
+      "pairs": [
+        {
+          "left": "If you heat ice,",
+          "right": "it will melt."
+        },
+        {
+          "left": "If I were taller,",
+          "right": "I'd play basketball."
+        },
+        {
+          "left": "If you don't hurry,",
+          "right": "you'll miss the train."
+        },
+        {
+          "left": "If I lived by the sea,",
+          "right": "I'd swim every day."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What would you do if you won the lottery?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "If I will see her, I will tell her.",
+        "If I would know the answer, I would tell you.",
+        "If I knew the answer, I would tell you.",
+        "Unless you don't study, you'll fail."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If you ___ me, I'll help you.",
+      "options": [
+        "will call",
+        "call",
+        "would call",
+        "called"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If I could speak Chinese, I ___ a job in Shanghai.",
+      "options": [
+        "will get",
+        "get",
+        "would get",
+        "got"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "If I ___ (live) in Paris, I'd visit the Louvre every week. (But I don't live there.)",
+      "answers": [
+        "lived"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "I won't come ___ you invite me. (= if you don't invite me)",
+      "answers": [
+        "unless"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "If it were cheaper, I'd buy it.",
+      "options": [
+        "If it's cheaper, I'll buy it.",
+        "If it were cheaper, I'd buy it.",
+        "If it was cheaper, I bought it.",
+        "If it were cheaper, I'll buy it."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the best option.",
+      "question": "Your friend is worried about an exam tomorrow. What do you say?",
+      "options": [
+        "If you will relax, you will do well.",
+        "If you relax, you'll do well.",
+        "If you would relax, you would do well.",
+        "If you relaxed, you will do well."
+      ],
+      "answer": 1,
+      "explanation": "The exam is real and doing well is possible: first conditional."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "If I were you, I'd take the job."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "What ___ you do if you saw a lion in the street?",
+      "options": [
+        "will",
+        "do",
+        "would",
+        "did"
+      ],
+      "answer": 2
+    }
+  ],
+  "summary": {
+    "points": [
+      "First conditional: `If + present simple, will + verb` for real future possibilities: `If it rains, we'll stay in.`",
+      "Second conditional: `If + past simple, would + verb` for imaginary or unlikely situations: `If I won, I'd travel.`",
+      "Never use `will` or `would` in the if-clause.",
+      "`unless` = if not; `as long as` = only if.",
+      "Give advice with `If I were you, I'd…`."
+    ],
+    "phrases": [
+      {
+        "en": "If I were you, I'd…"
+      },
+      {
+        "en": "What would you do if…?"
+      },
+      {
+        "en": "If you don't…, you'll regret it."
+      },
+      {
+        "en": "It depends on…"
+      }
+    ]
+  }
+}

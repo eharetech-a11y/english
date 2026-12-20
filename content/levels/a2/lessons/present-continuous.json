@@ -1,0 +1,496 @@
+{
+  "slug": "present-continuous",
+  "level": "a2",
+  "unit": "now-and-future",
+  "order": 4,
+  "title": {
+    "en": "Present Continuous vs Simple"
+  },
+  "description": "Talk about what is happening now (`I'm working`) and what happens usually (`I work every day`), and learn which verbs don't use `-ing`.",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Make the present continuous: `am/is/are + verb-ing`.",
+    "Use the right `-ing` spelling: `make → making`, `swim → swimming`.",
+    "Use the present continuous for now and for temporary situations: `I'm staying with my aunt this month.`",
+    "Use the present simple for habits, routines and facts: `I usually take the bus.`",
+    "Know state verbs that don't use `-ing`: `like`, `want`, `know`, `need`, `understand`."
+  ],
+  "grammar": {
+    "intro": "English has two present tenses, and they have different jobs.\n\nThe **present simple** is for things that are **always** or **usually** true: habits, routines and facts. `I drink tea every morning.`\n\nThe **present continuous** is for things happening **now**, at this moment, or **around now** for a short time. `I'm drinking tea right now.`",
+    "steps": [
+      {
+        "title": "Form: am / is / are + verb-ing",
+        "body": "The present continuous has **two parts**: the verb `be` (`am`, `is`, `are`) and the main verb with `-ing`. You need both parts.",
+        "table": [
+          ["", "Positive", "Negative", "Question"],
+          ["I", "I'm working.", "I'm not working.", "Am I working?"],
+          ["He / She / It", "She's working.", "She isn't working.", "Is she working?"],
+          ["You / We / They", "They're working.", "They aren't working.", "Are they working?"]
+        ],
+        "examples": [
+          { "en": "I'm reading a really good book." },
+          { "en": "Is it raining outside?" },
+          { "en": "We aren't watching TV. You can turn it off." }
+        ]
+      },
+      {
+        "title": "-ing spelling",
+        "body": "Most verbs just add `-ing`. Some verbs change.",
+        "table": [
+          ["Rule", "Example"],
+          ["Most verbs: + -ing", "read → reading, play → playing"],
+          ["Ends in -e: drop e + -ing", "make → making, write → writing"],
+          ["Short verb, consonant-vowel-consonant: double + -ing", "swim → swimming, sit → sitting, run → running"],
+          ["Ends in -ie: ie → y + -ing", "lie → lying, die → dying"]
+        ],
+        "examples": [
+          { "en": "The children are swimming in the pool." },
+          { "en": "She's writing an email to her boss." }
+        ]
+      },
+      {
+        "title": "When do we use each tense?",
+        "body": "Ask yourself: **Is it happening now, or is it a habit?**",
+        "table": [
+          ["Present continuous", "Present simple"],
+          ["Now, at this moment", "Habits and routines"],
+          ["Temporary situations (this week, this month)", "Permanent situations"],
+          ["Changing situations", "Facts and general truths"],
+          ["now, right now, at the moment, today, this week", "always, usually, often, every day, on Mondays"]
+        ],
+        "examples": [
+          { "en": "I usually walk to work, but today I'm taking the bus.", "note": "Habit → simple. Today only → continuous." },
+          { "en": "He lives in Rabat, but he's staying in Tangier this month.", "note": "Permanent → simple. Temporary → continuous." },
+          { "en": "Water boils at 100 degrees.", "note": "A fact → simple." },
+          { "en": "Prices are going up.", "note": "A changing situation → continuous." }
+        ]
+      },
+      {
+        "title": "State verbs: no -ing",
+        "body": "Some verbs describe **states** (feelings, thoughts, owning), not actions. We usually **don't** use them in the continuous, even when we talk about now.\n\nCommon state verbs: `like`, `love`, `hate`, `want`, `need`, `know`, `understand`, `believe`, `remember`, `mean`, `belong`, `cost`.",
+        "examples": [
+          { "en": "I want a coffee now.", "note": "Not `I'm wanting`." },
+          { "en": "Do you understand the question?", "note": "Not `Are you understanding`." },
+          { "en": "This bag belongs to Sara." }
+        ],
+        "tip": "`have` for owning is a state (`I have a car`), but `have` for actions can be continuous: `We're having lunch.`"
+      },
+      {
+        "title": "Questions: which one?",
+        "body": "The question changes with the tense.\n\n`What do you do?` = What is your job? (present simple)\n`What are you doing?` = What is your activity now? (present continuous)",
+        "examples": [
+          { "en": "What do you do? I'm a nurse." },
+          { "en": "What are you doing? I'm cooking dinner." },
+          { "en": "Where do you usually go on Fridays? Where are you going now?" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Contractions: I'm, she's, they're",
+      "body": "In speech, we almost always use contractions: `I'm` /aɪm/, `you're` /jɔː/, `he's` /hiːz/, `we're` /wɪə/, `they're` /ðeə/. They make you sound natural.",
+      "examples": [
+        { "en": "I'm coming!" },
+        { "en": "They're waiting for us." },
+        { "en": "She's talking on the phone." }
+      ]
+    },
+    {
+      "title": "The -ing sound",
+      "sound": "/ɪŋ/",
+      "body": "`-ing` ends with the sound /ŋ/, made at the back of the mouth. There is **no hard /g/** at the end. Say `sing-ing`, not `sing-ing-g`.",
+      "examples": [
+        { "en": "She's singing and dancing." },
+        { "en": "What are you doing this evening?" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I working now.",
+      "right": "I'm working now.",
+      "why": "The present continuous needs `am/is/are`. Don't forget `be`."
+    },
+    {
+      "wrong": "I'm wanting a glass of water.",
+      "right": "I want a glass of water.",
+      "why": "`want` is a state verb, so we don't use it with `-ing`."
+    },
+    {
+      "wrong": "Every day I'm going to work by bus.",
+      "right": "Every day I go to work by bus.",
+      "why": "`Every day` shows a routine, so use the present simple."
+    },
+    {
+      "wrong": "Look! It rains.",
+      "right": "Look! It's raining.",
+      "why": "It is happening now, at this moment, so use the present continuous."
+    },
+    {
+      "wrong": "Are you understand me?",
+      "right": "Do you understand me?",
+      "why": "`understand` is a state verb and uses the present simple. Don't mix `are` with a base verb."
+    },
+    {
+      "wrong": "She is work in a hospital.",
+      "right": "She works in a hospital.",
+      "why": "For a permanent job, use the present simple: `works`. Don't put `is` before a base verb."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "at the moment",
+      "ipa": "/æt ðə ˈmoʊmənt/",
+      "pos": "phrase",
+      "emoji": "⏱️",
+      "example": { "en": "I'm busy at the moment. Can I call you back?" },
+      "definition": "now"
+    },
+    {
+      "word": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pos": "adv",
+      "emoji": "🔁",
+      "example": { "en": "I usually get up at seven." },
+      "definition": "most of the time; normally"
+    },
+    {
+      "word": "temporary",
+      "ipa": "/ˈtemprəri/",
+      "pos": "adj",
+      "emoji": "⏳",
+      "example": { "en": "This is a temporary job. It finishes in June." },
+      "definition": "for a short time only; not forever"
+    },
+    {
+      "word": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pos": "adj",
+      "emoji": "📋",
+      "example": { "en": "My mum is very busy this week." },
+      "definition": "having a lot of things to do"
+    },
+    {
+      "word": "wait for",
+      "ipa": "/weɪt fɔː/",
+      "pos": "phrase",
+      "emoji": "🧍",
+      "example": { "en": "I'm waiting for the bus." },
+      "definition": "to stay in a place until someone comes or something happens"
+    },
+    {
+      "word": "look for",
+      "ipa": "/lʊk fɔː/",
+      "pos": "phrase",
+      "emoji": "🔎",
+      "example": { "en": "He's looking for a new flat." },
+      "definition": "to try to find something or someone"
+    },
+    {
+      "word": "get ready",
+      "ipa": "/ɡet ˈredi/",
+      "pos": "phrase",
+      "emoji": "👔",
+      "example": { "en": "The kids are getting ready for school." },
+      "definition": "to prepare yourself, for example by washing and getting dressed"
+    },
+    {
+      "word": "understand",
+      "ipa": "/ˌʌndəˈstænd/",
+      "pos": "verb",
+      "emoji": "💡",
+      "example": { "en": "I don't understand this word." },
+      "definition": "to know what something means"
+    }
+  ],
+  "listening": {
+    "title": "A phone call from Dubai",
+    "intro": "Rania is working in Dubai for a few weeks. She calls her brother Hamza. Listen for what is happening now and what usually happens.",
+    "lines": [
+      { "speaker": "Hamza", "en": "Hi Rania! How's Dubai? What are you doing right now?" },
+      { "speaker": "Rania", "en": "Hi! I'm sitting in a café near my hotel. I'm having a break." },
+      { "speaker": "Hamza", "en": "Are you enjoying the job?" },
+      { "speaker": "Rania", "en": "Yes, I am. I'm working on a big project this month. We usually start at eight and finish at five." },
+      { "speaker": "Hamza", "en": "Is it hot?" },
+      { "speaker": "Rania", "en": "Very! It's forty degrees today. People don't usually walk outside in the afternoon." },
+      { "speaker": "Hamza", "en": "And where are you staying?" },
+      { "speaker": "Rania", "en": "I'm staying in a hotel, but I want a small flat for next month. I'm looking for one now." },
+      { "speaker": "Hamza", "en": "Good luck! Mum's cooking dinner and she says hi." }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where is Rania during the call?",
+        "options": ["In her office", "In a café", "In her flat", "At the airport"],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What time does Rania usually finish work?",
+        "options": ["At four", "At five", "At six", "At eight"],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Rania say 'I'm staying in a hotel' and not 'I stay in a hotel'?",
+        "options": ["Because it's a habit", "Because it's temporary", "Because it's a fact", "Because she likes it"],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is their mother doing?",
+        "options": ["Sleeping", "Talking on the phone", "Cooking dinner", "Watching TV"],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "A different kind of Ramadan",
+    "intro": "Read Mehdi's post. He is a student in Germany this year. Notice how he uses both present tenses.",
+    "paragraphs": [
+      { "en": "My name is Mehdi. I'm from Oujda, and I usually live with my family. But this year I'm studying engineering in Berlin, so I'm living in a student house with four other people." },
+      { "en": "Normally, during Ramadan, my whole family eats together every evening. My mother always makes harira, and my father reads the news aloud after iftar." },
+      { "en": "This year is different. The days are very long in Germany in summer, so I'm fasting for about eighteen hours. I'm learning to cook, and my housemates are helping me." },
+      { "en": "Right now, I'm writing this post and waiting for sunset. My German friend Lukas is making salad, and he wants to try iftar with me tonight. I miss my family, but I'm having a great experience." }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is Mehdi doing in Berlin?",
+        "options": ["Working", "Studying", "Visiting family", "On holiday"],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does his mother usually do during Ramadan?",
+        "options": ["She reads the news.", "She makes harira.", "She works late.", "She visits Berlin."],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is Lukas doing right now?",
+        "options": ["Writing a post", "Making salad", "Cooking harira", "Fasting"],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence describes a habit?",
+        "options": ["I'm writing this post.", "I'm learning to cook.", "My father reads the news aloud after iftar.", "My housemates are helping me."],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question in 2–4 sentences. Use the present simple for habits and the present continuous for now or this period.",
+    "prompts": [
+      {
+        "question": { "en": "What are you doing right now?" },
+        "model": { "en": "I'm sitting at my desk and I'm studying English. I'm also drinking a cup of tea." }
+      },
+      {
+        "question": { "en": "What do you usually do on Friday evenings?" },
+        "model": { "en": "I usually visit my parents. We have dinner together and we talk for hours." }
+      },
+      {
+        "question": { "en": "What are you working on or learning these days?" },
+        "model": { "en": "These days I'm learning to drive. I'm taking two lessons a week, and I'm practising with my dad at the weekend." }
+      }
+    ],
+    "phrases": [
+      { "en": "I'm busy at the moment." },
+      { "en": "What are you up to?" },
+      { "en": "I usually…, but today I'm…" },
+      { "en": "I'm on my way!" }
+    ]
+  },
+  "shadowing": {
+    "intro": "Shadow each line. Use contractions (`I'm`, `It's`) and a soft /ŋ/ at the end of `-ing` words.",
+    "lines": [
+      { "en": "I'm sitting in a café near my hotel." },
+      { "en": "We usually start at eight and finish at five." },
+      { "en": "I'm staying in a hotel, but I want a small flat." },
+      { "en": "Mum's cooking dinner and she says hi." }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** comparing a normal day with today (or this week). Use the present simple for what you **usually** do and the present continuous for what is **different now**. Include at least one state verb (`want`, `need`, `like`).",
+    "model": [
+      { "en": "I usually work in an office in the city centre." },
+      { "en": "I normally take the tram and arrive at nine." },
+      { "en": "But this week is different, because I'm working from home." },
+      { "en": "Right now, I'm sitting in my kitchen, and my cat is sleeping next to my laptop." },
+      { "en": "I like working from home, but I miss my colleagues." },
+      { "en": "I need to go back to the office on Monday." }
+    ],
+    "checklist": [
+      "Present simple with `usually`, `every day`, `normally`.",
+      "Present continuous with `now`, `today`, `this week`.",
+      "Every continuous verb has `am/is/are`.",
+      "No `-ing` with state verbs (`want`, `like`, `need`)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "prompt": "Write the -ing form of the verb.",
+      "sentence": "The kids are ___ (swim) in the sea.",
+      "answers": ["swimming"]
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the -ing form of the verb.",
+      "sentence": "She's ___ (make) a cake for the party.",
+      "answers": ["making"]
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with am, is or are.",
+      "sentence": "My parents ___ watching the news.",
+      "answers": ["are"],
+      "bank": ["am", "is", "are"]
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "prompt": "Choose the correct tense.",
+      "question": "Shh! The baby ___.",
+      "options": ["sleeps", "is sleeping", "sleep", "sleeping"],
+      "answer": 1
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Choose the correct tense.",
+      "question": "I ___ to the gym three times a week.",
+      "options": ["am going", "go", "going", "am go"],
+      "answer": 1
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I ___ what you mean.",
+      "options": ["am not understanding", "don't understand", "not understand", "am not understand"],
+      "answer": 1,
+      "explanation": "`understand` is a state verb, so we use the present simple."
+    },
+    {
+      "id": "p7",
+      "type": "match",
+      "prompt": "Match each question with the best answer.",
+      "pairs": [
+        { "left": "What do you do?", "right": "I'm a teacher." },
+        { "left": "What are you doing?", "right": "I'm making tea." },
+        { "left": "Where do you live?", "right": "In Rabat." },
+        { "left": "Where are you staying?", "right": "At my cousin's flat, just for a week." }
+      ]
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What are you doing at the moment?"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Look! It ___ outside.",
+      "options": ["snows", "is snowing", "snow", "snowing"],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "My father ___ coffee every morning.",
+      "options": ["is drinking", "drinks", "drink", "are drinking"],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the verb in the correct form (present simple or continuous).",
+      "sentence": "This week I ___ (stay) with my grandmother.",
+      "answers": ["am staying", "'m staying"]
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["I'm needing some help.", "I need some help.", "I needing some help.", "I am need some help."],
+      "answer": 1
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "They're waiting for the bus.",
+      "options": ["They wait for the bus.", "They're waiting for the bus.", "They waited for the bus.", "There's waiting for the bus."],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "prompt": "Write the verb in the correct form (present simple or continuous).",
+      "sentence": "She usually ___ (walk) to school.",
+      "answers": ["walks"]
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "You want to know your new friend's job. You ask:",
+      "options": ["What are you doing?", "What do you do?", "What you do?", "What are you do?"],
+      "answer": 1
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "He isn't working today because he's ill."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Present continuous = `am/is/are + verb-ing`: `I'm working.`",
+      "Use it for now, temporary situations and changes: `right now`, `this week`.",
+      "Present simple = habits, routines, facts: `I usually take the bus.`",
+      "State verbs (`want`, `know`, `like`, `need`, `understand`) don't usually take `-ing`.",
+      "`What do you do?` = your job. `What are you doing?` = now."
+    ],
+    "phrases": [
+      { "en": "What are you doing?" },
+      { "en": "I'm busy at the moment." },
+      { "en": "I usually walk, but today I'm taking the bus." },
+      { "en": "Do you understand?" }
+    ]
+  }
+}

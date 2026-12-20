@@ -1,0 +1,516 @@
+{
+  "slug": "last-weekend",
+  "level": "a2",
+  "unit": "the-past",
+  "order": 3,
+  "title": {
+    "en": "What Did You Do Last Weekend?"
+  },
+  "description": "Ask and answer about the past with question words, tell a short story in order (`first`, `then`, `after that`), and react like a good listener.",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Ask past questions with question words: `Where did you go?`, `Who did you go with?`",
+    "Ask `How was it?` and answer with adjectives: `It was amazing.`",
+    "Use `go + -ing` for activities: `I went shopping`, `We went swimming`.",
+    "Tell a story in order with `first`, `then`, `after that`, `finally`.",
+    "React and keep the conversation going: `Really? That sounds fun!`"
+  ],
+  "grammar": {
+    "intro": "You know how to make the past simple with regular and irregular verbs. Now let's **use it in real conversations**.\n\nOn Monday, people often ask: `What did you do at the weekend?` In this lesson you will learn to **ask good questions**, **tell a short story** and **react** to other people's stories.",
+    "steps": [
+      {
+        "title": "Wh- questions in the past",
+        "body": "Use this order: **question word + did + subject + base verb**.\n\nThe question word goes first. Then `did`. The main verb is in the base form.",
+        "table": [
+          ["Question word", "did", "Subject", "Base verb", "…"],
+          ["What", "did", "you", "do", "on Saturday?"],
+          ["Where", "did", "you", "go?", ""],
+          ["Who", "did", "you", "go", "with?"],
+          ["What time", "did", "you", "get", "home?"],
+          ["Why", "did", "she", "leave", "early?"]
+        ],
+        "examples": [
+          { "en": "Where did you go last weekend?" },
+          { "en": "Who did you see at the wedding?" },
+          { "en": "How long did you stay there?" }
+        ],
+        "tip": "Put prepositions at the end: `Who did you go with?` `What did you talk about?`"
+      },
+      {
+        "title": "How was it? (questions with was)",
+        "body": "To ask for an opinion about a past event, use `How was…?` Remember: **no `did`** with `was`.\n\nAnswer with an adjective. Add `really`, `very` or `quite` to make it stronger or softer.",
+        "table": [
+          ["Question", "Answer"],
+          ["How was your weekend?", "It was great, thanks."],
+          ["How was the film?", "It was quite boring."],
+          ["How was the food?", "It was really delicious."],
+          ["What was the weather like?", "It was sunny and warm."]
+        ],
+        "examples": [
+          { "en": "How was the party? It was amazing!" },
+          { "en": "What was the hotel like? It was clean, but very small." }
+        ]
+      },
+      {
+        "title": "go + -ing for activities",
+        "body": "For many free-time activities, we use `go + verb-ing`. In the past: `went + verb-ing`.\n\n`go shopping`, `go swimming`, `go running`, `go fishing`, `go camping`, `go dancing`.",
+        "examples": [
+          { "en": "On Saturday I went shopping with my sister." },
+          { "en": "We went camping in the mountains." },
+          { "en": "Did you go swimming?" }
+        ],
+        "tip": "Say `I went shopping`, not `I went to shopping` or `I went to shop`."
+      },
+      {
+        "title": "Telling a story in order",
+        "body": "Sequence words help the listener follow your story. Use them at the **start** of a sentence, usually with a comma.",
+        "table": [
+          ["Start", "Middle", "End"],
+          ["First, …", "Then, …", "Finally, …"],
+          ["In the morning, …", "After that, …", "In the end, …"],
+          ["On Saturday, …", "Later, …", "In the evening, …"]
+        ],
+        "examples": [
+          { "en": "First, we had breakfast in a café." },
+          { "en": "Then we walked along the river. After that, we visited a museum." },
+          { "en": "Finally, we took a taxi home." }
+        ]
+      },
+      {
+        "title": "Being a good listener",
+        "body": "A conversation is not an interview. When someone tells you about their weekend, **react** and **ask another question**.",
+        "table": [
+          ["Good news", "Bad news", "Ask more"],
+          ["That sounds great!", "Oh no!", "Really? What happened?"],
+          ["Lucky you!", "That's a shame.", "Did you have a good time?"],
+          ["How nice!", "Poor you!", "And then what?"]
+        ],
+        "examples": [
+          { "en": "I went to the beach. Lucky you! Was it busy?" },
+          { "en": "I was ill all weekend. Oh no! Are you OK now?" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "did you = /dɪdʒə/",
+      "sound": "/dɪdʒə/",
+      "body": "In fast speech, `did you` joins together and sounds like /dɪdʒə/. `What did you` can sound like /wɒdɪdʒə/. Learn to hear it, and try to say it.",
+      "examples": [
+        { "en": "Did you have a good time?" },
+        { "en": "What did you do?" },
+        { "en": "Where did you go?" }
+      ]
+    },
+    {
+      "title": "Intonation for reactions",
+      "body": "When you react, use **big intonation**: your voice goes up and down. A flat `That sounds great` sounds bored. For bad news, speak more slowly and lower.",
+      "examples": [
+        { "en": "Really? That sounds great!" },
+        { "en": "Oh no. That's a shame." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Where you went last weekend?",
+      "right": "Where did you go last weekend?",
+      "why": "Past questions need `did` after the question word, and then the base verb."
+    },
+    {
+      "wrong": "With who you went?",
+      "right": "Who did you go with?",
+      "why": "In everyday English, the preposition goes at the end of the question."
+    },
+    {
+      "wrong": "How did the party?",
+      "right": "How was the party?",
+      "why": "To ask for an opinion about an event, use `How was…?` Don't use `did` here."
+    },
+    {
+      "wrong": "I went to shopping.",
+      "right": "I went shopping.",
+      "why": "With `go + -ing`, don't use `to`."
+    },
+    {
+      "wrong": "The film was very bored.",
+      "right": "The film was very boring.",
+      "why": "`boring` describes the thing. `bored` describes how a person feels: `I was bored because the film was boring.`"
+    },
+    {
+      "wrong": "After that we go home and sleep.",
+      "right": "After that, we went home and slept.",
+      "why": "Keep all the verbs of the story in the past. Don't change back to the present in the middle."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pos": "noun",
+      "emoji": "🗓️",
+      "example": { "en": "What did you do at the weekend?" },
+      "definition": "Saturday and Sunday, or the days when you don't work"
+    },
+    {
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verb",
+      "emoji": "🛋️",
+      "example": { "en": "I stayed at home and relaxed." },
+      "definition": "to rest and do nothing difficult"
+    },
+    {
+      "word": "go shopping",
+      "ipa": "/ɡoʊ ˈʃɒpɪŋ/",
+      "pos": "phrase",
+      "emoji": "🛒",
+      "example": { "en": "We went shopping at the new mall." },
+      "definition": "to go to shops to look at and buy things"
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "pos": "adj",
+      "emoji": "🤩",
+      "example": { "en": "The concert was amazing!" },
+      "definition": "very, very good; surprising in a good way"
+    },
+    {
+      "word": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pos": "adj",
+      "emoji": "🥱",
+      "example": { "en": "The meeting was long and boring." },
+      "definition": "not interesting"
+    },
+    {
+      "word": "crowded",
+      "ipa": "/ˈkraʊdɪd/",
+      "pos": "adj",
+      "emoji": "👥",
+      "example": { "en": "The beach was very crowded on Sunday." },
+      "definition": "full of people"
+    },
+    {
+      "word": "have a good time",
+      "ipa": "/hæv ə ɡʊd taɪm/",
+      "pos": "phrase",
+      "emoji": "🎉",
+      "example": { "en": "Did you have a good time at the wedding?" },
+      "definition": "to enjoy yourself"
+    },
+    {
+      "word": "get home",
+      "ipa": "/ɡet hoʊm/",
+      "pos": "phrase",
+      "emoji": "🏠",
+      "example": { "en": "We got home at midnight." },
+      "definition": "to arrive at your house"
+    },
+    {
+      "word": "shame",
+      "ipa": "/ʃeɪm/",
+      "pos": "noun",
+      "emoji": "😕",
+      "example": { "en": "You missed the party? That's a shame." },
+      "definition": "in `That's a shame`: a sad or disappointing thing"
+    }
+  ],
+  "listening": {
+    "title": "Monday morning at the office",
+    "intro": "Nadia and Sam talk about their weekends. Listen for wh- questions, `How was…?` and the reactions.",
+    "lines": [
+      { "speaker": "Sam", "en": "Morning, Nadia! How was your weekend?" },
+      { "speaker": "Nadia", "en": "It was really nice, thanks. I went to Chefchaouen with two friends." },
+      { "speaker": "Sam", "en": "Lucky you! How did you get there?" },
+      { "speaker": "Nadia", "en": "We drove. We left on Saturday morning and got there at lunchtime." },
+      { "speaker": "Sam", "en": "What did you do there?" },
+      { "speaker": "Nadia", "en": "First, we walked around the blue streets and took lots of photos. Then we went hiking to a waterfall. It was amazing!" },
+      { "speaker": "Sam", "en": "That sounds great. Was it crowded?" },
+      { "speaker": "Nadia", "en": "A little, yes. What about you? What did you do?" },
+      { "speaker": "Sam", "en": "Not much. I wanted to go running, but it rained all weekend. So I stayed in and watched films." },
+      { "speaker": "Nadia", "en": "Oh, that's a shame. Were the films good, at least?" },
+      { "speaker": "Sam", "en": "One was good. The other was really boring. I fell asleep!" }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How did Nadia travel to Chefchaouen?",
+        "options": ["By bus", "By car", "By train", "By plane"],
+        "answer": 1,
+        "explanation": "She says `We drove`."
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What did Nadia do after she took photos?",
+        "options": ["She went shopping.", "She had lunch.", "She went hiking to a waterfall.", "She drove home."],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why didn't Sam go running?",
+        "options": ["He was ill.", "It rained.", "He was tired.", "He was at work."],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Nadia say when she hears Sam's news?",
+        "options": ["Lucky you!", "That sounds great.", "That's a shame.", "How nice!"],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "My weekend in Essaouira",
+    "intro": "Read Amina's blog post about her weekend. Notice the sequence words and the past verbs.",
+    "paragraphs": [
+      { "en": "Last weekend, my husband and I went to Essaouira for two days. We wanted a quiet break from the city." },
+      { "en": "On Saturday morning, we caught the bus at seven o'clock. The journey took about three hours. When we arrived, we left our bags at a small guesthouse near the port." },
+      { "en": "First, we walked along the old city walls. Then we had grilled sardines at the port. They were delicious and very cheap! After that, we went shopping in the market, and I bought a wooden box for my mother." },
+      { "en": "On Sunday, it was very windy, so we didn't go to the beach. We visited an art gallery and drank tea on a terrace instead. In the evening, we took the bus home. We were tired, but we had a really good time." }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How long was the bus journey?",
+        "options": ["About one hour", "About two hours", "About three hours", "Seven hours"],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did they do just after lunch on Saturday?",
+        "options": ["They walked along the walls.", "They went shopping in the market.", "They went to the beach.", "They visited an art gallery."],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why didn't they go to the beach on Sunday?",
+        "options": ["It was very windy.", "It was crowded.", "It rained.", "They were tired."],
+        "answer": 0
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Who did Amina buy a present for?",
+        "options": ["Her husband", "Her sister", "Her friend", "Her mother"],
+        "answer": 3
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question in 3–5 sentences. Use sequence words, at least one opinion with `It was…`, and finish with a question back: `What about you?`",
+    "prompts": [
+      {
+        "question": { "en": "What did you do last weekend?" },
+        "model": { "en": "On Saturday I went shopping with my sister. Then we had lunch at a new restaurant. It was really good. On Sunday I relaxed at home. What about you?" }
+      },
+      {
+        "question": { "en": "Tell me about a great day out you had." },
+        "model": { "en": "Last summer, I went to the beach with my cousins. First, we went swimming. After that, we played volleyball. In the evening, we ate fish by the sea. It was amazing!" }
+      },
+      {
+        "question": { "en": "Your friend says: 'I lost my phone on Saturday.' React and ask two questions." },
+        "model": { "en": "Oh no! That's terrible. Where did you lose it? Did you find it in the end?" }
+      }
+    ],
+    "phrases": [
+      { "en": "How was your weekend?" },
+      { "en": "What about you?" },
+      { "en": "That sounds great!" },
+      { "en": "Oh no, that's a shame." },
+      { "en": "Did you have a good time?" }
+    ]
+  },
+  "shadowing": {
+    "intro": "Listen and shadow the lines. Join `did you` into /dɪdʒə/ and use big, friendly intonation for the reactions.",
+    "lines": [
+      { "en": "Morning! How was your weekend?" },
+      { "en": "What did you do there?" },
+      { "en": "First, we walked around the blue streets and took lots of photos." },
+      { "en": "That sounds great. Was it crowded?" },
+      { "en": "Oh, that's a shame." }
+    ]
+  },
+  "writing": {
+    "task": "Write a short message (**70–90 words**) to a friend about your last weekend. Say where you went, who you were with, what you did (in order) and how it was. Use at least **three sequence words** and end with a question for your friend.",
+    "model": [
+      { "en": "Hi Lina! I had a lovely weekend." },
+      { "en": "On Saturday, I went to my aunt's house in the countryside with my parents." },
+      { "en": "First, we had a big lunch in the garden. Then my cousins and I went for a walk by the river." },
+      { "en": "After that, we played cards until late. On Sunday, we drove home. It was very relaxing." },
+      { "en": "How was your weekend? Did you go to the concert?" }
+    ],
+    "checklist": [
+      "All the story verbs are in the past simple.",
+      "Used at least three sequence words (`First`, `Then`, `After that`…).",
+      "Gave an opinion with `It was` + adjective.",
+      "Ended with a question in the correct order (`Did you…?`)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "Where ___ you go on Saturday?",
+      "answers": ["did"]
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "You want to know about your friend's trip. You ask:",
+      "options": ["How did your trip?", "How was your trip?", "How your trip was?", "How were your trip?"],
+      "answer": 1
+    },
+    {
+      "id": "p3",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Who did you go to the cinema with?"
+    },
+    {
+      "id": "p4",
+      "type": "match",
+      "prompt": "Match each piece of news with the best reaction.",
+      "pairs": [
+        { "left": "I went to Paris!", "right": "Lucky you!" },
+        { "left": "I was ill all weekend.", "right": "Poor you!" },
+        { "left": "We missed the last bus.", "right": "Really? What happened next?" },
+        { "left": "I went to a great concert.", "right": "That sounds amazing!" }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "On Sunday morning we went ___ in the sea.",
+      "answers": ["swimming"],
+      "bank": ["swim", "swimming", "to swim"]
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "The museum was very ___. I nearly fell asleep.",
+      "options": ["bored", "boring", "bore", "boredom"],
+      "answer": 1
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "prompt": "Choose the best sequence word.",
+      "sentence": "First, we had breakfast. ___, we went to the park. Finally, we went home.",
+      "answers": ["Then", "Next", "After that", "Later"],
+      "bank": ["First", "Then", "Finally"]
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Choose the correct answer to the question.",
+      "question": "What time did you get home?",
+      "options": ["Yes, I did.", "At about eleven.", "With my brother.", "It was great."],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "Which question is correct?",
+      "options": ["What you did yesterday?", "What did you do yesterday?", "What did you did yesterday?", "What you do yesterday?"],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "___ was the weather like in Ifrane?",
+      "answers": ["What"]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Last Saturday I went ___ with my mum.",
+      "options": ["to shopping", "shopping", "to shop", "shop"],
+      "answer": 1
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Choose the best reaction.",
+      "question": "'My flight was cancelled, so I stayed at the airport all night.'",
+      "options": ["Lucky you!", "That sounds great!", "Oh no! That's terrible.", "How nice!"],
+      "answer": 2
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Who did you go with?",
+      "options": ["Who do you go with?", "Who did you go with?", "Where did you go?", "Who went with you?"],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "After that, we ___ (have) dinner at a small restaurant.",
+      "answers": ["had"]
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "prompt": "Choose the correct answer to the question.",
+      "question": "How was the concert?",
+      "options": ["It was fantastic.", "I went with Ali.", "Yes, it was.", "At nine o'clock."],
+      "answer": 0
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What did you do at the weekend?"
+    }
+  ],
+  "summary": {
+    "points": [
+      "Past wh- questions: question word + `did` + subject + base verb: `Where did you go?`",
+      "Prepositions go at the end: `Who did you go with?`",
+      "Opinions: `How was…?` → `It was great / boring / amazing.` (no `did`)",
+      "Activities: `went shopping`, `went swimming` (no `to`).",
+      "Tell stories in order: `First`, `Then`, `After that`, `Finally`.",
+      "React and ask more: `Lucky you!`, `That's a shame.`, `What about you?`"
+    ],
+    "phrases": [
+      { "en": "How was your weekend?" },
+      { "en": "What did you do?" },
+      { "en": "Who did you go with?" },
+      { "en": "That sounds great!" },
+      { "en": "What about you?" }
+    ]
+  }
+}

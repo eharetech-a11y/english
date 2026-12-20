@@ -1,0 +1,729 @@
+{
+  "slug": "present-perfect-continuous",
+  "level": "b1",
+  "unit": "experiences",
+  "order": 2,
+  "title": {
+    "en": "Present Perfect Continuous"
+  },
+  "description": "Learn to say `I've been waiting for an hour` and `She's been working all day`: activities that started in the past and continue now, and recent activities with visible results.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Form the present perfect continuous: `I've been studying`, `She hasn't been sleeping`.",
+    "Talk about how long an activity has continued: `How long have you been learning English?`",
+    "Explain present results of recent activities: `I'm tired because I've been running.`",
+    "Choose between the present perfect simple and continuous: `I've read three books` vs `I've been reading all morning`.",
+    "Know which verbs are not usually used in the continuous: `know`, `like`, `want`, `believe`."
+  ],
+  "grammar": {
+    "intro": "In the last lesson you learned `I've lived here for five years`. Now we focus on **activities** that started in the past and are **still happening** (or have only just stopped).\n\nThe **present perfect continuous** puts the focus on the **activity itself** and its **duration**: how long, all day, since this morning.\n\nThe present perfect simple puts the focus on the **result** or the **number**: how much, how many, finished.",
+    "steps": [
+      {
+        "title": "Form",
+        "body": "**have / has + been + verb-ing**\n\nIn speech we almost always contract: `I've been`, `she's been`, `they've been`. In questions, `have/has` goes before the subject.",
+        "table": [
+          [
+            "",
+            "Present perfect continuous"
+          ],
+          [
+            "+",
+            "I've been working. / She's been working."
+          ],
+          [
+            "–",
+            "I haven't been working. / She hasn't been working."
+          ],
+          [
+            "?",
+            "Have you been working? / Has she been working?"
+          ],
+          [
+            "How long?",
+            "How long have you been working here?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I've been waiting for the bus for twenty minutes."
+          },
+          {
+            "en": "It's been raining since this morning."
+          },
+          {
+            "en": "Has he been studying for his exam?"
+          }
+        ]
+      },
+      {
+        "title": "Use 1: How long? (for / since)",
+        "body": "Use the present perfect continuous for an activity that started in the past and **continues now**. We often say how long with `for` (a period) or `since` (a starting point), or with `all day`, `all morning`, `lately`, `recently`.",
+        "examples": [
+          {
+            "en": "We've been living in Riyadh for three years.",
+            "note": "We still live there now."
+          },
+          {
+            "en": "She's been working on this report since Monday."
+          },
+          {
+            "en": "How long have you been learning English?"
+          }
+        ],
+        "tip": "Arabic often uses the present tense here (`I study English since three years`). In English you must use `have been + -ing` (or the present perfect simple)."
+      },
+      {
+        "title": "Use 2: Recent activity, visible result",
+        "body": "Use it for an activity that has **just stopped** when we can see or feel the result now. The activity explains the present situation.",
+        "examples": [
+          {
+            "en": "Your eyes are red. Have you been crying?"
+          },
+          {
+            "en": "I'm out of breath because I've been running.",
+            "note": "The running has just stopped; the result is that I'm out of breath."
+          },
+          {
+            "en": "The ground is wet. It's been raining."
+          }
+        ]
+      },
+      {
+        "title": "Simple or continuous?",
+        "body": "Use the **continuous** to focus on the activity and how long it has lasted. Use the **simple** to focus on the result, a finished action, or **how many / how much**.",
+        "table": [
+          [
+            "Continuous (activity, duration)",
+            "Simple (result, quantity)"
+          ],
+          [
+            "I've been reading all morning.",
+            "I've read three chapters."
+          ],
+          [
+            "She's been painting the kitchen.",
+            "She's painted the kitchen. (It's finished.)"
+          ],
+          [
+            "How long have you been writing emails?",
+            "How many emails have you written?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I've been cleaning the house all day, and I've cleaned four rooms."
+          }
+        ],
+        "tip": "If there is a number (`three books`, `five times`), use the present perfect simple, not the continuous."
+      },
+      {
+        "title": "State verbs: no continuous",
+        "body": "Verbs that describe **states**, not actions, are not usually used in continuous forms. With these verbs, use the present perfect simple.\n\nCommon state verbs: `know`, `like`, `love`, `hate`, `want`, `need`, `believe`, `understand`, `own`, `belong`, `seem`.",
+        "examples": [
+          {
+            "en": "I've known her for ten years.",
+            "note": "Never `I've been knowing her`."
+          },
+          {
+            "en": "He's wanted a dog since he was a child."
+          },
+          {
+            "en": "They've had that car for ages.",
+            "note": "`have` meaning own is a state. But `I've been having problems` (experiencing) is fine."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Weak been",
+      "sound": "/bɪn/",
+      "body": "In `have been + -ing`, the word `been` is unstressed and very short: /bɪn/. The stress falls on the main verb: `I've been WAITing`. Together, `I've been` sounds like one word: /aɪvbɪn/.",
+      "examples": [
+        {
+          "en": "I've been waiting for ages."
+        },
+        {
+          "en": "She's been working all day."
+        }
+      ]
+    },
+    {
+      "title": "Contracted she's / he's / it's",
+      "body": "In this tense `she's`, `he's` and `it's` mean `she has`, `he has`, `it has`, not `she is`. The word `been` after them tells you it is `has`.",
+      "examples": [
+        {
+          "en": "It's been raining all night."
+        },
+        {
+          "en": "He's been feeling ill lately."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I study English since three years.",
+      "right": "I've been studying English for three years.",
+      "why": "For an activity from the past until now, use the present perfect (continuous), not the present simple. Also use `for` with a period of time (`three years`) and `since` with a starting point (`2021`)."
+    },
+    {
+      "wrong": "I am waiting here for an hour.",
+      "right": "I've been waiting here for an hour.",
+      "why": "The present continuous alone doesn't connect the past to now. With `for an hour`, use `have been + -ing`."
+    },
+    {
+      "wrong": "I've been knowing him since school.",
+      "right": "I've known him since school.",
+      "why": "`know` is a state verb, so it isn't used in the continuous."
+    },
+    {
+      "wrong": "I've been writing five emails this morning.",
+      "right": "I've written five emails this morning.",
+      "why": "When you give a number or quantity, use the present perfect simple."
+    },
+    {
+      "wrong": "She has been work all day.",
+      "right": "She has been working all day.",
+      "why": "After `been`, the verb needs `-ing`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "lately",
+      "ipa": "/ˈleɪtli/",
+      "pos": "adv",
+      "emoji": "🕒",
+      "example": {
+        "en": "I've been feeling very tired lately."
+      },
+      "definition": "recently; in the last few days or weeks"
+    },
+    {
+      "word": "exhausted",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "pos": "adj",
+      "emoji": "😩",
+      "example": {
+        "en": "I'm exhausted. I've been working since six o'clock."
+      },
+      "definition": "extremely tired"
+    },
+    {
+      "word": "practise",
+      "ipa": "/ˈpræktɪs/",
+      "pos": "verb",
+      "emoji": "🎹",
+      "example": {
+        "en": "She's been practising the piano every evening."
+      },
+      "definition": "to do something regularly so that you become better at it (US spelling: practice)"
+    },
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "pos": "verb",
+      "emoji": "🏃",
+      "example": {
+        "en": "He's been training for the marathon for six months."
+      },
+      "definition": "to prepare your body or mind for a sport, a job or a competition"
+    },
+    {
+      "word": "for ages",
+      "ipa": "/fər ˈeɪdʒɪz/",
+      "pos": "phrase",
+      "emoji": "⏳",
+      "example": {
+        "en": "We've been waiting for ages!"
+      },
+      "definition": "for a very long time (informal)"
+    },
+    {
+      "word": "make progress",
+      "ipa": "/meɪk ˈprɒɡres/",
+      "pos": "phrase",
+      "emoji": "📈",
+      "example": {
+        "en": "You've been making great progress with your English."
+      },
+      "definition": "to improve or move forward towards a goal"
+    },
+    {
+      "word": "look for",
+      "ipa": "/ˈlʊk fɔːr/",
+      "pos": "phrase",
+      "emoji": "🔍",
+      "example": {
+        "en": "I've been looking for a new flat since January."
+      },
+      "definition": "to try to find something or someone"
+    },
+    {
+      "word": "renovate",
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "verb",
+      "emoji": "🛠️",
+      "example": {
+        "en": "They've been renovating their kitchen for weeks."
+      },
+      "definition": "to repair and improve an old building or room"
+    }
+  ],
+  "listening": {
+    "title": "Why are you so tired?",
+    "intro": "Omar meets his colleague Lina at the office coffee machine. Listen for the activities each person has been doing and how long they have been doing them.",
+    "lines": [
+      {
+        "speaker": "Lina",
+        "en": "Morning, Omar. You look exhausted. Are you OK?"
+      },
+      {
+        "speaker": "Omar",
+        "en": "Not really. I've been sleeping really badly lately. Our neighbours have been renovating their flat."
+      },
+      {
+        "speaker": "Lina",
+        "en": "Oh no. How long have they been doing that?"
+      },
+      {
+        "speaker": "Omar",
+        "en": "Since the beginning of the month. They start drilling at seven every morning!"
+      },
+      {
+        "speaker": "Lina",
+        "en": "That's awful. Have you spoken to them?"
+      },
+      {
+        "speaker": "Omar",
+        "en": "I've tried twice, but they're never home in the evening. What about you? You look happy."
+      },
+      {
+        "speaker": "Lina",
+        "en": "I've been going to the gym before work. I've been doing it for three weeks now, and I feel great."
+      },
+      {
+        "speaker": "Omar",
+        "en": "Maybe I should join you. At least the gym is quieter than my flat!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why has Omar been sleeping badly?",
+        "options": [
+          "He has been working late.",
+          "His neighbours have been making noise with building work.",
+          "He has been feeling ill.",
+          "He has been going to the gym."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How long has Lina been going to the gym?",
+        "options": [
+          "Since the beginning of the month",
+          "For three days",
+          "For three weeks",
+          "For three months"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Omar say 'I've tried twice' and not 'I've been trying twice'?",
+        "options": [
+          "Because 'try' is a state verb",
+          "Because he gives a number (twice), so he uses the present perfect simple",
+          "Because the action is in the future",
+          "Because it's more polite"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "Learning to code at forty",
+    "intro": "Read the blog post. Notice when the writer uses the continuous (activity, duration) and when she uses the simple (results, numbers).",
+    "paragraphs": [
+      {
+        "en": "I've been working as a primary school teacher for fifteen years, and I love my job. But last year I decided I wanted a new challenge."
+      },
+      {
+        "en": "For the last eight months, I've been learning to code in the evenings. I've been following an online course and I've been practising for about an hour every day."
+      },
+      {
+        "en": "So far, I've finished six modules and I've built two small websites. One of them is a game for my students, and they've been playing it in class all week."
+      },
+      {
+        "en": "It hasn't been easy. I've been feeling tired lately, and my family say I've been spending too much time on my laptop. But I've learned so much, and I've never felt more motivated."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How long has the writer been learning to code?",
+        "options": [
+          "For fifteen years",
+          "For one year",
+          "For eight months",
+          "For one week"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What has she achieved so far?",
+        "options": [
+          "She has finished the whole course.",
+          "She has finished six modules and built two websites.",
+          "She has found a job as a programmer.",
+          "She has stopped teaching."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence focuses on a result, not on an activity?",
+        "options": [
+          "I've been following an online course.",
+          "I've been feeling tired lately.",
+          "I've built two small websites.",
+          "They've been playing it in class all week."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Use the present perfect continuous for activities and duration, and the present perfect simple for results and numbers.",
+    "prompts": [
+      {
+        "question": {
+          "en": "How long have you been learning English?"
+        },
+        "model": {
+          "en": "I've been learning English since I was at school, so for about ten years. But I've been studying seriously for only a year, and I've made much more progress since then."
+        }
+      },
+      {
+        "question": {
+          "en": "What have you been doing lately in your free time?"
+        },
+        "model": {
+          "en": "Lately I've been watching a lot of documentaries. I've been trying to watch them in English with subtitles. I've seen about ten so far."
+        }
+      },
+      {
+        "question": {
+          "en": "Is there something you've been wanting to change in your life?"
+        },
+        "model": {
+          "en": "Yes. I've been spending too much time on my phone. I've been trying to leave it in another room at night, and I've been sleeping much better."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I've been meaning to tell you…"
+      },
+      {
+        "en": "What have you been up to lately?"
+      },
+      {
+        "en": "Sorry I'm late. Have you been waiting long?"
+      },
+      {
+        "en": "I've been thinking about it a lot recently."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Keep `been` short and weak (/bɪn/) and stress the main verb.",
+    "lines": [
+      {
+        "en": "I've been sleeping really badly lately."
+      },
+      {
+        "en": "How long have they been doing that?"
+      },
+      {
+        "en": "I've been doing it for three weeks now, and I feel great."
+      },
+      {
+        "en": "What have you been up to lately?"
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write an email of **120–150 words** to a friend you haven't seen for a long time. Tell them what you've been doing lately (work, study, hobbies) and what you've achieved. Use the present perfect continuous at least four times and the present perfect simple at least twice.",
+    "model": [
+      {
+        "en": "Hi Sara, sorry I haven't written for ages! I've been working really hard because I started a new job in March."
+      },
+      {
+        "en": "I've been learning a lot, and I've already finished two big projects. In the evenings, I've been taking driving lessons. I've had twelve lessons so far!"
+      },
+      {
+        "en": "What have you been up to? Have you been travelling much this year?"
+      }
+    ],
+    "checklist": [
+      "Used `have/has been + -ing` for activities and duration.",
+      "Used the present perfect simple with numbers (`twelve lessons`, `two projects`).",
+      "No state verbs in the continuous (`know`, `like`, `want`).",
+      "Used `for` with periods and `since` with starting points."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "I ___ for you for over an hour! Where were you?",
+      "options": [
+        "am waiting",
+        "wait",
+        "have been waiting",
+        "was waited"
+      ],
+      "answer": 2,
+      "explanation": "The waiting started in the past and continues until now, and we say how long."
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the present perfect continuous of the verb in brackets.",
+      "sentence": "She ___ (work) here since 2019.",
+      "answers": [
+        "has been working",
+        "'s been working",
+        "she's been working"
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "prompt": "Simple or continuous?",
+      "question": "I ___ three cups of coffee this morning.",
+      "options": [
+        "have been drinking",
+        "have drunk",
+        "am drinking",
+        "have been drunk"
+      ],
+      "answer": 1,
+      "explanation": "There is a number (three cups), so use the present perfect simple."
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with for or since.",
+      "sentence": "They've been building that bridge ___ two years.",
+      "answers": [
+        "for"
+      ],
+      "bank": [
+        "for",
+        "since"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Choose the correct sentence.",
+      "question": "Which sentence is correct?",
+      "options": [
+        "I've been knowing Ali since 2015.",
+        "I know Ali since 2015.",
+        "I've known Ali since 2015.",
+        "I'm knowing Ali since 2015."
+      ],
+      "answer": 2,
+      "explanation": "`know` is a state verb, so use the present perfect simple."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each situation with the best explanation.",
+      "pairs": [
+        {
+          "left": "Your hands are covered in paint.",
+          "right": "I've been decorating my bedroom."
+        },
+        {
+          "left": "Your eyes are red.",
+          "right": "I've been crying."
+        },
+        {
+          "left": "You're out of breath.",
+          "right": "I've been running."
+        },
+        {
+          "left": "The streets are wet.",
+          "right": "It's been raining."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "How long have you been learning English?"
+    },
+    {
+      "id": "p8",
+      "type": "fill",
+      "prompt": "Write the correct form: present perfect simple or continuous.",
+      "sentence": "I'm tired. I ___ (clean) the house all day.",
+      "answers": [
+        "have been cleaning",
+        "'ve been cleaning",
+        "I've been cleaning"
+      ],
+      "explanation": "Focus on the activity and its duration (all day) and a present result (tired)."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "How long ___ for this company?",
+      "options": [
+        "are you working",
+        "have you been working",
+        "do you work",
+        "you have been working"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "She ___ four books this year.",
+      "options": [
+        "has been writing",
+        "has written",
+        "is writing",
+        "has been written"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with the missing word.",
+      "sentence": "It has ___ raining since this morning.",
+      "answers": [
+        "been"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "for or since?",
+      "sentence": "We've been living in this flat ___ last summer.",
+      "answers": [
+        "since"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "She's been studying all night.",
+      "options": [
+        "She's studying all night.",
+        "She's been studying all night.",
+        "She studied all night.",
+        "She'd been studying all night."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I ___ this song since I was a child.",
+      "options": [
+        "have been loving",
+        "am loving",
+        "have loved",
+        "love"
+      ],
+      "answer": 2,
+      "explanation": "`love` is a state verb: use the present perfect simple."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I've been waiting here for ages."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the best response.",
+      "question": "Why are your clothes so dirty?",
+      "options": [
+        "I've worked in the garden.",
+        "I've been working in the garden.",
+        "I work in the garden.",
+        "I'm working in the garden since noon."
+      ],
+      "answer": 1,
+      "explanation": "A recent activity explains a visible result now."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Form: `have/has + been + verb-ing` → `I've been working`.",
+      "Use it for activities from the past until now, often with `for`, `since`, `all day`, `lately`.",
+      "Use it for recent activities with a visible result: `I'm tired because I've been running.`",
+      "Continuous = activity and duration; simple = result and numbers: `I've been reading` vs `I've read three books`.",
+      "No continuous with state verbs: `I've known her for years`, not `I've been knowing`."
+    ],
+    "phrases": [
+      {
+        "en": "How long have you been learning English?"
+      },
+      {
+        "en": "I've been waiting for ages."
+      },
+      {
+        "en": "What have you been up to lately?"
+      },
+      {
+        "en": "I've been thinking about it a lot."
+      }
+    ]
+  }
+}

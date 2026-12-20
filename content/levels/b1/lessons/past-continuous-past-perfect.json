@@ -1,0 +1,759 @@
+{
+  "slug": "past-continuous-past-perfect",
+  "level": "b1",
+  "unit": "stories",
+  "order": 3,
+  "title": {
+    "en": "Past Continuous & Past Perfect"
+  },
+  "description": "Tell a story like a native speaker: set the scene with `I was walking home…`, interrupt it with `when the phone rang`, and go further back in time with `I had already left`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use the past continuous for background actions: `It was raining and people were hurrying home.`",
+    "Combine the past continuous and past simple with `when` and `while`: `I was cooking when the lights went out.`",
+    "Use the past perfect for an earlier past: `When I arrived, the train had left.`",
+    "Use `already`, `just`, `before` and `by the time` with the past perfect.",
+    "Tell a short story using three past tenses in the right order."
+  ],
+  "grammar": {
+    "intro": "Good stories don't use only one past tense. English uses three main tenses to tell a story:\n\nThe **past simple** moves the story forward: `I opened the door.`\n\nThe **past continuous** sets the scene and describes actions **in progress** at a moment in the past: `It was snowing.`\n\nThe **past perfect** goes **further back**, to something that happened **before** another past event: `Someone had broken the window.`",
+    "steps": [
+      {
+        "title": "Past continuous: form",
+        "body": "**was / were + verb-ing**\n\nUse `was` with `I`, `he`, `she`, `it` and `were` with `you`, `we`, `they`.",
+        "table": [
+          [
+            "",
+            "Past continuous"
+          ],
+          [
+            "+",
+            "I was reading. / They were reading."
+          ],
+          [
+            "–",
+            "I wasn't reading. / They weren't reading."
+          ],
+          [
+            "?",
+            "Was she reading? / Were they reading?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "At eight o'clock last night, I was watching the match."
+          },
+          {
+            "en": "What were you doing when I called?"
+          }
+        ]
+      },
+      {
+        "title": "Background and interruption: when / while",
+        "body": "Use the **past continuous** for the longer background action and the **past simple** for the short action that interrupts it.\n\n`while` usually goes with the longer action (past continuous). `when` usually goes with the short action (past simple).",
+        "examples": [
+          {
+            "en": "I was having a shower when the doorbell rang.",
+            "note": "Long action (shower) interrupted by a short action (doorbell)."
+          },
+          {
+            "en": "While we were driving to the airport, we got a flat tyre."
+          },
+          {
+            "en": "It was a beautiful evening. The sun was setting and children were playing in the park.",
+            "note": "Setting the scene at the start of a story."
+          }
+        ],
+        "tip": "Two long actions at the same time? Use the past continuous for both: `While I was cooking, my brother was watching TV.`"
+      },
+      {
+        "title": "Past perfect: form and use",
+        "body": "**had + past participle** (the same for all persons): `I had finished`, `she had gone`. In speech: `I'd`, `she'd`, `they'd`.\n\nUse it for an action that happened **before** another action in the past. It is the \"past of the past\".",
+        "table": [
+          [
+            "",
+            "Past perfect"
+          ],
+          [
+            "+",
+            "She had left. / She'd left."
+          ],
+          [
+            "–",
+            "She hadn't left."
+          ],
+          [
+            "?",
+            "Had she left?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "When we got to the cinema, the film had already started.",
+            "note": "First the film started, then we arrived."
+          },
+          {
+            "en": "I didn't recognise him because he had grown a beard."
+          },
+          {
+            "en": "She was nervous. She had never flown before."
+          }
+        ]
+      },
+      {
+        "title": "Past simple or past perfect?",
+        "body": "The tense changes the order of events. Compare:",
+        "table": [
+          [
+            "Sentence",
+            "What happened first?"
+          ],
+          [
+            "When I arrived, she left.",
+            "I arrived, then she left."
+          ],
+          [
+            "When I arrived, she had left.",
+            "She left, then I arrived. (I didn't see her.)"
+          ],
+          [
+            "When I arrived, she was leaving.",
+            "She was in the middle of leaving."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "By the time the police arrived, the thieves had escaped."
+          },
+          {
+            "en": "After she had finished her homework, she went out.",
+            "note": "With `after` and `before` the order is already clear, so the past simple is also possible: `After she finished…`"
+          }
+        ],
+        "tip": "Don't use the past perfect for every past action. Use it only when you need to jump back to an earlier time."
+      },
+      {
+        "title": "Useful words for stories",
+        "body": "These words help you connect the events in your story.",
+        "table": [
+          [
+            "Word",
+            "Usually with",
+            "Example"
+          ],
+          [
+            "while",
+            "past continuous",
+            "While I was waiting, …"
+          ],
+          [
+            "when",
+            "past simple",
+            "…when the phone rang."
+          ],
+          [
+            "already / just",
+            "past perfect",
+            "The bus had just left."
+          ],
+          [
+            "by the time",
+            "past perfect",
+            "By the time I woke up, everyone had gone."
+          ],
+          [
+            "suddenly",
+            "past simple",
+            "Suddenly, the lights went out."
+          ]
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Weak was and were",
+      "sound": "/wəz/ /wə/",
+      "body": "In positive sentences `was` and `were` are unstressed: /wəz/ and /wə/. The main verb carries the stress: `I was WALKing home`. In negatives and short answers they are strong: `No, I WASn't.`",
+      "examples": [
+        {
+          "en": "I was walking home when it started to rain."
+        },
+        {
+          "en": "They were sitting in the garden."
+        }
+      ]
+    },
+    {
+      "title": "Hearing the contracted 'd",
+      "body": "`I'd`, `she'd`, `we'd` can be `had` (past perfect) or `would`. If a past participle follows, it's `had`: `I'd finished`. If a base verb follows, it's `would`: `I'd go`. The /d/ is very small, so listen carefully.",
+      "examples": [
+        {
+          "en": "When I got there, she'd already gone."
+        },
+        {
+          "en": "We'd never seen anything like it."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I was arriving, the film started.",
+      "right": "When I arrived, the film was starting. / When I arrived, the film had started.",
+      "why": "Arriving is a short action, so use the past simple for it. Choose the past continuous or past perfect for the other action depending on the meaning."
+    },
+    {
+      "wrong": "I was knowing the answer.",
+      "right": "I knew the answer.",
+      "why": "State verbs like `know`, `want` and `believe` are not used in the past continuous."
+    },
+    {
+      "wrong": "Yesterday I had gone to the market and had bought some fruit.",
+      "right": "Yesterday I went to the market and bought some fruit.",
+      "why": "Use the past perfect only for an earlier past. For events in normal order, use the past simple."
+    },
+    {
+      "wrong": "When I got to the station, the train already left.",
+      "right": "When I got to the station, the train had already left.",
+      "why": "The train left before I arrived, so use the past perfect to show the earlier action."
+    },
+    {
+      "wrong": "They was playing football.",
+      "right": "They were playing football.",
+      "why": "Use `were` with `you`, `we` and `they`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv",
+      "emoji": "⚡",
+      "example": {
+        "en": "We were having dinner when suddenly the lights went out."
+      },
+      "definition": "quickly and unexpectedly"
+    },
+    {
+      "word": "realise",
+      "ipa": "/ˈriːəlaɪz/",
+      "pos": "verb",
+      "emoji": "💡",
+      "example": {
+        "en": "I realised that I had left my passport at home."
+      },
+      "definition": "to begin to understand or notice something (US spelling: realize)"
+    },
+    {
+      "word": "by the time",
+      "ipa": "/baɪ ðə taɪm/",
+      "pos": "phrase",
+      "emoji": "⏰",
+      "example": {
+        "en": "By the time we arrived, the party had finished."
+      },
+      "definition": "not later than the moment when something happened"
+    },
+    {
+      "word": "break down",
+      "ipa": "/breɪk ˈdaʊn/",
+      "pos": "phrase",
+      "emoji": "🚗",
+      "example": {
+        "en": "Our car broke down while we were driving through the desert."
+      },
+      "definition": "to stop working (for a machine or car)"
+    },
+    {
+      "word": "witness",
+      "ipa": "/ˈwɪtnəs/",
+      "pos": "noun",
+      "emoji": "👀",
+      "example": {
+        "en": "A witness said the man was wearing a black jacket."
+      },
+      "definition": "a person who sees an event, especially an accident or a crime"
+    },
+    {
+      "word": "set off",
+      "ipa": "/set ˈɒf/",
+      "pos": "phrase",
+      "emoji": "🧳",
+      "example": {
+        "en": "We set off early because we had a long journey ahead."
+      },
+      "definition": "to start a journey"
+    },
+    {
+      "word": "luckily",
+      "ipa": "/ˈlʌkɪli/",
+      "pos": "adv",
+      "emoji": "🍀",
+      "example": {
+        "en": "Luckily, someone had found my wallet and given it to the police."
+      },
+      "definition": "used to say that something good happened by chance"
+    },
+    {
+      "word": "terrified",
+      "ipa": "/ˈterɪfaɪd/",
+      "pos": "adj",
+      "emoji": "😱",
+      "example": {
+        "en": "I was terrified because I had never been on a plane before."
+      },
+      "definition": "very frightened"
+    }
+  ],
+  "listening": {
+    "title": "A journey to remember",
+    "intro": "Yusuf is telling his friend Maya about a difficult trip. Listen for the background actions (past continuous) and the earlier events (past perfect).",
+    "lines": [
+      {
+        "speaker": "Maya",
+        "en": "So how was your trip to Istanbul?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "It started badly! I was driving to the airport when my car broke down on the motorway."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Oh no! What did you do?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "I called a taxi, but it was raining and the traffic was terrible. By the time I got to the airport, check-in had already closed."
+      },
+      {
+        "speaker": "Maya",
+        "en": "So you missed the flight?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "Almost. While I was talking to the woman at the desk, she noticed the flight had been delayed by an hour. So she let me check in."
+      },
+      {
+        "speaker": "Maya",
+        "en": "Lucky you! And how was the flight?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "Fine, but when I landed, I realised I'd left my phone charger in the taxi!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What happened while Yusuf was driving to the airport?",
+        "options": [
+          "He got lost.",
+          "His car broke down.",
+          "He had an accident.",
+          "He ran out of petrol."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why was Yusuf able to catch his flight?",
+        "options": [
+          "The taxi was very fast.",
+          "Check-in was still open.",
+          "The flight was delayed.",
+          "He changed his ticket."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "In 'I realised I'd left my phone charger in the taxi', what happened first?",
+        "options": [
+          "He realised.",
+          "He left the charger in the taxi.",
+          "Both happened at the same time.",
+          "He landed in Istanbul."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "The night the lights went out",
+    "intro": "Read the short story. Notice how the writer uses the past continuous for the scene, the past simple for the main events, and the past perfect for earlier events.",
+    "paragraphs": [
+      {
+        "en": "It was a cold evening in December. The wind was blowing hard, and my sister and I were doing our homework at the kitchen table. Our parents had gone to a wedding in the next town."
+      },
+      {
+        "en": "At about nine o'clock, while I was writing my essay, the lights suddenly went out. The whole street was dark. We looked for a torch, but we couldn't find one because my father had taken it with him in the car."
+      },
+      {
+        "en": "We were sitting in the dark, feeling a bit terrified, when we heard a knock at the door. It was our neighbour, Mrs Haddad. She had seen that our house was dark and she had brought us some candles."
+      },
+      {
+        "en": "By the time our parents came home, the electricity had come back. But we had finished our homework by candlelight, and we had eaten half of Mrs Haddad's cake."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What were the children doing when the lights went out?",
+        "options": [
+          "Watching TV",
+          "Eating dinner",
+          "Doing their homework",
+          "Sleeping"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why couldn't they find a torch?",
+        "options": [
+          "It was broken.",
+          "Their father had taken it.",
+          "Their neighbour had borrowed it.",
+          "They didn't have one."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was true when the parents came home?",
+        "options": [
+          "The lights were still off.",
+          "The children were still doing homework.",
+          "The electricity had come back.",
+          "Mrs Haddad was still knocking at the door."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Set the scene with the past continuous, tell the main events with the past simple, and use the past perfect to go back in time.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What were you doing at this time yesterday?"
+        },
+        "model": {
+          "en": "At this time yesterday I was sitting in a meeting. My manager was explaining a new project, and I was trying very hard not to fall asleep because I hadn't slept well."
+        }
+      },
+      {
+        "question": {
+          "en": "Tell me about a time something went wrong on a journey."
+        },
+        "model": {
+          "en": "Last year I was travelling to Cairo by train. While we were crossing the desert, the train stopped for three hours. When we finally arrived, my friend had gone home because he thought I wasn't coming."
+        }
+      },
+      {
+        "question": {
+          "en": "Have you ever arrived somewhere too late?"
+        },
+        "model": {
+          "en": "Yes. Once I went to a concert, but I got the time wrong. By the time I arrived, the band had already played most of their songs."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It all started when…"
+      },
+      {
+        "en": "I was just about to leave when…"
+      },
+      {
+        "en": "I'd never seen anything like it."
+      },
+      {
+        "en": "In the end, everything turned out fine."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Keep `was` and `were` weak, and don't lose the small /d/ in `I'd`.",
+    "lines": [
+      {
+        "en": "I was driving to the airport when my car broke down."
+      },
+      {
+        "en": "By the time I got there, check-in had already closed."
+      },
+      {
+        "en": "While we were sitting in the dark, we heard a knock at the door."
+      },
+      {
+        "en": "I realised I'd left my charger in the taxi."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short story of **120–150 words** that begins: *It was a quiet Friday evening…* Use the past continuous to set the scene, the past simple for the main events, and the past perfect at least twice. Use `when`, `while` and `by the time`.",
+    "model": [
+      {
+        "en": "It was a quiet Friday evening. I was reading on the sofa and my cat was sleeping next to me."
+      },
+      {
+        "en": "Suddenly, the phone rang. It was my old friend Karim. I hadn't heard from him for five years!"
+      },
+      {
+        "en": "He told me he had just moved back to our city. By the time we finished talking, it was midnight."
+      }
+    ],
+    "checklist": [
+      "Used `was/were + -ing` for background actions.",
+      "Used the past simple for the main events of the story.",
+      "Used `had + past participle` only for earlier events.",
+      "Used `when`, `while` and `by the time` correctly."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "I ___ TV when the phone rang.",
+      "options": [
+        "watched",
+        "was watching",
+        "had watched",
+        "am watching"
+      ],
+      "answer": 1,
+      "explanation": "Watching TV is the longer background action that was interrupted."
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write was or were.",
+      "sentence": "The children ___ playing in the garden.",
+      "answers": [
+        "were"
+      ],
+      "bank": [
+        "was",
+        "were"
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "When we got to the platform, the train ___ already ___. We had to wait an hour for the next one.",
+      "options": [
+        "has / left",
+        "was / leaving",
+        "had / left",
+        "did / leave"
+      ],
+      "answer": 2,
+      "explanation": "The train left before we arrived, and we missed it."
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the past perfect of the verb in brackets.",
+      "sentence": "I didn't go to the cinema because I ___ (already / see) the film.",
+      "answers": [
+        "had already seen",
+        "'d already seen",
+        "I'd already seen"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with when or while.",
+      "sentence": "___ I was cooking, my brother was setting the table.",
+      "answers": [
+        "while"
+      ],
+      "bank": [
+        "when",
+        "while"
+      ],
+      "explanation": "Two long actions at the same time: `while` + past continuous."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with its meaning.",
+      "pairs": [
+        {
+          "left": "When I arrived, she left.",
+          "right": "I arrived first, then she left."
+        },
+        {
+          "left": "When I arrived, she had left.",
+          "right": "She left before I arrived."
+        },
+        {
+          "left": "When I arrived, she was leaving.",
+          "right": "She was in the middle of leaving."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What were you doing when I called?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I was knowing her address.",
+        "When I was arriving, they had dinner.",
+        "By the time I woke up, my parents had gone to work.",
+        "They was talking when I came in."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "While she ___ to work, she saw an accident.",
+      "options": [
+        "walked",
+        "was walking",
+        "had walked",
+        "has walked"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I couldn't get into my flat because I ___ my keys.",
+      "options": [
+        "had lost",
+        "was losing",
+        "have lost",
+        "was lost"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the past continuous of the verb in brackets.",
+      "sentence": "It was a lovely morning. The birds ___ (sing).",
+      "answers": [
+        "were singing"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the past participle.",
+      "sentence": "By the time we got there, everyone had ___ (go) home.",
+      "answers": [
+        "gone"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "When I got home, she'd cooked dinner.",
+      "options": [
+        "When I got home, she cooked dinner.",
+        "When I got home, she'd cooked dinner.",
+        "When I got home, she was cooking dinner.",
+        "When I got home, she'll cook dinner."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "He was nervous before the interview because he ___ a job interview before.",
+      "options": [
+        "never had",
+        "had never had",
+        "was never having",
+        "has never had"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "The film had already started when we arrived."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "What ___ at ten o'clock last night?",
+      "options": [
+        "did you doing",
+        "were you doing",
+        "had you doing",
+        "you were doing"
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Past continuous `was/were + -ing`: background actions and actions in progress at a past moment.",
+      "Long action (past continuous) + short interruption (past simple): `I was cooking when the lights went out.`",
+      "`while` + longer action, `when` + short action.",
+      "Past perfect `had + past participle`: an action before another past action: `The train had left.`",
+      "Use the past perfect only when you need to go back in time; otherwise, use the past simple."
+    ],
+    "phrases": [
+      {
+        "en": "I was walking home when it started to rain."
+      },
+      {
+        "en": "By the time I arrived, everyone had left."
+      },
+      {
+        "en": "I'd never seen anything like it."
+      },
+      {
+        "en": "It all started when…"
+      }
+    ]
+  }
+}

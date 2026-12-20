@@ -1,0 +1,497 @@
+{
+  "slug": "going-to-will",
+  "level": "a2",
+  "unit": "now-and-future",
+  "order": 5,
+  "title": {
+    "en": "Going to & Will"
+  },
+  "description": "Talk about the future: plans with `going to`, quick decisions and offers with `will`, and predictions with both.",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Make `be going to + base verb`: `I'm going to visit my aunt.`",
+    "Use `going to` for plans and intentions you decided before.",
+    "Make `will / won't + base verb`: `I'll help you.`",
+    "Use `will` for quick decisions, offers and promises.",
+    "Make predictions: `going to` when you can see the evidence, `will` for opinions (`I think it will rain`)."
+  ],
+  "grammar": {
+    "intro": "English has more than one way to talk about the future. In this lesson you learn the two most common: `going to` and `will`.\n\nThe main question is: **Did you decide before, or are you deciding now?**\n\n`I'm going to buy a car.` = I decided before. It's my plan.\n`The phone's ringing. I'll answer it!` = I'm deciding now.",
+    "steps": [
+      {
+        "title": "Form: be going to + base verb",
+        "body": "Use `am / is / are` + `going to` + the **base verb**. The verb `be` changes; the main verb doesn't.",
+        "table": [
+          ["", "Positive", "Negative", "Question"],
+          ["I", "I'm going to study.", "I'm not going to study.", "Am I going to study?"],
+          ["He / She / It", "She's going to study.", "She isn't going to study.", "Is she going to study?"],
+          ["You / We / They", "They're going to study.", "They aren't going to study.", "Are they going to study?"]
+        ],
+        "examples": [
+          { "en": "We're going to visit my grandparents on Friday." },
+          { "en": "He isn't going to come to the party." },
+          { "en": "What are you going to do after the exam?" }
+        ]
+      },
+      {
+        "title": "going to for plans and intentions",
+        "body": "Use `going to` for something you **already decided**, before you speak. It's a plan in your head.",
+        "examples": [
+          { "en": "I'm going to learn to swim this summer." },
+          { "en": "She's going to start a new job in September." },
+          { "en": "Are you going to watch the match tonight?" }
+        ],
+        "tip": "With `go`, you can say `I'm going to go to Spain` or just `I'm going to Spain`. Both are correct."
+      },
+      {
+        "title": "Form: will / won't + base verb",
+        "body": "`will` is the same for all persons. In speech we use the short form `'ll`. The negative is `won't` (will not).\n\nNo `to` after `will`, and no `-s` for he/she/it.",
+        "table": [
+          ["Positive", "Negative", "Question"],
+          ["I'll help you.", "I won't tell anyone.", "Will you help me?"],
+          ["She'll be late.", "She won't be late.", "Will she be late?"],
+          ["They'll love it.", "They won't like it.", "Will they like it?"]
+        ],
+        "examples": [
+          { "en": "I'll call you later." },
+          { "en": "Don't worry, I won't forget." }
+        ]
+      },
+      {
+        "title": "will for quick decisions, offers and promises",
+        "body": "Use `will` when you **decide at the moment of speaking**, when you **offer** to do something, or when you **promise**.",
+        "table": [
+          ["Use", "Example"],
+          ["Quick decision", "It's cold. I'll close the window."],
+          ["Offer", "Your bag looks heavy. I'll carry it."],
+          ["Promise", "I'll pay you back tomorrow, I promise."],
+          ["Request", "Will you open the door, please?"]
+        ],
+        "examples": [
+          { "en": "Waiter: What would you like? Customer: I'll have the chicken, please.", "note": "The customer decides now." },
+          { "en": "I'm going to have chicken tonight. I bought it this morning.", "note": "A plan from before." }
+        ]
+      },
+      {
+        "title": "Predictions: going to or will?",
+        "body": "Both can predict the future.\n\nUse `going to` when you can **see evidence now**: `Look at those black clouds! It's going to rain.`\n\nUse `will` for your **opinion or belief**, often with `I think`, `I'm sure`, `probably`, `maybe`: `I think it will rain tomorrow.`",
+        "examples": [
+          { "en": "Be careful! You're going to fall!", "note": "I can see it now." },
+          { "en": "I'm sure you'll pass the exam.", "note": "My opinion." },
+          { "en": "I don't think he'll come.", "note": "Say `I don't think he'll…`, not `I think he won't…`." }
+        ],
+        "tip": "`probably` goes after `will` but before `won't`: `He'll probably come.` / `He probably won't come.`"
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "gonna",
+      "sound": "/ˈɡənə/",
+      "body": "In fast, informal speech, `going to` often sounds like `gonna` /ˈɡənə/. You will hear it in films and songs. Understand it, but write `going to`.",
+      "examples": [
+        { "en": "I'm going to call her.", "note": "sounds like: I'm gonna call her" },
+        { "en": "It's going to be fine." }
+      ]
+    },
+    {
+      "title": "I'll and won't",
+      "sound": "/aɪl/ /woʊnt/",
+      "body": "`I'll` is one syllable, like `aisle`. Listen carefully: `won't` /woʊnt/ and `want` /wɒnt/ are different. `Won't` has the long /oʊ/ sound, like in `go`.",
+      "examples": [
+        { "en": "I'll do it." },
+        { "en": "I won't do it. I want to do it." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I going to visit my uncle.",
+      "right": "I'm going to visit my uncle.",
+      "why": "`going to` needs `am / is / are` before it."
+    },
+    {
+      "wrong": "She will to come tomorrow.",
+      "right": "She will come tomorrow.",
+      "why": "No `to` after `will`. Use `will` + base verb."
+    },
+    {
+      "wrong": "He wills help you.",
+      "right": "He will help you.",
+      "why": "`will` never changes. No `-s` for he/she/it."
+    },
+    {
+      "wrong": "The phone is ringing. I'm going to answer it.",
+      "right": "The phone is ringing. I'll answer it.",
+      "why": "You are deciding now, at the moment of speaking, so use `will`."
+    },
+    {
+      "wrong": "I think it won't rain.",
+      "right": "I don't think it will rain.",
+      "why": "In English, we usually make `think` negative, not `will`."
+    },
+    {
+      "wrong": "Tomorrow I travel to Cairo, I decided last week.",
+      "right": "Tomorrow I'm going to travel to Cairo. I decided last week.",
+      "why": "For a plan you made before, use `going to`, not the present simple."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "pos": "noun",
+      "emoji": "🗒️",
+      "example": { "en": "What are your plans for the summer?" },
+      "definition": "something you decided to do in the future"
+    },
+    {
+      "word": "decide",
+      "ipa": "/dɪˈsaɪd/",
+      "pos": "verb",
+      "emoji": "🤔",
+      "example": { "en": "I decided to study medicine." },
+      "definition": "to choose what you are going to do"
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "verb",
+      "emoji": "🤝",
+      "example": { "en": "I promise I'll be on time." },
+      "definition": "to say that you will certainly do something"
+    },
+    {
+      "word": "probably",
+      "ipa": "/ˈprɒbəbli/",
+      "pos": "adv",
+      "emoji": "🎲",
+      "example": { "en": "It will probably be sunny tomorrow." },
+      "definition": "very likely; almost sure"
+    },
+    {
+      "word": "tomorrow",
+      "ipa": "/təˈmɒroʊ/",
+      "pos": "adv",
+      "emoji": "🌅",
+      "example": { "en": "I'm going to see the doctor tomorrow." },
+      "definition": "on the day after today"
+    },
+    {
+      "word": "next year",
+      "ipa": "/nekst jɪə/",
+      "pos": "phrase",
+      "emoji": "📆",
+      "example": { "en": "Next year, I'm going to learn French." },
+      "definition": "the year after this one"
+    },
+    {
+      "word": "save money",
+      "ipa": "/seɪv ˈmʌni/",
+      "pos": "phrase",
+      "emoji": "🐷",
+      "example": { "en": "I'm going to save money for a car." },
+      "definition": "to keep money and not spend it, so you can use it later"
+    },
+    {
+      "word": "pass",
+      "ipa": "/pɑːs/",
+      "pos": "verb",
+      "emoji": "✅",
+      "example": { "en": "Don't worry. You'll pass the exam." },
+      "definition": "to be successful in an exam or test"
+    }
+  ],
+  "listening": {
+    "title": "New Year plans",
+    "intro": "Imane and her friend Yassine talk about their plans for next year. Listen for `going to` (plans) and `will` (decisions, offers and opinions).",
+    "lines": [
+      { "speaker": "Yassine", "en": "So, Imane, what are you going to do next year?" },
+      { "speaker": "Imane", "en": "I've got big plans! I'm going to start a cooking course in January, and I'm going to save money for a trip to Japan." },
+      { "speaker": "Yassine", "en": "Japan? Wow! When are you going to go?" },
+      { "speaker": "Imane", "en": "Probably in October. What about you?" },
+      { "speaker": "Yassine", "en": "I'm going to look for a new job. I don't like my office. But I think it will be difficult." },
+      { "speaker": "Imane", "en": "Don't worry. I'm sure you'll find something good. My cousin works in a big company. I'll ask him about jobs there." },
+      { "speaker": "Yassine", "en": "Really? Thanks! I'll send you my CV tonight." },
+      { "speaker": "Imane", "en": "Great. Oh, look at the time! I'm going to miss my bus!" },
+      { "speaker": "Yassine", "en": "Don't worry, I'll drive you to the station." }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is Imane going to start in January?",
+        "options": ["A new job", "A cooking course", "A Japanese course", "A trip"],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "When is Imane probably going to travel to Japan?",
+        "options": ["In January", "In June", "In October", "Next month"],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Imane offer to do?",
+        "options": ["Send Yassine's CV", "Ask her cousin about jobs", "Drive Yassine home", "Cook dinner"],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Yassine say 'I'll drive you to the station'?",
+        "options": ["It's a plan from before.", "It's a prediction with evidence.", "It's an offer he makes at that moment.", "It's a habit."],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "My plans for after university",
+    "intro": "Read Salma's email to her English teacher. Find the plans with `going to` and the predictions with `will`.",
+    "paragraphs": [
+      { "en": "Dear Ms Taylor, I'm writing to tell you my news. I finish university in June, and I've got lots of plans!" },
+      { "en": "First, I'm going to take a short holiday with my family in the mountains. After that, I'm going to look for a job as a nurse in a hospital in Rabat. I already have an interview in July." },
+      { "en": "I'm a bit nervous about the interview, but my mother says I'll do well. I think the job will be hard at first, but I'm sure I'll enjoy it." },
+      { "en": "I'm not going to stop learning English. I'm going to watch one English film every week. I promise I'll write to you again soon! Best wishes, Salma" }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is Salma going to do first after university?",
+        "options": ["Look for a job", "Take a holiday with her family", "Go to an interview", "Watch English films"],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What job does Salma want?",
+        "options": ["Teacher", "Doctor", "Nurse", "Engineer"],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence is a prediction?",
+        "options": ["I'm going to take a short holiday.", "I think the job will be hard at first.", "I already have an interview in July.", "I finish university in June."],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How is Salma going to keep learning English?",
+        "options": ["By taking classes", "By reading books", "By watching an English film every week", "By travelling"],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question in 2–4 sentences. Use `going to` for plans and `will` for opinions, offers and promises.",
+    "prompts": [
+      {
+        "question": { "en": "What are you going to do this weekend?" },
+        "model": { "en": "On Saturday I'm going to clean my flat. In the evening I'm going to meet my friends at a café. On Sunday I'm not going to do anything!" }
+      },
+      {
+        "question": { "en": "What do you think your life will be like in ten years?" },
+        "model": { "en": "I think I'll live in a bigger city. I'll probably have a family, and I'm sure I'll speak English very well." }
+      },
+      {
+        "question": { "en": "Your friend says: 'I'm hungry, but I have no money.' Make an offer." },
+        "model": { "en": "Don't worry, I'll buy you a sandwich. You can pay me back next week." }
+      }
+    ],
+    "phrases": [
+      { "en": "What are you going to do?" },
+      { "en": "I'll help you." },
+      { "en": "I think it'll be fine." },
+      { "en": "I promise I won't forget." }
+    ]
+  },
+  "shadowing": {
+    "intro": "Shadow each line. Try the relaxed `gonna` sound for `going to`, and say `I'll` as one syllable.",
+    "lines": [
+      { "en": "I'm going to start a cooking course in January." },
+      { "en": "I'm sure you'll find something good." },
+      { "en": "I'll ask him about jobs there." },
+      { "en": "Don't worry, I'll drive you to the station." }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** about your plans and predictions for next year. Use `going to` for at least **three plans**, and `will` / `won't` for at least **two predictions** (`I think…`, `I'm sure…`, `probably`).",
+    "model": [
+      { "en": "Next year is going to be a big year for me." },
+      { "en": "I'm going to finish my studies in June." },
+      { "en": "After that, I'm going to look for a job in a bank." },
+      { "en": "I'm also going to save money for a trip to Istanbul." },
+      { "en": "I think the first months at work will be difficult." },
+      { "en": "But I'm sure I'll learn a lot, and I probably won't have much free time!" }
+    ],
+    "checklist": [
+      "Every `going to` has `am/is/are` before it.",
+      "No `to` after `will`.",
+      "Used `going to` for plans and `will` for predictions.",
+      "Used `I don't think… will` (not `I think… won't`) if you wanted a negative opinion."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "prompt": "Complete with am, is or are.",
+      "sentence": "We ___ going to paint the kitchen this weekend.",
+      "answers": ["are"],
+      "bank": ["am", "is", "are"]
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "A: I don't have a pen. B: No problem, I ___ you one.",
+      "options": ["'m going to lend", "'ll lend", "lend", "'m lending"],
+      "answer": 1,
+      "explanation": "B decides at the moment of speaking: an offer, so `will`."
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I bought some flour and eggs because I ___ a cake.",
+      "options": ["will make", "'m going to make", "make", "made"],
+      "answer": 1,
+      "explanation": "The plan was made before (she bought the things), so `going to`."
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Look at that man! He's walking too fast on the ice. He ___!",
+      "options": ["will fall", "is going to fall", "falls", "fell"],
+      "answer": 1,
+      "explanation": "We can see the evidence now, so `going to`."
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Write the negative of will (one word).",
+      "sentence": "Don't worry. I ___ tell anyone your secret.",
+      "answers": ["won't"]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with its use.",
+      "pairs": [
+        { "left": "I'm going to study law next year.", "right": "a plan" },
+        { "left": "I'll carry that box for you.", "right": "an offer" },
+        { "left": "I promise I'll call you.", "right": "a promise" },
+        { "left": "I think Morocco will win.", "right": "an opinion about the future" }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What are you going to do tonight?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["I think she won't come.", "I don't think she will come.", "I don't think she comes will.", "I not think she will come."],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "She ___ going to start a new job next month.",
+      "options": ["are", "is", "will", "am"],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "It's very hot in here. I ___ the window.",
+      "options": ["'ll open", "'m going to opening", "will to open", "opens"],
+      "answer": 0
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "I'm sure you ___ love the film. It's great.",
+      "answers": ["will", "'ll"]
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["He will to help us.", "He wills help us.", "He will help us.", "He will helps us."],
+      "answer": 2
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I won't be late, I promise.",
+      "options": ["I want to be late, I promise.", "I won't be late, I promise.", "I'll be late, I promise.", "I wasn't late, I promise."],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Look at those dark clouds. It ___ rain.",
+      "options": ["is going to", "going to", "will to", "is"],
+      "answer": 0
+    },
+    {
+      "id": "t7",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "What ___ you going to buy for your mum's birthday?",
+      "answers": ["are"]
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I'm going to visit my aunt on Sunday."
+    }
+  ],
+  "summary": {
+    "points": [
+      "`be going to` + base verb = plans and intentions decided before: `I'm going to study law.`",
+      "`will / won't` + base verb = quick decisions, offers, promises: `I'll help you.`",
+      "Predictions: `going to` with evidence now (`It's going to rain`), `will` for opinions (`I think it'll rain`).",
+      "No `to` after `will`, and no `-s`: `She will come.`",
+      "Say `I don't think he'll…`, not `I think he won't…`."
+    ],
+    "phrases": [
+      { "en": "What are you going to do this weekend?" },
+      { "en": "I'll call you later." },
+      { "en": "I'm sure you'll pass." },
+      { "en": "I promise I won't be late." }
+    ]
+  }
+}

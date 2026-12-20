@@ -1,0 +1,704 @@
+{
+  "slug": "passive-voice",
+  "level": "b1",
+  "unit": "information",
+  "order": 8,
+  "title": {
+    "en": "The Passive Voice"
+  },
+  "description": "Learn to say `The bridge was built in 1932` and `Coffee is grown in Brazil`: how to form the passive in the present and past, when to use it, and how to add `by` + the doer.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Form the present simple passive: `English is spoken here.`",
+    "Form the past simple passive: `The car was stolen last night.`",
+    "Decide when the passive is better than the active.",
+    "Add the doer with `by` only when it is important: `painted by Picasso`.",
+    "Understand news headlines and describe processes using the passive."
+  ],
+  "grammar": {
+    "intro": "In an **active** sentence, the subject **does** the action: `Someone stole my bike.`\n\nIn a **passive** sentence, the subject **receives** the action: `My bike was stolen.`\n\nWe use the passive when the **action** or the **thing affected** is more important than the person who did it, or when we don't know (or don't care) who did it. You will see it everywhere in news, science, history and instructions.",
+    "steps": [
+      {
+        "title": "Form: be + past participle",
+        "body": "The passive always has two parts: a form of **`be`** + the **past participle** (`made`, `built`, `written`, `cleaned`).\n\nThe tense is shown by `be`. The past participle never changes.",
+        "table": [
+          [
+            "",
+            "Present simple passive",
+            "Past simple passive"
+          ],
+          [
+            "+",
+            "The room is cleaned every day.",
+            "The room was cleaned yesterday."
+          ],
+          [
+            "–",
+            "The room isn't cleaned on Sundays.",
+            "The room wasn't cleaned yesterday."
+          ],
+          [
+            "?",
+            "Is the room cleaned every day?",
+            "Was the room cleaned yesterday?"
+          ],
+          [
+            "plural",
+            "The rooms are cleaned every day.",
+            "The rooms were cleaned yesterday."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Arabic is spoken in more than twenty countries."
+          },
+          {
+            "en": "These phones are made in Korea."
+          },
+          {
+            "en": "The museum was opened in 1998."
+          }
+        ]
+      },
+      {
+        "title": "From active to passive",
+        "body": "The **object** of the active sentence becomes the **subject** of the passive sentence.\n\nActive: `The police arrested two men.`\nPassive: `Two men were arrested (by the police).`\n\nOnly verbs with an object can be passive. Verbs like `happen`, `arrive`, `die` and `sleep` have no object, so they have **no passive**.",
+        "examples": [
+          {
+            "en": "Active: They grow rice in Egypt. Passive: Rice is grown in Egypt."
+          },
+          {
+            "en": "Active: Someone broke the window. Passive: The window was broken."
+          },
+          {
+            "en": "The accident happened at night.",
+            "note": "Not `was happened`: `happen` has no object."
+          }
+        ]
+      },
+      {
+        "title": "When to use the passive",
+        "body": "Use the passive when:\n1. the doer is **unknown**: `My wallet was stolen.`\n2. the doer is **obvious**: `He was arrested.` (by the police, of course)\n3. the doer is **not important**: `The bridge was built in 1932.`\n4. you want to sound **formal or objective**, as in news and reports.",
+        "examples": [
+          {
+            "en": "Thousands of homes were damaged by the storm."
+          },
+          {
+            "en": "Breakfast is served from 7 to 10 a.m."
+          },
+          {
+            "en": "The results will be announced tomorrow.",
+            "note": "Other tenses work the same way: `will be` + past participle."
+          }
+        ],
+        "tip": "In everyday conversation the active is more common. Use the passive when the doer doesn't matter, not in every sentence."
+      },
+      {
+        "title": "Adding the doer with by",
+        "body": "If the doer is new or important information, add it with **`by`**. This is common with books, films, inventions and works of art.\n\nIf the doer is `someone`, `people` or `they`, leave it out.",
+        "examples": [
+          {
+            "en": "Harry Potter was written by J.K. Rowling."
+          },
+          {
+            "en": "The telephone was invented by Alexander Graham Bell."
+          },
+          {
+            "en": "My car was repaired yesterday.",
+            "note": "Not `by someone`: it adds nothing."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Weak was and were",
+      "sound": "/wəz/ /wə/",
+      "body": "In passive sentences, `was` and `were` are usually unstressed: /wəz/ and /wə/. The stress falls on the past participle, the important word: `It was BUILT in 1932.`",
+      "examples": [
+        {
+          "en": "It was built in 1932."
+        },
+        {
+          "en": "They were found in the garden."
+        }
+      ]
+    },
+    {
+      "title": "-ed endings in past participles",
+      "body": "Remember the three sounds of `-ed`: /t/ in `cooked`, /d/ in `cleaned`, and /ɪd/ only after t or d: `painted`, `invited`. Don't add an extra syllable: `cleaned` is one syllable.",
+      "examples": [
+        {
+          "en": "The house was painted and cleaned."
+        },
+        {
+          "en": "Dinner is cooked by my father."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The bridge built in 1932.",
+      "right": "The bridge was built in 1932.",
+      "why": "The passive needs `be`. Without `was`, the sentence means the bridge built something."
+    },
+    {
+      "wrong": "The accident was happened at night.",
+      "right": "The accident happened at night.",
+      "why": "`happen` has no object, so it cannot be passive. The same is true for `arrive`, `die`, `occur`."
+    },
+    {
+      "wrong": "English is speak in many countries.",
+      "right": "English is spoken in many countries.",
+      "why": "After `be`, use the past participle, not the base form."
+    },
+    {
+      "wrong": "The letters was sent yesterday.",
+      "right": "The letters were sent yesterday.",
+      "why": "`be` agrees with the new subject. `letters` is plural, so use `were`."
+    },
+    {
+      "wrong": "This book was written from a Saudi author.",
+      "right": "This book was written by a Saudi author.",
+      "why": "The doer in a passive sentence is introduced with `by`, not `from`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "invent",
+      "ipa": "/ɪnˈvent/",
+      "pos": "verb",
+      "emoji": "💡",
+      "example": {
+        "en": "Paper was invented in China."
+      },
+      "definition": "to create something completely new that did not exist before"
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "verb",
+      "emoji": "🏭",
+      "example": {
+        "en": "Most of the world's dates are produced in the Middle East."
+      },
+      "definition": "to make or grow something, usually in large amounts"
+    },
+    {
+      "word": "export",
+      "ipa": "/ɪkˈspɔːt/",
+      "pos": "verb",
+      "emoji": "🚢",
+      "example": {
+        "en": "These olives are exported to Europe."
+      },
+      "definition": "to send goods to another country to sell them"
+    },
+    {
+      "word": "arrest",
+      "ipa": "/əˈrest/",
+      "pos": "verb",
+      "emoji": "🚓",
+      "example": {
+        "en": "Two men were arrested after the robbery."
+      },
+      "definition": "(of the police) to take someone away because they may have broken the law"
+    },
+    {
+      "word": "damage",
+      "ipa": "/ˈdæmɪdʒ/",
+      "pos": "verb",
+      "emoji": "🌪️",
+      "example": {
+        "en": "Several buildings were damaged by the earthquake."
+      },
+      "definition": "to harm or break something"
+    },
+    {
+      "word": "headline",
+      "ipa": "/ˈhedlaɪn/",
+      "pos": "noun",
+      "emoji": "📰",
+      "example": {
+        "en": "The headline said: 'Ancient city discovered in the desert'."
+      },
+      "definition": "the title of a news story, printed in large letters"
+    },
+    {
+      "word": "process",
+      "ipa": "/ˈprəʊses/",
+      "pos": "noun",
+      "emoji": "⚙️",
+      "example": {
+        "en": "Making cheese is a slow process."
+      },
+      "definition": "a series of actions done to make or achieve something"
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə/",
+      "pos": "verb",
+      "emoji": "🗺️",
+      "example": {
+        "en": "The tomb was discovered in 1922."
+      },
+      "definition": "to find something that was hidden or not known before"
+    }
+  ],
+  "listening": {
+    "title": "From farm to cup",
+    "intro": "A guide is showing visitors around a coffee farm. Listen to how she uses the passive to describe the process.",
+    "lines": [
+      {
+        "speaker": "Guide",
+        "en": "Welcome, everyone. This farm was started by my grandfather in 1965."
+      },
+      {
+        "speaker": "Visitor",
+        "en": "Is all the coffee picked by hand?"
+      },
+      {
+        "speaker": "Guide",
+        "en": "Yes, it is. The coffee cherries are picked by hand when they turn red."
+      },
+      {
+        "speaker": "Guide",
+        "en": "Then the beans are washed and dried in the sun for about two weeks."
+      },
+      {
+        "speaker": "Visitor",
+        "en": "And where are they roasted?"
+      },
+      {
+        "speaker": "Guide",
+        "en": "They aren't roasted here. They're sent to a factory in the city."
+      },
+      {
+        "speaker": "Guide",
+        "en": "Last year, more than forty tonnes were exported, mostly to Japan and the Gulf."
+      },
+      {
+        "speaker": "Visitor",
+        "en": "Amazing. And is the coffee sold in local shops too?"
+      },
+      {
+        "speaker": "Guide",
+        "en": "It is. You can buy a bag at the café before you leave."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who started the farm?",
+        "options": [
+          "The guide",
+          "The guide's father",
+          "The guide's grandfather",
+          "A Japanese company"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where are the beans roasted?",
+        "options": [
+          "On the farm",
+          "In a factory in the city",
+          "In Japan",
+          "In the café"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does the guide use the passive in 'The beans are washed and dried'?",
+        "options": [
+          "Because the process is more important than who does it",
+          "Because it happened in the past",
+          "Because it is a question",
+          "Because the workers are famous"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": "The city under the sand",
+    "intro": "Read the news article. Notice how many passive verbs are used and why.",
+    "paragraphs": [
+      {
+        "en": "An ancient city has been found under the sand in the southern desert. The ruins were discovered last month by a team of local and international archaeologists."
+      },
+      {
+        "en": "The city is believed to be more than 3,000 years old. Houses, a market and a large temple were uncovered during the first weeks of work."
+      },
+      {
+        "en": "Hundreds of objects were also found, including jewellery, pots and coins. They are now kept in the national museum, where they are being studied by experts."
+      },
+      {
+        "en": "The site is not open to the public yet. Visitors will be allowed in next year, when a small visitor centre is built."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Who discovered the ruins?",
+        "options": [
+          "Tourists",
+          "A team of archaeologists",
+          "Local farmers",
+          "Museum visitors"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Where are the objects kept now?",
+        "options": [
+          "At the site",
+          "In the visitor centre",
+          "In the national museum",
+          "In a university abroad"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence is NOT passive?",
+        "options": [
+          "The ruins were discovered last month.",
+          "Hundreds of objects were also found.",
+          "The site is not open to the public yet.",
+          "Visitors will be allowed in next year."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Use at least three passive verbs in each answer.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What is your country famous for? What is produced or grown there?"
+        },
+        "model": {
+          "en": "My country is famous for its olive oil. Olives are grown in the north, and the oil is exported all over the world. Dates are also produced in the south, and they're sold in every market."
+        }
+      },
+      {
+        "question": {
+          "en": "Describe a famous building in your city. When was it built, and by whom?"
+        },
+        "model": {
+          "en": "The Great Mosque was built in the twelfth century. It was designed by a local architect, and it was restored about twenty years ago. Today it is visited by thousands of people every year."
+        }
+      },
+      {
+        "question": {
+          "en": "Explain how a traditional dish is made."
+        },
+        "model": {
+          "en": "Couscous is made from semolina. First, the grains are mixed with water and rolled by hand. Then they're steamed over a pot of meat and vegetables. Finally, everything is served together on a big plate."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It was built in..."
+      },
+      {
+        "en": "It's made from..."
+      },
+      {
+        "en": "It's said to be..."
+      },
+      {
+        "en": "It's known all over the world for..."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Focus on the weak `was / were / are` and the stressed past participle.",
+    "lines": [
+      {
+        "en": "This farm was started by my grandfather in 1965."
+      },
+      {
+        "en": "The coffee cherries are picked by hand when they turn red."
+      },
+      {
+        "en": "Last year, more than forty tonnes were exported."
+      },
+      {
+        "en": "The ruins were discovered last month."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** about a famous place, product or invention from your country. Say where and when it was made, built or discovered, how it is made or used today, and what it is known for. Use at least **six passive verbs** in the present and past.",
+    "model": [
+      {
+        "en": "Argan oil is produced only in the south-west of Morocco."
+      },
+      {
+        "en": "For centuries, it was made by Berber women, and the knowledge was passed from mothers to daughters."
+      },
+      {
+        "en": "Today, the nuts are still cracked by hand, but the oil is pressed by machines in modern cooperatives."
+      },
+      {
+        "en": "It is used in cooking and in beauty products, and it is exported all over the world."
+      }
+    ],
+    "checklist": [
+      "Every passive has `be` + past participle.",
+      "`is/are` and `was/were` agree with the subject.",
+      "Used `by` only when the doer is important.",
+      "No passive with verbs like `happen` or `arrive`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct passive form.",
+      "question": "Spanish ___ in Mexico.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "is speaking",
+        "spoken"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct passive form.",
+      "question": "My phone ___ from my bag last week.",
+      "options": [
+        "stole",
+        "is stolen",
+        "was stolen",
+        "were stolen"
+      ],
+      "answer": 2,
+      "explanation": "`last week` is past, and `phone` is singular, so use `was` + past participle."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with was or were.",
+      "sentence": "The windows ___ broken during the storm.",
+      "answers": [
+        "were"
+      ],
+      "bank": [
+        "was",
+        "were"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "This novel was ___ (write) in 1950.",
+      "answers": [
+        "written"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "The Mona Lisa was painted ___ Leonardo da Vinci.",
+      "answers": [
+        "by"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each active verb form with its passive form.",
+      "pairs": [
+        {
+          "left": "they make",
+          "right": "it is made"
+        },
+        {
+          "left": "they made",
+          "right": "it was made"
+        },
+        {
+          "left": "they will make",
+          "right": "it will be made"
+        },
+        {
+          "left": "they don't make",
+          "right": "it isn't made"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Rice is grown in many Asian countries."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The meeting was happened yesterday.",
+        "The meeting happened yesterday.",
+        "The meeting is happened yesterday.",
+        "The meeting were happened yesterday."
+      ],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The Eiffel Tower ___ in 1889.",
+      "options": [
+        "built",
+        "was built",
+        "is built",
+        "was build"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ these shoes made in Italy?",
+      "options": [
+        "Is",
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct passive form of the verb in brackets (present simple).",
+      "sentence": "Breakfast ___ (serve) from seven to ten every morning.",
+      "answers": [
+        "is served"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the correct passive form of the verb in brackets (past simple).",
+      "sentence": "Two men ___ (arrest) after the robbery.",
+      "answers": [
+        "were arrested"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "The results were announced this morning.",
+      "options": [
+        "The results are announced this morning.",
+        "The results were announced this morning.",
+        "They announced the results this morning.",
+        "The results will be announced this morning."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the best passive version of: 'Someone cleans the office every evening.'",
+      "question": "Passive:",
+      "options": [
+        "The office cleans every evening.",
+        "The office is cleaned by someone every evening.",
+        "The office is cleaned every evening.",
+        "The office was cleaned every evening."
+      ],
+      "answer": 2,
+      "explanation": "Leave out `by someone`: it adds no information."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "The telephone was invented by Bell."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The letters ___ yesterday, so they should arrive soon.",
+      "options": [
+        "was sent",
+        "were send",
+        "were sent",
+        "sent"
+      ],
+      "answer": 2
+    }
+  ],
+  "summary": {
+    "points": [
+      "Passive = `be` + past participle. The tense is in `be`: `is made`, `was made`, `will be made`.",
+      "The object of the active sentence becomes the subject: `They built it` → `It was built`.",
+      "Use the passive when the doer is unknown, obvious or unimportant, and in news, history and processes.",
+      "Add the doer with `by` only when it is important: `written by Naguib Mahfouz`.",
+      "Verbs without an object (`happen`, `arrive`, `die`) have no passive."
+    ],
+    "phrases": [
+      {
+        "en": "It was built in..."
+      },
+      {
+        "en": "It's made from..."
+      },
+      {
+        "en": "My phone was stolen."
+      },
+      {
+        "en": "It was written by..."
+      }
+    ]
+  }
+}

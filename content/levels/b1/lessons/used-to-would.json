@@ -1,0 +1,745 @@
+{
+  "slug": "used-to-would",
+  "level": "b1",
+  "unit": "stories",
+  "order": 4,
+  "title": {
+    "en": "Used To & Would"
+  },
+  "description": "Talk about your childhood and how life has changed: `I used to live in a village`, `We would play outside until dark`, and the difference between `used to` and `be used to`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `used to` for past habits and states that are no longer true: `I used to have long hair.`",
+    "Make negatives and questions correctly: `I didn't use to…`, `Did you use to…?`",
+    "Use `would` for repeated past actions in stories: `Every summer we would visit my grandparents.`",
+    "Know when `would` is not possible (states): `I used to love cartoons`, not `I would love cartoons`.",
+    "Avoid confusing `used to do` with `be used to doing` and with the present simple."
+  ],
+  "grammar": {
+    "intro": "When we remember the past, we often talk about things that happened **regularly** or were **true for a long time**, but are **not true now**.\n\nEnglish has two special forms for this: `used to` and `would`. The past simple is also possible, but `used to` makes the contrast with **now** very clear: `I used to smoke` means I don't smoke now.",
+    "steps": [
+      {
+        "title": "used to: form",
+        "body": "**used to + base verb** (the same for all persons).\n\nIn negatives and questions, `did` carries the past, so we write `use to` (without `-d`).",
+        "table": [
+          [
+            "",
+            "used to"
+          ],
+          [
+            "+",
+            "I used to play football."
+          ],
+          [
+            "–",
+            "I didn't use to play football."
+          ],
+          [
+            "?",
+            "Did you use to play football?"
+          ],
+          [
+            "Short answer",
+            "Yes, I did. / No, I didn't."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "She used to live in Beirut."
+          },
+          {
+            "en": "We didn't use to have a car."
+          },
+          {
+            "en": "Did your father use to work abroad?"
+          }
+        ],
+        "tip": "`used to` and `use to` sound the same: /ˈjuːstə/. The spelling only changes after `did`."
+      },
+      {
+        "title": "used to: habits and states",
+        "body": "Use `used to` for:\n**Past habits** (repeated actions): `I used to walk to school.`\n**Past states** (situations, feelings, possessions): `I used to be shy.`, `We used to have a cat.`\n\nIn both cases, the situation is **not true now** (or we are emphasising the change).",
+        "examples": [
+          {
+            "en": "I used to get up at 5 a.m. Now I get up at 8.",
+            "note": "Past habit."
+          },
+          {
+            "en": "There used to be a cinema in this street.",
+            "note": "Past state: the cinema isn't there now."
+          },
+          {
+            "en": "He used to hate vegetables, but now he loves them."
+          }
+        ]
+      },
+      {
+        "title": "would for repeated past actions",
+        "body": "In stories and memories, we can use **would + base verb** for **repeated actions** in the past. It sounds a little nostalgic. Often we start with `used to` and then continue with `would`.\n\nIn speech, `would` is often contracted: `we'd`, `she'd`.",
+        "examples": [
+          {
+            "en": "Every summer we used to go to my grandparents' village. We would wake up early and we'd help my grandmother in the garden."
+          },
+          {
+            "en": "On Fridays, my father would take us to the beach."
+          }
+        ],
+        "tip": "Make the time clear first (`When I was a child…`, `Every summer…`) so the listener knows `would` is about the past, not a conditional."
+      },
+      {
+        "title": "used to or would?",
+        "body": "`used to` works for **habits and states**. `would` works **only for repeated actions**, not for states.",
+        "table": [
+          [
+            "",
+            "used to",
+            "would"
+          ],
+          [
+            "Repeated actions",
+            "✓ We used to play outside.",
+            "✓ We would play outside."
+          ],
+          [
+            "States",
+            "✓ I used to have a bike.",
+            "✗ I would have a bike."
+          ],
+          [
+            "Feelings / opinions",
+            "✓ I used to love that show.",
+            "✗ I would love that show."
+          ],
+          [
+            "Single past event",
+            "✗",
+            "✗ (use the past simple)"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I used to live in a small flat.",
+            "note": "Never `I would live in a small flat` for this meaning."
+          },
+          {
+            "en": "Last year I went to Paris.",
+            "note": "One event: past simple, not `used to` or `would`."
+          }
+        ]
+      },
+      {
+        "title": "used to vs be used to",
+        "body": "Don't confuse these two:\n`used to + base verb` = a past habit: `I used to work at night.` (I don't now.)\n`be / get used to + noun or -ing` = be familiar with something, so it is not strange or difficult: `I'm used to working at night.` (It's normal for me.)",
+        "examples": [
+          {
+            "en": "I used to drive on the right.",
+            "note": "Past habit."
+          },
+          {
+            "en": "I'm not used to driving on the left yet.",
+            "note": "It still feels strange to me."
+          },
+          {
+            "en": "You'll soon get used to the weather."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "used to = /ˈjuːstə/",
+      "sound": "/ˈjuːstə/",
+      "body": "In `used to` the letter `s` is pronounced /s/, not /z/, and the `d` disappears. `used to` sounds like one word: /ˈjuːstə/. Compare with the verb `used` (= utilised), which is /juːzd/: `I used a knife.`",
+      "examples": [
+        {
+          "en": "I used to live by the sea."
+        },
+        {
+          "en": "Did you use to play an instrument?"
+        }
+      ]
+    },
+    {
+      "title": "Contracted 'd for would",
+      "body": "In memories, `would` usually becomes `'d`: `we'd`, `he'd`, `they'd`. Listen for the small /d/ before a base verb.",
+      "examples": [
+        {
+          "en": "We'd sit on the roof and look at the stars."
+        },
+        {
+          "en": "My mum would always sing while she cooked."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I use to play football when I was young.",
+      "right": "I used to play football when I was young.",
+      "why": "In positive sentences, write `used to` with `-d`. The `d` is silent, so learners often forget it in writing."
+    },
+    {
+      "wrong": "I used to go to the gym every day now.",
+      "right": "I usually go to the gym every day.",
+      "why": "`used to` is only for the past. For present habits, use the present simple, often with `usually`."
+    },
+    {
+      "wrong": "Did you used to live here?",
+      "right": "Did you use to live here?",
+      "why": "After `did` / `didn't`, use `use to` without `-d`."
+    },
+    {
+      "wrong": "When I was a child, I would have a red bicycle.",
+      "right": "When I was a child, I used to have a red bicycle.",
+      "why": "`have` (own) is a state. `would` is only for repeated actions."
+    },
+    {
+      "wrong": "I'm used to wake up early.",
+      "right": "I'm used to waking up early.",
+      "why": "After `be used to`, use a noun or the `-ing` form, not the base verb."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "childhood",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "pos": "noun",
+      "emoji": "🧒",
+      "example": {
+        "en": "I had a very happy childhood in a small village."
+      },
+      "definition": "the time when you are a child"
+    },
+    {
+      "word": "nostalgic",
+      "ipa": "/nɒˈstældʒɪk/",
+      "pos": "adj",
+      "emoji": "📷",
+      "example": {
+        "en": "Old photos always make me feel nostalgic."
+      },
+      "definition": "feeling happy and a little sad when you think about the past"
+    },
+    {
+      "word": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pos": "noun",
+      "emoji": "🏘️",
+      "example": {
+        "en": "Everyone used to know each other in our neighbourhood."
+      },
+      "definition": "the area of a town where people live, and the people who live there"
+    },
+    {
+      "word": "grow up",
+      "ipa": "/ɡrəʊ ˈʌp/",
+      "pos": "phrase",
+      "emoji": "🌱",
+      "example": {
+        "en": "I grew up in Casablanca."
+      },
+      "definition": "to change from a child into an adult; to spend your childhood somewhere"
+    },
+    {
+      "word": "spend time",
+      "ipa": "/spend taɪm/",
+      "pos": "phrase",
+      "emoji": "⌛",
+      "example": {
+        "en": "We used to spend a lot of time at my uncle's farm."
+      },
+      "definition": "to use time doing something or being somewhere"
+    },
+    {
+      "word": "nowadays",
+      "ipa": "/ˈnaʊədeɪz/",
+      "pos": "adv",
+      "emoji": "📱",
+      "example": {
+        "en": "Children used to play outside. Nowadays they play on tablets."
+      },
+      "definition": "at the present time, compared with the past"
+    },
+    {
+      "word": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "adj",
+      "emoji": "📏",
+      "example": {
+        "en": "My teachers used to be very strict."
+      },
+      "definition": "demanding that people obey rules and behave well"
+    },
+    {
+      "word": "get used to",
+      "ipa": "/ɡet ˈjuːst tə/",
+      "pos": "phrase",
+      "emoji": "🔄",
+      "example": {
+        "en": "It took me months to get used to living in a big city."
+      },
+      "definition": "to become familiar with something so it no longer feels strange or difficult"
+    }
+  ],
+  "listening": {
+    "title": "Then and now",
+    "intro": "Samir is showing his daughter Nour some old family photos. Listen for `used to` and `would`, and for what has changed.",
+    "lines": [
+      {
+        "speaker": "Nour",
+        "en": "Dad, is that you? You used to have so much hair!"
+      },
+      {
+        "speaker": "Samir",
+        "en": "Ha! Yes, I did. That was in our old house in Tripoli. We used to live near the old market."
+      },
+      {
+        "speaker": "Nour",
+        "en": "What did you use to do after school?"
+      },
+      {
+        "speaker": "Samir",
+        "en": "We didn't use to have video games, so we would play football in the street until it got dark."
+      },
+      {
+        "speaker": "Nour",
+        "en": "Didn't your parents worry?"
+      },
+      {
+        "speaker": "Samir",
+        "en": "Not really. Everyone knew each other. My mother would just shout from the balcony when dinner was ready."
+      },
+      {
+        "speaker": "Nour",
+        "en": "And who's this man with the bicycle?"
+      },
+      {
+        "speaker": "Samir",
+        "en": "That's my uncle. He used to sell bread. Every morning he'd ride through the neighbourhood with a huge basket."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where did Samir's family use to live?",
+        "options": [
+          "Near the beach",
+          "Near the old market",
+          "On a farm",
+          "Near the school"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What did Samir use to do after school?",
+        "options": [
+          "Play video games",
+          "Help in the market",
+          "Play football in the street",
+          "Ride his bicycle"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Samir say 'We used to live near the old market' and not 'We would live near the old market'?",
+        "options": [
+          "Because 'would' is too formal",
+          "Because living somewhere is a state, and 'would' is only for repeated actions",
+          "Because it happened only once",
+          "Because it is still true now"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "My grandmother's kitchen",
+    "intro": "Read the memory. Notice how the writer starts with `used to` and then continues with `would`.",
+    "paragraphs": [
+      {
+        "en": "When I was a child, I used to spend every summer at my grandmother's house in the mountains. It was a small stone house, and there didn't use to be a television."
+      },
+      {
+        "en": "Every morning, my grandmother would wake up before sunrise and bake bread. The smell would fill the whole house, and my cousins and I would run downstairs in our pyjamas."
+      },
+      {
+        "en": "I used to be very shy, but my grandmother never let me sit quietly in a corner. She would give me small jobs, like collecting eggs or washing the vegetables."
+      },
+      {
+        "en": "Nowadays, I live in a busy city and I buy my bread from a supermarket. I'm used to the noise and the traffic, but sometimes I feel nostalgic for those quiet mornings."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did the grandmother use to do every morning?",
+        "options": [
+          "Watch television",
+          "Go to the supermarket",
+          "Bake bread",
+          "Collect eggs with the children"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was the writer like as a child?",
+        "options": [
+          "Lazy",
+          "Shy",
+          "Noisy",
+          "Rude"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does 'I'm used to the noise' mean?",
+        "options": [
+          "The writer used to like the noise.",
+          "The noise is normal for the writer now.",
+          "The writer made noise in the past.",
+          "The writer hates the noise."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Use `used to` for states and habits, and `would` to add details about repeated actions.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What did you use to do in your free time as a child?"
+        },
+        "model": {
+          "en": "I used to love drawing. Every evening I would sit at the kitchen table and draw animals while my mother cooked. I didn't use to watch much TV."
+        }
+      },
+      {
+        "question": {
+          "en": "How has your town changed since you were young?"
+        },
+        "model": {
+          "en": "It used to be much quieter. There used to be fields near my house, but now there are big apartment buildings. People didn't use to have cars, so we would walk everywhere."
+        }
+      },
+      {
+        "question": {
+          "en": "Is there anything you used to believe as a child that you don't believe now?"
+        },
+        "model": {
+          "en": "Yes! I used to believe that if I swallowed a seed, a tree would grow in my stomach. I would always eat watermelon very carefully."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "When I was a kid, I used to…"
+      },
+      {
+        "en": "Things were very different back then."
+      },
+      {
+        "en": "I'll never forget the way she would…"
+      },
+      {
+        "en": "It took me a long time to get used to it."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Say `used to` as one word /ˈjuːstə/ and keep the contracted `'d` light.",
+    "lines": [
+      {
+        "en": "We used to live near the old market."
+      },
+      {
+        "en": "We would play football in the street until it got dark."
+      },
+      {
+        "en": "Every morning he'd ride through the neighbourhood."
+      },
+      {
+        "en": "Things were very different back then."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** about your childhood or about how your town has changed. Use `used to` at least three times (including one negative or question), `would` at least twice for repeated actions, and finish with a sentence about life `nowadays`.",
+    "model": [
+      {
+        "en": "When I was a child, my family used to live in a small town by the river. We didn't use to have much money, but we were happy."
+      },
+      {
+        "en": "Every Friday, my father would take us fishing, and my mother would prepare a picnic."
+      },
+      {
+        "en": "Nowadays, I live in the capital. I'm used to the busy life here, but I still miss those Fridays."
+      }
+    ],
+    "checklist": [
+      "Wrote `used to` (with -d) in positive sentences and `use to` after `did/didn't`.",
+      "Used `would` only for repeated actions, not for states.",
+      "Didn't use `used to` for a single past event or a present habit.",
+      "Used `be used to` + noun / -ing correctly (if you used it)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "I ___ glasses, but now I wear contact lenses.",
+      "options": [
+        "use to wear",
+        "used to wear",
+        "was used to wear",
+        "would wearing"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "Did you ___ to live in Tunis?",
+      "answers": [
+        "use"
+      ],
+      "bank": [
+        "use",
+        "used"
+      ],
+      "explanation": "After `did`, write `use to` without `-d`."
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "prompt": "Which sentence is NOT correct?",
+      "question": "Choose the incorrect sentence:",
+      "options": [
+        "We used to have a big garden.",
+        "We would play in the garden every afternoon.",
+        "We would have a big garden.",
+        "We used to play in the garden every afternoon."
+      ],
+      "answer": 2,
+      "explanation": "`have` (own) is a state, so `would` is not possible."
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete the negative sentence.",
+      "sentence": "My brother ___ use to like fish, but now he loves it.",
+      "answers": [
+        "didn't",
+        "did not"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "I've lived in London for two years, so I'm used to ___ on the left.",
+      "options": [
+        "drive",
+        "driving",
+        "drove",
+        "driven"
+      ],
+      "answer": 1,
+      "explanation": "`be used to` + -ing."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each sentence with its meaning.",
+      "pairs": [
+        {
+          "left": "I used to work at night.",
+          "right": "This was my habit in the past."
+        },
+        {
+          "left": "I'm used to working at night.",
+          "right": "Working at night feels normal to me."
+        },
+        {
+          "left": "I'm getting used to working at night.",
+          "right": "It's becoming less strange for me."
+        },
+        {
+          "left": "I usually work at night.",
+          "right": "This is my habit now."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "There used to be a cinema here."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Choose the correct form.",
+      "question": "Last summer we ___ to Jordan for two weeks.",
+      "options": [
+        "used to go",
+        "would go",
+        "went",
+        "use to go"
+      ],
+      "answer": 2,
+      "explanation": "This was a single event, so use the past simple."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "She ___ be very shy, but now she's really confident.",
+      "options": [
+        "would",
+        "used to",
+        "use to",
+        "is used to"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ your school use to have a uniform?",
+      "options": [
+        "Was",
+        "Used",
+        "Did",
+        "Would"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "Every evening my grandfather ___ tell us stories. (He did it many times.)",
+      "answers": [
+        "would"
+      ],
+      "bank": [
+        "would",
+        "use",
+        "was"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "I'm not used to ___ (get) up so early.",
+      "answers": [
+        "getting"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "We used to walk to school.",
+      "options": [
+        "We use to walk to school.",
+        "We used to walk to school.",
+        "We're used to walking to school.",
+        "We usually walk to school."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "When I was young, I ___ cartoons.",
+      "options": [
+        "would love",
+        "used to love",
+        "was used to love",
+        "use to love"
+      ],
+      "answer": 1,
+      "explanation": "`love` is a state, so use `used to`, not `would`."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I didn't use to like coffee."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Nowadays I ___ to work by bus.",
+      "options": [
+        "used to go",
+        "usually go",
+        "would go",
+        "use to go"
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "`used to + base verb` = past habits and states that are not true now: `I used to live in a village.`",
+      "Negative and question: `didn't use to`, `Did you use to…?` (no -d after `did`).",
+      "`would + base verb` = repeated past actions in stories: `We would play outside.` Not for states.",
+      "Single past events take the past simple; present habits take the present simple.",
+      "`be/get used to + -ing` = be familiar with: `I'm used to working at night.`"
+    ],
+    "phrases": [
+      {
+        "en": "When I was a kid, I used to…"
+      },
+      {
+        "en": "Every summer we would…"
+      },
+      {
+        "en": "There used to be a… here."
+      },
+      {
+        "en": "It took me a while to get used to it."
+      }
+    ]
+  }
+}

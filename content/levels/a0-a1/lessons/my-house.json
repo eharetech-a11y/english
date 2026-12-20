@@ -1,0 +1,295 @@
+{
+  "slug": "my-house",
+  "level": "a0-a1",
+  "unit": "places-and-abilities",
+  "order": 18,
+  "title": { "en": "My House", "ar": "بيتي وغرفه" },
+  "description": "صِف بيتك بالإنجليزية! تعلّم أسماء الغرف والأثاث، والفرق بين `house` و `flat`، وكيف تقول في أي طابق تسكن، وماذا تفعل في كل غرفة.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تسمّي غرف البيت: `kitchen` و `bedroom` و `bathroom` و `living room`…",
+    "تسمّي الأثاث والأجهزة: `sofa` و `bed` و `fridge` و `cupboard`…",
+    "تصف بيتك مع `There is/are` و `It has` وحروف الجر.",
+    "تقول أين تسكن: `I live in a flat on the second floor.`",
+    "تقول ماذا تفعل في كل غرفة: `I cook in the kitchen.`"
+  ],
+  "grammar": {
+    "intro": "هذا الدرس يجمع كل ما تعلمته في هذه الوحدة: `There is/are` وحروف الجر، ويضيف إليها **كلمات البيت**.\n\nفي العربية نقول «بيت» أو «شقة» أو «دار». في الإنجليزية:\n• `house` = بيت مستقل (فيلا أو منزل له باب على الشارع).\n• `flat` (بريطاني) أو `apartment` (أمريكي) = شقة في عمارة.\n• `home` = **المكان الذي تعيش فيه** وتشعر بالانتماء إليه، أيًّا كان نوعه.",
+    "steps": [
+      {
+        "title": "الغرف (Rooms)",
+        "body": "أسماء الغرف كثير منها **كلمتان**: `living room` (غرفة الجلوس)، `dining room` (غرفة الطعام). وبعضها كلمة واحدة مركبة: `bedroom` (غرفة النوم)، `bathroom` (الحمّام).\n\nكلمة `room` وحدها = غرفة.\n\nللسؤال عن عدد الغرف: `How many bedrooms are there?` أو `How many rooms does it have?`",
+        "table": [
+          ["Room", "الغرفة", "What do you do there?"],
+          ["kitchen", "المطبخ", "I cook."],
+          ["living room", "غرفة الجلوس", "We watch TV."],
+          ["bedroom", "غرفة النوم", "I sleep."],
+          ["bathroom", "الحمّام", "I have a shower."],
+          ["dining room", "غرفة الطعام", "We have dinner."]
+        ],
+        "examples": [
+          { "en": "There are three bedrooms in my house.", "ar": "توجد ثلاث غرف نوم في بيتي." },
+          { "en": "The kitchen is small but nice.", "ar": "المطبخ صغير لكنه جميل." },
+          { "en": "We watch TV in the living room.", "ar": "نشاهد التلفاز في غرفة الجلوس." },
+          { "en": "How many bathrooms are there? There's one.", "ar": "كم حمّامًا يوجد؟ يوجد واحد." }
+        ]
+      },
+      {
+        "title": "الأثاث والأجهزة",
+        "body": "لكل غرفة أشياؤها. استخدم `There's` و `There are` مع حروف الجر لتصف الغرفة:\n\n`In the living room, there's a big sofa. There's a TV on the wall.`\n\n**انتبه:** كلمة `furniture` (أثاث) **لا تُجمع** ولا نقول `a furniture`. نقول: `There's some furniture.` أو نسمّي الأشياء: `a sofa, two chairs`.",
+        "examples": [
+          { "en": "There's a fridge and a cooker in the kitchen.", "ar": "توجد ثلاجة وموقد في المطبخ." },
+          { "en": "There's a mirror in the bathroom.", "ar": "توجد مرآة في الحمّام." },
+          { "en": "My clothes are in the cupboard.", "ar": "ملابسي في الخزانة." },
+          { "en": "There's a lamp next to my bed.", "ar": "يوجد مصباح بجانب سريري." }
+        ]
+      },
+      {
+        "title": "My house has… / There is…",
+        "body": "لوصف بيتك يوجد طريقتان صحيحتان:\n\n• `My house has three bedrooms.` (لبيتي ثلاث غرف نوم.) الفاعل هنا هو **البيت**، و `has` لأنه مفرد (تذكّر: `he/she/it has`).\n• `There are three bedrooms in my house.`\n\nالجملتان صحيحتان. **أما الخطأ** فهو `It has three bedrooms in my house` أو `In my house have three bedrooms`.",
+        "examples": [
+          { "en": "My flat has two bedrooms.", "ar": "لشقتي غرفتا نوم." },
+          { "en": "Our house has a small garden.", "ar": "لبيتنا حديقة صغيرة." },
+          { "en": "There's a balcony in my flat.", "ar": "توجد شرفة في شقتي." },
+          { "en": "Does your house have a garden? Yes, it does.", "ar": "هل لبيتك حديقة؟ نعم.", "note": "السؤال بـ `Does` كما تعلمنا في المضارع البسيط." }
+        ],
+        "tip": "مع `My house` استخدم `has`. ومع `We` أو `I` استخدم `have`: `We have a big kitchen.`"
+      },
+      {
+        "title": "الطوابق: on the second floor",
+        "body": "نستخدم **`on`** مع الطابق: `on the first floor`.\n\nلذكر رقم الطابق نستخدم **الأعداد الترتيبية**:\n`first` (الأول)، `second` (الثاني)، `third` (الثالث)، `fourth` (الرابع)، `fifth` (الخامس).\n\nوفي بريطانيا: `ground floor` = الطابق الأرضي.\n\nوكلمتان مفيدتان: `upstairs` (في الطابق العلوي) و `downstairs` (في الطابق السفلي)، ولا نضع قبلهما حرف جر: `My bedroom is upstairs.`",
+        "examples": [
+          { "en": "I live in a flat on the third floor.", "ar": "أعيش في شقة في الطابق الثالث." },
+          { "en": "The kitchen is on the ground floor.", "ar": "المطبخ في الطابق الأرضي." },
+          { "en": "The bedrooms are upstairs.", "ar": "غرف النوم في الطابق العلوي." },
+          { "en": "My grandparents live downstairs.", "ar": "يعيش جدّاي في الطابق السفلي." }
+        ]
+      },
+      {
+        "title": "صفات لوصف البيت",
+        "body": "تذكّر: الصفة **قبل** الاسم، ولا تُجمع أبدًا:\n`a big kitchen` ، `two big bedrooms` (وليس `bigs`).\n\nصفات مفيدة:\n`big` / `small` ، `new` / `old` ، `modern` (حديث) ، `quiet` (هادئ) / `noisy` (مزعج) ، `bright` (مضيء) / `dark` (مظلم) ، `clean` (نظيف) ، `comfortable` (مريح).",
+        "examples": [
+          { "en": "It's a modern flat.", "ar": "إنها شقة حديثة." },
+          { "en": "My bedroom is small but bright.", "ar": "غرفة نومي صغيرة لكنها مضيئة." },
+          { "en": "There are two comfortable sofas.", "ar": "توجد أريكتان مريحتان.", "note": "الصفة `comfortable` لا تُجمع." },
+          { "en": "Our street is quiet.", "ar": "شارعنا هادئ." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "الكلمات المركبة: النبر على الكلمة الأولى",
+      "body": "في أسماء الغرف المركبة نضغط على **الجزء الأول**: **BED**room، **BATH**room، **LIV**ing room، **DIN**ing room. والجزء الثاني `room` خفيف.",
+      "examples": [
+        { "en": "bedroom", "ar": "غرفة نوم" },
+        { "en": "bathroom", "ar": "حمّام" },
+        { "en": "living room", "ar": "غرفة الجلوس" }
+      ]
+    },
+    {
+      "title": "صوت th في bathroom و third",
+      "sound": "/θ/",
+      "body": "في `bathroom` و `third` الصوت هو **«ث»** العربي (لا «س» ولا «ت»). ضع لسانك بين أسنانك وانفخ. وفي `third` لا تنطق `r` بقوة: «ثِرد».",
+      "examples": [
+        { "en": "bathroom", "ar": "حمّام" },
+        { "en": "the third floor", "ar": "الطابق الثالث" },
+        { "en": "There's one bathroom.", "ar": "يوجد حمّام واحد." }
+      ]
+    },
+    {
+      "title": "cupboard: حرف p صامت",
+      "sound": "/ˈkʌbərd/",
+      "body": "كلمة `cupboard` تُكتب بحرف `p` لكنه **لا يُنطق**: «كَبَرد». هذه من الكلمات التي تفاجئ المتعلمين!",
+      "examples": [
+        { "en": "cupboard", "ar": "خزانة" },
+        { "en": "The cups are in the cupboard.", "ar": "الأكواب في الخزانة." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "In my house have three bedrooms.",
+      "right": "My house has three bedrooms. / There are three bedrooms in my house.",
+      "why": "ترجمة حرفية من العربية. استخدم `My house has` أو `There are`."
+    },
+    {
+      "wrong": "I live in the second floor.",
+      "right": "I live on the second floor.",
+      "why": "مع الطوابق نستخدم `on`."
+    },
+    {
+      "wrong": "I go to my home at 5.",
+      "right": "I go home at 5.",
+      "why": "بعد `go` و `come` نقول `home` دون `to` ودون `my`."
+    },
+    {
+      "wrong": "There are many furnitures.",
+      "right": "There's a lot of furniture.",
+      "why": "`furniture` لا تُجمع. أو سمِّ الأشياء: `a sofa, a table and two chairs`."
+    },
+    {
+      "wrong": "I sleep in the bathroom.",
+      "right": "I sleep in the bedroom.",
+      "why": "`bathroom` = الحمّام، و `bedroom` = غرفة النوم. لا تخلط بينهما!"
+    },
+    {
+      "wrong": "My bedroom is in upstairs.",
+      "right": "My bedroom is upstairs.",
+      "why": "لا نضع حرف جر قبل `upstairs` و `downstairs`."
+    },
+    {
+      "wrong": "two bigs rooms",
+      "right": "two big rooms",
+      "why": "الصفة في الإنجليزية لا تُجمع أبدًا."
+    }
+  ],
+  "vocabulary": [
+    { "word": "house", "ipa": "/haʊs/", "ar": "بيت / منزل", "pos": "noun", "emoji": "🏠", "example": { "en": "We live in a big house.", "ar": "نعيش في بيت كبير." } },
+    { "word": "flat", "ipa": "/flæt/", "ar": "شقة", "pos": "noun", "emoji": "🏢", "example": { "en": "My flat is on the fourth floor.", "ar": "شقتي في الطابق الرابع." } },
+    { "word": "kitchen", "ipa": "/ˈkɪtʃɪn/", "ar": "مطبخ", "pos": "noun", "emoji": "🍳", "example": { "en": "My mother cooks in the kitchen.", "ar": "أمي تطبخ في المطبخ." } },
+    { "word": "bedroom", "ipa": "/ˈbedruːm/", "ar": "غرفة نوم", "pos": "noun", "emoji": "🛏️", "example": { "en": "My bedroom is small.", "ar": "غرفة نومي صغيرة." } },
+    { "word": "bathroom", "ipa": "/ˈbæθruːm/", "ar": "حمّام", "pos": "noun", "emoji": "🛁", "example": { "en": "The bathroom is next to my bedroom.", "ar": "الحمّام بجانب غرفة نومي." } },
+    { "word": "living room", "ipa": "/ˈlɪvɪŋ ruːm/", "ar": "غرفة الجلوس / الصالة", "pos": "noun", "emoji": "🛋️", "example": { "en": "We drink tea in the living room.", "ar": "نشرب الشاي في غرفة الجلوس." } },
+    { "word": "garden", "ipa": "/ˈɡɑːrdn/", "ar": "حديقة (منزلية)", "pos": "noun", "emoji": "🌷", "example": { "en": "There are flowers in the garden.", "ar": "توجد أزهار في الحديقة." } },
+    { "word": "balcony", "ipa": "/ˈbælkəni/", "ar": "شرفة / بلكونة", "pos": "noun", "emoji": "🌇", "example": { "en": "I drink coffee on the balcony.", "ar": "أشرب القهوة في الشرفة.", "note": "نقول `on the balcony`." } },
+    { "word": "sofa", "ipa": "/ˈsoʊfə/", "ar": "أريكة / كنبة", "pos": "noun", "emoji": "🛋️", "example": { "en": "The cat sleeps on the sofa.", "ar": "القطة تنام على الأريكة." } },
+    { "word": "bed", "ipa": "/bed/", "ar": "سرير", "pos": "noun", "emoji": "🛏️", "example": { "en": "My bed is next to the window.", "ar": "سريري بجانب النافذة." } },
+    { "word": "fridge", "ipa": "/frɪdʒ/", "ar": "ثلاجة", "pos": "noun", "emoji": "🧊", "example": { "en": "The milk is in the fridge.", "ar": "الحليب في الثلاجة." } },
+    { "word": "cupboard", "ipa": "/ˈkʌbərd/", "ar": "خزانة", "pos": "noun", "emoji": "🚪", "example": { "en": "The plates are in the cupboard.", "ar": "الصحون في الخزانة." } },
+    { "word": "mirror", "ipa": "/ˈmɪrər/", "ar": "مرآة", "pos": "noun", "emoji": "🪞", "example": { "en": "There's a mirror on the wall.", "ar": "توجد مرآة على الحائط." } },
+    { "word": "lamp", "ipa": "/læmp/", "ar": "مصباح", "pos": "noun", "emoji": "💡", "example": { "en": "There's a lamp on my desk.", "ar": "يوجد مصباح على مكتبي." } },
+    { "word": "floor", "ipa": "/flɔːr/", "ar": "طابق / أرضية", "pos": "noun", "emoji": "🏬", "example": { "en": "We live on the second floor.", "ar": "نعيش في الطابق الثاني." } }
+  ],
+  "listening": {
+    "title": "A new flat",
+    "intro": "نادية انتقلت إلى شقة جديدة، وصديقها سامي يسألها عنها. استمع ولاحظ أسماء الغرف.",
+    "lines": [
+      { "speaker": "Sami", "en": "Hi Nadia! How's your new flat?", "ar": "مرحبًا نادية! كيف شقتك الجديدة؟" },
+      { "speaker": "Nadia", "en": "I love it! It's on the fifth floor, and it's very bright.", "ar": "أحبها! إنها في الطابق الخامس، ومضيئة جدًا." },
+      { "speaker": "Sami", "en": "How many bedrooms are there?", "ar": "كم غرفة نوم توجد؟" },
+      { "speaker": "Nadia", "en": "There are two bedrooms and one bathroom.", "ar": "توجد غرفتا نوم وحمّام واحد." },
+      { "speaker": "Sami", "en": "Is the kitchen big?", "ar": "هل المطبخ كبير؟" },
+      { "speaker": "Nadia", "en": "No, it isn't. It's small, but there's a new fridge and a cooker.", "ar": "لا. إنه صغير، لكن توجد ثلاجة جديدة وموقد." },
+      { "speaker": "Sami", "en": "Does it have a balcony?", "ar": "هل فيها شرفة؟" },
+      { "speaker": "Nadia", "en": "Yes, it does! I have breakfast on the balcony every morning.", "ar": "نعم! أتناول الفطور في الشرفة كل صباح." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Which floor is Nadia's flat on?", "options": ["The second floor", "The third floor", "The fifth floor", "The ground floor"], "answer": 2 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many bedrooms are there?", "options": ["One", "Two", "Three", "Four"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where does Nadia have breakfast?", "options": ["In the kitchen", "In the living room", "On the balcony", "In her bedroom"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "Our family house",
+    "intro": "خالد يصف بيت عائلته. اقرأ ولاحظ كيف يجمع بين `There is/are` وحروف الجر.",
+    "paragraphs": [
+      { "en": "I live with my family in a big old house in Tunis. It has two floors and a small garden.", "ar": "أعيش مع عائلتي في بيت قديم كبير في تونس. له طابقان وحديقة صغيرة." },
+      { "en": "Downstairs, there's a kitchen, a living room and a bathroom. The living room is very comfortable. There's a big sofa in front of the TV.", "ar": "في الطابق السفلي يوجد مطبخ وغرفة جلوس وحمّام. غرفة الجلوس مريحة جدًا. توجد أريكة كبيرة أمام التلفاز." },
+      { "en": "Upstairs, there are three bedrooms. My bedroom is small, but it's quiet. My bed is next to the window and my books are on a shelf above the desk.", "ar": "في الطابق العلوي توجد ثلاث غرف نوم. غرفتي صغيرة، لكنها هادئة. سريري بجانب النافذة، وكتبي على رف فوق المكتب." },
+      { "en": "My favourite place is the garden. In summer, we have dinner there.", "ar": "مكاني المفضل هو الحديقة. في الصيف نتناول العشاء هناك." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "How many floors does Khaled's house have?", "options": ["One", "Two", "Three", "Four"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Where are the bedrooms?", "options": ["Downstairs", "Upstairs", "In the garden", "Next to the kitchen"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "What is Khaled's favourite place?", "options": ["His bedroom", "The kitchen", "The living room", "The garden"], "answer": 3 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن الأسئلة عن بيتك، ثم **قم بجولة في بيتك** بصوت عالٍ: سمِّ كل غرفة وشيئين فيها.",
+    "prompts": [
+      { "question": { "en": "Do you live in a house or a flat?", "ar": "هل تعيش في بيت أم شقة؟" }, "model": { "en": "I live in a flat on the second floor.", "ar": "أعيش في شقة في الطابق الثاني." } },
+      { "question": { "en": "How many bedrooms are there in your home?", "ar": "كم غرفة نوم يوجد في بيتك؟" }, "model": { "en": "There are three bedrooms.", "ar": "توجد ثلاث غرف نوم." } },
+      { "question": { "en": "What's in your bedroom?", "ar": "ماذا يوجد في غرفة نومك؟" }, "model": { "en": "There's a bed, a desk and a big cupboard.", "ar": "يوجد سرير ومكتب وخزانة كبيرة." } },
+      { "question": { "en": "What's your favourite room? Why?", "ar": "ما غرفتك المفضلة؟ لماذا؟" }, "model": { "en": "The living room. It's big and comfortable.", "ar": "غرفة الجلوس. إنها كبيرة ومريحة." } }
+    ],
+    "phrases": [
+      { "en": "Welcome to my home!", "ar": "أهلًا بك في بيتي!" },
+      { "en": "Come in, please.", "ar": "تفضّل بالدخول." },
+      { "en": "Where's the bathroom, please?", "ar": "أين الحمّام من فضلك؟" },
+      { "en": "Make yourself at home.", "ar": "البيت بيتك / خذ راحتك." }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. اضغط على الجزء الأول من الكلمات المركبة: **BED**room، **LIV**ing room. كرّر 5 مرات ثم سجّل صوتك.",
+    "lines": [
+      { "en": "It's on the fifth floor, and it's very bright.", "ar": "إنها في الطابق الخامس، ومضيئة جدًا." },
+      { "en": "There are two bedrooms and one bathroom.", "ar": "توجد غرفتا نوم وحمّام واحد." },
+      { "en": "It's small, but there's a new fridge.", "ar": "إنه صغير، لكن توجد ثلاجة جديدة." },
+      { "en": "I have breakfast on the balcony every morning.", "ar": "أتناول الفطور في الشرفة كل صباح." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **6 جمل على الأقل** عن بيتك: هل هو بيت أم شقة؟ كم غرفة فيه؟ ماذا يوجد في غرفتك وأين؟ وما غرفتك المفضلة؟ استخدم `There is/are` وحرفي جر على الأقل وصفتين.",
+    "model": [
+      { "en": "I live in a modern flat in Riyadh.", "ar": "أعيش في شقة حديثة في الرياض." },
+      { "en": "It's on the third floor.", "ar": "إنها في الطابق الثالث." },
+      { "en": "My flat has three bedrooms, a kitchen and two bathrooms.", "ar": "لشقتي ثلاث غرف نوم ومطبخ وحمّامان." },
+      { "en": "In my bedroom, there's a bed and a desk.", "ar": "في غرفة نومي يوجد سرير ومكتب." },
+      { "en": "The desk is next to the window, and my clothes are in the cupboard.", "ar": "المكتب بجانب النافذة، وملابسي في الخزانة." },
+      { "en": "My favourite room is the kitchen because I love cooking.", "ar": "غرفتي المفضلة هي المطبخ لأنني أحب الطبخ." }
+    ],
+    "checklist": [
+      "استخدمت `My house has` أو `There are`، وليس `In my house have`.",
+      "كتبت `on the … floor` مع الطابق.",
+      "استخدمت حروف الجر بشكل صحيح: `in the cupboard` ، `next to the window`.",
+      "الصفات قبل الاسم ولم أجمعها."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل الغرفة بالنشاط", "pairs": [
+      { "left": "kitchen", "right": "I cook." },
+      { "left": "bedroom", "right": "I sleep." },
+      { "left": "bathroom", "right": "I have a shower." },
+      { "left": "living room", "right": "We watch TV." }
+    ] },
+    { "id": "p2", "type": "match", "prompt": "صِل الصورة بالكلمة", "pairs": [
+      { "left": "🛋️", "right": "sofa" },
+      { "left": "🪞", "right": "mirror" },
+      { "left": "🧊", "right": "fridge" },
+      { "left": "💡", "right": "lamp" },
+      { "left": "🌷", "right": "garden" }
+    ] },
+    { "id": "p3", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "The milk is in the ___.", "answers": ["fridge"], "bank": ["fridge", "bed", "mirror"], "translation": "الحليب في الثلاجة." },
+    { "id": "p4", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "I live ___ the fourth floor.", "answers": ["on"], "bank": ["in", "on", "at"], "translation": "أعيش في الطابق الرابع.", "explanation": "مع الطوابق نستخدم `on`." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب has أو have", "sentence": "My house ___ a small garden.", "answers": ["has"], "bank": ["has", "have"], "translation": "لبيتي حديقة صغيرة." },
+    { "id": "p6", "type": "fill", "prompt": "اكتب has أو have", "sentence": "We ___ a big kitchen.", "answers": ["have"], "bank": ["has", "have"], "translation": "لدينا مطبخ كبير." },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«في بيتي غرفتا نوم»:", "options": ["In my house have two bedrooms.", "It has two bedrooms in my house.", "There are two bedrooms in my house.", "There is two bedrooms in my house."], "answer": 2 },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«أعود إلى البيت في الخامسة»:", "options": ["I go to my home at five.", "I go home at five.", "I go to home at five.", "I go at home at five."], "answer": 1 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الكلمة الصحيحة", "question": "My bedroom is ___. (في الطابق العلوي)", "options": ["in upstairs", "upstairs", "on upstairs", "at upstairs"], "answer": 1 },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات", "sentence": "I live in a flat on the second floor.", "translation": "أعيش في شقة في الطابق الثاني." },
+    { "id": "p11", "type": "order", "prompt": "رتّب الكلمات", "sentence": "There's a big sofa in the living room.", "translation": "توجد أريكة كبيرة في غرفة الجلوس." },
+    { "id": "p12", "type": "mcq", "prompt": "اختر الكلمة المناسبة", "question": "I have a shower in the ___.", "options": ["kitchen", "bathroom", "bedroom", "garden"], "answer": 1 }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل الكلمة", "sentence": "I sleep in the ___.", "answers": ["bedroom"] },
+    { "id": "t2", "type": "fill", "prompt": "اكتب حرف الجر", "sentence": "My flat is ___ the third floor.", "answers": ["on"] },
+    { "id": "t3", "type": "fill", "prompt": "اكتب has أو have", "sentence": "Our flat ___ two bathrooms.", "answers": ["has"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "The plates are in the ___.", "options": ["sofa", "cupboard", "mirror", "balcony"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "«شقة» بالإنجليزية البريطانية:", "options": ["house", "room", "flat", "floor"], "answer": 2 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "There are three bedrooms upstairs.", "options": ["توجد ثلاث غرف نوم في الطابق السفلي.", "توجد ثلاث غرف نوم في الطابق العلوي.", "توجد غرفتا نوم في الطابق العلوي.", "يوجد ثلاثة حمّامات في الطابق العلوي."], "answer": 1 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«يوجد أثاث كثير»:", "options": ["There are many furnitures.", "There's a lot of furniture.", "There is a furnitures.", "There are a lot of furniture."], "answer": 1 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My house has a small garden.", "translation": "لبيتي حديقة صغيرة." },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Does your flat have a balcony?", "options": ["Yes, it does.", "Yes, it has.", "Yes, there does.", "Yes, it is."], "answer": 0 },
+    { "id": "t10", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«غرف النوم كبيرة»:", "options": ["The bedrooms are bigs.", "The bedrooms is big.", "The bedrooms are big.", "The bigs bedrooms."], "answer": 2 }
+  ],
+  "summary": {
+    "points": [
+      "`house` = بيت مستقل، `flat` = شقة، `home` = المكان الذي تعيش فيه.",
+      "الغرف: `kitchen` ، `bedroom` ، `bathroom` ، `living room` ، `dining room`.",
+      "صِف البيت بـ `My house has…` أو `There are… in my house`، وليس `In my house have…`.",
+      "الطابق مع `on`: `on the second floor`. و `upstairs` / `downstairs` دون حرف جر.",
+      "`I go home` دون `to`.",
+      "`furniture` لا تُجمع."
+    ],
+    "phrases": [
+      { "en": "I live in a flat on the second floor.", "ar": "أعيش في شقة في الطابق الثاني." },
+      { "en": "My house has three bedrooms.", "ar": "لبيتي ثلاث غرف نوم." },
+      { "en": "Welcome to my home!", "ar": "أهلًا بك في بيتي!" },
+      { "en": "Where's the bathroom, please?", "ar": "أين الحمّام من فضلك؟" }
+    ]
+  }
+}

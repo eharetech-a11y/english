@@ -1,0 +1,294 @@
+{
+  "slug": "there-is-there-are",
+  "level": "a0-a1",
+  "unit": "places-and-abilities",
+  "order": 16,
+  "title": { "en": "There Is / There Are", "ar": "يوجد: There is / There are" },
+  "description": "كيف تقول «يوجد» و«توجد» بالإنجليزية؟ تعلّم `There is` و `There are`، والنفي والسؤال، و `some` و `any`، وأسماء الأماكن في مدينتك.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تستخدم `There is` مع المفرد و `There are` مع الجمع.",
+    "تنفي: `There isn't a bank.` و `There aren't any shops.`",
+    "تسأل وتجيب: `Is there a pharmacy near here? Yes, there is.`",
+    "تسأل عن العدد: `How many schools are there?`",
+    "تسمّي 12 مكانًا في المدينة وتصف حيّك."
+  ],
+  "grammar": {
+    "intro": "في العربية نقول «يوجد بنك في شارعي» أو بالعامية «فيه بنك». في الإنجليزية نقول: `There is a bank in my street.`\n\nكلمة `there` هنا **لا تعني «هناك»** (المكان البعيد)، بل هي جزء من التعبير، ومعنى `There is` كله: «يوجد».\n\nكثير من المتعلمين العرب يترجمون «فيه» حرفيًا فيقولون `It has a bank` أو `In my street have a bank`، وهذا خطأ. سنتعلم اليوم الطريقة الصحيحة.",
+    "steps": [
+      {
+        "title": "There is + مفرد",
+        "body": "نستخدم `There is` مع **الاسم المفرد**، وغالبًا بعده `a` أو `an` كما تعلمنا في الدرس الخامس.\n\nالاختصار الشائع في الكلام: `There's` (تُنطق «ذيرز»).\n\nترتيب الجملة: `There is` + **الشيء** + **المكان**:\n`There is a park in my city.` (يوجد حديقة في مدينتي.)",
+        "examples": [
+          { "en": "There is a bank in my street.", "ar": "يوجد بنك في شارعي." },
+          { "en": "There's a café near my house.", "ar": "يوجد مقهى قرب بيتي." },
+          { "en": "There's an old mosque in the town.", "ar": "يوجد مسجد قديم في البلدة.", "note": "`an` لأن `old` تبدأ بصوت متحرك." },
+          { "en": "There's a cat on the chair.", "ar": "توجد قطة على الكرسي." }
+        ]
+      },
+      {
+        "title": "There are + جمع",
+        "body": "مع **الجمع** نستخدم `There are`، ولا نضع `a` قبل الجمع (تذكّر درس الجمع).\n\nيمكن أن نذكر العدد: `There are two schools.` أو نستخدم `some` (بعض / عدد من) إذا لم نذكر العدد: `There are some shops.`\n\n**لا يوجد** اختصار مكتوب شائع لـ `There are`، فاكتبها كاملة.",
+        "table": [
+          ["Singular (مفرد)", "Plural (جمع)"],
+          ["There is a shop.", "There are three shops."],
+          ["There's a park.", "There are two parks."],
+          ["There's an apple.", "There are some apples."],
+          ["There's a child.", "There are five children."]
+        ],
+        "examples": [
+          { "en": "There are two hospitals in my city.", "ar": "يوجد مستشفيان في مدينتي." },
+          { "en": "There are some restaurants in this street.", "ar": "توجد بعض المطاعم في هذا الشارع." },
+          { "en": "There are twenty students in my class.", "ar": "يوجد عشرون طالبًا في صفّي." },
+          { "en": "There are many people in the market.", "ar": "يوجد كثير من الناس في السوق.", "note": "`people` جمع، فنقول `are`." }
+        ],
+        "tip": "انظر إلى **الاسم الأول** بعد الفعل: إذا كان مفردًا فـ `is`، وإذا كان جمعًا فـ `are`."
+      },
+      {
+        "title": "النفي: There isn't / There aren't",
+        "body": "للنفي نضيف `not` كما في فعل الكينونة:\n\n• `There is not` ← `There isn't` + `a/an` + مفرد\n• `There are not` ← `There aren't` + `any` + جمع\n\nكلمة `any` في النفي تعني «أيّ»: `There aren't any shops.` (لا توجد أي محلات.)\n\nتذكّر: `some` في الإثبات، و `any` في النفي والسؤال.",
+        "examples": [
+          { "en": "There isn't a hospital in my village.", "ar": "لا يوجد مستشفى في قريتي." },
+          { "en": "There isn't an airport in our town.", "ar": "لا يوجد مطار في بلدتنا." },
+          { "en": "There aren't any cafés in this street.", "ar": "لا توجد أي مقاهٍ في هذا الشارع." },
+          { "en": "There aren't many trees here.", "ar": "لا يوجد أشجار كثيرة هنا." }
+        ]
+      },
+      {
+        "title": "السؤال والإجابة القصيرة",
+        "body": "للسؤال **نقدّم** `is` أو `are` على `there`:\n\n`There is a bank.` ← `Is there a bank?`\n`There are some shops.` ← `Are there any shops?`\n\nوالإجابة القصيرة:\n• `Yes, there is.` / `No, there isn't.`\n• `Yes, there are.` / `No, there aren't.`\n\n**مهم:** في الإجابة بنعم لا نختصر: `Yes, there is` وليس `Yes, there's`، تمامًا مثل `Yes, I am`.",
+        "examples": [
+          { "en": "Is there a pharmacy near here? Yes, there is.", "ar": "هل توجد صيدلية قريبة من هنا؟ نعم." },
+          { "en": "Is there a bus stop in this street? No, there isn't.", "ar": "هل توجد محطة حافلات في هذا الشارع؟ لا." },
+          { "en": "Are there any good restaurants here? Yes, there are.", "ar": "هل توجد مطاعم جيدة هنا؟ نعم." },
+          { "en": "Are there any parks in your town? No, there aren't.", "ar": "هل توجد حدائق في بلدتك؟ لا." }
+        ]
+      },
+      {
+        "title": "How many… are there?",
+        "body": "للسؤال عن **العدد** نقول: `How many` + **اسم جمع** + `are there`؟\n\n`How many students are there in your class?` (كم طالبًا يوجد في صفك؟)\n\nلاحظ: بعد `How many` يأتي الاسم **جمعًا** دائمًا، عكس العربية التي تقول «كم طالبًا» بالمفرد.\n\nوالإجابة: `There are 25.` أو `There's one.` إذا كان العدد واحدًا.",
+        "examples": [
+          { "en": "How many banks are there in your street? There are two.", "ar": "كم بنكًا يوجد في شارعك؟ يوجد اثنان." },
+          { "en": "How many children are there in the park? There are ten.", "ar": "كم طفلًا يوجد في الحديقة؟ يوجد عشرة." },
+          { "en": "How many schools are there? There's only one.", "ar": "كم مدرسة توجد؟ توجد واحدة فقط." }
+        ]
+      },
+      {
+        "title": "There is أم It is؟",
+        "body": "• `There is` تُخبر أن الشيء **موجود** (لأول مرة).\n• `It is` تصف شيئًا **ذكرناه** من قبل.\n\n`There's a park near my house. It's very big.`\n(توجد حديقة قرب بيتي. **هي** كبيرة جدًا.)\n\nوبالطريقة نفسها: `There are two shops. They're new.`",
+        "examples": [
+          { "en": "There's a supermarket in my street. It's open every day.", "ar": "يوجد سوبرماركت في شارعي. إنه مفتوح كل يوم." },
+          { "en": "There are two cafés. They're small.", "ar": "يوجد مقهيان. إنهما صغيران." },
+          { "en": "There's a new library. It's beautiful.", "ar": "توجد مكتبة جديدة. إنها جميلة." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "صوت th في there",
+      "sound": "/ð/",
+      "body": "`there` تبدأ بصوت **«ذ»** العربي تمامًا، وليس «د» أو «ز». ضع طرف لسانك بين أسنانك وقل «ذير». الخبر الجيد: هذا الصوت موجود في العربية، فاستفد منه!",
+      "examples": [
+        { "en": "there", "ar": "يوجد / هناك" },
+        { "en": "There's a bank.", "ar": "يوجد بنك." },
+        { "en": "There are three.", "ar": "يوجد ثلاثة." }
+      ]
+    },
+    {
+      "title": "There's و There are في الكلام السريع",
+      "body": "في الكلام الطبيعي تُنطق `There's a` متصلة «ذيرزَ»، و `There are` تُنطق «ذيرَر» بسرعة. لا تتوقف بين الكلمات.",
+      "examples": [
+        { "en": "There's a park.", "ar": "توجد حديقة." },
+        { "en": "There are some shops.", "ar": "توجد بعض المحلات." },
+        { "en": "Is there a café?", "ar": "هل يوجد مقهى؟" }
+      ]
+    },
+    {
+      "title": "تنغيم السؤال: Is there…?",
+      "body": "في أسئلة نعم/لا يرتفع الصوت في **آخر** السؤال: `Is there a bank near here? ↗`. أما الإجابة فينزل فيها الصوت: `Yes, there is. ↘`",
+      "examples": [
+        { "en": "Is there a pharmacy near here?", "ar": "هل توجد صيدلية قريبة؟" },
+        { "en": "Are there any shops?", "ar": "هل توجد محلات؟" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It has a bank in my street.",
+      "right": "There is a bank in my street.",
+      "why": "ترجمة حرفية لـ «فيه بنك». لقول «يوجد» نستخدم `There is` وليس `it has`."
+    },
+    {
+      "wrong": "In my city have two parks.",
+      "right": "There are two parks in my city.",
+      "why": "الجملة تبدأ بـ `There are` ثم الشيء ثم المكان. الفعل `have` لا يعني «يوجد»."
+    },
+    {
+      "wrong": "There is two banks.",
+      "right": "There are two banks.",
+      "why": "`banks` جمع، فنستخدم `are`."
+    },
+    {
+      "wrong": "There is bank near here.",
+      "right": "There is a bank near here.",
+      "why": "الاسم المفرد المعدود يحتاج `a` أو `an`."
+    },
+    {
+      "wrong": "There aren't some shops.",
+      "right": "There aren't any shops.",
+      "why": "في النفي والسؤال نستخدم `any` لا `some`."
+    },
+    {
+      "wrong": "Is there a café? Yes, there's.",
+      "right": "Is there a café? Yes, there is.",
+      "why": "لا نختصر في آخر الإجابة القصيرة بنعم."
+    },
+    {
+      "wrong": "How many school are there?",
+      "right": "How many schools are there?",
+      "why": "بعد `How many` يأتي الاسم جمعًا."
+    }
+  ],
+  "vocabulary": [
+    { "word": "bank", "ipa": "/bæŋk/", "ar": "بنك / مصرف", "pos": "noun", "emoji": "🏦", "example": { "en": "There's a bank in my street.", "ar": "يوجد بنك في شارعي." } },
+    { "word": "park", "ipa": "/pɑːrk/", "ar": "حديقة عامة", "pos": "noun", "emoji": "🌳", "example": { "en": "There's a big park in the city.", "ar": "توجد حديقة كبيرة في المدينة." } },
+    { "word": "shop", "ipa": "/ʃɑːp/", "ar": "محل / دكان", "pos": "noun", "emoji": "🏪", "example": { "en": "There are some shops near here.", "ar": "توجد بعض المحلات قرب هنا." } },
+    { "word": "supermarket", "ipa": "/ˈsuːpərmɑːrkɪt/", "ar": "سوبرماركت / متجر كبير", "pos": "noun", "emoji": "🛒", "example": { "en": "Is there a supermarket near your house?", "ar": "هل يوجد سوبرماركت قرب بيتك؟" } },
+    { "word": "hospital", "ipa": "/ˈhɑːspɪtl/", "ar": "مستشفى", "pos": "noun", "emoji": "🏥", "example": { "en": "There isn't a hospital in my village.", "ar": "لا يوجد مستشفى في قريتي." } },
+    { "word": "pharmacy", "ipa": "/ˈfɑːrməsi/", "ar": "صيدلية", "pos": "noun", "emoji": "💊", "example": { "en": "The pharmacy opens at nine.", "ar": "تفتح الصيدلية في التاسعة." } },
+    { "word": "mosque", "ipa": "/mɑːsk/", "ar": "مسجد", "pos": "noun", "emoji": "🕌", "example": { "en": "There's a beautiful mosque in my town.", "ar": "يوجد مسجد جميل في بلدتي." } },
+    { "word": "school", "ipa": "/skuːl/", "ar": "مدرسة", "pos": "noun", "emoji": "🏫", "example": { "en": "There are two schools in our area.", "ar": "توجد مدرستان في منطقتنا." } },
+    { "word": "restaurant", "ipa": "/ˈrestrɑːnt/", "ar": "مطعم", "pos": "noun", "emoji": "🍽️", "example": { "en": "There's a good restaurant on this street.", "ar": "يوجد مطعم جيد في هذا الشارع." } },
+    { "word": "café", "ipa": "/kæˈfeɪ/", "ar": "مقهى", "pos": "noun", "emoji": "☕", "example": { "en": "I drink coffee in a small café.", "ar": "أشرب القهوة في مقهى صغير." } },
+    { "word": "library", "ipa": "/ˈlaɪbreri/", "ar": "مكتبة عامة (للاستعارة)", "pos": "noun", "emoji": "📚", "example": { "en": "There are many books in the library.", "ar": "توجد كتب كثيرة في المكتبة." } },
+    { "word": "bus stop", "ipa": "/ˈbʌs stɑːp/", "ar": "محطة حافلات", "pos": "noun", "emoji": "🚏", "example": { "en": "Is there a bus stop near here?", "ar": "هل توجد محطة حافلات قريبة؟" } },
+    { "word": "street", "ipa": "/striːt/", "ar": "شارع", "pos": "noun", "emoji": "🛣️", "example": { "en": "My street is quiet.", "ar": "شارعي هادئ." } },
+    { "word": "near", "ipa": "/nɪr/", "ar": "قريب من / بالقرب من", "pos": "prep", "emoji": "📍", "example": { "en": "There's a park near my school.", "ar": "توجد حديقة قرب مدرستي." } }
+  ],
+  "listening": {
+    "title": "Is there a pharmacy near here?",
+    "intro": "سائح يسأل امرأة في الشارع عن الأماكن القريبة. استمع ولاحظ `Is there` و `Are there` والإجابات القصيرة.",
+    "lines": [
+      { "speaker": "Tourist", "en": "Excuse me. Is there a pharmacy near here?", "ar": "عفوًا. هل توجد صيدلية قريبة من هنا؟" },
+      { "speaker": "Woman", "en": "Yes, there is. It's in Park Street, next to the bank.", "ar": "نعم. إنها في شارع بارك، بجانب البنك." },
+      { "speaker": "Tourist", "en": "Thank you. And are there any restaurants?", "ar": "شكرًا. وهل توجد مطاعم؟" },
+      { "speaker": "Woman", "en": "Yes, there are two restaurants and a small café.", "ar": "نعم، يوجد مطعمان ومقهى صغير." },
+      { "speaker": "Tourist", "en": "Great! Is there a supermarket, too?", "ar": "رائع! وهل يوجد سوبرماركت أيضًا؟" },
+      { "speaker": "Woman", "en": "No, there isn't. But there are some small shops.", "ar": "لا. لكن توجد بعض المحلات الصغيرة." },
+      { "speaker": "Tourist", "en": "OK. Thanks a lot!", "ar": "حسنًا. شكرًا جزيلًا!" },
+      { "speaker": "Woman", "en": "You're welcome.", "ar": "عفوًا." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Is there a pharmacy near here?", "options": ["Yes, there is.", "No, there isn't.", "Yes, there are.", "No, there aren't."], "answer": 0 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many restaurants are there?", "options": ["One", "Two", "Three", "There aren't any."], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What isn't there?", "options": ["A café", "A bank", "A supermarket", "Small shops"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "My neighbourhood",
+    "intro": "يوسف يصف الحيّ الذي يسكن فيه. اقرأ ولاحظ متى يستخدم `There is` ومتى يستخدم `There are`.",
+    "paragraphs": [
+      { "en": "My name is Youssef. I live in a small town in Morocco. I love my neighbourhood.", "ar": "اسمي يوسف. أعيش في بلدة صغيرة في المغرب. أحب حيّي." },
+      { "en": "There's a big mosque and there are three cafés. There's also a bakery. The bread is very good!", "ar": "يوجد مسجد كبير وثلاثة مقاهٍ. ويوجد أيضًا مخبز. الخبز لذيذ جدًا!" },
+      { "en": "There are two schools, but there isn't a hospital. The hospital is in the city.", "ar": "توجد مدرستان، لكن لا يوجد مستشفى. المستشفى في المدينة." },
+      { "en": "There aren't any big supermarkets, but there are some small shops. They open at eight in the morning.", "ar": "لا توجد أي متاجر كبيرة، لكن توجد بعض المحلات الصغيرة. تفتح في الثامنة صباحًا." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "How many cafés are there?", "options": ["One", "Two", "Three", "There aren't any."], "answer": 2 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Is there a hospital in Youssef's town?", "options": ["Yes, there is.", "No, there isn't.", "Yes, there are two.", "We don't know."], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "When do the small shops open?", "options": ["At seven", "At eight", "At nine", "At ten"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "تخيّل أن سائحًا يسألك عن مدينتك. أجب عن الأسئلة بجمل كاملة، ثم **صِف شارعك في 4 جمل** بصوت عالٍ.",
+    "prompts": [
+      { "question": { "en": "Is there a park near your house?", "ar": "هل توجد حديقة قرب بيتك؟" }, "model": { "en": "Yes, there is. It's very big.", "ar": "نعم. إنها كبيرة جدًا." } },
+      { "question": { "en": "Are there any good restaurants in your town?", "ar": "هل توجد مطاعم جيدة في بلدتك؟" }, "model": { "en": "Yes, there are some good restaurants.", "ar": "نعم، توجد بعض المطاعم الجيدة." } },
+      { "question": { "en": "How many students are there in your class?", "ar": "كم طالبًا يوجد في صفك؟" }, "model": { "en": "There are fifteen students.", "ar": "يوجد خمسة عشر طالبًا." } },
+      { "question": { "en": "Is there a hospital in your street?", "ar": "هل يوجد مستشفى في شارعك؟" }, "model": { "en": "No, there isn't. But there's a pharmacy.", "ar": "لا. لكن توجد صيدلية." } }
+    ],
+    "phrases": [
+      { "en": "Excuse me. Is there a bank near here?", "ar": "عفوًا. هل يوجد بنك قريب من هنا؟" },
+      { "en": "Is there a bus stop near here?", "ar": "هل توجد محطة حافلات قريبة؟" },
+      { "en": "Sorry, I don't know.", "ar": "آسف، لا أعرف." },
+      { "en": "Thanks a lot!", "ar": "شكرًا جزيلًا!" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. انطق `there` بصوت «ذ» الواضح، وارفع صوتك في آخر السؤال. كرّر 5 مرات ثم سجّل صوتك وقارن.",
+    "lines": [
+      { "en": "Excuse me. Is there a pharmacy near here?", "ar": "عفوًا. هل توجد صيدلية قريبة من هنا؟" },
+      { "en": "Yes, there is. It's next to the bank.", "ar": "نعم. إنها بجانب البنك." },
+      { "en": "There are two restaurants and a small café.", "ar": "يوجد مطعمان ومقهى صغير." },
+      { "en": "There isn't a supermarket.", "ar": "لا يوجد سوبرماركت." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل على الأقل** تصف حيّك أو شارعك. استخدم `There is` و `There are`، وجملة نفي واحدة على الأقل (`There isn't` أو `There aren't any`)، وجملة واحدة مع `It's` أو `They're` تصف مكانًا.",
+    "model": [
+      { "en": "I live in a quiet street in Amman.", "ar": "أعيش في شارع هادئ في عمّان." },
+      { "en": "There's a small mosque and a bakery.", "ar": "يوجد مسجد صغير ومخبز." },
+      { "en": "There are three shops. They're open every day.", "ar": "توجد ثلاثة محلات. إنها مفتوحة كل يوم." },
+      { "en": "There isn't a park, but there's a big school.", "ar": "لا توجد حديقة، لكن توجد مدرسة كبيرة." },
+      { "en": "There aren't any restaurants in my street.", "ar": "لا توجد أي مطاعم في شارعي." }
+    ],
+    "checklist": [
+      "استخدمت `There is` مع المفرد و `There are` مع الجمع.",
+      "وضعت `a` أو `an` قبل الاسم المفرد: `There's a bank`.",
+      "استخدمت `any` في النفي: `There aren't any…`.",
+      "لم أكتب `It has` أو `have` بمعنى «يوجد»."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اكتب is أو are", "sentence": "There ___ a bank in my street.", "answers": ["is"], "bank": ["is", "are"], "translation": "يوجد بنك في شارعي." },
+    { "id": "p2", "type": "fill", "prompt": "اكتب is أو are", "sentence": "There ___ two parks in the city.", "answers": ["are"], "bank": ["is", "are"], "translation": "توجد حديقتان في المدينة." },
+    { "id": "p3", "type": "fill", "prompt": "اكتب is أو are", "sentence": "There ___ many people in the market.", "answers": ["are"], "bank": ["is", "are"], "translation": "يوجد كثير من الناس في السوق.", "explanation": "`people` جمع، فنستخدم `are`." },
+    { "id": "p4", "type": "fill", "prompt": "اكتب some أو any", "sentence": "There aren't ___ cafés here.", "answers": ["any"], "bank": ["some", "any"], "translation": "لا توجد أي مقاهٍ هنا.", "explanation": "في النفي نستخدم `any`." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب some أو any", "sentence": "There are ___ shops near my house.", "answers": ["some"], "bank": ["some", "any"], "translation": "توجد بعض المحلات قرب بيتي." },
+    { "id": "p6", "type": "match", "prompt": "صِل الصورة بالمكان", "pairs": [
+      { "left": "🏦", "right": "bank" },
+      { "left": "🏥", "right": "hospital" },
+      { "left": "🕌", "right": "mosque" },
+      { "left": "📚", "right": "library" },
+      { "left": "🚏", "right": "bus stop" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "اختر الإجابة القصيرة الصحيحة", "question": "Is there a café near here? (✓)", "options": ["Yes, there's.", "Yes, there is.", "Yes, it is.", "Yes, there are."], "answer": 1 },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«يوجد مستشفى في مدينتي»:", "options": ["It has a hospital in my city.", "In my city have a hospital.", "There is a hospital in my city.", "There are a hospital in my city."], "answer": 2 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الكلمة الصحيحة", "question": "There's a new library. ___ very beautiful.", "options": ["There's", "It's", "They're", "There are"], "answer": 1, "explanation": "ذكرنا المكتبة من قبل، فنصفها بـ `It's`." },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات لتكوّن سؤالًا", "sentence": "Is there a pharmacy near here?", "translation": "هل توجد صيدلية قريبة من هنا؟" },
+    { "id": "p11", "type": "order", "prompt": "رتّب الكلمات لتكوّن سؤالًا", "sentence": "How many schools are there in your town?", "translation": "كم مدرسة توجد في بلدتك؟" },
+    { "id": "p12", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Are there any parks? No, there ___.", "answers": ["aren't", "are not"], "bank": ["isn't", "aren't", "is", "are"], "translation": "هل توجد حدائق؟ لا." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "is أو are", "sentence": "There ___ an old mosque in my town.", "answers": ["is"] },
+    { "id": "t2", "type": "fill", "prompt": "is أو are", "sentence": "There ___ three restaurants in this street.", "answers": ["are"] },
+    { "id": "t3", "type": "fill", "prompt": "اكتب isn't أو aren't", "sentence": "There ___ any shops in my village.", "answers": ["aren't", "are not"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "___ there a bus stop near here?", "options": ["Is", "Are", "Has", "Have"], "answer": 0 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "How many ___ are there in your class?", "options": ["student", "students", "a student", "the student"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "There are two banks in my street.", "options": ["يوجد بنك في شارعي.", "يوجد بنكان في شارعي.", "لا يوجد بنك في شارعي.", "هل يوجد بنك في شارعي؟"], "answer": 1 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«لا يوجد مطار في بلدتنا»:", "options": ["There isn't an airport in our town.", "There aren't an airport in our town.", "It hasn't an airport in our town.", "There isn't airport in our town."], "answer": 0 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "There are some good restaurants here.", "translation": "توجد بعض المطاعم الجيدة هنا." },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Are there any cafés in your street? (✗)", "options": ["No, there isn't.", "No, there aren't.", "No, they aren't.", "No, it isn't."], "answer": 1 },
+    { "id": "t10", "type": "mcq", "prompt": "اختر الكلمة الصحيحة", "question": "There are two shops. ___ small.", "options": ["They're", "It's", "There's", "There are"], "answer": 0 }
+  ],
+  "summary": {
+    "points": [
+      "«يوجد» = `There is` مع المفرد (`There's a bank`)، و `There are` مع الجمع (`There are two banks`).",
+      "لا تقل `It has` أو `have` بمعنى «يوجد».",
+      "النفي: `There isn't a…` و `There aren't any…`.",
+      "السؤال: `Is there a…?` / `Are there any…?` والإجابة: `Yes, there is.` / `No, there aren't.`",
+      "العدد: `How many` + جمع + `are there?`",
+      "`There is` لذكر وجود الشيء، ثم `It's` أو `They're` لوصفه."
+    ],
+    "phrases": [
+      { "en": "Is there a pharmacy near here?", "ar": "هل توجد صيدلية قريبة من هنا؟" },
+      { "en": "There's a park near my house.", "ar": "توجد حديقة قرب بيتي." },
+      { "en": "There aren't any shops.", "ar": "لا توجد أي محلات." },
+      { "en": "How many students are there?", "ar": "كم طالبًا يوجد؟" }
+    ]
+  }
+}

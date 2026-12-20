@@ -1,0 +1,727 @@
+{
+  "slug": "comparatives-superlatives",
+  "level": "a2",
+  "unit": "shopping-and-comparing",
+  "order": 7,
+  "title": {
+    "en": "Bigger, the Biggest"
+  },
+  "description": "Compare things and people: `cheaper than`, `more expensive than`, `the best`, and `not as good as`.",
+  "explanationLang": "en",
+  "minutes": 50,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Compare two things with short adjectives: `This phone is cheaper than that one.`",
+    "Compare with long adjectives: `This hotel is more comfortable.`",
+    "Say which is number one in a group: `It's the biggest city in the country.`",
+    "Use the irregular forms `better`, `the best`, `worse`, `the worst`.",
+    "Say two things are (not) the same with `as … as`."
+  ],
+  "grammar": {
+    "intro": "When we look at two things, we often want to say which one is **more** (bigger, faster, more expensive). We use a **comparative** for that: `bigger than`.\n\nWhen we look at a group of three or more, we want to say which one is **number one**. We use a **superlative**: `the biggest`.",
+    "steps": [
+      {
+        "title": "Short adjectives: -er and the -est",
+        "body": "For adjectives with **one syllable** (`cheap`, `old`, `fast`), add `-er` to compare two things and `the … -est` for the top of a group.\n\nWe use `than` after the comparative.\n\nWatch the spelling:\n- ends in **-e**: add only `-r / -st` (`nice → nicer → the nicest`)\n- one vowel + one consonant: double the consonant (`big → bigger → the biggest`, `hot → hotter`)\n- two syllables ending in **-y**: change y to i (`happy → happier → the happiest`, `easy → easier`)",
+        "table": [
+          [
+            "Adjective",
+            "Comparative",
+            "Superlative"
+          ],
+          [
+            "cheap",
+            "cheaper than",
+            "the cheapest"
+          ],
+          [
+            "nice",
+            "nicer than",
+            "the nicest"
+          ],
+          [
+            "big",
+            "bigger than",
+            "the biggest"
+          ],
+          [
+            "busy",
+            "busier than",
+            "the busiest"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "My bag is cheaper than your bag."
+          },
+          {
+            "en": "July is hotter than March."
+          },
+          {
+            "en": "Friday is the busiest day in the shop."
+          }
+        ]
+      },
+      {
+        "title": "Long adjectives: more and the most",
+        "body": "For most adjectives with **two or more syllables** (`expensive`, `modern`, `comfortable`, `beautiful`), do not add `-er`. Put `more` or `the most` in front of the adjective.\n\nUse `less` and `the least` for the opposite idea.",
+        "examples": [
+          {
+            "en": "This sofa is more comfortable than that one."
+          },
+          {
+            "en": "It's the most expensive restaurant in town."
+          },
+          {
+            "en": "The bus is less expensive than the train.",
+            "note": "less expensive = cheaper"
+          }
+        ],
+        "tip": "Never use `more` and `-er` together. Say `bigger`, not `more bigger`."
+      },
+      {
+        "title": "Irregular adjectives",
+        "body": "A few very common adjectives are irregular. You must learn them by heart.",
+        "table": [
+          [
+            "Adjective",
+            "Comparative",
+            "Superlative"
+          ],
+          [
+            "good",
+            "better than",
+            "the best"
+          ],
+          [
+            "bad",
+            "worse than",
+            "the worst"
+          ],
+          [
+            "far",
+            "further than",
+            "the furthest"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "This coffee is better than the coffee at work."
+          },
+          {
+            "en": "Yesterday was the worst day of the week."
+          },
+          {
+            "en": "The airport is further than the station."
+          }
+        ]
+      },
+      {
+        "title": "as … as and not as … as",
+        "body": "To say two things are **the same**, use `as + adjective + as`.\n\nTo say the first thing is **less**, use `not as + adjective + as`. Here the adjective does not change.",
+        "examples": [
+          {
+            "en": "My brother is as tall as my father.",
+            "note": "They are the same height."
+          },
+          {
+            "en": "This phone isn't as good as my old one.",
+            "note": "My old phone was better."
+          },
+          {
+            "en": "The red shoes aren't as expensive as the black ones."
+          }
+        ],
+        "tip": "After a superlative we usually say `in` + a place or group: `the best player in the team`, `the tallest building in the world`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "The weak sound of than",
+      "sound": "/ðən/",
+      "body": "In a normal sentence, `than` is not stressed. It sounds like /ðən/, very short. The stress goes on the comparative: `BIGger than`, `CHEAPer than`.",
+      "examples": [
+        {
+          "en": "It's cheaper than the other one."
+        },
+        {
+          "en": "She's older than me."
+        }
+      ]
+    },
+    {
+      "title": "The -er and -est endings",
+      "sound": "/ə/ and /ɪst/",
+      "body": "The `-er` ending is a short, relaxed /ə/ sound. Many speakers do not pronounce the r. The `-est` ending is /ɪst/. Say the final /st/ clearly.",
+      "examples": [
+        {
+          "en": "faster, the fastest"
+        },
+        {
+          "en": "This is the cheapest shop in the city."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "My car is more bigger than yours.",
+      "right": "My car is bigger than yours.",
+      "why": "Use `-er` OR `more`, never both. Short adjectives take `-er`."
+    },
+    {
+      "wrong": "Ahmed is taller from Ali.",
+      "right": "Ahmed is taller than Ali.",
+      "why": "In English the word after a comparative is always `than`, not `from`."
+    },
+    {
+      "wrong": "Cairo is biggest city in Egypt.",
+      "right": "Cairo is the biggest city in Egypt.",
+      "why": "A superlative needs `the` before it."
+    },
+    {
+      "wrong": "This shirt is more cheap.",
+      "right": "This shirt is cheaper.",
+      "why": "`cheap` has one syllable, so add `-er`. Use `more` only with longer adjectives like `expensive`."
+    },
+    {
+      "wrong": "Her English is gooder than mine.",
+      "right": "Her English is better than mine.",
+      "why": "`good` is irregular: `good – better – the best`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "cheap",
+      "ipa": "/tʃiːp/",
+      "pos": "adj",
+      "emoji": "🏷️",
+      "example": {
+        "en": "Fruit is cheap at the market."
+      },
+      "definition": "not costing a lot of money"
+    },
+    {
+      "word": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "pos": "adj",
+      "emoji": "💎",
+      "example": {
+        "en": "This watch is too expensive for me."
+      },
+      "definition": "costing a lot of money"
+    },
+    {
+      "word": "price",
+      "ipa": "/praɪs/",
+      "pos": "noun",
+      "emoji": "💲",
+      "example": {
+        "en": "What's the price of this jacket?"
+      },
+      "definition": "the amount of money you pay for something"
+    },
+    {
+      "word": "quality",
+      "ipa": "/ˈkwɒləti/",
+      "pos": "noun",
+      "emoji": "⭐",
+      "example": {
+        "en": "These shoes are more expensive, but the quality is better."
+      },
+      "definition": "how good or bad something is"
+    },
+    {
+      "word": "comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "pos": "adj",
+      "emoji": "🛋️",
+      "example": {
+        "en": "This chair is more comfortable than the old one."
+      },
+      "definition": "pleasant to wear, sit on or use; not hurting"
+    },
+    {
+      "word": "size",
+      "ipa": "/saɪz/",
+      "pos": "noun",
+      "emoji": "📏",
+      "example": {
+        "en": "Do you have this T-shirt in a bigger size?"
+      },
+      "definition": "how big or small something is, for example small, medium or large"
+    },
+    {
+      "word": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "noun",
+      "emoji": "🔖",
+      "example": {
+        "en": "Students get a 10% discount."
+      },
+      "definition": "an amount of money taken off the usual price"
+    },
+    {
+      "word": "modern",
+      "ipa": "/ˈmɒdn/",
+      "pos": "adj",
+      "emoji": "🏙️",
+      "example": {
+        "en": "The new station is more modern than the old one."
+      },
+      "definition": "new and using the latest ideas or design"
+    }
+  ],
+  "listening": {
+    "title": "Which phone?",
+    "intro": "Omar is in a phone shop. He is asking the shop assistant about two phones, the Nova and the Zen. Listen for the comparatives and superlatives.",
+    "lines": [
+      {
+        "speaker": "Assistant",
+        "en": "Hello, can I help you?"
+      },
+      {
+        "speaker": "Omar",
+        "en": "Yes, I'm looking for a new phone. What's the difference between these two?"
+      },
+      {
+        "speaker": "Assistant",
+        "en": "Well, the Nova is cheaper. It's two hundred dollars. The Zen is three hundred and fifty, but it's faster and the camera is better."
+      },
+      {
+        "speaker": "Omar",
+        "en": "Is the battery bigger too?"
+      },
+      {
+        "speaker": "Assistant",
+        "en": "No, actually the Nova has a bigger battery. It lasts longer."
+      },
+      {
+        "speaker": "Omar",
+        "en": "And which one is the most popular?"
+      },
+      {
+        "speaker": "Assistant",
+        "en": "The Zen is our most popular phone this month. But for the price, the Nova is the best."
+      },
+      {
+        "speaker": "Omar",
+        "en": "I don't take many photos, so I think I'll take the Nova."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Which phone is cheaper?",
+        "options": [
+          "The Zen",
+          "The Nova",
+          "They are the same price",
+          "We don't know"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is better about the Zen?",
+        "options": [
+          "The battery",
+          "The price",
+          "The camera and the speed",
+          "The size"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Omar choose the Nova?",
+        "options": [
+          "He doesn't take many photos.",
+          "It is the most popular phone.",
+          "It is faster than the Zen.",
+          "The assistant tells him to buy it."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": "Three cafes on my street",
+    "intro": "Read the blog post about three cafes. Notice how the writer compares them.",
+    "paragraphs": [
+      {
+        "en": "I often go to the three cafes on my street. They are all good, but each one is different."
+      },
+      {
+        "en": "Cafe Rose is the oldest. It opened in 1985. It is small and quiet, and the coffee is cheaper than in the other two places."
+      },
+      {
+        "en": "Bean House is bigger and more modern. It has fast Wi-Fi, so it is the most popular cafe with students. But it is also the noisiest."
+      },
+      {
+        "en": "Green Cup is the most expensive, but the food is the best. The cakes are delicious. For me, Cafe Rose is the best place to read a book, and Green Cup is the best place for a special lunch."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Where is the coffee the cheapest?",
+        "options": [
+          "Bean House",
+          "Green Cup",
+          "Cafe Rose",
+          "The price is the same everywhere."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why do students like Bean House?",
+        "options": [
+          "It is quiet.",
+          "It has fast Wi-Fi.",
+          "It is the oldest cafe.",
+          "The cakes are delicious."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence is true?",
+        "options": [
+          "Cafe Rose is the most modern cafe.",
+          "Bean House is quieter than Cafe Rose.",
+          "Green Cup is cheaper than Cafe Rose.",
+          "Green Cup is the most expensive cafe."
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30 seconds. Use at least one comparative and one superlative in each answer.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Which is better: living in a city or in a village?"
+        },
+        "model": {
+          "en": "I think a city is better for young people. It's busier and more exciting, and there are more jobs. But a village is quieter and cleaner, and life is cheaper there."
+        }
+      },
+      {
+        "question": {
+          "en": "What is the most beautiful place in your country?"
+        },
+        "model": {
+          "en": "For me, the most beautiful place is the coast in the north. The beaches are cleaner than in the south, and the sea is the bluest I know."
+        }
+      },
+      {
+        "question": {
+          "en": "Compare your phone now with your old phone."
+        },
+        "model": {
+          "en": "My new phone is bigger and faster than my old one. The camera is much better. But it was more expensive, and the battery isn't as good."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Which one is cheaper?"
+      },
+      {
+        "en": "Do you have a bigger size?"
+      },
+      {
+        "en": "It's not as good as the other one."
+      },
+      {
+        "en": "This is the best one for me."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "A2 shadowing: 1) listen once and understand, 2) listen again and repeat each line after the speaker, 3) speak at the same time as the speaker, 4) record yourself and compare. Focus on the weak `than` /ðən/ and the stress on the comparative.",
+    "lines": [
+      {
+        "en": "The Nova is cheaper, but the Zen is faster."
+      },
+      {
+        "en": "The Nova has a bigger battery. It lasts longer."
+      },
+      {
+        "en": "The Zen is our most popular phone this month."
+      },
+      {
+        "en": "For the price, the Nova is the best."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** comparing two places you know: two shops, two cafes or two cities. Use at least three comparatives, one superlative and one `not as … as`. Finish with which place you prefer and why.",
+    "model": [
+      {
+        "en": "There are two supermarkets near my home: City Market and Fresh Shop."
+      },
+      {
+        "en": "City Market is bigger than Fresh Shop, and it is cheaper too."
+      },
+      {
+        "en": "But it is busier, and the queues are longer."
+      },
+      {
+        "en": "Fresh Shop is smaller, but the vegetables are fresher and the staff are friendlier."
+      },
+      {
+        "en": "The bread at City Market isn't as good as the bread at Fresh Shop."
+      },
+      {
+        "en": "Fresh Shop has the best bread in my area, so I prefer it."
+      }
+    ],
+    "checklist": [
+      "Used `than` after every comparative.",
+      "Used `the` before the superlative.",
+      "Did not use `more` with an `-er` adjective.",
+      "Checked the spelling: `bigger`, `easier`, `nicer`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "My brother is ___ than me.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the comparative form of the adjective in brackets.",
+      "sentence": "This bag is ___ (expensive) than that one.",
+      "answers": [
+        "more expensive"
+      ],
+      "explanation": "`expensive` is a long adjective, so we use `more`."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the superlative with the. Use the adjective in brackets.",
+      "sentence": "Today is ___ (hot) day of the year.",
+      "answers": [
+        "the hottest"
+      ],
+      "explanation": "`hot` has one vowel + one consonant, so double the t: `the hottest`."
+    },
+    {
+      "id": "p4",
+      "type": "match",
+      "prompt": "Match each adjective with its comparative.",
+      "pairs": [
+        {
+          "left": "good",
+          "right": "better"
+        },
+        {
+          "left": "bad",
+          "right": "worse"
+        },
+        {
+          "left": "happy",
+          "right": "happier"
+        },
+        {
+          "left": "big",
+          "right": "bigger"
+        },
+        {
+          "left": "far",
+          "right": "further"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Ahmed is more taller than Ali.",
+        "Ahmed is taller from Ali.",
+        "Ahmed is taller than Ali.",
+        "Ahmed is tallest than Ali."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "prompt": "Write the comparative form of the adjective in brackets.",
+      "sentence": "Bananas are ___ (cheap) than mangoes.",
+      "answers": [
+        "cheaper"
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Is this the cheapest phone in the shop?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "This shirt isn't ___ that one. That one is nicer.",
+      "options": [
+        "as nicer than",
+        "nicer as",
+        "so nice than",
+        "as nice as"
+      ],
+      "answer": 3
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Mount Everest is ___ mountain in the world.",
+      "options": [
+        "the higher",
+        "the highest",
+        "highest",
+        "the most high"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Write the comparative form of the adjective in brackets.",
+      "sentence": "My new flat is ___ (big) than my old one.",
+      "answers": [
+        "bigger"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "That was ___ day of my holiday. I loved it!",
+      "options": [
+        "the best",
+        "the better",
+        "the goodest",
+        "best"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the comparative form of the adjective in brackets.",
+      "sentence": "English is ___ (easy) than Chinese for me.",
+      "answers": [
+        "easier"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "The red one is cheaper than the blue one.",
+      "options": [
+        "The red one is the cheapest one.",
+        "The blue one is cheaper than the red one.",
+        "The red one is cheaper than the blue one.",
+        "The red one is as cheap as the blue one."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Find the mistake.",
+      "question": "Which part is wrong? 'My car is more fast than yours.'",
+      "options": [
+        "My car",
+        "more fast",
+        "than",
+        "yours"
+      ],
+      "answer": 1,
+      "explanation": "`fast` is short, so the comparative is `faster`."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Cairo is bigger than Alexandria."
+    },
+    {
+      "id": "t8",
+      "type": "fill",
+      "prompt": "Write the comparative form of the adjective in brackets.",
+      "sentence": "Driving is ___ (dangerous) than walking.",
+      "answers": [
+        "more dangerous"
+      ]
+    }
+  ],
+  "summary": {
+    "points": [
+      "Short adjectives: `cheap → cheaper than → the cheapest`.",
+      "Long adjectives: `expensive → more expensive than → the most expensive`.",
+      "Irregular: `good – better – the best`, `bad – worse – the worst`, `far – further – the furthest`.",
+      "Always `than` after a comparative (not `from`), and `the` before a superlative.",
+      "`as … as` = the same; `not as … as` = less."
+    ],
+    "phrases": [
+      {
+        "en": "Which one is cheaper?"
+      },
+      {
+        "en": "It's more comfortable than the other one."
+      },
+      {
+        "en": "It's the best restaurant in town."
+      },
+      {
+        "en": "It isn't as expensive as I thought."
+      }
+    ]
+  }
+}

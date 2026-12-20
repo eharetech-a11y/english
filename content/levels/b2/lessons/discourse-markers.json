@@ -1,0 +1,817 @@
+{
+  "slug": "discourse-markers",
+  "level": "b2",
+  "unit": "argument",
+  "order": 8,
+  "title": {
+    "en": "Discourse Markers & Cohesion"
+  },
+  "description": "Guide your reader through an argument: use linkers like `however`, `whereas`, `despite`, `as a result` and `in addition` correctly, and connect sentences with reference words so your writing flows.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use discourse markers to add, contrast, show cause and result, and give examples.",
+    "Know the grammar of each linker: `although` + clause, `despite` + noun / `-ing`, `however` + comma.",
+    "Punctuate sentence linkers correctly: `However, …` / `…; however, …`.",
+    "Create cohesion with reference words (`this`, `such`, `the former`, `the latter`) instead of repetition.",
+    "Use spoken markers (`Well`, `Actually`, `Mind you`, `Anyway`) to sound natural in conversation."
+  ],
+  "grammar": {
+    "intro": "**Discourse markers** are words and phrases that show how one idea relates to another: `however` signals contrast, `therefore` signals a result, `for instance` introduces an example.\n\n**Cohesion** is what makes a text hold together. Good writers link sentences with markers, but also with **reference words** (`this`, `these`, `such`) and **synonyms**, so the reader never gets lost.\n\nA text full of `and … and … and` or `but … but` is hard to follow. A text with too many markers in every sentence sounds mechanical. The goal is the right marker, in the right place, with the right grammar.",
+    "steps": [
+      {
+        "title": "Functions of discourse markers",
+        "body": "Group markers by what they do. Learning them in families helps you avoid using the same word again and again.",
+        "table": [
+          [
+            "Function",
+            "Formal / written",
+            "Neutral / spoken"
+          ],
+          [
+            "Adding",
+            "furthermore, moreover, in addition",
+            "also, as well, what's more, besides"
+          ],
+          [
+            "Contrasting",
+            "however, nevertheless, nonetheless, conversely",
+            "but, still, though, then again"
+          ],
+          [
+            "Cause and result",
+            "therefore, consequently, as a result, thus",
+            "so, that's why"
+          ],
+          [
+            "Examples",
+            "for instance, for example, such as, notably",
+            "like, say"
+          ],
+          [
+            "Sequencing",
+            "firstly, subsequently, finally",
+            "first of all, then, after that, in the end"
+          ],
+          [
+            "Concluding",
+            "in conclusion, to sum up, overall",
+            "all in all, basically"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "The course is expensive. However, it is excellent value for money."
+          },
+          {
+            "en": "Prices rose sharply. Consequently, demand fell."
+          }
+        ]
+      },
+      {
+        "title": "Grammar: what comes after the marker?",
+        "body": "Markers that mean the same thing often need **different grammar**. This is the source of many errors.\n\n**Conjunctions** join two clauses in one sentence: `although`, `even though`, `whereas`, `while`, `because`, `since`.\n**Prepositions** are followed by a noun or `-ing`: `despite`, `in spite of`, `because of`, `due to`, `owing to`.\n**Sentence adverbs** connect two separate sentences and are usually followed by a comma: `however`, `nevertheless`, `therefore`, `moreover`.",
+        "table": [
+          [
+            "Meaning",
+            "+ clause",
+            "+ noun / -ing",
+            "New sentence"
+          ],
+          [
+            "contrast",
+            "although it rained",
+            "despite the rain",
+            "However, …"
+          ],
+          [
+            "reason",
+            "because it rained",
+            "because of the rain",
+            "For this reason, …"
+          ],
+          [
+            "result",
+            "so (that) …",
+            "as a result of the rain",
+            "Therefore, …"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Although the hotel was expensive, we enjoyed our stay."
+          },
+          {
+            "en": "Despite the high price, we enjoyed our stay."
+          },
+          {
+            "en": "Despite being expensive, the hotel was worth it."
+          },
+          {
+            "en": "In spite of the fact that it was expensive, we enjoyed our stay.",
+            "note": "Use `the fact that` if you want a clause after `despite` or `in spite of`."
+          }
+        ],
+        "tip": "Never use `although` and `but` together in the same sentence. Choose one: `Although it was late, we continued.` or `It was late, but we continued.`"
+      },
+      {
+        "title": "Punctuation and position",
+        "body": "`however`, `therefore` and `moreover` are **not** conjunctions, so they cannot join two clauses with only a comma. Start a new sentence, or use a semicolon.\n\n✗ `The plan was good, however it failed.`\n✓ `The plan was good. However, it failed.`\n✓ `The plan was good; however, it failed.`\n✓ `The plan was good. It failed, however.`\n\n`whereas` and `while` compare two contrasting facts within one sentence: `My brother loves football, whereas I prefer tennis.`",
+        "examples": [
+          {
+            "en": "Online courses are flexible; on the other hand, they require a lot of self-discipline."
+          },
+          {
+            "en": "The results were, nevertheless, encouraging.",
+            "note": "In formal writing, some markers can move into the middle of the sentence."
+          },
+          {
+            "en": "Cities offer more jobs, whereas rural areas offer a better quality of life."
+          }
+        ]
+      },
+      {
+        "title": "Reference words and the former / the latter",
+        "body": "Cohesion is not only about linkers. Avoid repeating the same noun by pointing back to it.\n\n`this / that / these / those` + a **summary noun**: `this problem`, `these changes`, `such measures`, `this trend`.\n`the former` = the first of two things; `the latter` = the second.\n`it`, `they`, `one`, `do so` replace nouns and verb phrases.",
+        "examples": [
+          {
+            "en": "Many young people cannot afford to buy a home. This problem is particularly serious in large cities.",
+            "note": "`This problem` summarises the whole previous sentence."
+          },
+          {
+            "en": "Governments can raise taxes or cut spending. The former is unpopular, while the latter can harm public services."
+          },
+          {
+            "en": "Some employees would like to work from home, but not all companies allow them to do so."
+          }
+        ],
+        "tip": "Don't use `this` alone when it could be unclear. `This shows…` is weaker than `This increase shows…`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Intonation of sentence-initial markers",
+      "body": "When a marker like `However`, `Actually` or `On the other hand` starts a sentence, it usually forms its own short tone unit with a fall-rise. This signals: wait, something different is coming.",
+      "examples": [
+        {
+          "en": "However, | the results were disappointing."
+        },
+        {
+          "en": "On the other hand, | it's very expensive."
+        },
+        {
+          "en": "Actually, | I don't agree."
+        }
+      ]
+    },
+    {
+      "title": "Stress in multi-word markers",
+      "sound": "/ˌnevəðəˈles/",
+      "body": "In longer markers the main stress usually falls near the end: `neverthe**LESS**`, `on the other **HAND**`, `as a re**SULT**`, `in ad**DI**tion`. Practise them as one smooth unit.",
+      "examples": [
+        {
+          "en": "Nevertheless, we decided to continue."
+        },
+        {
+          "en": "As a result, the project was delayed."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Although the weather was bad, but we went out.",
+      "right": "Although the weather was bad, we went out.",
+      "why": "In English, `although` and `but` do not go together in one sentence. One contrast word is enough."
+    },
+    {
+      "wrong": "The city is crowded and noisy and expensive and I want to move and find a quiet place.",
+      "right": "The city is crowded, noisy and expensive. For this reason, I want to move somewhere quieter.",
+      "why": "Long chains of `and` are acceptable in some languages but sound unplanned in English writing. Break ideas into sentences and show the logical link with a marker."
+    },
+    {
+      "wrong": "Despite it was raining, we played.",
+      "right": "Despite the rain, we played. / Although it was raining, we played.",
+      "why": "`despite` is a preposition: it needs a noun or `-ing`, not a clause."
+    },
+    {
+      "wrong": "I studied hard, however I failed.",
+      "right": "I studied hard. However, I failed. / I studied hard, but I failed.",
+      "why": "`however` cannot join two clauses with a comma. Use a full stop or semicolon, or use `but`."
+    },
+    {
+      "wrong": "Moreover, the price is too high and the quality is poor.",
+      "right": "The service is slow. Moreover, the price is too high and the quality is poor.",
+      "why": "`moreover` adds a point to one already made. It cannot introduce the first point of an argument."
+    },
+    {
+      "wrong": "On the other hand, I think social media is useful.",
+      "right": "On the one hand, social media helps people stay in touch. On the other hand, it can be addictive.",
+      "why": "`on the other hand` introduces a contrasting point, not just a new idea or an opinion. Use `In my view` to give an opinion."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "nevertheless",
+      "ipa": "/ˌnevəðəˈles/",
+      "pos": "adv",
+      "emoji": "↩️",
+      "example": {
+        "en": "The task was difficult. Nevertheless, they finished it on time."
+      },
+      "definition": "despite what has just been said"
+    },
+    {
+      "word": "whereas",
+      "ipa": "/weərˈæz/",
+      "pos": "phrase",
+      "emoji": "⚖️",
+      "example": {
+        "en": "Some people love cities, whereas others prefer the countryside."
+      },
+      "definition": "used to compare two facts and show how they are different"
+    },
+    {
+      "word": "consequently",
+      "ipa": "/ˈkɒnsɪkwəntli/",
+      "pos": "adv",
+      "emoji": "➡️",
+      "example": {
+        "en": "He missed the bus and was consequently late for the interview."
+      },
+      "definition": "as a result"
+    },
+    {
+      "word": "coherent",
+      "ipa": "/kəʊˈhɪərənt/",
+      "pos": "adj",
+      "emoji": "🧩",
+      "example": {
+        "en": "Her argument was clear and coherent."
+      },
+      "definition": "logical and well organised, so it is easy to understand"
+    },
+    {
+      "word": "drawback",
+      "ipa": "/ˈdrɔːbæk/",
+      "pos": "noun",
+      "emoji": "👎",
+      "example": {
+        "en": "The main drawback of remote work is isolation."
+      },
+      "definition": "a disadvantage or problem that makes something less attractive"
+    },
+    {
+      "word": "the latter",
+      "ipa": "/ðə ˈlætə/",
+      "pos": "phrase",
+      "emoji": "2️⃣",
+      "example": {
+        "en": "Of the two options, rent or buy, the latter is more expensive at first."
+      },
+      "definition": "the second of two people or things just mentioned"
+    },
+    {
+      "word": "the former",
+      "ipa": "/ðə ˈfɔːmə/",
+      "pos": "phrase",
+      "emoji": "1️⃣",
+      "example": {
+        "en": "Tea and coffee are both popular, but the former is cheaper here."
+      },
+      "definition": "the first of two people or things just mentioned"
+    },
+    {
+      "word": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pos": "verb",
+      "emoji": "🚆",
+      "example": {
+        "en": "She commutes two hours a day to the city centre."
+      },
+      "definition": "to travel regularly between home and work"
+    },
+    {
+      "word": "productivity",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "pos": "noun",
+      "emoji": "📈",
+      "example": {
+        "en": "Some studies show that productivity increases when people work from home."
+      },
+      "definition": "the amount of work a person or organisation produces in a certain time"
+    }
+  ],
+  "listening": {
+    "title": "Podcast: Is the office dead?",
+    "intro": "Two hosts of a business podcast discuss remote work. Listen to how they use spoken discourse markers to agree, disagree, change topic and add points.",
+    "lines": [
+      {
+        "speaker": "Nadia",
+        "en": "So, today's question: is the office dead? Personally, I think it is. Since I started working from home, my productivity has gone up, and I've saved about ten hours a week on commuting."
+      },
+      {
+        "speaker": "Ben",
+        "en": "Well, I see your point, but I'm not convinced. Actually, several big companies have recently ordered staff back to the office, at least three days a week."
+      },
+      {
+        "speaker": "Nadia",
+        "en": "True. Mind you, a lot of those companies are struggling to make people come. Many employees would rather change jobs than give up working from home."
+      },
+      {
+        "speaker": "Ben",
+        "en": "That's a fair point. Even so, I think young workers lose out. When you're new, you learn so much just by sitting next to experienced colleagues. You can't really do that on a video call."
+      },
+      {
+        "speaker": "Nadia",
+        "en": "I agree to some extent. That said, the office isn't the only solution. Some firms run regular team days, whereas others pay for mentoring programmes online."
+      },
+      {
+        "speaker": "Ben",
+        "en": "Anyway, whatever happens, it's clear that the five-day office week isn't coming back. In other words, the office isn't dead, but it's definitely changed."
+      },
+      {
+        "speaker": "Nadia",
+        "en": "OK, so we've found something we agree on after all!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What benefit of remote work does Nadia mention first?",
+        "options": [
+          "Lower rent",
+          "Higher productivity and less time commuting",
+          "Better mentoring",
+          "More time with colleagues"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is Ben's main concern about remote work?",
+        "options": [
+          "It is too expensive for companies.",
+          "Young workers miss the chance to learn from experienced colleagues.",
+          "People work too many hours.",
+          "Video calls are unreliable."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "When Nadia says 'Mind you, …', what is she doing?",
+        "options": [
+          "Changing the subject completely",
+          "Adding a point that slightly weakens what was just said",
+          "Agreeing completely",
+          "Asking a question"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What do both speakers agree on at the end?",
+        "options": [
+          "The office is completely dead.",
+          "Everyone should return to the office five days a week.",
+          "The office still exists, but the way people use it has changed.",
+          "Mentoring programmes are useless."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "The four-day working week",
+    "intro": "Read this extract from a discursive essay. Notice how each paragraph is held together by discourse markers and reference words such as `this` and `such`.",
+    "paragraphs": [
+      {
+        "en": "In recent years, a growing number of companies have experimented with a four-day working week, in which employees work thirty-two hours for the same salary. Supporters argue that this arrangement improves well-being without reducing output, whereas critics fear it is simply unworkable for many industries."
+      },
+      {
+        "en": "On the one hand, the evidence from trials is encouraging. In one large study involving more than sixty British companies, most firms reported that productivity stayed the same or even rose. Furthermore, staff took fewer sick days and were less likely to resign. Such results suggest that longer hours do not necessarily mean more work gets done."
+      },
+      {
+        "en": "On the other hand, these trials mainly involved office-based businesses. Hospitals, schools and shops, by contrast, need staff to be present every day. For these sectors, a shorter week would mean hiring more people and, consequently, higher costs. In addition, some employees found that they had to squeeze five days of work into four, which actually increased their stress."
+      },
+      {
+        "en": "Overall, the four-day week appears to work well in some sectors but not in others. Rather than a single national policy, therefore, a flexible approach may be the most realistic option. This would allow each industry to find the balance between well-being and efficiency that suits it best."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did most firms in the British study report?",
+        "options": [
+          "Productivity fell sharply.",
+          "Productivity stayed the same or increased.",
+          "Staff took more sick days.",
+          "More employees resigned."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why might a four-day week be difficult for hospitals and schools?",
+        "options": [
+          "Because their staff earn too much",
+          "Because staff need to be present every day, so more people would need to be hired",
+          "Because the trials showed that patients complained",
+          "Because they already work four days a week"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "In paragraph 2, what does 'Such results' refer to?",
+        "options": [
+          "The fears of critics",
+          "Stable or higher productivity, fewer sick days and fewer resignations",
+          "The costs of hiring more people",
+          "The stress of working four long days"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is the writer's conclusion?",
+        "options": [
+          "Every country should introduce a four-day week by law.",
+          "The four-day week is a failed experiment.",
+          "A flexible approach, sector by sector, is probably the most realistic.",
+          "Only hospitals should try the four-day week."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 60–90 seconds. Use spoken discourse markers to organise your answer: start with `Well` or `To be honest`, add points with `What's more`, contrast with `Then again` or `Mind you`, and finish with `So, all in all`.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Would you prefer to work from home or in an office?"
+        },
+        "model": {
+          "en": "Well, to be honest, I'd choose a mix of both. Working from home saves time, and what's more, I can concentrate better without interruptions. Then again, I'd miss chatting with colleagues and sharing ideas face to face. So, all in all, two or three days in the office would be perfect for me."
+        }
+      },
+      {
+        "question": {
+          "en": "Is it better to live in a city or in the countryside?"
+        },
+        "model": {
+          "en": "It depends on your stage of life, really. For young people, cities offer jobs, nightlife and culture. On the other hand, they're expensive and stressful. The countryside, by contrast, is peaceful and cheaper. Mind you, public transport is often terrible there. Personally, I'd live in a city now and move to the country later."
+        }
+      },
+      {
+        "question": {
+          "en": "Should students wear school uniforms?"
+        },
+        "model": {
+          "en": "Actually, I'm in favour of uniforms. First of all, they reduce pressure on families to buy expensive clothes. Besides, they create a sense of belonging. Having said that, I understand why some students feel uniforms limit their self-expression. Even so, I think the advantages outweigh the drawbacks."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Well, I see your point, but…"
+      },
+      {
+        "en": "That's a fair point. Even so, …"
+      },
+      {
+        "en": "Mind you, …"
+      },
+      {
+        "en": "In other words, …"
+      },
+      {
+        "en": "Anyway, to get back to the point, …"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: focus on the short pause and fall-rise after each discourse marker. 1) listen for meaning, 2) mark the markers and pauses, 3) shadow phrase by phrase, 4) shadow at full speed, 5) record and compare. Make `Well`, `Actually` and `Mind you` sound relaxed, not read aloud.",
+    "lines": [
+      {
+        "en": "Well, I see your point, but I'm not convinced."
+      },
+      {
+        "en": "True. Mind you, a lot of those companies are struggling to make people come."
+      },
+      {
+        "en": "That's a fair point. Even so, I think young workers lose out."
+      },
+      {
+        "en": "I agree to some extent. That said, the office isn't the only solution."
+      },
+      {
+        "en": "In other words, the office isn't dead, but it's definitely changed."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a **discursive essay of 220–260 words** with the title: **'Working from home: advantages and disadvantages'**. Organise it in four paragraphs (introduction, advantages, disadvantages, conclusion). Use at least **eight different discourse markers** from at least four families (adding, contrasting, result, examples), and at least **two reference expressions** such as `this trend`, `such problems` or `the latter`.",
+    "model": [
+      {
+        "en": "Since the pandemic, millions of employees have started working from home for at least part of the week. This trend has clear benefits, but it also raises serious concerns."
+      },
+      {
+        "en": "On the one hand, remote work saves time and money. Employees no longer spend hours commuting; as a result, they often have more energy for their work and their families. Furthermore, companies can reduce the cost of office space."
+      },
+      {
+        "en": "On the other hand, working from home can be isolating. Many people, particularly young employees, miss the informal learning that happens in an office. In addition, the line between work and home life can disappear. Such problems can lead to stress and burnout."
+      },
+      {
+        "en": "Despite these drawbacks, I believe remote work is here to stay. Nevertheless, employers should find ways to keep teams connected, for instance by organising regular days in the office."
+      },
+      {
+        "en": "Overall, a hybrid model seems to offer the best of both worlds."
+      }
+    ],
+    "checklist": [
+      "Used at least eight different discourse markers from four families.",
+      "Followed each marker with the correct grammar (`despite` + noun, `although` + clause).",
+      "Never joined two clauses with `, however` and no full stop or semicolon.",
+      "Did not use `although` and `but` in the same sentence.",
+      "Used at least two reference expressions (`this trend`, `such problems`, `the latter`).",
+      "Broke long `and … and` chains into separate, linked sentences.",
+      "Each paragraph has one clear main idea."
+    ],
+    "minSentences": 10
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ the heavy traffic, we arrived on time.",
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Whereas"
+      ],
+      "answer": 1,
+      "explanation": "`the heavy traffic` is a noun phrase, so we need the preposition `despite`."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The product is cheap. ___, it is not very reliable.",
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Because"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with one linker from the box.",
+      "sentence": "My sister is very outgoing, ___ I am quite shy.",
+      "answers": [
+        "whereas",
+        "while"
+      ],
+      "bank": [
+        "whereas",
+        "despite",
+        "therefore",
+        "moreover"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with one linker from the box.",
+      "sentence": "The company lost its biggest client. ___, fifty jobs were cut.",
+      "answers": [
+        "Consequently"
+      ],
+      "bank": [
+        "Consequently",
+        "Although",
+        "Despite",
+        "Whereas"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "In spite ___ the fact that he was tired, he kept working.",
+      "answers": [
+        "of"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each marker with its function.",
+      "pairs": [
+        {
+          "left": "Furthermore",
+          "right": "adding a point"
+        },
+        {
+          "left": "Nevertheless",
+          "right": "contrasting"
+        },
+        {
+          "left": "Therefore",
+          "right": "showing a result"
+        },
+        {
+          "left": "For instance",
+          "right": "giving an example"
+        },
+        {
+          "left": "To sum up",
+          "right": "concluding"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Despite the rain, the concert went ahead."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correctly punctuated?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The plan was good, however it failed.",
+        "The plan was good; however, it failed.",
+        "The plan was good however, it failed.",
+        "The plan was good, however, it failed."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "We considered Lisbon and Prague for our holiday. In the end, we chose ___ because it was by the sea.",
+      "options": [
+        "the former",
+        "the latter",
+        "the other",
+        "the both"
+      ],
+      "answer": 0,
+      "explanation": "Lisbon (mentioned first) is by the sea, so it is `the former`."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ it was very late, they continued the meeting.",
+      "options": [
+        "Despite",
+        "In spite of",
+        "Although",
+        "However"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The flight was cancelled ___ bad weather.",
+      "options": [
+        "because",
+        "due to",
+        "therefore",
+        "although"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with the correct form of the verb in brackets.",
+      "sentence": "Despite ___ (feel) ill, she gave an excellent presentation.",
+      "answers": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "On the one hand, cars are convenient. On the other ___, they cause pollution.",
+      "answers": [
+        "hand"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Nevertheless, the results were encouraging.",
+      "options": [
+        "Nonetheless, the results were encouraging.",
+        "Nevertheless, the results were encouraging.",
+        "Nevertheless, the results weren't encouraging.",
+        "Therefore, the results were encouraging."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Although he trained hard, but he lost the race.",
+        "Despite he trained hard, he lost the race.",
+        "Although he trained hard, he lost the race.",
+        "He trained hard, however he lost the race."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "As a result, many shops had to close."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the best marker.",
+      "question": "The hotel had a great location. ___, the staff were friendly and helpful.",
+      "options": [
+        "In addition",
+        "However",
+        "Consequently",
+        "Whereas"
+      ],
+      "answer": 0,
+      "explanation": "The second sentence adds another positive point, so we need an adding marker."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Group markers by function: adding, contrasting, result, examples, sequencing, concluding.",
+      "`although / whereas / because` + clause; `despite / in spite of / because of / due to` + noun or `-ing`.",
+      "`However`, `Therefore`, `Moreover` start a new sentence or follow a semicolon, and take a comma.",
+      "Never `although … but` in one sentence.",
+      "Build cohesion with reference words: `this problem`, `such measures`, `the former / the latter`.",
+      "Replace long `and … and` chains with shorter sentences linked by the right marker."
+    ],
+    "phrases": [
+      {
+        "en": "On the one hand, … On the other hand, …"
+      },
+      {
+        "en": "Despite this, …"
+      },
+      {
+        "en": "As a result, …"
+      },
+      {
+        "en": "That said, …"
+      }
+    ]
+  }
+}

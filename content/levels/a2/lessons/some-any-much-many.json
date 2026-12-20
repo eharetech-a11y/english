@@ -1,0 +1,743 @@
+{
+  "slug": "some-any-much-many",
+  "level": "a2",
+  "unit": "shopping-and-comparing",
+  "order": 8,
+  "title": {
+    "en": "Some, Any, Much, Many"
+  },
+  "description": "Countable and uncountable nouns, `some` and `any`, `much`, `many` and `a lot of`, and asking `How much…?` and `How many…?`",
+  "explanationLang": "en",
+  "minutes": 50,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Know the difference between countable nouns (`an apple`, `two apples`) and uncountable nouns (`water`, `rice`).",
+    "Use `some` in positive sentences and `any` in negatives and questions.",
+    "Use `many` with plural nouns, `much` with uncountable nouns, and `a lot of` with both.",
+    "Ask `How much…?` and `How many…?`",
+    "Talk about food with containers: `a bottle of water`, `a loaf of bread`."
+  ],
+  "grammar": {
+    "intro": "Some things we can count: one egg, two eggs, three eggs. Other things we cannot count: we don't say 'one water' or 'two rices'.\n\nThis difference is very important in English, because it decides which words we use: `a / an`, `some`, `any`, `much`, `many`.",
+    "steps": [
+      {
+        "title": "Countable and uncountable nouns",
+        "body": "**Countable nouns** have a singular and a plural form. You can use `a / an` and numbers with them: `a banana`, `three bananas`.\n\n**Uncountable nouns** have only one form. You cannot use `a / an` or a plural `-s`. Many foods, drinks and materials are uncountable.\n\nSome words are uncountable in English but countable in other languages: `information`, `advice`, `news`, `money`, `furniture`, `homework`.",
+        "table": [
+          [
+            "Countable",
+            "Uncountable"
+          ],
+          [
+            "an egg, two eggs",
+            "milk, water, juice"
+          ],
+          [
+            "a tomato, tomatoes",
+            "rice, sugar, salt"
+          ],
+          [
+            "a coin, coins",
+            "money"
+          ],
+          [
+            "a chair, chairs",
+            "furniture"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I bought an apple and some bread."
+          },
+          {
+            "en": "Can you give me some information?",
+            "note": "Not `an information` or `informations`."
+          }
+        ],
+        "tip": "To count an uncountable noun, use a container or unit: `a bottle of water`, `a loaf of bread`, `a cup of tea`, `a kilo of rice`, `a piece of advice`."
+      },
+      {
+        "title": "some and any",
+        "body": "Use `some` and `any` with **plural** countable nouns and with **uncountable** nouns.\n\n- `some` → positive sentences\n- `any` → negative sentences and most questions\n\nBut use `some` in **offers** and **requests**, because we expect the answer 'yes'.",
+        "table": [
+          [
+            "",
+            "Plural countable",
+            "Uncountable"
+          ],
+          [
+            "+",
+            "There are some eggs.",
+            "There is some milk."
+          ],
+          [
+            "–",
+            "There aren't any eggs.",
+            "There isn't any milk."
+          ],
+          [
+            "?",
+            "Are there any eggs?",
+            "Is there any milk?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "We don't have any bread."
+          },
+          {
+            "en": "Would you like some tea?",
+            "note": "An offer, so `some`."
+          },
+          {
+            "en": "Can I have some water, please?",
+            "note": "A request, so `some`."
+          }
+        ]
+      },
+      {
+        "title": "much, many and a lot of",
+        "body": "These words talk about a **big quantity**.\n\n- `many` + plural countable nouns: `many shops`, `many people`\n- `much` + uncountable nouns: `much time`, `much money`\n- `a lot of` (or `lots of`) + both: `a lot of shops`, `a lot of money`\n\nWe use `much` mainly in **negatives and questions**. In positive sentences, `a lot of` sounds more natural.",
+        "examples": [
+          {
+            "en": "There aren't many people here today."
+          },
+          {
+            "en": "I don't have much time."
+          },
+          {
+            "en": "She drinks a lot of coffee.",
+            "note": "More natural than `She drinks much coffee.`"
+          }
+        ],
+        "tip": "For a small quantity, use `a few` with plural nouns (`a few apples`) and `a little` with uncountable nouns (`a little sugar`)."
+      },
+      {
+        "title": "How much…? How many…?",
+        "body": "Use `How many` + plural noun to ask about a number. Use `How much` + uncountable noun to ask about a quantity.\n\nWe also use `How much…?` to ask about **price**.",
+        "examples": [
+          {
+            "en": "How many eggs do we need?"
+          },
+          {
+            "en": "How much sugar do you want in your tea?"
+          },
+          {
+            "en": "How much is this bag?",
+            "note": "Asking the price."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "The weak form of some",
+      "sound": "/səm/",
+      "body": "When `some` comes before a noun in a normal sentence, it is not stressed. It sounds like /səm/, very short. The stress goes on the noun: `some BREAD`, `some WAter`.",
+      "examples": [
+        {
+          "en": "I need some bread."
+        },
+        {
+          "en": "Would you like some tea?"
+        }
+      ]
+    },
+    {
+      "title": "Linking in a lot of",
+      "sound": "/əˈlɒtəv/",
+      "body": "Native speakers join the three words together: `a-lot-of` sounds like one word, /əˈlɒtəv/. In fast speech, `of` is just a small /ə/ sound.",
+      "examples": [
+        {
+          "en": "There are a lot of people here."
+        },
+        {
+          "en": "He eats a lot of fruit."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Can you give me some informations?",
+      "right": "Can you give me some information?",
+      "why": "`information` is uncountable in English, so it has no plural `-s`. The same is true for `advice`, `news` and `furniture`."
+    },
+    {
+      "wrong": "Let me give you an advice.",
+      "right": "Let me give you some advice. / Let me give you a piece of advice.",
+      "why": "`advice` is uncountable, so you cannot use `a / an` with it."
+    },
+    {
+      "wrong": "How much apples do you want?",
+      "right": "How many apples do you want?",
+      "why": "`apples` is a plural countable noun, so use `How many`."
+    },
+    {
+      "wrong": "I don't have some money.",
+      "right": "I don't have any money.",
+      "why": "In negative sentences, use `any`, not `some`."
+    },
+    {
+      "wrong": "I have much friends.",
+      "right": "I have a lot of friends.",
+      "why": "`friends` is plural, so `much` is wrong. In positive sentences `a lot of` is the most natural choice."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bottle",
+      "ipa": "/ˈbɒtl/",
+      "pos": "noun",
+      "emoji": "🍾",
+      "example": {
+        "en": "Can you buy a bottle of water?"
+      },
+      "definition": "a glass or plastic container for liquids, with a narrow top"
+    },
+    {
+      "word": "loaf",
+      "ipa": "/ləʊf/",
+      "pos": "noun",
+      "emoji": "🍞",
+      "example": {
+        "en": "We need a loaf of bread for breakfast."
+      },
+      "definition": "bread baked in one piece; the plural is loaves"
+    },
+    {
+      "word": "packet",
+      "ipa": "/ˈpækɪt/",
+      "pos": "noun",
+      "emoji": "📦",
+      "example": {
+        "en": "There's half a packet of pasta in the cupboard."
+      },
+      "definition": "a small paper or plastic box or bag that food is sold in"
+    },
+    {
+      "word": "kilo",
+      "ipa": "/ˈkiːləʊ/",
+      "pos": "noun",
+      "emoji": "⚖️",
+      "example": {
+        "en": "I'd like a kilo of tomatoes, please."
+      },
+      "definition": "a kilogram; 1,000 grams"
+    },
+    {
+      "word": "ingredient",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "pos": "noun",
+      "emoji": "🧂",
+      "example": {
+        "en": "You only need four ingredients for this cake."
+      },
+      "definition": "one of the foods you use to make a dish"
+    },
+    {
+      "word": "shopping list",
+      "ipa": "/ˈʃɒpɪŋ lɪst/",
+      "pos": "noun",
+      "emoji": "📝",
+      "example": {
+        "en": "Don't forget to take the shopping list."
+      },
+      "definition": "a list of things you need to buy"
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "noun",
+      "emoji": "🧊",
+      "example": {
+        "en": "Is there any milk in the fridge?"
+      },
+      "definition": "a cold machine in the kitchen that keeps food fresh"
+    },
+    {
+      "word": "snack",
+      "ipa": "/snæk/",
+      "pos": "noun",
+      "emoji": "🥨",
+      "example": {
+        "en": "A few nuts are a healthy snack."
+      },
+      "definition": "a small amount of food that you eat between meals"
+    }
+  ],
+  "listening": {
+    "title": "What's in the fridge?",
+    "intro": "Sami and Lina want to cook dinner. They are checking what food they have. Listen for `some`, `any`, `much` and `many`.",
+    "lines": [
+      {
+        "speaker": "Sami",
+        "en": "Let's make pasta tonight. Do we have any tomatoes?"
+      },
+      {
+        "speaker": "Lina",
+        "en": "Yes, we have some tomatoes, but not many. Only three."
+      },
+      {
+        "speaker": "Sami",
+        "en": "That's fine. How much pasta is there?"
+      },
+      {
+        "speaker": "Lina",
+        "en": "Not much. Maybe half a packet. We need some more."
+      },
+      {
+        "speaker": "Sami",
+        "en": "Is there any cheese?"
+      },
+      {
+        "speaker": "Lina",
+        "en": "No, there isn't any cheese. And we don't have any milk."
+      },
+      {
+        "speaker": "Sami",
+        "en": "OK, I'll go to the shop. Do we need anything else?"
+      },
+      {
+        "speaker": "Lina",
+        "en": "Yes, buy some bread, please. A loaf of brown bread."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How many tomatoes do they have?",
+        "options": [
+          "None",
+          "Three",
+          "A lot",
+          "Half a kilo"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What don't they have at all?",
+        "options": [
+          "Tomatoes",
+          "Pasta",
+          "Cheese and milk",
+          "Bread and tomatoes"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What kind of bread does Lina want?",
+        "options": [
+          "White bread",
+          "No bread",
+          "Two loaves",
+          "Brown bread"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  "reading": {
+    "title": "Tips for healthy shopping",
+    "intro": "Read the article from a health website. Find the words `some`, `many`, `much`, `a lot of` and `a few`.",
+    "paragraphs": [
+      {
+        "en": "Many people want to eat better, but they don't have much time. Here are some easy tips for your weekly shopping."
+      },
+      {
+        "en": "First, buy a lot of fruit and vegetables. They aren't expensive, and you don't need much time to prepare them. A few bananas and some carrots make a great snack."
+      },
+      {
+        "en": "Second, try to eat less sugar. Many drinks have a lot of sugar in them, so read the label. Water is the best drink, and it is free at home!"
+      },
+      {
+        "en": "Finally, always take a shopping list. Without a list, people buy too many things they don't need and spend too much money."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is the problem for many people?",
+        "options": [
+          "They don't like fruit.",
+          "They don't have much time.",
+          "Vegetables are expensive.",
+          "They can't read labels."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does the text say about drinks?",
+        "options": [
+          "Water is expensive.",
+          "Juice is the best drink.",
+          "Many drinks have a lot of sugar.",
+          "Drinks don't have labels."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What happens when people shop without a list?",
+        "options": [
+          "They buy nothing.",
+          "They eat more fruit.",
+          "They spend less money.",
+          "They buy too many things."
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30 seconds. Try to use `some`, `any`, `much`, `many` or `a lot of` in every answer.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What food is in your fridge right now?"
+        },
+        "model": {
+          "en": "There's some milk and a lot of vegetables. There are a few eggs, but there isn't any cheese. I need to go shopping soon!"
+        }
+      },
+      {
+        "question": {
+          "en": "How much water do you drink every day?"
+        },
+        "model": {
+          "en": "I don't drink much water, maybe four glasses. I drink a lot of tea, though. I know I should drink more water."
+        }
+      },
+      {
+        "question": {
+          "en": "Are there many shops near your home?"
+        },
+        "model": {
+          "en": "Yes, there are a lot of small shops, but there aren't any big supermarkets. There's a bakery where I buy a loaf of bread every morning."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Is there any milk left?"
+      },
+      {
+        "en": "Can I have some water, please?"
+      },
+      {
+        "en": "How much is it?"
+      },
+      {
+        "en": "Not much. / Not many."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "A2 shadowing: 1) listen once and understand, 2) listen again and repeat each line after the speaker, 3) speak at the same time as the speaker, 4) record yourself and compare. Focus on the weak `some` /səm/ and on linking `a lot of`.",
+    "lines": [
+      {
+        "en": "We have some tomatoes, but not many."
+      },
+      {
+        "en": "How much pasta is there?"
+      },
+      {
+        "en": "There isn't any cheese, and we don't have any milk."
+      },
+      {
+        "en": "Buy some bread, please. A loaf of brown bread."
+      }
+    ]
+  },
+  "writing": {
+    "task": "You are going away for the weekend, and a friend is staying in your home. Write a message of **6–8 sentences**. Tell your friend what food there is and isn't in the kitchen, and what they need to buy. Use `some`, `any`, `much`, `many` and at least one container (`a bottle of`, `a packet of`).",
+    "model": [
+      {
+        "en": "Hi Dana, welcome to my flat!"
+      },
+      {
+        "en": "There's some rice in the cupboard and a few eggs in the fridge."
+      },
+      {
+        "en": "There isn't any bread, so please buy a loaf at the bakery on the corner."
+      },
+      {
+        "en": "There isn't much milk either, so you need to buy a bottle."
+      },
+      {
+        "en": "There are a lot of apples in the bowl. Eat as many as you like!"
+      },
+      {
+        "en": "The supermarket isn't far, and it doesn't take much time to walk there."
+      }
+    ],
+    "checklist": [
+      "Used `any` in negative sentences and questions.",
+      "Used `many` only with plural nouns and `much` only with uncountable nouns.",
+      "No `a / an` or plural `-s` with uncountable nouns (`bread`, `milk`, `rice`).",
+      "Used at least one container: `a bottle of`, `a loaf of`, `a packet of`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "Is there ___ milk in the fridge?",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "a"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Complete with some or any.",
+      "sentence": "I'd like ___ water, please.",
+      "answers": [
+        "some"
+      ],
+      "bank": [
+        "some",
+        "any"
+      ],
+      "explanation": "It's a request, so we use `some`."
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "How ___ eggs do we need for the cake?",
+      "options": [
+        "much",
+        "many",
+        "any",
+        "lot"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p4",
+      "type": "match",
+      "prompt": "Match each word with how we use it.",
+      "pairs": [
+        {
+          "left": "many",
+          "right": "with plural nouns: ___ books"
+        },
+        {
+          "left": "much",
+          "right": "with uncountable nouns: ___ time"
+        },
+        {
+          "left": "some",
+          "right": "in positive sentences and offers"
+        },
+        {
+          "left": "any",
+          "right": "in negatives and most questions"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with some or any.",
+      "sentence": "We don't have ___ bread.",
+      "answers": [
+        "any"
+      ],
+      "bank": [
+        "some",
+        "any"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Can you give me an advice?",
+        "Can you give me some advices?",
+        "Can you give me some advice?",
+        "Can you give me many advice?"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "How much sugar do you want?"
+    },
+    {
+      "id": "p8",
+      "type": "fill",
+      "prompt": "Choose the correct words from the bank.",
+      "sentence": "There are ___ people in the shop today. It's very busy.",
+      "answers": [
+        "a lot of",
+        "lots of",
+        "many"
+      ],
+      "bank": [
+        "much",
+        "a lot of"
+      ],
+      "explanation": "`people` is plural, so `much` is wrong."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I don't have ___ money with me.",
+      "options": [
+        "many",
+        "much",
+        "a few",
+        "some"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Complete with some or any.",
+      "sentence": "Are there ___ apples in the bag?",
+      "answers": [
+        "any"
+      ],
+      "bank": [
+        "some",
+        "any"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "How ___ is this jacket? I want to know the price.",
+      "options": [
+        "many",
+        "much",
+        "any",
+        "lot"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Which noun is uncountable?",
+      "options": [
+        "egg",
+        "banana",
+        "rice",
+        "bottle"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "There isn't much milk, but there are some eggs.",
+      "options": [
+        "There isn't any milk, but there are some eggs.",
+        "There's a lot of milk, but there aren't any eggs.",
+        "There isn't much milk, and there aren't many eggs.",
+        "There isn't much milk, but there are some eggs."
+      ],
+      "answer": 3
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "prompt": "Complete with some or any.",
+      "sentence": "Would you like ___ tea?",
+      "answers": [
+        "some"
+      ],
+      "bank": [
+        "some",
+        "any"
+      ],
+      "explanation": "It's an offer, so we use `some`."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "There aren't many shops in my village."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "She has ___ friends at school.",
+      "options": [
+        "much",
+        "a lot of",
+        "any",
+        "a little"
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Countable nouns: `an egg`, `two eggs`. Uncountable nouns: `milk`, `rice`, `money`, `advice`, `information` (no `a`, no `-s`).",
+      "`some` in positive sentences, offers and requests; `any` in negatives and most questions.",
+      "`many` + plural nouns, `much` + uncountable nouns, `a lot of` + both.",
+      "`How many` + plural noun; `How much` + uncountable noun or price.",
+      "Count uncountable things with containers: `a bottle of water`, `a loaf of bread`."
+    ],
+    "phrases": [
+      {
+        "en": "Is there any milk in the fridge?"
+      },
+      {
+        "en": "Would you like some tea?"
+      },
+      {
+        "en": "How many do you need?"
+      },
+      {
+        "en": "I don't have much time."
+      }
+    ]
+  }
+}

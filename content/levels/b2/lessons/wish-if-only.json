@@ -1,0 +1,796 @@
+{
+  "slug": "wish-if-only",
+  "level": "b2",
+  "unit": "hypotheticals",
+  "order": 2,
+  "title": {
+    "en": "Wish & If Only"
+  },
+  "description": "Express wishes, regrets and complaints: `I wish I had more time`, `If only I hadn't said that` and `I wish you would stop interrupting`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `wish` + past simple for present situations you want to be different: `I wish I lived nearer.`",
+    "Use `wish` + past perfect for past regrets: `I wish I had studied harder.`",
+    "Use `wish` + `would` to complain about other people's behaviour: `I wish you would listen.`",
+    "Use `wish` + `could` for abilities you don't have: `I wish I could swim.`",
+    "Use `if only` for stronger, more emotional wishes, and know when to use `hope` instead."
+  ],
+  "grammar": {
+    "intro": "When we use `wish`, we talk about situations that are **unreal**: things we would like to be different but which are not. Just as in conditionals, English shows this unreality by moving the verb **one step back in time**.\n\n`If only` works in exactly the same way, but it sounds stronger and more emotional, a bit like a sigh. It is often followed by an exclamation mark in writing.\n\nOne golden rule: `wish` is for unreal situations. For real possibilities in the future, use `hope`.",
+    "steps": [
+      {
+        "title": "Present wishes: wish + past simple",
+        "body": "To talk about a present situation you are unhappy with, use **wish + past simple** (or past continuous). The meaning is present, even though the form is past.\n\nWith `be`, use `were` for all persons in careful speech and writing (`I wish I were`, `I wish he were`). `was` is common in informal speech.",
+        "table": [
+          [
+            "Reality (now)",
+            "Wish"
+          ],
+          [
+            "I live far from work.",
+            "I wish I lived closer to work."
+          ],
+          [
+            "I don't have a car.",
+            "I wish I had a car."
+          ],
+          [
+            "It's raining.",
+            "I wish it weren't raining."
+          ],
+          [
+            "I'm not tall.",
+            "If only I were taller!"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I wish I knew the answer.",
+            "note": "Reality: I don't know it."
+          },
+          {
+            "en": "She wishes she weren't so busy."
+          }
+        ]
+      },
+      {
+        "title": "Past regrets: wish + past perfect",
+        "body": "To express regret about the past, use **wish + past perfect** (`had` + past participle). The situation is finished and cannot be changed.",
+        "examples": [
+          {
+            "en": "I wish I had listened to my parents.",
+            "note": "Reality: I didn't listen."
+          },
+          {
+            "en": "If only we hadn't sold the house!",
+            "note": "Reality: we sold it, and now we regret it."
+          },
+          {
+            "en": "He wishes he had taken the job in Doha."
+          }
+        ]
+      },
+      {
+        "title": "Abilities: wish + could",
+        "body": "Use **wish + could** for abilities you don't have now, or for things that are impossible at the moment. For past abilities, use **wish + could have + participle**.",
+        "examples": [
+          {
+            "en": "I wish I could speak Spanish."
+          },
+          {
+            "en": "I wish I could come to your wedding, but I'll be abroad."
+          },
+          {
+            "en": "I wish I could have said goodbye to him.",
+            "note": "Past: it wasn't possible."
+          }
+        ]
+      },
+      {
+        "title": "Complaints: wish + would",
+        "body": "Use **wish + would** to complain about something annoying that another person (or thing) does, and that you want them to change. It often sounds impatient or critical.\n\nYou **cannot** use `wish + would` about yourself: not `I wish I would…`. Use `wish + could` or `wish + past simple` instead.",
+        "examples": [
+          {
+            "en": "I wish you would stop checking your phone during dinner."
+          },
+          {
+            "en": "I wish the neighbours wouldn't play loud music at night."
+          },
+          {
+            "en": "I wish it would stop raining.",
+            "note": "A complaint about the weather."
+          }
+        ],
+        "tip": "Compare: `I wish he was more patient` (his character) vs `I wish he would be more patient` (I want him to change his behaviour)."
+      },
+      {
+        "title": "Wish or hope?",
+        "body": "Use `hope` for things that are **possible** and might really happen, usually in the future. `hope` is followed by normal tenses, not by a backshifted verb.",
+        "table": [
+          [
+            "hope (real, possible)",
+            "wish (unreal)"
+          ],
+          [
+            "I hope you pass your exam.",
+            "I wish I had passed my exam."
+          ],
+          [
+            "I hope it's sunny tomorrow.",
+            "I wish it were sunny today."
+          ],
+          [
+            "I hope she calls me.",
+            "I wish she would call me."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I hope you have a great trip!"
+          },
+          {
+            "en": "We wish you a happy new year.",
+            "note": "Fixed expression: wish + person + noun, for greetings."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Stress in if only",
+      "body": "In `if only`, the stress falls strongly on `only`, and the voice often falls at the end of the sentence to show disappointment. Stretch the word slightly for emotional effect.",
+      "examples": [
+        {
+          "en": "If ONLY I'd known!"
+        },
+        {
+          "en": "If ONLY we had more time."
+        }
+      ]
+    },
+    {
+      "title": "Weak forms: I'd and wouldn't",
+      "sound": "/aɪd/",
+      "body": "`I wish I had` usually becomes `I wish I'd` /aɪd/ in speech. The /d/ is very short, so listen for it carefully: it is the only difference between `I wish I knew` (present) and `I wish I'd known` (past).",
+      "examples": [
+        {
+          "en": "I wish I'd known."
+        },
+        {
+          "en": "I wish you wouldn't shout."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I have more free time.",
+      "right": "I wish I had more free time.",
+      "why": "After `wish`, a present situation takes the past simple. Arabic uses a present-tense verb after the word for wishing, so learners often keep the present tense in English."
+    },
+    {
+      "wrong": "I wish you will pass the exam.",
+      "right": "I hope you pass the exam.",
+      "why": "For real future possibilities, use `hope`, not `wish`. A direct translation of the Arabic expression for good wishes often produces this error."
+    },
+    {
+      "wrong": "I wish I didn't eat so much last night.",
+      "right": "I wish I hadn't eaten so much last night.",
+      "why": "`last night` is past, so the regret needs the past perfect: `hadn't eaten`."
+    },
+    {
+      "wrong": "I wish I would be taller.",
+      "right": "I wish I were taller.",
+      "why": "Don't use `wish + would` about yourself or about states. `wish + would` is for complaints about other people's behaviour."
+    },
+    {
+      "wrong": "If only I can drive!",
+      "right": "If only I could drive!",
+      "why": "For abilities, use `could` after `wish` or `if only`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "longing",
+      "ipa": "/ˈlɔːŋɪŋ/",
+      "pos": "noun",
+      "emoji": "💭",
+      "example": {
+        "en": "She felt a deep longing for her childhood home."
+      },
+      "definition": "a strong feeling of wanting something or someone"
+    },
+    {
+      "word": "remorse",
+      "ipa": "/rɪˈmɔːrs/",
+      "pos": "noun",
+      "emoji": "😞",
+      "example": {
+        "en": "He showed no remorse for what he had done."
+      },
+      "definition": "a strong feeling of being sorry for something wrong you have done"
+    },
+    {
+      "word": "missed opportunity",
+      "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+      "pos": "noun",
+      "emoji": "🚪",
+      "example": {
+        "en": "Not applying for that scholarship was a missed opportunity."
+      },
+      "definition": "a chance to do something good that you did not take"
+    },
+    {
+      "word": "get on someone's nerves",
+      "ipa": "/ɡet ɑːn ˈsʌmwʌnz nɜːrvz/",
+      "pos": "phrase",
+      "emoji": "😤",
+      "example": {
+        "en": "His constant whistling really gets on my nerves."
+      },
+      "definition": "to annoy someone a lot"
+    },
+    {
+      "word": "make up for",
+      "ipa": "/meɪk ˈʌp fɔːr/",
+      "pos": "phrase",
+      "emoji": "🔧",
+      "example": {
+        "en": "I'm trying to make up for all the time I wasted at school."
+      },
+      "definition": "to do something good to correct a past mistake or loss"
+    },
+    {
+      "word": "wistful",
+      "ipa": "/ˈwɪstfl/",
+      "pos": "adj",
+      "emoji": "🌅",
+      "example": {
+        "en": "She gave a wistful smile when she talked about her student days."
+      },
+      "definition": "slightly sad because you are thinking about something you cannot have or that is in the past"
+    },
+    {
+      "word": "spontaneous",
+      "ipa": "/spɑːnˈteɪniəs/",
+      "pos": "adj",
+      "emoji": "🎈",
+      "example": {
+        "en": "I wish I were more spontaneous, but I always plan everything."
+      },
+      "definition": "done or acting naturally, without planning"
+    },
+    {
+      "word": "take something for granted",
+      "ipa": "/teɪk ˈsʌmθɪŋ fər ˈɡræntɪd/",
+      "pos": "phrase",
+      "emoji": "🤷",
+      "example": {
+        "en": "We often take our health for granted until we get ill."
+      },
+      "definition": "to not value something because you have always had it"
+    }
+  ],
+  "listening": {
+    "title": "Flatmate frustrations",
+    "intro": "Nadia and her friend Tom are having coffee. Nadia complains about her new flat and talks about a regret. Listen for the different patterns after `wish` and `if only`.",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "You look exhausted. Is everything all right?"
+      },
+      {
+        "speaker": "Nadia",
+        "en": "Not really. I wish I had never moved into that flat. I was so excited about the location that I didn't ask enough questions."
+      },
+      {
+        "speaker": "Tom",
+        "en": "What's the problem? Is it your flatmate?"
+      },
+      {
+        "speaker": "Nadia",
+        "en": "Partly. Marco is lovely, but I wish he would wash his dishes. The kitchen is a disaster every single morning."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Have you talked to him about it?"
+      },
+      {
+        "speaker": "Nadia",
+        "en": "Twice. He apologises and then does exactly the same thing. And the walls are so thin. I wish I could afford a place on my own, but rents in this city are ridiculous."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Couldn't you go back to your old flat?"
+      },
+      {
+        "speaker": "Nadia",
+        "en": "If only! Someone moved in a week after I left. I wish I'd thought about it more carefully instead of making such a spontaneous decision."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Well, I hope things get better soon. Why don't you write a cleaning rota and put it on the fridge?"
+      },
+      {
+        "speaker": "Nadia",
+        "en": "That's actually a good idea. I'll try it tonight."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why did Nadia choose her new flat?",
+        "options": [
+          "Because it was cheap",
+          "Because of its location",
+          "Because her friend lived there",
+          "Because it was very quiet"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What annoys Nadia about Marco?",
+        "options": [
+          "He plays loud music.",
+          "He doesn't pay the rent.",
+          "He doesn't wash his dishes.",
+          "He invites too many guests."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"I wish I could afford a place on my own.\" What does this mean?",
+        "options": [
+          "She can afford it but doesn't want to.",
+          "She can't afford to live alone at the moment.",
+          "She lived alone in the past.",
+          "She is going to move out soon."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why does Tom say \"I hope\" and not \"I wish\" at the end?",
+        "options": [
+          "Because it is more polite",
+          "Because things getting better is a real possibility",
+          "Because he is talking about the past",
+          "Because \"wish\" cannot be used with \"soon\""
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "What people regret most",
+    "intro": "Read the article about a famous book on regrets. Pay attention to how the writer reports people's wishes.",
+    "paragraphs": [
+      {
+        "en": "For several years, Bronnie Ware, an Australian nurse, cared for patients in the last weeks of their lives. She began writing down the regrets they shared with her, and her observations eventually became a best-selling book."
+      },
+      {
+        "en": "The most common regret, she reported, was this: \"I wish I'd had the courage to live a life true to myself, not the life others expected of me.\" Many patients realised too late that they had followed paths chosen by their families or by society rather than their own dreams."
+      },
+      {
+        "en": "The second regret was mostly expressed by men: \"I wish I hadn't worked so hard.\" They had missed their children's childhoods and their partners' company, all for careers that seemed far less important at the end."
+      },
+      {
+        "en": "Others said they wished they had stayed in touch with their friends, or that they had let themselves be happier. Interestingly, very few people regretted the risks they had taken; it was the chances they hadn't taken that weighed on them."
+      },
+      {
+        "en": "The lesson is not that we should live without plans or responsibilities. Rather, it is that we should stop taking our time and our relationships for granted. Instead of saying \"if only\" at the end of our lives, we can make small changes today: calling an old friend, saying no to unnecessary overtime, or finally starting that project we keep postponing."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was Bronnie Ware's job?",
+        "options": [
+          "A psychologist",
+          "A journalist",
+          "A nurse",
+          "A teacher"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was the most common regret?",
+        "options": [
+          "Not earning enough money",
+          "Not living according to their own wishes",
+          "Not travelling enough",
+          "Not finishing their education"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did people rarely regret?",
+        "options": [
+          "The risks they had taken",
+          "Working too hard",
+          "Losing contact with friends",
+          "Missing family time"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is the writer's main message?",
+        "options": [
+          "We should give up our jobs and responsibilities.",
+          "Regrets are impossible to avoid, so we shouldn't worry.",
+          "We should value our time and relationships now.",
+          "Nurses understand life better than other people."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 1–2 minutes. Use a variety of `wish` patterns, explain the reality behind each wish, and say what you would do if it came true.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What do you wish were different about your daily life?"
+        },
+        "model": {
+          "en": "I wish I didn't spend so much time commuting. At the moment it takes me nearly an hour each way. If I lived closer to the office, I could exercise in the mornings. I also wish I could work from home a couple of days a week, but my company is quite traditional."
+        }
+      },
+      {
+        "question": {
+          "en": "Is there anything you regret about your education?"
+        },
+        "model": {
+          "en": "Yes, I wish I had taken English more seriously at school. I only started studying properly when I needed it for work. If only I had started earlier, I would be much more fluent by now. I also wish I'd joined more clubs, because I missed a lot of chances to make friends."
+        }
+      },
+      {
+        "question": {
+          "en": "What habits of other people really annoy you?"
+        },
+        "model": {
+          "en": "Honestly, I wish people wouldn't talk loudly on their phones on public transport. It really gets on my nerves. I also wish drivers would use their indicators more often. It's such a small thing, but it would make the roads much safer."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I really wish I'd known that earlier."
+      },
+      {
+        "en": "If only things were that simple!"
+      },
+      {
+        "en": "It really gets on my nerves when…"
+      },
+      {
+        "en": "Looking back, I wish I had…"
+      },
+      {
+        "en": "I hope it works out for you."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the stressed words and the falling intonation, 3) shadow phrase by phrase, 4) shadow at natural speed, 5) record and compare. Focus on the short `I'd` and the emotional stress on `only`.",
+    "lines": [
+      {
+        "en": "I wish I had never moved into that flat."
+      },
+      {
+        "en": "I wish he would wash his dishes."
+      },
+      {
+        "en": "I wish I could afford a place on my own."
+      },
+      {
+        "en": "If only! Someone moved in a week after I left."
+      },
+      {
+        "en": "I wish I'd thought about it more carefully."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a reflective blog post of **180–220 words** titled \"Things I wish I'd known at eighteen\". Include at least **two present wishes** (`wish` + past simple or `could`), **three past regrets** (`wish` / `if only` + past perfect) and **one complaint** with `wish` + `would`. End with advice for younger readers using `hope`.",
+    "model": [
+      {
+        "en": "When I look back at my eighteen-year-old self, there are quite a few things I wish I had known."
+      },
+      {
+        "en": "First of all, I wish I hadn't chosen my university course just because my friends were doing it."
+      },
+      {
+        "en": "If only someone had told me that it's fine to take a gap year and think things through!"
+      },
+      {
+        "en": "Even now, I wish I had more confidence when I speak in meetings, and I wish I could be less hard on myself."
+      },
+      {
+        "en": "I also wish people would stop asking young adults what they want to do for the rest of their lives, because nobody really knows at that age."
+      },
+      {
+        "en": "If you are eighteen and reading this, I hope you give yourself permission to make mistakes."
+      }
+    ],
+    "checklist": [
+      "Present wishes use the past simple or `could` (`I wish I had`, `I wish I could`).",
+      "Past regrets use the past perfect (`I wish I had done`).",
+      "`wish + would` is used only for complaints about others.",
+      "`hope` (not `wish`) is used for real future possibilities.",
+      "At least one `if only` sentence.",
+      "Varied linking words (`first of all`, `even now`, `also`)."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I wish I ___ how to fix this computer. I'll have to call a technician.",
+      "options": [
+        "know",
+        "knew",
+        "had known",
+        "would know"
+      ],
+      "answer": 1,
+      "explanation": "Present situation: wish + past simple."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "If only I ___ my passport at home! Now I can't board the plane.",
+      "options": [
+        "didn't leave",
+        "don't leave",
+        "hadn't left",
+        "wouldn't leave"
+      ],
+      "answer": 2,
+      "explanation": "The mistake happened in the past: if only + past perfect."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "I wish it ___ (be) the weekend. I'm so tired of work.",
+      "answers": [
+        "were",
+        "was"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "I wish my brother ___ stop borrowing my clothes without asking.",
+      "answers": [
+        "would"
+      ],
+      "bank": [
+        "would",
+        "will",
+        "can"
+      ],
+      "explanation": "A complaint about someone else's behaviour: wish + would."
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with wish or hope.",
+      "sentence": "I ___ you enjoy your holiday in Morocco next week.",
+      "answers": [
+        "hope"
+      ],
+      "bank": [
+        "wish",
+        "hope"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each reality with the correct wish.",
+      "pairs": [
+        {
+          "left": "I can't play the guitar.",
+          "right": "I wish I could play the guitar."
+        },
+        {
+          "left": "I didn't go to the party.",
+          "right": "I wish I had gone to the party."
+        },
+        {
+          "left": "My boss keeps calling me at weekends.",
+          "right": "I wish my boss would stop calling me at weekends."
+        },
+        {
+          "left": "I don't have a garden.",
+          "right": "I wish I had a garden."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I wish I hadn't spent all my savings."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I wish I would have more time.",
+        "I wish I have more time.",
+        "I wish I had more time.",
+        "I wish I will have more time."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the sentence with the same meaning.",
+      "question": "It's a pity I didn't take any photos at the wedding.",
+      "options": [
+        "I wish I took some photos at the wedding.",
+        "I wish I had taken some photos at the wedding.",
+        "I wish I would take some photos at the wedding.",
+        "I hope I took some photos at the wedding."
+      ],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I wish I ___ so much coffee yesterday. I couldn't sleep at all.",
+      "options": [
+        "didn't drink",
+        "hadn't drunk",
+        "wouldn't drink",
+        "don't drink"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "She wishes she ___ speak Japanese. She's moving to Tokyo next year.",
+      "options": [
+        "can",
+        "could",
+        "would",
+        "will"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "I wish I ___ (live) by the sea. I'd go swimming every day.",
+      "answers": [
+        "lived"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "I wish you ___ stop interrupting me when I'm talking!",
+      "answers": [
+        "would"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I wish I'd known about it.",
+      "options": [
+        "I wish I knew about it.",
+        "I wish I'd known about it.",
+        "I wish I know about it.",
+        "I wish I'd know about it."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Good luck with your interview tomorrow. I ___ you get the job!",
+      "options": [
+        "wish",
+        "hope",
+        "would wish",
+        "wished"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "If only we had more time together."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "What is the reality?",
+      "question": "\"I wish I hadn't told her the secret.\"",
+      "options": [
+        "I didn't tell her the secret.",
+        "I told her the secret, and I regret it.",
+        "I want to tell her the secret.",
+        "She told me the secret."
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Present wish: `wish / if only` + past simple: `I wish I had a car.`",
+      "Past regret: `wish / if only` + past perfect: `I wish I had studied.`",
+      "Ability: `wish` + `could`: `I wish I could swim.`",
+      "Complaint about others: `wish` + `would`: `I wish you would listen.` Never `I wish I would`.",
+      "Real future possibility: use `hope`, not `wish`: `I hope you pass.`"
+    ],
+    "phrases": [
+      {
+        "en": "I wish I'd known that earlier."
+      },
+      {
+        "en": "If only I had more time!"
+      },
+      {
+        "en": "I wish you wouldn't do that."
+      },
+      {
+        "en": "I hope everything goes well."
+      }
+    ]
+  }
+}

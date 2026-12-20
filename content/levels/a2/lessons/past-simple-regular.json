@@ -1,0 +1,492 @@
+{
+  "slug": "past-simple-regular",
+  "level": "a2",
+  "unit": "the-past",
+  "order": 1,
+  "title": {
+    "en": "Past Simple: Regular Verbs"
+  },
+  "description": "Talk about finished actions in the past with regular verbs: `I worked`, `She didn't call`, `Did you watch the match?`",
+  "explanationLang": "en",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Make the past simple of regular verbs with `-ed`: `work → worked`.",
+    "Use the spelling rules: `live → lived`, `study → studied`, `stop → stopped`.",
+    "Say the three `-ed` sounds: /t/, /d/ and /ɪd/.",
+    "Make negatives and questions with `did`: `I didn't watch`, `Did you watch?`",
+    "Use past time words: `yesterday`, `last night`, `two days ago`."
+  ],
+  "grammar": {
+    "intro": "We use the **past simple** for actions that **started and finished in the past**.\n\nThe action is over. We often say **when** it happened: `yesterday`, `last week`, `in 2020`.\n\nFor **regular verbs**, we just add `-ed`. The good news: the form is the **same for every person** (`I`, `you`, `he`, `she`, `we`, `they`).",
+    "steps": [
+      {
+        "title": "Positive: verb + -ed",
+        "body": "Add `-ed` to the base verb. There is no `-s` for `he/she/it` in the past.\n\n`I worked`, `he worked`, `they worked`: the verb does not change.",
+        "table": [
+          ["Subject", "Verb", "Example"],
+          ["I / You", "worked", "I worked late yesterday."],
+          ["He / She / It", "worked", "She worked in a bank."],
+          ["We / They", "worked", "They worked at home."]
+        ],
+        "examples": [
+          { "en": "I watched a film last night." },
+          { "en": "She cleaned her room on Saturday." },
+          { "en": "We played football after school." }
+        ]
+      },
+      {
+        "title": "Spelling rules",
+        "body": "Most verbs just take `-ed`, but some verbs change their spelling.",
+        "table": [
+          ["Rule", "Example"],
+          ["Most verbs: + -ed", "walk → walked, open → opened"],
+          ["Ends in -e: + -d", "live → lived, dance → danced"],
+          ["Consonant + y: y → ied", "study → studied, try → tried"],
+          ["Vowel + y: + -ed", "play → played, stay → stayed"],
+          ["Short verb, consonant-vowel-consonant: double + -ed", "stop → stopped, plan → planned"]
+        ],
+        "examples": [
+          { "en": "He studied for three hours." },
+          { "en": "The bus stopped near my house." },
+          { "en": "We stayed at a small hotel." }
+        ],
+        "tip": "Don't double `w`, `x` or `y`: `show → showed`, `fix → fixed`, `enjoy → enjoyed`."
+      },
+      {
+        "title": "Negative: didn't + base verb",
+        "body": "Use `didn't` (did not) + the **base verb**. Do not add `-ed` after `didn't`. `Did` already shows the past.",
+        "table": [
+          ["Positive", "Negative"],
+          ["I watched TV.", "I didn't watch TV."],
+          ["She called me.", "She didn't call me."],
+          ["They arrived on time.", "They didn't arrive on time."]
+        ],
+        "examples": [
+          { "en": "I didn't like the food.", "note": "Not `I didn't liked`." },
+          { "en": "He didn't answer the phone." }
+        ]
+      },
+      {
+        "title": "Questions: Did + subject + base verb?",
+        "body": "Put `Did` at the start. The main verb goes back to its base form.\n\nShort answers: `Yes, I did.` / `No, I didn't.`\n\nWith question words: `What did you watch?` `Where did she work?`",
+        "table": [
+          ["Question", "Short answer"],
+          ["Did you finish your homework?", "Yes, I did."],
+          ["Did he call you?", "No, he didn't."],
+          ["Where did they live?", "They lived in Rabat."]
+        ],
+        "examples": [
+          { "en": "Did you enjoy the party?" },
+          { "en": "What time did the film start?" }
+        ]
+      },
+      {
+        "title": "Past time expressions",
+        "body": "These words tell us the action is finished. They usually go at the **end** or the **start** of the sentence.\n\n`yesterday`, `yesterday morning`, `last night`, `last week`, `last year`, `two days ago`, `an hour ago`, `in 2019`.",
+        "examples": [
+          { "en": "I visited my grandmother last weekend." },
+          { "en": "She moved to Casablanca three years ago." },
+          { "en": "Yesterday morning, we walked to the park." }
+        ],
+        "tip": "We say `last night`, not `yesterday night`. We say `two days ago`, not `before two days`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "The three sounds of -ed",
+      "body": "The spelling is always `-ed`, but there are three sounds.\n\n**/t/** after voiceless sounds like /p/, /k/, /s/, /ʃ/, /tʃ/: `walked`, `stopped`, `washed`.\n**/d/** after voiced sounds and vowels: `played`, `lived`, `opened`.\n**/ɪd/** only after /t/ or /d/: `wanted`, `needed`, `visited`. This adds an extra syllable.",
+      "examples": [
+        { "en": "I walked to work.", "note": "walked = /wɔːkt/, one syllable" },
+        { "en": "She played tennis.", "note": "played = /pleɪd/" },
+        { "en": "We wanted a pizza.", "note": "wanted = /ˈwɒntɪd/, two syllables" }
+      ]
+    },
+    {
+      "title": "Don't add an extra syllable",
+      "sound": "/t/ /d/",
+      "body": "Many learners say `walk-ed` with two syllables. Only verbs ending in a /t/ or /d/ sound get the extra syllable. `Worked` has one syllable: /wɜːkt/.",
+      "examples": [
+        { "en": "I worked, I cooked, I cleaned." },
+        { "en": "He needed help, so I helped him." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I didn't watched the match.",
+      "right": "I didn't watch the match.",
+      "why": "After `didn't`, use the base verb. `Did` already shows the past, so don't add `-ed` again."
+    },
+    {
+      "wrong": "Did you visited Fez?",
+      "right": "Did you visit Fez?",
+      "why": "In questions with `Did`, the main verb is in the base form."
+    },
+    {
+      "wrong": "Yesterday I work all day.",
+      "right": "Yesterday I worked all day.",
+      "why": "The action is finished (`yesterday`), so the verb needs `-ed`. Don't forget it, even when the time word is there."
+    },
+    {
+      "wrong": "I studyed English last year.",
+      "right": "I studied English last year.",
+      "why": "Consonant + `y` changes to `-ied`: `study → studied`."
+    },
+    {
+      "wrong": "She arrived before two hours.",
+      "right": "She arrived two hours ago.",
+      "why": "For a time in the past counted back from now, English uses `ago` after the time: `two hours ago`."
+    },
+    {
+      "wrong": "I was work in a shop.",
+      "right": "I worked in a shop.",
+      "why": "Don't use `was` with a normal verb to make the past. Just add `-ed`."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "yesterday",
+      "ipa": "/ˈjestədeɪ/",
+      "pos": "adv",
+      "emoji": "📅",
+      "example": { "en": "I called my mum yesterday." },
+      "definition": "on the day before today"
+    },
+    {
+      "word": "ago",
+      "ipa": "/əˈɡoʊ/",
+      "pos": "adv",
+      "emoji": "⏪",
+      "example": { "en": "We moved here five years ago." },
+      "definition": "back in time from now; used after a period of time"
+    },
+    {
+      "word": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pos": "verb",
+      "emoji": "🛬",
+      "example": { "en": "The train arrived at six o'clock." },
+      "definition": "to get to a place"
+    },
+    {
+      "word": "stay",
+      "ipa": "/steɪ/",
+      "pos": "verb",
+      "emoji": "🏨",
+      "example": { "en": "We stayed with my uncle for a week." },
+      "definition": "to live in a place for a short time, or to not leave"
+    },
+    {
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "verb",
+      "emoji": "👵",
+      "example": { "en": "I visited my grandparents last Friday." },
+      "definition": "to go and see a person or a place"
+    },
+    {
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "verb",
+      "emoji": "💌",
+      "example": { "en": "She invited us to her wedding." },
+      "definition": "to ask someone to come to a party, a meal or an event"
+    },
+    {
+      "word": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pos": "verb",
+      "emoji": "🧹",
+      "example": { "en": "I tidied my room on Sunday." },
+      "definition": "to make a place clean and put things in the right place"
+    },
+    {
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "pos": "verb",
+      "emoji": "💬",
+      "example": { "en": "We chatted for an hour on the phone." },
+      "definition": "to talk in a friendly, informal way"
+    }
+  ],
+  "listening": {
+    "title": "A quiet Sunday",
+    "intro": "Sara and Karim are talking on Monday morning. Listen for the `-ed` verbs and the questions with `did`.",
+    "lines": [
+      { "speaker": "Karim", "en": "Hi Sara! Did you enjoy your weekend?" },
+      { "speaker": "Sara", "en": "Yes, I did, thanks. It was very quiet. I stayed at home on Sunday." },
+      { "speaker": "Karim", "en": "What did you do?" },
+      { "speaker": "Sara", "en": "I tidied my flat and I cooked a big lunch. My sister visited me in the afternoon." },
+      { "speaker": "Karim", "en": "Nice. Did you watch the match in the evening?" },
+      { "speaker": "Sara", "en": "No, I didn't. I wanted to, but I was tired. I just listened to music. What about you?" },
+      { "speaker": "Karim", "en": "I worked on Saturday, and on Sunday I played football with my cousins." },
+      { "speaker": "Sara", "en": "Did your team win?" },
+      { "speaker": "Karim", "en": "No! We lost three nil." }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where was Sara on Sunday?",
+        "options": ["At work", "At home", "At her sister's house", "At a football match"],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who visited Sara?",
+        "options": ["Karim", "Her cousin", "Her sister", "Her mother"],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why didn't Sara watch the match?",
+        "options": ["She was tired.", "She was at work.", "She doesn't like football.", "Her TV didn't work."],
+        "answer": 0
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What did Karim do on Saturday?",
+        "options": ["He played football.", "He visited Sara.", "He worked.", "He cooked lunch."],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "My first day at work",
+    "intro": "Read Youssef's short story about his first day in a new job. Find all the regular past verbs.",
+    "paragraphs": [
+      { "en": "Last Monday, I started a new job in a hotel in Agadir. I wanted to make a good impression, so I arrived thirty minutes early." },
+      { "en": "My manager, Mrs Alami, showed me the hotel. She introduced me to the other workers, and they smiled and welcomed me." },
+      { "en": "In the morning, I helped at the reception desk. I answered the phone and checked guests in. I was nervous, but I didn't make any big mistakes." },
+      { "en": "After work, I walked home along the beach and called my parents. They asked me a lot of questions. I really enjoyed my first day." }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "When did Youssef start his new job?",
+        "options": ["Last Sunday", "Last Monday", "Yesterday", "Last month"],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why did he arrive early?",
+        "options": ["The bus was early.", "He wanted to make a good impression.", "His manager asked him to.", "He lives near the hotel."],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did he do after work?",
+        "options": ["He went to the reception desk.", "He took a taxi home.", "He walked home and called his parents.", "He had dinner with Mrs Alami."],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question out loud in 2–4 sentences. Use regular past verbs and a time word. Then compare with the model answer.",
+    "prompts": [
+      {
+        "question": { "en": "What did you do last night?" },
+        "model": { "en": "Last night I cooked dinner with my brother. After dinner, we watched a film and I chatted with a friend on the phone." }
+      },
+      {
+        "question": { "en": "Did you study English yesterday?" },
+        "model": { "en": "Yes, I did. I studied for thirty minutes in the morning. I listened to a podcast and learned ten new words." }
+      },
+      {
+        "question": { "en": "Where did you live when you were a child?" },
+        "model": { "en": "I lived in a small village near Meknes. We moved to the city when I was twelve." }
+      }
+    ],
+    "phrases": [
+      { "en": "Did you have a good weekend?" },
+      { "en": "What did you do yesterday?" },
+      { "en": "I stayed at home and relaxed." },
+      { "en": "I didn't do much, really." }
+    ]
+  },
+  "shadowing": {
+    "intro": "Listen to each line, then say it at the same time as the audio. Pay attention to the `-ed` endings: /t/ in `cooked`, /d/ in `stayed`, /ɪd/ in `visited`.",
+    "lines": [
+      { "en": "I stayed at home on Sunday." },
+      { "en": "I tidied my flat and I cooked a big lunch." },
+      { "en": "My sister visited me in the afternoon." },
+      { "en": "I wanted to, but I was tired." }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** about what you did yesterday. Use at least **six regular verbs** in the past simple and **one negative** sentence with `didn't`. Use time words like `in the morning`, `after lunch`, `in the evening`.",
+    "model": [
+      { "en": "Yesterday I started work at eight o'clock." },
+      { "en": "In the morning, I answered emails and talked to my boss." },
+      { "en": "After lunch, I walked to the post office." },
+      { "en": "In the evening, I cooked pasta and watched the news." },
+      { "en": "I didn't study English because I was tired." },
+      { "en": "I tidied the kitchen and I chatted with my sister before bed." }
+    ],
+    "checklist": [
+      "Every finished action has a past verb (`-ed`).",
+      "Checked the spelling: `studied`, `stopped`, `lived`.",
+      "Used the base verb after `didn't`.",
+      "Used at least two time words."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "We ___ (watch) a great film last night.",
+      "answers": ["watched"]
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "She ___ (study) medicine in Rabat.",
+      "answers": ["studied"]
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "The car ___ (stop) in front of the school.",
+      "answers": ["stopped"]
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I ___ the email. I forgot!",
+      "options": ["didn't send", "didn't sent", "not sent", "don't sent"],
+      "answer": 0,
+      "explanation": "`didn't` + base verb: `didn't send`."
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "You want to know about your friend's weekend. You ask:",
+      "options": ["Did you enjoyed your weekend?", "Do you enjoyed your weekend?", "Did you enjoy your weekend?", "You enjoyed your weekend did?"],
+      "answer": 2
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each verb with the sound of its -ed ending.",
+      "pairs": [
+        { "left": "walked", "right": "/t/" },
+        { "left": "played", "right": "/d/" },
+        { "left": "wanted", "right": "/ɪd/" }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "prompt": "Complete with ago, last or yesterday.",
+      "sentence": "I moved to this city three years ___.",
+      "answers": ["ago"],
+      "bank": ["ago", "last", "yesterday"]
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Did you visit your grandparents last weekend?"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "My brother ___ in Spain for two years.",
+      "options": ["live", "lives", "lived", "livd"],
+      "answer": 2
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "They ___ (try) to call you, but your phone was off.",
+      "answers": ["tried"]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ she answer your message?",
+      "options": ["Does", "Did", "Was", "Do"],
+      "answer": 1
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Make the sentence negative. Write two words.",
+      "sentence": "He played tennis. → He ___ tennis.",
+      "answers": ["didn't play", "did not play"]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "We visited the museum last week.",
+      "options": ["We visit the museum last week.", "We visited the museum last week.", "We visited the museum this week.", "We'll visit the museum next week."],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["I arrived before two days.", "I arrived two days ago.", "I arrived ago two days.", "I arrive two days ago."],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "prompt": "Choose the verb with an extra syllable /ɪd/.",
+      "question": "Which -ed ending sounds like /ɪd/?",
+      "options": ["cooked", "cleaned", "needed", "washed"],
+      "answer": 2
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I didn't like the food at the party."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Past simple = a finished action in the past: `I worked yesterday.`",
+      "Regular verbs: add `-ed`. Same form for all persons.",
+      "Spelling: `live → lived`, `study → studied`, `play → played`, `stop → stopped`.",
+      "Negative and questions: `didn't` / `Did` + **base verb**: `I didn't watch`, `Did you watch?`",
+      "Three sounds: /t/ `walked`, /d/ `played`, /ɪd/ `wanted`.",
+      "Time words: `yesterday`, `last night`, `two days ago` (not `before two days`)."
+    ],
+    "phrases": [
+      { "en": "Did you have a good weekend?" },
+      { "en": "I stayed at home and relaxed." },
+      { "en": "I didn't watch the match." },
+      { "en": "We moved here three years ago." }
+    ]
+  }
+}

@@ -1,0 +1,794 @@
+{
+  "slug": "participle-clauses",
+  "level": "b2",
+  "unit": "advanced-structures",
+  "order": 6,
+  "title": {
+    "en": "Participle Clauses"
+  },
+  "description": "Say more with fewer words: use `-ing`, `-ed` and `having + past participle` clauses to give reasons, show time and describe nouns in a concise, natural style.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Replace a relative clause with a participle: `the man standing by the door`, `a report written in 2020`.",
+    "Use participle clauses for time and reason: `Feeling tired, she went to bed early.`",
+    "Show that one action finished before another with `Having finished the report, I went home.`",
+    "Avoid dangling participles by making sure both clauses share the same subject.",
+    "Combine short sentences into one elegant sentence instead of chaining them with `and`."
+  ],
+  "grammar": {
+    "intro": "A **participle clause** is a short clause that begins with a participle instead of a subject and a full verb. It lets you pack information into a sentence without repeating the subject or using words like `who`, `because` or `when`.\n\nCompare: `Because she felt nervous, she practised all night.` → `Feeling nervous, she practised all night.`\n\nParticiple clauses are very common in written English: news reports, essays, stories and formal emails. Using them well is one of the clearest signs of a B2 writer.",
+    "steps": [
+      {
+        "title": "Three kinds of participle",
+        "body": "There are three forms, and each one carries a different meaning.\n\n**Present participle** (`-ing`) has an **active** meaning: the subject does the action.\n**Past participle** (`-ed` or irregular) has a **passive** meaning: something is done to the subject.\n**Perfect participle** (`having + past participle`) shows that one action happened **before** the other.",
+        "table": [
+          [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          [
+            "-ing",
+            "active, often at the same time",
+            "Walking home, I met an old friend."
+          ],
+          [
+            "past participle",
+            "passive",
+            "Built in 1890, the bridge is still in use."
+          ],
+          [
+            "having + past participle",
+            "active, completed earlier",
+            "Having lost his keys, he climbed through the window."
+          ],
+          [
+            "having been + past participle",
+            "passive, completed earlier",
+            "Having been warned, we took an umbrella."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Opening the letter, she started to cry.",
+            "note": "She opened it and cried at almost the same moment."
+          },
+          {
+            "en": "Shocked by the news, she sat down.",
+            "note": "The news shocked her (passive meaning)."
+          }
+        ]
+      },
+      {
+        "title": "Reduced relative clauses",
+        "body": "After a noun, a participle can replace `who/which/that + verb`. Use `-ing` for an active meaning and the past participle for a passive meaning.\n\n`The woman who is talking to Sam is my boss.` → `The woman talking to Sam is my boss.`\n`The products which are made in this factory are exported.` → `The products made in this factory are exported.`",
+        "examples": [
+          {
+            "en": "Anyone wishing to apply should send a CV by Friday."
+          },
+          {
+            "en": "Most of the people invited to the conference were researchers."
+          },
+          {
+            "en": "There's a man waiting for you in reception."
+          }
+        ],
+        "tip": "`-ing` reduced clauses can describe an action happening now or a general fact, but not usually a single completed past action: say `the man who stole the car`, not `the man stealing the car`, when you mean one finished event."
+      },
+      {
+        "title": "Adverbial clauses: time, reason, result, condition",
+        "body": "At the start or end of a sentence, a participle clause can replace a clause with `when`, `while`, `after`, `because`, `as` or `if`. The context tells the reader which meaning you intend.\n\nYou can keep a conjunction for clarity: `After finishing`, `While waiting`, `When asked`, `If used correctly`, `Once opened`.",
+        "table": [
+          [
+            "Full clause",
+            "Participle clause"
+          ],
+          [
+            "As I didn't know the way, I used my phone.",
+            "Not knowing the way, I used my phone."
+          ],
+          [
+            "While I was waiting for the bus, I read the news.",
+            "While waiting for the bus, I read the news."
+          ],
+          [
+            "If it is stored properly, the medicine lasts a year.",
+            "Stored properly, the medicine lasts a year."
+          ],
+          [
+            "The storm hit the coast, and it destroyed hundreds of homes.",
+            "The storm hit the coast, destroying hundreds of homes."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Not wanting to be late, she took a taxi.",
+            "note": "Negative participle: put `not` before the participle."
+          },
+          {
+            "en": "When asked about the delay, the manager refused to comment."
+          }
+        ]
+      },
+      {
+        "title": "Perfect participles and the same-subject rule",
+        "body": "Use `having + past participle` when the first action is **complete** before the second begins, especially when the first action takes time.\n\n`Having worked there for ten years, she knew everyone.`\n\nThe most important rule: the **implied subject** of the participle must be the **same** as the subject of the main clause. If not, you create a **dangling participle**, which sounds wrong or even funny.",
+        "examples": [
+          {
+            "en": "Having finished the exam, the students left the hall.",
+            "note": "The students finished and the students left: correct."
+          },
+          {
+            "en": "Walking into the room, a strange smell hit me.",
+            "note": "Dangling: the smell was not walking. Better: `Walking into the room, I noticed a strange smell.`"
+          }
+        ],
+        "tip": "Read your participle clause and ask: who is doing this? Then check that the answer is the subject right after the comma."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "The pause after a fronted clause",
+      "body": "When a participle clause comes first, speakers make a small pause and a slight rise in pitch at the comma, then continue with the main clause. This pause helps the listener understand the structure.",
+      "examples": [
+        {
+          "en": "Having checked the figures, | we sent the report."
+        },
+        {
+          "en": "Not knowing what to say, | he just smiled."
+        }
+      ]
+    },
+    {
+      "title": "Having been: weak forms",
+      "sound": "/ˈhævɪŋ bɪn/",
+      "body": "In `having been`, the word `been` is usually weak and short: /bɪn/. The stress falls on the main participle that follows: `having been WARNED`, `having been TOLD`.",
+      "examples": [
+        {
+          "en": "Having been told the truth, she felt relieved."
+        },
+        {
+          "en": "Having been delayed for hours, the passengers were exhausted."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I finished my work and I went home and I cooked dinner.",
+      "right": "Having finished my work, I went home and cooked dinner.",
+      "why": "Chaining clauses with `and` sounds repetitive in English writing. A participle clause shows the sequence more elegantly and avoids repeating the subject."
+    },
+    {
+      "wrong": "Arriving at the airport, my flight was cancelled.",
+      "right": "Arriving at the airport, I found that my flight was cancelled.",
+      "why": "The flight did not arrive at the airport; you did. The subject of the main clause must be the person or thing doing the participle action."
+    },
+    {
+      "wrong": "The book writing by this author is very popular.",
+      "right": "The book written by this author is very popular.",
+      "why": "The book does not write; it is written. A passive meaning needs the past participle, not `-ing`."
+    },
+    {
+      "wrong": "Being finished the meeting, we had lunch.",
+      "right": "Having finished the meeting, we had lunch.",
+      "why": "To show that an action was completed first, use `having + past participle`, not `being`."
+    },
+    {
+      "wrong": "Don't knowing the answer, I stayed quiet.",
+      "right": "Not knowing the answer, I stayed quiet.",
+      "why": "A participle clause has no auxiliary, so the negative is simply `not` + participle."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "pos": "adj",
+      "emoji": "✂️",
+      "example": {
+        "en": "Participle clauses make your writing more concise."
+      },
+      "definition": "giving information clearly in a few words"
+    },
+    {
+      "word": "renovate",
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "verb",
+      "emoji": "🏗️",
+      "example": {
+        "en": "Renovated last year, the museum now attracts twice as many visitors."
+      },
+      "definition": "to repair and improve an old building so that it is in good condition again"
+    },
+    {
+      "word": "exhausted",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "pos": "adj",
+      "emoji": "😩",
+      "example": {
+        "en": "Exhausted after the journey, they went straight to bed."
+      },
+      "definition": "extremely tired"
+    },
+    {
+      "word": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pos": "adj",
+      "emoji": "🙅",
+      "example": {
+        "en": "Reluctant to admit his mistake, he changed the subject."
+      },
+      "definition": "not wanting to do something and therefore slow to do it"
+    },
+    {
+      "word": "acclaimed",
+      "ipa": "/əˈkleɪmd/",
+      "pos": "adj",
+      "emoji": "👏",
+      "example": {
+        "en": "Her highly acclaimed first novel was translated into thirty languages."
+      },
+      "definition": "publicly praised by many people, especially critics"
+    },
+    {
+      "word": "set off",
+      "ipa": "/set ˈɒf/",
+      "pos": "phrase",
+      "emoji": "🚶",
+      "example": {
+        "en": "Having packed the car, we set off before sunrise."
+      },
+      "definition": "to start a journey"
+    },
+    {
+      "word": "overwhelmed",
+      "ipa": "/ˌəʊvəˈwelmd/",
+      "pos": "adj",
+      "emoji": "🌊",
+      "example": {
+        "en": "Overwhelmed by the response, the organisers added extra dates."
+      },
+      "definition": "having such a strong feeling or so much to deal with that you cannot react normally"
+    },
+    {
+      "word": "landmark",
+      "ipa": "/ˈlændmɑːk/",
+      "pos": "noun",
+      "emoji": "🗼",
+      "example": {
+        "en": "Completed in 1889, the tower became the city's most famous landmark."
+      },
+      "definition": "a building or place that is easy to recognise and helps you know where you are"
+    },
+    {
+      "word": "derelict",
+      "ipa": "/ˈderəlɪkt/",
+      "pos": "adj",
+      "emoji": "🏚️",
+      "example": {
+        "en": "Abandoned in the 1970s, the factory remained derelict for decades."
+      },
+      "definition": "in very bad condition because nobody has used or looked after it for a long time"
+    }
+  ],
+  "listening": {
+    "title": "A tour of the old harbour",
+    "intro": "A tour guide is showing a group around a restored harbour district. Listen for the participle clauses she uses to describe buildings and events, and notice how much information she gives in each sentence.",
+    "lines": [
+      {
+        "speaker": "Guide",
+        "en": "Good morning, everyone. The building standing directly in front of you is the old customs house, built in 1782 and renovated just three years ago."
+      },
+      {
+        "speaker": "Guide",
+        "en": "Damaged badly during the war, it lay derelict for almost half a century."
+      },
+      {
+        "speaker": "Visitor",
+        "en": "So who paid for the restoration?"
+      },
+      {
+        "speaker": "Guide",
+        "en": "Good question. Having failed to find a private buyer, the city council decided to fund the project itself, working closely with local historians."
+      },
+      {
+        "speaker": "Visitor",
+        "en": "And what's it used for now?"
+      },
+      {
+        "speaker": "Guide",
+        "en": "It's a maritime museum. Most of the objects displayed inside were donated by families living in the harbour area."
+      },
+      {
+        "speaker": "Guide",
+        "en": "Now, walking along the quay, you'll see a row of fishermen's cottages. Not wanting to lose their character, the architects kept the original stone walls."
+      },
+      {
+        "speaker": "Guide",
+        "en": "Anyone wishing to visit the lighthouse should meet me by the gate at eleven. Please don't be late; the last boat leaves at half past."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What happened to the customs house after the war?",
+        "options": [
+          "It was immediately rebuilt.",
+          "It was sold to a private buyer.",
+          "It stayed empty and in poor condition for a long time.",
+          "It became a fish market."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why did the city council pay for the restoration?",
+        "options": [
+          "Because historians asked it to",
+          "Because no private buyer could be found",
+          "Because it was cheaper than demolition",
+          "Because the museum was making a profit"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "In 'Most of the objects displayed inside were donated…', what does 'displayed' replace?",
+        "options": [
+          "which display",
+          "which were displayed",
+          "which are displaying",
+          "who displayed"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why did the architects keep the original stone walls of the cottages?",
+        "options": [
+          "They didn't want the cottages to lose their character.",
+          "The walls were too expensive to remove.",
+          "The fishermen refused to leave.",
+          "The law did not allow any changes."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": "The village that refused to disappear",
+    "intro": "Read this feature article from a travel magazine. Underline every participle clause and decide whether it gives a reason, a time, a result or a description.",
+    "paragraphs": [
+      {
+        "en": "Perched on a hillside two hours from the nearest city, the village of Santa Lucia was, until recently, slowly dying. Its young people, attracted by jobs and higher salaries elsewhere, had left one by one, leaving behind empty houses and a school with only four pupils."
+      },
+      {
+        "en": "Having watched the population fall below two hundred, the mayor came up with an unusual plan. Houses abandoned for more than ten years would be sold for a single euro to anyone willing to renovate them within three years."
+      },
+      {
+        "en": "Reported first in a local newspaper, the story spread rapidly across social media. Within a month, the town hall had received over twelve thousand enquiries, many of them from families living in crowded cities and dreaming of a quieter life."
+      },
+      {
+        "en": "Not everyone was convinced. Some residents, worried that newcomers would push up prices, complained that the village was being turned into a tourist attraction. Others, reluctant to accept change, simply refused to speak to the new arrivals."
+      },
+      {
+        "en": "Five years later, however, the results are hard to ignore. The school, now attended by forty-two children, has hired two new teachers, and a bakery closed since 1998 has reopened. Asked whether the plan had worked, the mayor smiled: 'Ask the children playing in the square.'"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why had young people left Santa Lucia?",
+        "options": [
+          "The village was too crowded.",
+          "They were attracted by better jobs and pay elsewhere.",
+          "The school had closed.",
+          "House prices had risen sharply."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did buyers have to do to get a house for one euro?",
+        "options": [
+          "Live in it for ten years",
+          "Open a business in the village",
+          "Renovate it within three years",
+          "Send their children to the local school"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What were some residents worried about?",
+        "options": [
+          "That newcomers would make prices go up",
+          "That the school would close",
+          "That the bakery would lose customers",
+          "That the mayor would lose the election"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "In 'Having watched the population fall below two hundred, the mayor came up with an unusual plan', what is the function of the participle clause?",
+        "options": [
+          "It describes the population.",
+          "It shows what the mayor did after the plan.",
+          "It gives the background and reason for the mayor's plan.",
+          "It describes a condition for the future."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 60–90 seconds. Try to use at least two participle clauses in each answer: one for time or reason, and one to describe a noun.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Describe a building or place in your city that you find interesting."
+        },
+        "model": {
+          "en": "One place I love is the old covered market in the centre of town. Built over a hundred years ago, it's full of narrow streets lined with tiny shops selling spices, fabric and copper pots. Walking through it early in the morning, you can smell fresh bread and coffee everywhere. Having been restored recently, it's now cleaner, but it hasn't lost its atmosphere."
+        }
+      },
+      {
+        "question": {
+          "en": "Tell me about a time you had to make a difficult decision."
+        },
+        "model": {
+          "en": "A couple of years ago I was offered a job in another country. Not wanting to leave my family, I hesitated for weeks. Having talked to my parents and a few close friends, I finally accepted. Looking back now, I'm glad I did, because the experience changed the way I see the world."
+        }
+      },
+      {
+        "question": {
+          "en": "What advice would you give to someone starting university?"
+        },
+        "model": {
+          "en": "I'd tell them to get organised from the very first week. Students living away from home for the first time often struggle with time management. Having made that mistake myself, I'd recommend planning each week on Sunday evening. Used properly, a simple calendar can save you a lot of stress."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Looking back, I think…"
+      },
+      {
+        "en": "Having said that, …"
+      },
+      {
+        "en": "Generally speaking, …"
+      },
+      {
+        "en": "Considering how much it costs, …"
+      },
+      {
+        "en": "Judging by what I've seen, …"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the pause after each fronted participle clause, 3) shadow phrase by phrase, 4) shadow the whole sentence at natural speed, 5) record yourself and compare the rhythm. Keep the participle clause in one breath, then pause briefly before the main clause.",
+    "lines": [
+      {
+        "en": "Damaged badly during the war, it lay derelict for almost half a century."
+      },
+      {
+        "en": "Having failed to find a private buyer, the city council decided to fund the project itself."
+      },
+      {
+        "en": "Not wanting to lose their character, the architects kept the original stone walls."
+      },
+      {
+        "en": "Anyone wishing to visit the lighthouse should meet me by the gate at eleven."
+      },
+      {
+        "en": "Looking back now, I'm glad I did."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short article of **180–220 words** for a travel website describing a place you know well (a town, a building, a market or a natural site). Use at least **five participle clauses**: at least one `-ing` clause, one past participle clause, one `having + past participle` clause, and one reduced relative clause after a noun. Avoid chaining your ideas with `and … and … and`.",
+    "model": [
+      {
+        "en": "Hidden in a quiet valley an hour from the capital, the village of Al Qasr is one of the region's best-kept secrets."
+      },
+      {
+        "en": "Built entirely from local stone, its houses blend into the mountains, making the village almost invisible from the road."
+      },
+      {
+        "en": "Having parked at the bottom of the hill, visitors climb a steep path lined with fig and olive trees."
+      },
+      {
+        "en": "The small café located next to the mosque serves the best mint tea I have ever tasted."
+      },
+      {
+        "en": "Visited early in the morning, the village is peaceful and cool; arriving at midday, you will find it busy with tour groups."
+      },
+      {
+        "en": "Not knowing what to expect on my first visit, I stayed for an hour. Having fallen in love with the place, I now return every spring."
+      }
+    ],
+    "checklist": [
+      "Used at least five participle clauses of different types.",
+      "Checked that every participle clause has the same subject as the main clause (no dangling participles).",
+      "Used `-ing` for active meanings and the past participle for passive meanings.",
+      "Used `having + past participle` for an action completed before another.",
+      "Replaced at least one `and … and` chain with a participle clause.",
+      "Put a comma after each fronted participle clause."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct participle.",
+      "question": "The letters ___ yesterday haven't arrived yet.",
+      "options": [
+        "sending",
+        "sent",
+        "having sent",
+        "send"
+      ],
+      "answer": 1,
+      "explanation": "The letters were sent (passive meaning), so we use the past participle."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct participle.",
+      "question": "___ the instructions carefully, he assembled the desk in twenty minutes.",
+      "options": [
+        "Read",
+        "Having read",
+        "Been reading",
+        "Having been read"
+      ],
+      "answer": 1,
+      "explanation": "He read the instructions first, then assembled the desk: active and completed earlier."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with the correct form of the verb in brackets.",
+      "sentence": "The man ___ (sit) next to me on the train was reading my newspaper.",
+      "answers": [
+        "sitting"
+      ],
+      "bank": [
+        "sitting",
+        "sits",
+        "having sat"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with the correct form of the verb in brackets.",
+      "sentence": "___ (not / know) anyone at the party, she left early.",
+      "answers": [
+        "Not knowing"
+      ],
+      "bank": [
+        "Not knowing",
+        "Don't knowing",
+        "Not known"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with the correct form of the verb in brackets.",
+      "sentence": "___ (write) in simple language, the guide is easy for beginners to follow.",
+      "answers": [
+        "Written"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each participle clause with its meaning.",
+      "pairs": [
+        {
+          "left": "Feeling ill, he stayed at home.",
+          "right": "Because he felt ill"
+        },
+        {
+          "left": "Having eaten, he washed the dishes.",
+          "right": "After he had eaten"
+        },
+        {
+          "left": "Kept in the fridge, the cake lasts a week.",
+          "right": "If it is kept in the fridge"
+        },
+        {
+          "left": "The girl waving at us is my cousin.",
+          "right": "The girl who is waving at us"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Having finished the report, she sent it to her manager."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the sentence without a dangling participle:",
+      "options": [
+        "Driving to work, a deer jumped in front of my car.",
+        "Driving to work, I saw a deer jump in front of my car.",
+        "Driving to work, my car was hit by a deer.",
+        "Driving to work, the road was blocked by a deer."
+      ],
+      "answer": 1,
+      "explanation": "Only in this sentence is the subject of the main clause (I) the person who was driving."
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the best way to combine the sentences.",
+      "question": "The earthquake struck at night. It destroyed over two hundred homes.",
+      "options": [
+        "The earthquake struck at night, destroyed over two hundred homes.",
+        "The earthquake struck at night, destroying over two hundred homes.",
+        "The earthquake struck at night, destroyed by over two hundred homes.",
+        "Striking at night, over two hundred homes were destroyed by the earthquake."
+      ],
+      "answer": 1,
+      "explanation": "An `-ing` clause at the end of the sentence can describe a result of the main action."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Most of the paintings ___ in the exhibition were borrowed from private collections.",
+      "options": [
+        "showing",
+        "shown",
+        "having shown",
+        "show"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ by the noise, the baby started crying.",
+      "options": [
+        "Waking",
+        "Woken",
+        "Having woken",
+        "Wake"
+      ],
+      "answer": 1,
+      "explanation": "The noise woke the baby: passive meaning."
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct participle form of the verb in brackets.",
+      "sentence": "___ (spend) all his money, he had to walk home.",
+      "answers": [
+        "Having spent"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the correct participle form of the verb in brackets.",
+      "sentence": "Passengers ___ (travel) to Paris should go to platform 4.",
+      "answers": [
+        "travelling",
+        "traveling"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Having been warned about the traffic, we left an hour early.",
+      "options": [
+        "Being warned about the traffic, we left an hour early.",
+        "Having been warned about the traffic, we left an hour early.",
+        "Having warned about the traffic, we left an hour early.",
+        "Warning about the traffic, we left an hour early."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Opening the door, the cat ran out of the house.",
+        "Opening the door, I let the cat run out of the house.",
+        "Opened the door, the cat ran out of the house.",
+        "Having opening the door, the cat ran out."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Not wanting to wake the children, we spoke quietly."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the best participle clause.",
+      "question": "Because she had lived in Japan for years, she spoke fluent Japanese. → ___, she spoke fluent Japanese.",
+      "options": [
+        "Living in Japan for years",
+        "Having lived in Japan for years",
+        "Lived in Japan for years",
+        "Being lived in Japan for years"
+      ],
+      "answer": 1,
+      "explanation": "The years in Japan came before and explain her fluency, so the perfect participle is the best choice."
+    }
+  ],
+  "summary": {
+    "points": [
+      "`-ing` = active meaning: `Feeling tired, she went to bed.` / `the man standing there`.",
+      "Past participle = passive meaning: `Built in 1890, …` / `the products made here`.",
+      "`having + past participle` = an action completed before another: `Having finished, we left.`",
+      "Negatives: `not` + participle: `Not knowing the way, …`",
+      "The subject of the participle must be the subject of the main clause, or the participle dangles.",
+      "Use participle clauses instead of long `and … and` chains to make your writing concise."
+    ],
+    "phrases": [
+      {
+        "en": "Having said that, …"
+      },
+      {
+        "en": "Looking back, …"
+      },
+      {
+        "en": "Anyone wishing to … should …"
+      },
+      {
+        "en": "When asked about …, he refused to comment."
+      }
+    ]
+  }
+}

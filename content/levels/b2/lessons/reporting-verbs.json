@@ -1,0 +1,807 @@
+{
+  "slug": "reporting-verbs",
+  "level": "b2",
+  "unit": "argument",
+  "order": 7,
+  "title": {
+    "en": "Reporting Verbs"
+  },
+  "description": "Go beyond `said` and `told`: report what people claim, suggest, deny and admit with precise verbs and the correct patterns (`to`-infinitive, `-ing`, `that`-clause, object + infinitive).",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Replace `say` and `tell` with precise reporting verbs that show the speaker's intention: `claim`, `insist`, `admit`, `deny`.",
+    "Use the correct pattern after each verb: `refuse to do`, `deny doing`, `warn someone not to do`, `suggest that…`.",
+    "Use verb + preposition + `-ing` patterns: `apologise for`, `accuse someone of`, `insist on`.",
+    "Report opinions impersonally in academic style: `It is claimed that…`, `He is said to be…`.",
+    "Summarise and evaluate other people's views in a discussion or essay."
+  ],
+  "grammar": {
+    "intro": "In B1 you learned to report speech with `say`, `tell` and `ask`. At B2, writers and speakers choose verbs that also show **what the speaker was doing**: promising, complaining, admitting, warning.\n\n`'I'll definitely be there,' she said.` → `She promised to be there.`\n`'It wasn't me who broke it,' he said.` → `He denied breaking it.`\n\nThe challenge is that each verb has its own **grammar pattern**. Learn the verb and its pattern together, as one chunk.",
+    "steps": [
+      {
+        "title": "Verb + to-infinitive / verb + object + to-infinitive",
+        "body": "Some verbs are followed directly by a `to`-infinitive. Others need an **object** (the person) first.\n\n**verb + to:** `agree`, `refuse`, `offer`, `promise`, `threaten`, `decide`, `claim`\n**verb + object + to:** `advise`, `warn`, `remind`, `persuade`, `encourage`, `urge`, `invite`, `order`, `beg`\n\nTo make the infinitive negative, put `not` before `to`.",
+        "table": [
+          [
+            "Direct speech",
+            "Reported"
+          ],
+          [
+            "'I'll carry your bag.'",
+            "He offered to carry my bag."
+          ],
+          [
+            "'No, I won't sign it.'",
+            "She refused to sign it."
+          ],
+          [
+            "'Don't touch the wire!'",
+            "He warned us not to touch the wire."
+          ],
+          [
+            "'Remember to lock the door.'",
+            "She reminded me to lock the door."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "The union threatened to strike if wages were not increased."
+          },
+          {
+            "en": "My doctor advised me to cut down on sugar."
+          },
+          {
+            "en": "They persuaded the committee to change its decision."
+          }
+        ]
+      },
+      {
+        "title": "Verb + -ing / verb + preposition + -ing",
+        "body": "Some verbs are followed by `-ing`, often after a preposition. Remember: after a preposition, English always uses the `-ing` form, never the infinitive.\n\n**verb + -ing:** `deny`, `admit`, `suggest`, `recommend`, `mention`\n**verb + preposition + -ing:** `apologise for`, `insist on`, `object to`, `confess to`\n**verb + object + preposition + -ing:** `accuse someone of`, `blame someone for`, `congratulate someone on`, `thank someone for`, `criticise someone for`",
+        "examples": [
+          {
+            "en": "He denied taking the money.",
+            "note": "Not `He denied to take the money.`"
+          },
+          {
+            "en": "She apologised for keeping us waiting."
+          },
+          {
+            "en": "The minister was accused of misleading Parliament."
+          },
+          {
+            "en": "They congratulated her on winning the award."
+          }
+        ],
+        "tip": "`admit` and `deny` can also take a perfect `-ing` to stress that the action is in the past: `He admitted having lied.` Both forms are correct."
+      },
+      {
+        "title": "Verb + that-clause",
+        "body": "Many reporting verbs take a `that`-clause: `admit`, `agree`, `argue`, `claim`, `complain`, `confirm`, `deny`, `explain`, `insist`, `point out`, `promise`, `warn`, `suggest`, `recommend`.\n\nWith `suggest`, `recommend`, `insist` and `demand`, formal English often uses the base form of the verb (the subjunctive) or `should` in the `that`-clause.",
+        "table": [
+          [
+            "Verb",
+            "Correct pattern",
+            "Common error"
+          ],
+          [
+            "suggest",
+            "She suggested going by train. / She suggested that we (should) go by train.",
+            "She suggested us to go by train."
+          ],
+          [
+            "recommend",
+            "He recommended that I (should) apply early.",
+            "He recommended me to apply early. (avoid in formal English)"
+          ],
+          [
+            "insist",
+            "They insisted on paying. / They insisted that they pay.",
+            "They insisted to pay."
+          ],
+          [
+            "explain",
+            "She explained to me that…",
+            "She explained me that…"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Critics argue that the policy has done more harm than good."
+          },
+          {
+            "en": "The report confirmed that the bridge was unsafe."
+          },
+          {
+            "en": "The doctor insisted that he stay in hospital overnight.",
+            "note": "Subjunctive: `he stay`, not `he stays`."
+          }
+        ]
+      },
+      {
+        "title": "Impersonal reporting: It is said that… / He is said to…",
+        "body": "In news and academic writing, we often report what people in general believe without naming them. There are two structures with verbs like `say`, `believe`, `think`, `report`, `claim`, `estimate`, `expect`, `know`.\n\n1) `It + passive + that-clause`: `It is believed that the painting is a fake.`\n2) `Subject + passive + to-infinitive`: `The painting is believed to be a fake.`\n\nFor a past action, use `to have + past participle`: `He is thought to have left the country.`",
+        "examples": [
+          {
+            "en": "It is estimated that over two million people watched the final."
+          },
+          {
+            "en": "The company is reported to be planning hundreds of job cuts."
+          },
+          {
+            "en": "The thieves are thought to have escaped through the roof."
+          }
+        ],
+        "tip": "Impersonal reporting makes your essay sound objective. Use it to present views you don't necessarily share: `It is often claimed that…, but…`"
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Stress in two-syllable reporting verbs",
+      "body": "Most two-syllable reporting verbs are stressed on the **second** syllable. Putting the stress on the first syllable can make them hard to recognise.",
+      "examples": [
+        {
+          "en": "adMIT, deNY, inSIST, reFUSE, comPLAIN, sugGEST"
+        },
+        {
+          "en": "He insisted that he was innocent."
+        },
+        {
+          "en": "She refused to comment."
+        }
+      ]
+    },
+    {
+      "title": "Linking in accuse … of",
+      "sound": "/əˈkjuːzd əv/",
+      "body": "In `accused of`, `blamed for` and `apologised for`, the preposition is weak and links to the verb before it. `accused of` sounds like one word: /əˈkjuːzdəv/.",
+      "examples": [
+        {
+          "en": "He was accused of cheating."
+        },
+        {
+          "en": "She apologised for being late."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He suggested me to see a doctor.",
+      "right": "He suggested that I see a doctor. / He suggested seeing a doctor.",
+      "why": "`suggest` is never followed by object + `to`-infinitive. Use a `that`-clause or `-ing`."
+    },
+    {
+      "wrong": "She denied to break the window.",
+      "right": "She denied breaking the window.",
+      "why": "`deny` and `admit` are followed by `-ing` or a `that`-clause, not by `to`."
+    },
+    {
+      "wrong": "He explained me the problem.",
+      "right": "He explained the problem to me.",
+      "why": "`explain` cannot take the person directly as an object. Use `explain something to someone` or `explain to someone that…`."
+    },
+    {
+      "wrong": "They accused him for stealing.",
+      "right": "They accused him of stealing.",
+      "why": "The preposition is fixed: `accuse someone of`, `blame someone for`, `congratulate someone on`. Learn them as chunks."
+    },
+    {
+      "wrong": "The manager said that, and he said that, and then he said that…",
+      "right": "The manager explained the delay, admitted that mistakes had been made and promised to fix them.",
+      "why": "Repeating `said … and said` makes a report sound flat. Varied reporting verbs show the speaker's intention and make your writing more precise."
+    },
+    {
+      "wrong": "It is said that he is lived abroad.",
+      "right": "He is said to live abroad. / It is said that he lives abroad.",
+      "why": "Don't mix the two impersonal structures. After `It is said that`, use a normal clause; after `He is said`, use a `to`-infinitive."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "claim",
+      "ipa": "/kleɪm/",
+      "pos": "verb",
+      "emoji": "📣",
+      "example": {
+        "en": "The company claims that its product is completely safe."
+      },
+      "definition": "to say that something is true, even though it has not been proved"
+    },
+    {
+      "word": "acknowledge",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "pos": "verb",
+      "emoji": "🤝",
+      "example": {
+        "en": "The government acknowledged that the system had failed."
+      },
+      "definition": "to accept or admit that something is true or exists"
+    },
+    {
+      "word": "allege",
+      "ipa": "/əˈledʒ/",
+      "pos": "verb",
+      "emoji": "⚖️",
+      "example": {
+        "en": "It is alleged that the director accepted bribes."
+      },
+      "definition": "to say that someone has done something wrong or illegal, without giving proof"
+    },
+    {
+      "word": "urge",
+      "ipa": "/ɜːdʒ/",
+      "pos": "verb",
+      "emoji": "🙏",
+      "example": {
+        "en": "Doctors urged the public to get vaccinated before winter."
+      },
+      "definition": "to strongly advise or encourage someone to do something"
+    },
+    {
+      "word": "dismiss",
+      "ipa": "/dɪsˈmɪs/",
+      "pos": "verb",
+      "emoji": "🙄",
+      "example": {
+        "en": "The minister dismissed the report as nonsense."
+      },
+      "definition": "to refuse to consider an idea or opinion because you think it is not important or not true"
+    },
+    {
+      "word": "concede",
+      "ipa": "/kənˈsiːd/",
+      "pos": "verb",
+      "emoji": "🏳️",
+      "example": {
+        "en": "She conceded that her opponent had made some good points."
+      },
+      "definition": "to admit, often unwillingly, that something is true"
+    },
+    {
+      "word": "spokesperson",
+      "ipa": "/ˈspəʊkspɜːsn/",
+      "pos": "noun",
+      "emoji": "🎤",
+      "example": {
+        "en": "A spokesperson for the airline apologised for the delays."
+      },
+      "definition": "a person chosen to speak officially for a group or organisation"
+    },
+    {
+      "word": "allegation",
+      "ipa": "/ˌæləˈɡeɪʃn/",
+      "pos": "noun",
+      "emoji": "📰",
+      "example": {
+        "en": "He strongly denies the allegations against him."
+      },
+      "definition": "a public statement, made without proof, that someone has done something wrong"
+    },
+    {
+      "word": "reassure",
+      "ipa": "/ˌriːəˈʃʊə/",
+      "pos": "verb",
+      "emoji": "😌",
+      "example": {
+        "en": "The pilot reassured passengers that there was nothing to worry about."
+      },
+      "definition": "to say or do something to make someone feel less worried"
+    }
+  ],
+  "listening": {
+    "title": "The morning news: a water crisis",
+    "intro": "Listen to a radio news report about a town's water problem. Pay attention to the reporting verbs the journalist uses and what each one tells you about the speaker's attitude.",
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "en": "Good morning. Residents of Millbrook have been urged not to drink tap water after tests revealed high levels of bacteria. Our reporter, Kate Evans, is there now."
+      },
+      {
+        "speaker": "Kate",
+        "en": "Thanks, Tom. The water company has acknowledged that a fault at the treatment plant may have caused the problem, but it has denied ignoring earlier warnings."
+      },
+      {
+        "speaker": "Kate",
+        "en": "Local residents, however, insist that they complained about the taste of the water weeks ago. One woman told me she had phoned the company three times and been dismissed as overreacting."
+      },
+      {
+        "speaker": "Presenter",
+        "en": "What has the company said about compensation?"
+      },
+      {
+        "speaker": "Kate",
+        "en": "A spokesperson apologised for the inconvenience and promised to deliver bottled water to every household by this evening. He also reassured customers that the fault would be fixed within forty-eight hours."
+      },
+      {
+        "speaker": "Kate",
+        "en": "But the local council has accused the company of putting profits before public safety, and it has threatened to take legal action if the problem is not solved this week."
+      },
+      {
+        "speaker": "Presenter",
+        "en": "Kate, thank you. Experts are recommending that residents boil any water used for cooking until further notice."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What has the water company admitted?",
+        "options": [
+          "That it ignored earlier warnings",
+          "That a fault at the treatment plant may have caused the problem",
+          "That the water is completely safe",
+          "That it will pay every household compensation"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What do local residents insist?",
+        "options": [
+          "That they complained weeks ago",
+          "That the bacteria came from the river",
+          "That bottled water is too expensive",
+          "That the council is responsible"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What has the council threatened to do?",
+        "options": [
+          "Close the treatment plant",
+          "Deliver bottled water itself",
+          "Take legal action against the company",
+          "Stop paying the company"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "The council 'accused the company of putting profits before public safety'. What does the verb 'accuse' show?",
+        "options": [
+          "The council agrees with the company.",
+          "The council is saying the company did something wrong.",
+          "The council is apologising.",
+          "The council is not sure what happened."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "Should homework be banned?",
+    "intro": "Read this extract from a newspaper article summarising a debate about homework. Notice how the writer reports different opinions without always giving their own.",
+    "paragraphs": [
+      {
+        "en": "Last week, the head teacher of a primary school in Leeds announced that her school would abolish homework for all pupils under eleven. She argued that children already spend six hours a day in the classroom and claimed that evenings should be reserved for play, reading for pleasure and family time."
+      },
+      {
+        "en": "The decision has divided parents. Some have welcomed it, pointing out that homework often causes arguments at home and puts children from busy or less wealthy families at a disadvantage. One father admitted spending more time on his son's maths worksheets than his son did."
+      },
+      {
+        "en": "Others, however, have criticised the school for lowering standards. A group of parents has urged the head teacher to reconsider, warning that pupils will struggle when they move to secondary school, where up to two hours of homework a night is common."
+      },
+      {
+        "en": "Research offers no simple answer. It is widely believed that homework improves results, yet several large studies are reported to have found little benefit for younger children. Professor Alan Hughes, who has studied the subject for twenty years, conceded that homework can be useful for teenagers but insisted that its value for young children has been 'greatly exaggerated'."
+      },
+      {
+        "en": "For now, the head teacher has refused to change her mind. She has, however, agreed to review the policy at the end of the year and has invited parents to share their views at a public meeting next month."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why did the head teacher abolish homework?",
+        "options": [
+          "Because pupils were getting poor results",
+          "Because she believes evenings should be for play, reading and family",
+          "Because parents demanded it",
+          "Because teachers didn't have time to mark it"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did one father admit?",
+        "options": [
+          "That his son never did his homework",
+          "That he spent more time on his son's homework than his son did",
+          "That he didn't understand the maths",
+          "That homework caused arguments with his wife"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What does Professor Hughes believe?",
+        "options": [
+          "Homework is useless at every age.",
+          "Homework is essential for young children.",
+          "Homework may help teenagers, but its value for young children has been overstated.",
+          "Homework should be increased in secondary schools."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence uses impersonal reporting?",
+        "options": [
+          "She argued that children already spend six hours a day in the classroom.",
+          "It is widely believed that homework improves results.",
+          "One father admitted spending more time on his son's maths worksheets.",
+          "The head teacher has refused to change her mind."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 60–90 seconds. Report what other people said or believe using at least three different reporting verbs, then give your own view.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Tell me about a time someone gave you advice. Did you follow it?"
+        },
+        "model": {
+          "en": "When I was choosing a university, my uncle strongly advised me to study engineering. He pointed out that engineers rarely struggle to find jobs. My teachers, on the other hand, encouraged me to follow my interest in languages. In the end, I decided to take my teachers' advice, and although my uncle warned me that I might regret it, I never have."
+        }
+      },
+      {
+        "question": {
+          "en": "Describe a recent news story and how different people reacted to it."
+        },
+        "model": {
+          "en": "Recently there was a story about a city that banned cars from its centre. The mayor claimed that the ban would reduce pollution by thirty percent. Shop owners, however, complained that they were losing customers and accused the council of ignoring local businesses. Environmental groups welcomed the decision and urged other cities to do the same."
+        }
+      },
+      {
+        "question": {
+          "en": "Have you ever had to apologise for something? What happened?"
+        },
+        "model": {
+          "en": "Yes, last year I forgot my best friend's birthday. When I realised, I called her immediately and apologised for forgetting. At first she pretended not to care, but later she admitted feeling a bit hurt. I offered to take her out for dinner, and she agreed to forgive me, as long as I promised never to forget again."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "He pointed out that…"
+      },
+      {
+        "en": "She insisted on…"
+      },
+      {
+        "en": "It is widely believed that…"
+      },
+      {
+        "en": "I have to admit that…"
+      },
+      {
+        "en": "They were accused of…"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: copy the calm, neutral tone of a news reporter. 1) listen for meaning, 2) mark the stressed reporting verbs, 3) shadow phrase by phrase, 4) shadow at full speed, 5) record and compare. Stress the second syllable of verbs like `adMITted` and `inSIST`.",
+    "lines": [
+      {
+        "en": "Residents have been urged not to drink tap water."
+      },
+      {
+        "en": "The company has acknowledged that a fault may have caused the problem."
+      },
+      {
+        "en": "A spokesperson apologised for the inconvenience."
+      },
+      {
+        "en": "The council has accused the company of putting profits before public safety."
+      },
+      {
+        "en": "Experts are recommending that residents boil their water."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a **news report of 180–220 words** about a real or invented event (for example, a strike, a new law, a sports scandal, or a local protest). Report what at least three different people or groups said. Use at least **six different reporting verbs** with correct patterns, and at least **one impersonal structure** (`It is believed that…` / `X is said to…`). Do not use `said` more than once.",
+    "model": [
+      {
+        "en": "Hundreds of students gathered outside the city hall yesterday to protest against a planned rise in bus fares."
+      },
+      {
+        "en": "The organisers claimed that the new prices would make it impossible for many young people to get to college, and they urged the council to cancel the increase."
+      },
+      {
+        "en": "A council spokesperson acknowledged that the timing was difficult but insisted that the rise was necessary to keep services running."
+      },
+      {
+        "en": "She denied ignoring students' concerns and pointed out that discounts for students under eighteen would remain."
+      },
+      {
+        "en": "The bus drivers' union, however, accused the council of wasting money on a new headquarters and threatened to join the protests."
+      },
+      {
+        "en": "It is estimated that the increase will bring in an extra two million pounds a year. The council has agreed to meet student representatives next week."
+      }
+    ],
+    "checklist": [
+      "Used at least six different reporting verbs.",
+      "Checked the pattern after each verb (`to`-infinitive, `-ing`, preposition + `-ing`, `that`-clause).",
+      "Used the right preposition: `accuse of`, `apologise for`, `insist on`.",
+      "Included at least one impersonal structure.",
+      "Did not write `suggest someone to` or `explain me`.",
+      "Kept a neutral, objective tone like a real news report."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "'I didn't take your phone!' → He denied ___ my phone.",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "that take"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "'Don't park here, or you'll get a fine.' → The officer warned us ___ there.",
+      "options": [
+        "not to park",
+        "not parking",
+        "to not parking",
+        "don't park"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with the correct preposition.",
+      "sentence": "The manager apologised ___ the mistake.",
+      "answers": [
+        "for"
+      ],
+      "bank": [
+        "for",
+        "of",
+        "on",
+        "to"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with the correct preposition.",
+      "sentence": "They accused the referee ___ favouring the home team.",
+      "answers": [
+        "of"
+      ],
+      "bank": [
+        "for",
+        "of",
+        "on",
+        "to"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "My friend offered ___ (help) me move house.",
+      "answers": [
+        "to help"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match the direct speech with the reporting verb.",
+      "pairs": [
+        {
+          "left": "'OK, you're right, I was wrong.'",
+          "right": "admit"
+        },
+        {
+          "left": "'I'll definitely call you tomorrow.'",
+          "right": "promise"
+        },
+        {
+          "left": "'Why don't we take a taxi?'",
+          "right": "suggest"
+        },
+        {
+          "left": "'Well done on passing your test!'",
+          "right": "congratulate"
+        },
+        {
+          "left": "'No, I won't do it.'",
+          "right": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "She reminded me to send the invitations."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He suggested me to apply for the job.",
+        "He suggested that I apply for the job.",
+        "He suggested to me apply for the job.",
+        "He suggested me applying for the job."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the correct impersonal structure.",
+      "question": "People think the suspect left the country last week. → The suspect ___ the country last week.",
+      "options": [
+        "is thought to leave",
+        "is thought to have left",
+        "thinks to have left",
+        "is thought that he left"
+      ],
+      "answer": 1,
+      "explanation": "The leaving happened before the thinking, so we use the perfect infinitive `to have left`."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The teacher encouraged ___ for the competition.",
+      "options": [
+        "us entering",
+        "us to enter",
+        "that we enter",
+        "to us enter"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The players were congratulated ___ the championship.",
+      "options": [
+        "for win",
+        "to win",
+        "on winning",
+        "of winning"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the correct form of the verb in brackets.",
+      "sentence": "He finally admitted ___ (cheat) in the exam.",
+      "answers": [
+        "cheating",
+        "having cheated"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with the correct preposition.",
+      "sentence": "She insisted ___ paying for everyone's dinner.",
+      "answers": [
+        "on"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "The minister is said to have resigned.",
+      "options": [
+        "The minister is said to resign.",
+        "The minister is said to have resigned.",
+        "The minister has said he resigned.",
+        "The minister said to have resigned."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the best reporting verb.",
+      "question": "'If you don't pay by Friday, I'll call the police!' → He ___ to call the police.",
+      "options": [
+        "threatened",
+        "apologised",
+        "denied",
+        "congratulated"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "It is believed that the painting is a fake."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Can you explain me how this works?",
+        "Can you explain to me how this works?",
+        "Can you explain me that how this works?",
+        "Can you explain for me how this works?"
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Choose a verb that shows the speaker's intention: `claim`, `admit`, `deny`, `insist`, `warn`, `promise`.",
+      "verb + to: `agree`, `refuse`, `offer`, `promise`, `threaten`. verb + object + to: `advise`, `warn`, `remind`, `urge`, `persuade`.",
+      "verb + -ing: `deny`, `admit`, `suggest`, `recommend`. Preposition + -ing: `apologise for`, `insist on`, `accuse someone of`.",
+      "Never `suggest someone to do` or `explain me`.",
+      "Impersonal: `It is said that he lives abroad.` / `He is said to live abroad.` / `He is said to have left.`"
+    ],
+    "phrases": [
+      {
+        "en": "He pointed out that…"
+      },
+      {
+        "en": "She denied having anything to do with it."
+      },
+      {
+        "en": "They were accused of misleading the public."
+      },
+      {
+        "en": "It is widely believed that…"
+      }
+    ]
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "slug": "past-simple-irregular",
+  "level": "a2",
+  "unit": "the-past",
+  "order": 2,
+  "title": {
+    "en": "Past Simple: Irregular Verbs"
+  },
+  "description": "Learn the most common irregular past forms (`go → went`, `see → saw`, `buy → bought`) and the past of `be`: `was` and `were`.",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Use about 30 common irregular past forms: `went`, `had`, `saw`, `took`, `bought`.",
+    "Learn irregular verbs in groups that sound the same: `bought, brought, thought`.",
+    "Use `was` and `were` correctly: `I was tired`, `They were late`.",
+    "Make negatives and questions with irregular verbs: `I didn't go`, `Did you see it?`",
+    "Make questions and negatives with `was/were` without `did`: `Were you at home?`"
+  ],
+  "grammar": {
+    "intro": "In the last lesson, you added `-ed` to make the past: `work → worked`.\n\nBut many of the **most common** verbs in English are **irregular**. They don't take `-ed`. They have a special past form that you need to learn: `go → went`, `eat → ate`, `see → saw`.\n\nThe good news: irregular verbs follow the **same rules** for negatives and questions. And the past form is the same for all persons.",
+    "steps": [
+      {
+        "title": "Common irregular verbs",
+        "body": "Learn these first. You will use them every day.",
+        "table": [
+          ["Base", "Past", "Base", "Past"],
+          ["go", "went", "have", "had"],
+          ["do", "did", "make", "made"],
+          ["see", "saw", "get", "got"],
+          ["eat", "ate", "drink", "drank"],
+          ["take", "took", "give", "gave"],
+          ["come", "came", "say", "said"],
+          ["know", "knew", "write", "wrote"],
+          ["sleep", "slept", "leave", "left"],
+          ["meet", "met", "feel", "felt"],
+          ["find", "found", "lose", "lost"]
+        ],
+        "examples": [
+          { "en": "I went to the market on Saturday." },
+          { "en": "We had couscous for lunch." },
+          { "en": "She saw her friends at the café." }
+        ]
+      },
+      {
+        "title": "Learn them in groups",
+        "body": "Many irregular verbs sound similar. It is easier to learn them in **groups**.",
+        "table": [
+          ["Group", "Verbs"],
+          ["-ought / -aught", "buy → bought, bring → brought, think → thought, teach → taught"],
+          ["-ew", "know → knew, fly → flew, grow → grew, throw → threw"],
+          ["-ept / -elt", "sleep → slept, keep → kept, feel → felt"],
+          ["i → a", "drink → drank, swim → swam, begin → began, sing → sang"],
+          ["no change", "put → put, cut → cut, read → read, cost → cost"]
+        ],
+        "examples": [
+          { "en": "I bought a new phone, and I brought it to school." },
+          { "en": "The ticket cost fifty dirhams." },
+          { "en": "I read a good book last month.", "note": "Past `read` sounds like `red` /red/." }
+        ],
+        "tip": "Write five irregular verbs on a card every day. Say a sentence with each one: `Yesterday I…`"
+      },
+      {
+        "title": "Negatives and questions: same as regular verbs",
+        "body": "Use `didn't` / `Did` + the **base verb**. The irregular form disappears, because `did` already shows the past.",
+        "table": [
+          ["Positive", "Negative", "Question"],
+          ["I went.", "I didn't go.", "Did you go?"],
+          ["She saw it.", "She didn't see it.", "Did she see it?"],
+          ["They ate.", "They didn't eat.", "Did they eat?"]
+        ],
+        "examples": [
+          { "en": "We didn't go out last night.", "note": "Not `didn't went`." },
+          { "en": "Did you get my message?" },
+          { "en": "What did you buy?" }
+        ]
+      },
+      {
+        "title": "The past of be: was / were",
+        "body": "`Be` is special. It has **two** past forms.\n\n`I / he / she / it` → **was**\n`you / we / they` → **were**\n\nFor negatives and questions, **don't use `did`**. Use `wasn't / weren't`, and put `was / were` before the subject.",
+        "table": [
+          ["", "Positive", "Negative", "Question"],
+          ["I / he / she / it", "I was tired.", "He wasn't at home.", "Was it good?"],
+          ["you / we / they", "They were late.", "We weren't hungry.", "Were you there?"]
+        ],
+        "examples": [
+          { "en": "The weather was beautiful." },
+          { "en": "Were you at the party? Yes, I was." },
+          { "en": "The shops weren't open.", "note": "Not `didn't be open`." }
+        ],
+        "tip": "Short answers: `Yes, I was.` / `No, they weren't.`"
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "The -ought / -aught sound",
+      "sound": "/ɔːt/",
+      "body": "`bought`, `brought`, `thought`, `taught` and `caught` all rhyme. The `gh` is **silent**. Say /bɔːt/, /brɔːt/, /θɔːt/.",
+      "examples": [
+        { "en": "I thought you bought it." },
+        { "en": "She taught us and brought us cake." }
+      ]
+    },
+    {
+      "title": "Weak was and were",
+      "sound": "/wəz/ /wə/",
+      "body": "In fast speech, `was` and `were` are short and weak: /wəz/ and /wə/. They are strong only in short answers or at the end: `Yes, I was` /wɒz/.",
+      "examples": [
+        { "en": "It was a long day.", "note": "was = /wəz/" },
+        { "en": "We were very tired.", "note": "were = /wə/" },
+        { "en": "Yes, we were.", "note": "strong were = /wɜː/" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I goed to the beach.",
+      "right": "I went to the beach.",
+      "why": "`go` is irregular. Its past form is `went`. Don't add `-ed` to irregular verbs."
+    },
+    {
+      "wrong": "I didn't went to school yesterday.",
+      "right": "I didn't go to school yesterday.",
+      "why": "After `didn't`, always use the base verb, also with irregular verbs."
+    },
+    {
+      "wrong": "Did you saw the news?",
+      "right": "Did you see the news?",
+      "why": "`Did` + base verb. The past form `saw` is only for positive sentences."
+    },
+    {
+      "wrong": "They was very happy.",
+      "right": "They were very happy.",
+      "why": "Use `were` with `you`, `we` and `they`."
+    },
+    {
+      "wrong": "Did you were at home?",
+      "right": "Were you at home?",
+      "why": "Don't use `did` with `was/were`. Just put `were` before the subject."
+    },
+    {
+      "wrong": "I was go to the market.",
+      "right": "I went to the market.",
+      "why": "Don't put `was` before a normal verb to show the past. Use the past form of the verb."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "go out",
+      "ipa": "/ɡoʊ aʊt/",
+      "pos": "phrase",
+      "emoji": "🌃",
+      "example": { "en": "We went out for dinner on Friday." },
+      "definition": "to leave your home to do something fun, like eat or see friends"
+    },
+    {
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "verb",
+      "emoji": "🛍️",
+      "example": { "en": "I bought some fruit at the market." },
+      "definition": "to get something by paying money for it"
+    },
+    {
+      "word": "forget",
+      "ipa": "/fəˈɡet/",
+      "pos": "verb",
+      "emoji": "🤦",
+      "example": { "en": "I forgot my keys at home." },
+      "definition": "to not remember something"
+    },
+    {
+      "word": "lose",
+      "ipa": "/luːz/",
+      "pos": "verb",
+      "emoji": "🔍",
+      "example": { "en": "She lost her wallet on the bus." },
+      "definition": "to not be able to find something; also to not win a game"
+    },
+    {
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "pos": "verb",
+      "emoji": "🚌",
+      "example": { "en": "We caught the last bus home." },
+      "definition": "to get on a bus, train or plane in time"
+    },
+    {
+      "word": "fall asleep",
+      "ipa": "/fɔːl əˈsliːp/",
+      "pos": "phrase",
+      "emoji": "😴",
+      "example": { "en": "I fell asleep in front of the TV." },
+      "definition": "to start sleeping"
+    },
+    {
+      "word": "spend",
+      "ipa": "/spend/",
+      "pos": "verb",
+      "emoji": "💸",
+      "example": { "en": "We spent the day at the beach." },
+      "definition": "to use money to buy things, or to use time doing something"
+    },
+    {
+      "word": "wonderful",
+      "ipa": "/ˈwʌndəfl/",
+      "pos": "adj",
+      "emoji": "✨",
+      "example": { "en": "The food was wonderful." },
+      "definition": "very good; making you feel happy"
+    }
+  ],
+  "listening": {
+    "title": "A day in Marrakech",
+    "intro": "Leila tells her colleague Tom about her trip. Listen for irregular past verbs and for `was` / `were`.",
+    "lines": [
+      { "speaker": "Tom", "en": "Hi Leila! Where were you last week? You weren't at work." },
+      { "speaker": "Leila", "en": "I was on holiday. I went to Marrakech with my cousin." },
+      { "speaker": "Tom", "en": "Lucky you! How did you get there?" },
+      { "speaker": "Leila", "en": "We took the train from Casablanca. It was about three hours." },
+      { "speaker": "Tom", "en": "What did you do there?" },
+      { "speaker": "Leila", "en": "We saw the old city and we ate in the main square every night. The food was wonderful." },
+      { "speaker": "Tom", "en": "Did you buy anything?" },
+      { "speaker": "Leila", "en": "Yes, I bought a beautiful lamp. But I didn't buy a carpet. They were too expensive!" },
+      { "speaker": "Tom", "en": "And was the weather good?" },
+      { "speaker": "Leila", "en": "It was very hot in the afternoons, so we slept a lot!" }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who did Leila go to Marrakech with?",
+        "options": ["Tom", "Her sister", "Her cousin", "Her parents"],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How did they travel?",
+        "options": ["By car", "By bus", "By plane", "By train"],
+        "answer": 3
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What did Leila buy?",
+        "options": ["A carpet", "A lamp", "Some clothes", "Nothing"],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why did they sleep a lot?",
+        "options": ["It was very hot in the afternoons.", "The trip was long.", "They were ill.", "The hotel was quiet."],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": "A bad day",
+    "intro": "Read Omar's message to his friend. Everything went wrong! Find the irregular verbs.",
+    "paragraphs": [
+      { "en": "What a terrible day! This morning I didn't hear my alarm, so I woke up at eight thirty. I was very late." },
+      { "en": "I ran to the bus stop, but I missed the bus. I took a taxi, and it cost a lot of money." },
+      { "en": "At work, I opened my bag, but my laptop wasn't there. I left it at home! My boss wasn't happy. I felt terrible." },
+      { "en": "In the evening, I made dinner, but I burnt the rice! In the end, I ate a sandwich and went to bed early. I hope tomorrow is better!" }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why was Omar late?",
+        "options": ["The bus was late.", "He didn't hear his alarm.", "He was ill.", "He lost his keys."],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How did he get to work?",
+        "options": ["By bus", "On foot", "By taxi", "By car"],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did he have for dinner?",
+        "options": ["Rice", "A sandwich", "Pizza", "Nothing"],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which of these past forms is irregular?",
+        "options": ["missed", "ran", "hoped", "wanted"],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question out loud in 2–4 sentences. Try to use at least two irregular verbs in each answer.",
+    "prompts": [
+      {
+        "question": { "en": "What did you have for breakfast this morning?" },
+        "model": { "en": "I had bread with olive oil and a glass of mint tea. I ate quickly because I was late." }
+      },
+      {
+        "question": { "en": "Where did you go on your last holiday?" },
+        "model": { "en": "I went to Tangier with my family. We took the train and we saw the sea every day. It was wonderful." }
+      },
+      {
+        "question": { "en": "Were you tired yesterday? Why?" },
+        "model": { "en": "Yes, I was. I didn't sleep well the night before, and I had a lot of work. I fell asleep at nine o'clock!" }
+      }
+    ],
+    "phrases": [
+      { "en": "Where were you yesterday?" },
+      { "en": "It was a long day." },
+      { "en": "I didn't have time." },
+      { "en": "How was your trip?" }
+    ]
+  },
+  "shadowing": {
+    "intro": "Listen, then speak at the same time as the audio. Notice the weak `was` /wəz/ and the silent `gh` in `bought`.",
+    "lines": [
+      { "en": "I was on holiday. I went to Marrakech with my cousin." },
+      { "en": "We took the train from Casablanca." },
+      { "en": "I bought a beautiful lamp." },
+      { "en": "It was very hot in the afternoons, so we slept a lot!" }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** about a good day or a bad day you had. Use at least **six irregular verbs**, `was` or `were` at least twice, and one negative sentence.",
+    "model": [
+      { "en": "Last Friday was a really good day." },
+      { "en": "I woke up early and went to the beach with my friends." },
+      { "en": "The weather was perfect, and the water wasn't cold." },
+      { "en": "We swam, and then we ate grilled fish at a small restaurant." },
+      { "en": "In the afternoon, I bought a present for my mother." },
+      { "en": "We came home late, and I slept very well." }
+    ],
+    "checklist": [
+      "Used at least six irregular past forms (`went`, `ate`, `bought`…).",
+      "Used `was` with I/he/she/it and `were` with you/we/they.",
+      "Used the base verb after `didn't`.",
+      "No `did` with `was/were`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "match",
+      "prompt": "Match each verb with its past form.",
+      "pairs": [
+        { "left": "go", "right": "went" },
+        { "left": "eat", "right": "ate" },
+        { "left": "buy", "right": "bought" },
+        { "left": "take", "right": "took" },
+        { "left": "see", "right": "saw" }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "I ___ (have) a big breakfast this morning.",
+      "answers": ["had"]
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "She ___ (write) a long letter to her grandmother.",
+      "answers": ["wrote"]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with was or were.",
+      "sentence": "My parents ___ at home all day.",
+      "answers": ["were"],
+      "bank": ["was", "were"]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete with was or were.",
+      "sentence": "The film ___ really boring.",
+      "answers": ["was"],
+      "bank": ["was", "were"]
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "We ___ the match because we were at work.",
+      "options": ["didn't see", "didn't saw", "don't saw", "not saw"],
+      "answer": 0
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "You want to know if your friend was at the party. You ask:",
+      "options": ["Did you be at the party?", "Were you at the party?", "Did you were at the party?", "Was you at the party?"],
+      "answer": 1
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "What did you buy at the market?"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Last summer we ___ to Turkey.",
+      "options": ["goed", "went", "go", "gone"],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "I ___ (think) the exam was easy.",
+      "answers": ["thought"]
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the past simple of the verb in brackets.",
+      "sentence": "He ___ (lose) his phone on the train.",
+      "answers": ["lost"]
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ the shops open on Sunday?",
+      "options": ["Was", "Did", "Were", "Do"],
+      "answer": 2
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "We didn't eat at the restaurant.",
+      "options": ["We didn't eat at the restaurant.", "We don't eat at the restaurant.", "We ate at the restaurant.", "We didn't ate at the restaurant."],
+      "answer": 0
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["Did she came to class?", "Did she come to class?", "Did she comes to class?", "Was she come to class?"],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "fill",
+      "prompt": "Complete with wasn't or weren't.",
+      "sentence": "You ___ at the meeting this morning.",
+      "answers": ["weren't", "were not"],
+      "bank": ["wasn't", "weren't"]
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I forgot my keys at home yesterday."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Irregular verbs don't take `-ed`. Learn their past forms: `go → went`, `see → saw`, `buy → bought`.",
+      "Learn them in groups: `bought, brought, thought, taught`.",
+      "Negatives and questions: `didn't` / `Did` + base verb: `I didn't go`, `Did you see?`",
+      "`was` for I/he/she/it, `were` for you/we/they.",
+      "No `did` with `was/were`: `Were you there?`, `It wasn't open.`"
+    ],
+    "phrases": [
+      { "en": "How was your weekend?" },
+      { "en": "I went out with my friends." },
+      { "en": "I didn't have time." },
+      { "en": "Where were you yesterday?" }
+    ]
+  }
+}

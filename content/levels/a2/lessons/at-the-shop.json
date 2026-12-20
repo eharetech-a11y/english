@@ -1,0 +1,752 @@
+{
+  "slug": "at-the-shop",
+  "level": "a2",
+  "unit": "shopping-and-comparing",
+  "order": 9,
+  "title": {
+    "en": "At the Shop & Restaurant"
+  },
+  "description": "Ask for things politely, ask about prices and sizes, try clothes on, and order food and pay in a restaurant: `I'd like…`, `Can I try it on?`, `Could we have the bill, please?`",
+  "explanationLang": "en",
+  "minutes": 50,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Make polite requests: `I'd like…`, `Can I have…?`, `Could I have…?`",
+    "Ask about prices: `How much is this?` / `How much are these?`",
+    "Talk about sizes and clothes: `Can I try it on?`, `It's too small.`",
+    "Order food and pay in a restaurant.",
+    "Use `one` and `ones` so you don't repeat a noun."
+  ],
+  "grammar": {
+    "intro": "In shops and restaurants, **how** you ask is as important as **what** you ask. In English, very direct sentences like 'Give me a coffee' or 'I want the bill' can sound rude, even when you don't mean it.\n\nIn this lesson you will learn short, polite phrases that work everywhere.",
+    "steps": [
+      {
+        "title": "Polite requests",
+        "body": "Use these phrases to ask for something. Add `please` at the end.\n\n- `I'd like` + noun (`I'd` = `I would`)\n- `Can I have` + noun?\n- `Could I have` + noun? (a little more polite)\n- `I'll have` + noun (when you order food)\n\nTo ask someone to do something, use `Can you…?` or `Could you…?` + base verb.",
+        "table": [
+          [
+            "Less polite",
+            "Polite"
+          ],
+          [
+            "I want a coffee.",
+            "I'd like a coffee, please."
+          ],
+          [
+            "Give me the menu.",
+            "Could we have the menu, please?"
+          ],
+          [
+            "Bring water.",
+            "Can you bring us some water, please?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I'd like a kilo of oranges, please."
+          },
+          {
+            "en": "Could I have a receipt, please?"
+          },
+          {
+            "en": "Could you help me, please?"
+          }
+        ]
+      },
+      {
+        "title": "Prices and sizes",
+        "body": "To ask the price, use `How much is` + singular and `How much are` + plural. You can also say `How much does it cost?`\n\nFor clothes, ask about size and colour with `Do you have this in…?` and ask to try clothes with `Can I try it / them on?`\n\nUse `too` + adjective when there is a problem: `too big` means bigger than you want.",
+        "examples": [
+          {
+            "en": "How much is this jacket?"
+          },
+          {
+            "en": "How much are these shoes?"
+          },
+          {
+            "en": "Do you have this in a medium?"
+          },
+          {
+            "en": "Can I try it on? Where's the fitting room?"
+          },
+          {
+            "en": "These jeans are too long for me.",
+            "note": "There is a problem: I can't wear them."
+          }
+        ],
+        "tip": "With `try on`, put a pronoun in the middle: `try it on`, `try them on`. Not `try on it`."
+      },
+      {
+        "title": "In a restaurant",
+        "body": "A restaurant visit follows the same steps almost every time. Learn what the waiter says and what you answer.",
+        "table": [
+          [
+            "Waiter",
+            "You"
+          ],
+          [
+            "Table for how many?",
+            "A table for two, please."
+          ],
+          [
+            "Are you ready to order?",
+            "Yes, I'll have the chicken, please. / Not yet, sorry."
+          ],
+          [
+            "Anything to drink?",
+            "An orange juice, please."
+          ],
+          [
+            "Is everything OK?",
+            "Yes, it's delicious, thank you."
+          ],
+          [
+            "Would you like a dessert?",
+            "No, thank you. Could we have the bill, please?"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Is the soup spicy?"
+          },
+          {
+            "en": "Can I pay by card?"
+          }
+        ]
+      },
+      {
+        "title": "one and ones",
+        "body": "In shops we often choose between things. To avoid repeating the noun, use `one` for a singular noun and `ones` for a plural noun.",
+        "examples": [
+          {
+            "en": "I don't like this shirt. Can I see the blue one?",
+            "note": "the blue one = the blue shirt"
+          },
+          {
+            "en": "These shoes are too small. Do you have bigger ones?",
+            "note": "bigger ones = bigger shoes"
+          },
+          {
+            "en": "Which one do you want, the big one or the small one?"
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Don't lose the 'd in I'd like",
+      "sound": "/aɪd laɪk/",
+      "body": "`I'd like` and `I like` mean different things. `I like coffee` = I enjoy it in general. `I'd like a coffee` = I want one now, please. The /d/ is small, but say it: `I'd-like`.",
+      "examples": [
+        {
+          "en": "I'd like a coffee, please."
+        },
+        {
+          "en": "I like coffee."
+        }
+      ]
+    },
+    {
+      "title": "Could you: linking and polite intonation",
+      "sound": "/kʊdʒu/",
+      "body": "In fast speech `could you` sounds like /kʊdʒu/. A polite question goes **up** at the end. A flat or falling voice can sound impatient.",
+      "examples": [
+        {
+          "en": "Could you help me, please?"
+        },
+        {
+          "en": "Could we have the bill, please?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I want a coffee.",
+      "right": "I'd like a coffee, please.",
+      "why": "In many languages 'I want' is a normal way to order, but in English it sounds too direct. Use `I'd like` or `Can I have`."
+    },
+    {
+      "wrong": "Give me the bill.",
+      "right": "Could we have the bill, please?",
+      "why": "An order without `please` and a question form sounds rude to English speakers."
+    },
+    {
+      "wrong": "How much this costs?",
+      "right": "How much does this cost? / How much is this?",
+      "why": "Questions in the present simple need `does`, or use the easy form `How much is…?`"
+    },
+    {
+      "wrong": "Can I try on it?",
+      "right": "Can I try it on?",
+      "why": "With `try on`, the pronoun goes between `try` and `on`."
+    },
+    {
+      "wrong": "This shirt is very small for me, I can't wear it.",
+      "right": "This shirt is too small for me.",
+      "why": "`too` means there is a problem. `very` only makes the adjective stronger."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "noun",
+      "emoji": "🧾",
+      "example": {
+        "en": "Keep the receipt if you want to return it."
+      },
+      "definition": "a piece of paper that shows you paid for something; the p is silent"
+    },
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "pos": "noun",
+      "emoji": "💳",
+      "example": {
+        "en": "Could we have the bill, please?"
+      },
+      "definition": "a piece of paper that shows how much you must pay in a restaurant"
+    },
+    {
+      "word": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pos": "noun",
+      "emoji": "📋",
+      "example": {
+        "en": "Can I see the menu, please?"
+      },
+      "definition": "a list of the food and drinks in a restaurant"
+    },
+    {
+      "word": "try on",
+      "ipa": "/traɪ ˈɒn/",
+      "pos": "verb",
+      "emoji": "👕",
+      "example": {
+        "en": "Can I try these jeans on?"
+      },
+      "definition": "to put on clothes in a shop to see if they fit and look good"
+    },
+    {
+      "word": "fitting room",
+      "ipa": "/ˈfɪtɪŋ ruːm/",
+      "pos": "noun",
+      "emoji": "🚪",
+      "example": {
+        "en": "The fitting rooms are at the back of the shop."
+      },
+      "definition": "a small room in a clothes shop where you try clothes on"
+    },
+    {
+      "word": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "noun",
+      "emoji": "🪙",
+      "example": {
+        "en": "Here's your change: five dollars."
+      },
+      "definition": "the money you get back when you pay more than the price"
+    },
+    {
+      "word": "waiter",
+      "ipa": "/ˈweɪtə/",
+      "pos": "noun",
+      "emoji": "🤵",
+      "example": {
+        "en": "The waiter brought us some bread."
+      },
+      "definition": "a person who brings food and drinks to tables in a restaurant"
+    },
+    {
+      "word": "dessert",
+      "ipa": "/dɪˈzɜːt/",
+      "pos": "noun",
+      "emoji": "🍰",
+      "example": {
+        "en": "Would you like a dessert?"
+      },
+      "definition": "sweet food that you eat at the end of a meal"
+    }
+  ],
+  "listening": {
+    "title": "Dinner for two",
+    "intro": "Maya and Karim are in a restaurant. Listen to how they ask for things politely.",
+    "lines": [
+      {
+        "speaker": "Waiter",
+        "en": "Good evening. Here's the menu. Are you ready to order?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Not yet, sorry. Could we have some water first, please?"
+      },
+      {
+        "speaker": "Waiter",
+        "en": "Of course. Still or sparkling?"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Still, please."
+      },
+      {
+        "speaker": "Karim",
+        "en": "OK, I'm ready. I'd like the grilled chicken with rice, please."
+      },
+      {
+        "speaker": "Maya",
+        "en": "And I'll have the fish soup. Is it spicy?"
+      },
+      {
+        "speaker": "Waiter",
+        "en": "Just a little. Anything to drink?"
+      },
+      {
+        "speaker": "Karim",
+        "en": "Two orange juices, please."
+      },
+      {
+        "speaker": "Karim",
+        "en": "That was delicious. Could we have the bill, please? Can I pay by card?"
+      },
+      {
+        "speaker": "Waiter",
+        "en": "Yes, of course. I'll bring the card machine."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Maya ask for first?",
+        "options": [
+          "The bill",
+          "Some water",
+          "The fish soup",
+          "Orange juice"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Karim order to eat?",
+        "options": [
+          "Fish soup",
+          "A salad",
+          "Grilled chicken with rice",
+          "A dessert"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How does Karim want to pay?",
+        "options": [
+          "In cash",
+          "By card",
+          "He doesn't pay.",
+          "Maya pays."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "A new jacket",
+    "intro": "Read the short story about Nour's shopping trip.",
+    "paragraphs": [
+      {
+        "en": "Last Saturday, Nour went to the shopping centre to buy a warm jacket for the winter."
+      },
+      {
+        "en": "In the first shop, she found a nice black jacket. She asked the assistant, 'Can I try it on?' But it was too small, and they didn't have a bigger one."
+      },
+      {
+        "en": "In the second shop, there was a blue jacket in her size. The price was 90 dollars, which was a bit expensive, but there was a 20% discount, so she paid only 72 dollars."
+      },
+      {
+        "en": "She paid by card and asked for a receipt. 'Keep the receipt,' the assistant said. 'You can bring the jacket back within 30 days.'"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was the problem with the black jacket?",
+        "options": [
+          "It was too expensive.",
+          "It was too small.",
+          "She didn't like the colour.",
+          "It was dirty."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How much did Nour pay for the blue jacket?",
+        "options": [
+          "90 dollars",
+          "20 dollars",
+          "30 dollars",
+          "72 dollars"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why should Nour keep the receipt?",
+        "options": [
+          "To get a free gift",
+          "To pay later",
+          "To bring the jacket back if she needs to",
+          "To get a discount next time"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Imagine you are in a shop or a restaurant. Listen to the question and answer politely, as in real life.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Waiter: Good evening. Are you ready to order?"
+        },
+        "model": {
+          "en": "Yes, please. I'd like the vegetable soup to start, and then I'll have the grilled fish. Could I have a lemonade too, please?"
+        }
+      },
+      {
+        "question": {
+          "en": "Shop assistant: Hello, can I help you?"
+        },
+        "model": {
+          "en": "Yes, please. I'm looking for a white shirt. Do you have this one in a medium? And can I try it on?"
+        }
+      },
+      {
+        "question": {
+          "en": "Shop assistant: How are the shoes?"
+        },
+        "model": {
+          "en": "They're very nice, but they're a bit too small. Do you have them in a bigger size? Or maybe the black ones?"
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'm just looking, thanks."
+      },
+      {
+        "en": "Do you have this in a smaller size?"
+      },
+      {
+        "en": "I'll have the chicken, please."
+      },
+      {
+        "en": "Could we have the bill, please?"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "A2 shadowing: 1) listen once and understand, 2) listen again and repeat each line after the speaker, 3) speak at the same time as the speaker, 4) record yourself and compare. Focus on the small /d/ in `I'd like` and the rising, polite voice in questions.",
+    "lines": [
+      {
+        "en": "Could we have some water first, please?"
+      },
+      {
+        "en": "I'd like the grilled chicken with rice, please."
+      },
+      {
+        "en": "And I'll have the fish soup. Is it spicy?"
+      },
+      {
+        "en": "Could we have the bill, please? Can I pay by card?"
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short dialogue of **8–10 lines** in a clothes shop or a restaurant. One person is the customer and one is the assistant or waiter. Use at least three polite requests (`I'd like`, `Can I have`, `Could you`) and one question about price.",
+    "model": [
+      {
+        "en": "Assistant: Hello, can I help you?"
+      },
+      {
+        "en": "Customer: Yes, please. I'd like a pair of trainers."
+      },
+      {
+        "en": "Assistant: What size are you?"
+      },
+      {
+        "en": "Customer: Forty-two. Can I try these on, please?"
+      },
+      {
+        "en": "Assistant: Of course. How are they?"
+      },
+      {
+        "en": "Customer: They're a bit too big. Do you have smaller ones?"
+      },
+      {
+        "en": "Assistant: Here you are, a forty-one."
+      },
+      {
+        "en": "Customer: Perfect. How much are they? And could I have a receipt, please?"
+      }
+    ],
+    "checklist": [
+      "Used `please` with every request.",
+      "Used `How much is` with singular and `How much are` with plural.",
+      "Wrote `try it on` / `try them on`, not `try on it`.",
+      "Used `too` for a problem (`too big`, `too expensive`)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the most polite sentence.",
+      "question": "You want a coffee in a cafe. What do you say?",
+      "options": [
+        "I want a coffee.",
+        "Give me a coffee.",
+        "I'd like a coffee, please.",
+        "Coffee now."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Complete with is or are.",
+      "sentence": "How much ___ these shoes?",
+      "answers": [
+        "are"
+      ],
+      "bank": [
+        "is",
+        "are"
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Could we have the bill, please?"
+    },
+    {
+      "id": "p4",
+      "type": "match",
+      "prompt": "Match each situation with the best phrase.",
+      "pairs": [
+        {
+          "left": "You want to know the price.",
+          "right": "How much is it?"
+        },
+        {
+          "left": "You want to see if a shirt fits.",
+          "right": "Can I try it on?"
+        },
+        {
+          "left": "You finished your meal and want to pay.",
+          "right": "Could we have the bill, please?"
+        },
+        {
+          "left": "You want to choose your food.",
+          "right": "Could we see the menu, please?"
+        },
+        {
+          "left": "The shirt is too small.",
+          "right": "Do you have this in a large?"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "These trousers are ___ long for me. I can't wear them.",
+      "options": [
+        "too",
+        "enough",
+        "much",
+        "more"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "Can I pay ___ card?",
+      "answers": [
+        "by"
+      ],
+      "bank": [
+        "by",
+        "on",
+        "in"
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "prompt": "Choose the best answer.",
+      "question": "Waiter: Are you ready to order?",
+      "options": [
+        "Yes, I have the soup.",
+        "Yes, I'll have the soup, please.",
+        "Yes, I having the soup.",
+        "Yes, give soup."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p8",
+      "type": "fill",
+      "prompt": "Complete with one or ones.",
+      "sentence": "I don't like the red shoes. Can I see the black ___?",
+      "answers": [
+        "ones"
+      ],
+      "bank": [
+        "one",
+        "ones"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the best answer.",
+      "question": "Assistant: Can I help you?",
+      "options": [
+        "Yes, I look a jacket.",
+        "Yes, I'm looking a jacket.",
+        "Yes, I'm looking for a jacket.",
+        "Yes, look for jacket."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Complete the sentence with a pronoun.",
+      "sentence": "I like this shirt. Can I try ___ on?",
+      "answers": [
+        "it"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "How much ___ this bag?",
+      "options": [
+        "is",
+        "are",
+        "does",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t4",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I'd like the chicken with rice, please."
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Could I have a receipt, please?",
+      "options": [
+        "Could I have the recipe, please?",
+        "Could I have a receipt, please?",
+        "Can I have the bill, please?",
+        "Could I keep the receipt, please?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct question:",
+      "options": [
+        "How much this costs?",
+        "How much costs this?",
+        "How much is cost this?",
+        "How much does this cost?"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "t7",
+      "type": "fill",
+      "prompt": "Complete the waiter's question.",
+      "sentence": "Are you ready ___ order?",
+      "answers": [
+        "to"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the best question.",
+      "question": "The trousers are too long. What do you ask the assistant?",
+      "options": [
+        "Do you have a shorter pair?",
+        "Do you have a longer pair?",
+        "Could we have the bill?",
+        "Is it spicy?"
+      ],
+      "answer": 0
+    }
+  ],
+  "summary": {
+    "points": [
+      "Be polite: `I'd like…`, `Can / Could I have…?`, `Could you…?` + `please`. Avoid `I want` and `Give me`.",
+      "Prices: `How much is` + singular, `How much are` + plural, `How much does it cost?`",
+      "Clothes: `Do you have this in a medium?`, `Can I try it on?`, `It's too big.`",
+      "Restaurant: `A table for two, please.` → `I'll have…` → `Could we have the bill, please?`",
+      "`one` replaces a singular noun, `ones` a plural noun: `the blue one`, `bigger ones`."
+    ],
+    "phrases": [
+      {
+        "en": "I'd like this one, please."
+      },
+      {
+        "en": "Can I try it on?"
+      },
+      {
+        "en": "How much are these?"
+      },
+      {
+        "en": "Could we have the bill, please?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "prepositions-of-place",
+  "level": "a0-a1",
+  "unit": "places-and-abilities",
+  "order": 17,
+  "title": { "en": "In, On, Under, Next To", "ar": "حروف الجر للمكان" },
+  "description": "أين المفتاح؟ تعلّم حروف الجر للمكان: `in` و `on` و `under` و `next to` و `between` و `behind` و `in front of`، وكيف تسأل `Where is…?` وتجيب بدقة.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تفرّق بين `in` (داخل) و `on` (على سطح) و `under` (تحت).",
+    "تستخدم `next to` و `between` و `behind` و `in front of` و `near`.",
+    "تسأل `Where is…?` و `Where are…?` وتجيب: `It's on the table.`",
+    "تستخدم `at` في عبارات ثابتة: `at home` و `at school` و `at work`.",
+    "تصف أماكن الأشياء في غرفتك أو صفّك."
+  ],
+  "grammar": {
+    "intro": "حروف الجر للمكان تخبرنا **أين** يوجد الشيء، مثل «في» و«على» و«تحت» في العربية.\n\nالخبر الجيد: كثير منها يشبه العربية. لكن انتبه، فحرف «في» العربي له أكثر من مقابل في الإنجليزية: `in` و `at` وأحيانًا `on`.\n\nترتيب الجملة بسيط: **الشيء** + `be` + **حرف الجر** + `the` + **المكان**:\n`The book is on the table.` (الكتاب على الطاولة.)",
+    "steps": [
+      {
+        "title": "in و on و under",
+        "body": "هذه أهم ثلاثة حروف، ابدأ بها:\n\n• `in` = **داخل** شيء له جوانب أو حدود: `in the box` (في الصندوق)، `in the bag`، `in the room`.\n• `on` = **على سطح** شيء وملامس له: `on the table` (على الطاولة)، `on the wall` (على الحائط)، `on the floor` (على الأرض).\n• `under` = **تحت** شيء: `under the bed` (تحت السرير).\n\n**انتبه:** الصورة على الحائط = `on the wall` وليس `in the wall`، لأنها على سطحه.",
+        "table": [
+          ["Preposition", "المعنى", "مثال"],
+          ["in", "في / داخل", "The keys are in my bag."],
+          ["on", "على (ملامس للسطح)", "The phone is on the table."],
+          ["under", "تحت", "The cat is under the chair."]
+        ],
+        "examples": [
+          { "en": "The pen is in the box.", "ar": "القلم في الصندوق." },
+          { "en": "The cup is on the table.", "ar": "الكوب على الطاولة." },
+          { "en": "There's a picture on the wall.", "ar": "توجد صورة على الحائط." },
+          { "en": "My shoes are under the bed.", "ar": "حذائي تحت السرير." }
+        ]
+      },
+      {
+        "title": "next to و near و between",
+        "body": "• `next to` = **بجانب** مباشرة (ملاصق تقريبًا): `next to the door`.\n• `near` = **قريب من** (ليس ملاصقًا بالضرورة): `near my house`.\n• `between` = **بين** شيئين: `between the bank and the café`.\n\nمع `between` نستخدم `and` بين الشيئين: `between A and B`.\n\n**لاحظ:** `next to` كلمتان لكنهما تعملان كحرف واحد. لا تقل `next the door`.",
+        "examples": [
+          { "en": "The lamp is next to the bed.", "ar": "المصباح بجانب السرير." },
+          { "en": "My school is near the park.", "ar": "مدرستي قريبة من الحديقة." },
+          { "en": "The pharmacy is between the bank and the café.", "ar": "الصيدلية بين البنك والمقهى." },
+          { "en": "Sara sits next to me in class.", "ar": "سارة تجلس بجانبي في الصف.", "note": "بعد حرف الجر نستخدم `me` وليس `I`." }
+        ]
+      },
+      {
+        "title": "behind و in front of",
+        "body": "• `behind` = **خلف / وراء**: `behind the door`.\n• `in front of` = **أمام**: `in front of the school`.\n\n`in front of` ثلاث كلمات، ولا تنسَ `of` في آخرها!\n\n**تمييز مهم:** `in front of` = أمام الشيء من الخارج. أما «في مقدمة السيارة» من الداخل فهي `in the front`، ولن نحتاجها الآن.",
+        "examples": [
+          { "en": "The bag is behind the door.", "ar": "الحقيبة خلف الباب." },
+          { "en": "There's a bus stop in front of the school.", "ar": "توجد محطة حافلات أمام المدرسة." },
+          { "en": "The garden is behind the house.", "ar": "الحديقة خلف البيت." },
+          { "en": "The teacher is in front of the board.", "ar": "المعلم أمام السبورة." }
+        ]
+      },
+      {
+        "title": "Where is…? / Where are…?",
+        "body": "للسؤال عن المكان نستخدم `Where` (أين):\n\n• مفرد: `Where is the key?` أو باختصار `Where's the key?`\n• جمع: `Where are my keys?`\n\nوالإجابة: نستخدم `It's` للمفرد و `They're` للجمع، ولا نكرر الاسم:\n`Where's my phone? It's on the sofa.`\n`Where are my glasses? They're in your bag.`",
+        "examples": [
+          { "en": "Where's the cat? It's under the table.", "ar": "أين القطة؟ إنها تحت الطاولة." },
+          { "en": "Where are my books? They're on the shelf.", "ar": "أين كتبي؟ إنها على الرف." },
+          { "en": "Where is your school? It's near the hospital.", "ar": "أين مدرستك؟ إنها قرب المستشفى." },
+          { "en": "Is my pen in your bag? No, it isn't. It's on the floor.", "ar": "هل قلمي في حقيبتك؟ لا. إنه على الأرض." }
+        ]
+      },
+      {
+        "title": "at في عبارات ثابتة",
+        "body": "نستخدم `at` مع بعض الأماكن عندما نتحدث عن **النشاط المعتاد** هناك، وهذه عبارات تُحفظ كما هي، **دون** `the`:\n\n• `at home` (في البيت)\n• `at school` (في المدرسة)\n• `at work` (في العمل)\n\nوكذلك مع العنوان أو نقطة محددة: `at the bus stop` (عند محطة الحافلات)، `at the door` (عند الباب).\n\n**انتبه:** نقول `at home` وليس `in home` ولا `at the home`.",
+        "examples": [
+          { "en": "I'm at home now.", "ar": "أنا في البيت الآن." },
+          { "en": "My father is at work.", "ar": "أبي في العمل." },
+          { "en": "The children are at school.", "ar": "الأطفال في المدرسة." },
+          { "en": "I wait at the bus stop every morning.", "ar": "أنتظر عند محطة الحافلات كل صباح." }
+        ],
+        "tip": "احفظ `at home, at school, at work` كمجموعة واحدة، فهي من أكثر العبارات استخدامًا في الإنجليزية."
+      },
+      {
+        "title": "in مع المدن والدول والشوارع",
+        "body": "مع الأماكن الكبيرة نستخدم `in`:\n\n• `in Cairo` (في القاهرة)، `in Tunisia` (في تونس)\n• `in the kitchen` (في المطبخ)، `in the city`\n\nلا نضع `the` قبل أسماء أغلب المدن والدول: `in Egypt` وليس `in the Egypt`.",
+        "examples": [
+          { "en": "My sister lives in Dubai.", "ar": "أختي تعيش في دبي." },
+          { "en": "We are in the classroom.", "ar": "نحن في الصف." },
+          { "en": "There's a big park in my city.", "ar": "توجد حديقة كبيرة في مدينتي." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "صوت th في the و behind",
+      "sound": "/ð/",
+      "body": "قبل الاسم بعد حرف الجر نقول `the` تقريبًا دائمًا. انطقها بصوت «ذ» خفيف وسريع «ذَ»: `on the table` = «أون ذَ تيبل». ولا تقل «زا» أو «دا».",
+      "examples": [
+        { "en": "on the table", "ar": "على الطاولة" },
+        { "en": "in the box", "ar": "في الصندوق" },
+        { "en": "under the bed", "ar": "تحت السرير" }
+      ]
+    },
+    {
+      "title": "الربط: next to و in front of",
+      "body": "في الكلام الطبيعي لا ننطق `t` في `next` بوضوح قبل `to`: «نِكس تو». و `in front of` تُنطق متصلة سريعة «إنفرانتَف»، و `of` خفيفة جدًا «أَف».",
+      "examples": [
+        { "en": "next to the door", "ar": "بجانب الباب" },
+        { "en": "in front of the school", "ar": "أمام المدرسة" },
+        { "en": "It's next to the bank.", "ar": "إنه بجانب البنك." }
+      ]
+    },
+    {
+      "title": "Where's",
+      "sound": "/werz/",
+      "body": "`Where's` تُنطق «ويرز» كلمة واحدة. لا تقل «وير إز» ببطء في الكلام اليومي. وانتبه: `where` (أين) و `wear` (يرتدي) لهما النطق نفسه!",
+      "examples": [
+        { "en": "Where's my phone?", "ar": "أين هاتفي؟" },
+        { "en": "Where's the bathroom?", "ar": "أين الحمّام؟" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The picture is in the wall.",
+      "right": "The picture is on the wall.",
+      "why": "الصورة على سطح الحائط، فنستخدم `on`. «في الحائط» تعني داخله!"
+    },
+    {
+      "wrong": "I'm in home.",
+      "right": "I'm at home.",
+      "why": "`at home` عبارة ثابتة، وكذلك `at work` و `at school`."
+    },
+    {
+      "wrong": "The bank is next the café.",
+      "right": "The bank is next to the café.",
+      "why": "لا تنسَ `to` بعد `next`."
+    },
+    {
+      "wrong": "The car is in front the house.",
+      "right": "The car is in front of the house.",
+      "why": "`in front of` ثلاث كلمات، و `of` ضرورية."
+    },
+    {
+      "wrong": "Where my keys?",
+      "right": "Where are my keys?",
+      "why": "الجملة تحتاج فعل الكينونة: `Where is` للمفرد و `Where are` للجمع."
+    },
+    {
+      "wrong": "The book is on table.",
+      "right": "The book is on the table.",
+      "why": "الاسم المفرد المعدود يحتاج أداة، وهنا الطاولة معروفة فنستخدم `the`."
+    },
+    {
+      "wrong": "She lives in the Egypt.",
+      "right": "She lives in Egypt.",
+      "why": "لا نضع `the` قبل أغلب أسماء الدول والمدن."
+    }
+  ],
+  "vocabulary": [
+    { "word": "in", "ipa": "/ɪn/", "ar": "في / داخل", "pos": "prep", "emoji": "📦", "example": { "en": "The keys are in the drawer.", "ar": "المفاتيح في الدرج." } },
+    { "word": "on", "ipa": "/ɑːn/", "ar": "على", "pos": "prep", "emoji": "🔝", "example": { "en": "Your phone is on the desk.", "ar": "هاتفك على المكتب." } },
+    { "word": "under", "ipa": "/ˈʌndər/", "ar": "تحت", "pos": "prep", "emoji": "⬇️", "example": { "en": "The ball is under the chair.", "ar": "الكرة تحت الكرسي." } },
+    { "word": "next to", "ipa": "/ˈnekst tə/", "ar": "بجانب", "pos": "prep", "emoji": "↔️", "example": { "en": "Sit next to me.", "ar": "اجلس بجانبي." } },
+    { "word": "between", "ipa": "/bɪˈtwiːn/", "ar": "بين", "pos": "prep", "emoji": "🔛", "example": { "en": "The café is between the bank and the shop.", "ar": "المقهى بين البنك والمحل." } },
+    { "word": "behind", "ipa": "/bɪˈhaɪnd/", "ar": "خلف / وراء", "pos": "prep", "emoji": "🔙", "example": { "en": "The bag is behind the door.", "ar": "الحقيبة خلف الباب." } },
+    { "word": "in front of", "ipa": "/ɪn ˈfrʌnt əv/", "ar": "أمام", "pos": "prep", "emoji": "⏩", "example": { "en": "I wait in front of the school.", "ar": "أنتظر أمام المدرسة." } },
+    { "word": "box", "ipa": "/bɑːks/", "ar": "صندوق / علبة", "pos": "noun", "emoji": "📦", "example": { "en": "There are some pens in the box.", "ar": "توجد بعض الأقلام في العلبة." } },
+    { "word": "shelf", "ipa": "/ʃelf/", "ar": "رف", "pos": "noun", "emoji": "🗄️", "example": { "en": "The books are on the shelf.", "ar": "الكتب على الرف." } },
+    { "word": "drawer", "ipa": "/drɔːr/", "ar": "دُرج", "pos": "noun", "emoji": "🗃️", "example": { "en": "My passport is in the drawer.", "ar": "جواز سفري في الدرج." } },
+    { "word": "wall", "ipa": "/wɔːl/", "ar": "حائط / جدار", "pos": "noun", "emoji": "🧱", "example": { "en": "There's a clock on the wall.", "ar": "توجد ساعة على الحائط." } },
+    { "word": "floor", "ipa": "/flɔːr/", "ar": "أرضية", "pos": "noun", "emoji": "🟫", "example": { "en": "Your bag is on the floor.", "ar": "حقيبتك على الأرض." } },
+    { "word": "door", "ipa": "/dɔːr/", "ar": "باب", "pos": "noun", "emoji": "🚪", "example": { "en": "Please close the door.", "ar": "من فضلك أغلق الباب." } },
+    { "word": "window", "ipa": "/ˈwɪndoʊ/", "ar": "نافذة", "pos": "noun", "emoji": "🪟", "example": { "en": "The desk is next to the window.", "ar": "المكتب بجانب النافذة." } }
+  ],
+  "listening": {
+    "title": "Where are my keys?",
+    "intro": "عمر يبحث عن أشيائه في الصباح، وأمه تساعده. استمع ولاحظ حروف الجر.",
+    "lines": [
+      { "speaker": "Omar", "en": "Mum, where are my keys?", "ar": "أمي، أين مفاتيحي؟" },
+      { "speaker": "Mum", "en": "They're on the table, next to the bread.", "ar": "إنها على الطاولة، بجانب الخبز." },
+      { "speaker": "Omar", "en": "Thanks! And where's my phone?", "ar": "شكرًا! وأين هاتفي؟" },
+      { "speaker": "Mum", "en": "I don't know. Is it in your bag?", "ar": "لا أعرف. هل هو في حقيبتك؟" },
+      { "speaker": "Omar", "en": "No, it isn't. Oh, look! It's under the sofa.", "ar": "لا. أوه، انظري! إنه تحت الأريكة." },
+      { "speaker": "Mum", "en": "And your jacket is behind the door.", "ar": "وسترتك خلف الباب." },
+      { "speaker": "Omar", "en": "Great. My bus is in front of the house. Bye, Mum!", "ar": "رائع. حافلتي أمام البيت. مع السلامة يا أمي!" },
+      { "speaker": "Mum", "en": "Bye! Have a good day at school.", "ar": "مع السلامة! يومًا سعيدًا في المدرسة." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where are Omar's keys?", "options": ["In his bag", "On the table", "Under the sofa", "Behind the door"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where is his phone?", "options": ["In his bag", "On the table", "Under the sofa", "Next to the bread"], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where is the bus?", "options": ["Behind the house", "Next to the school", "In front of the house", "Near the park"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "My classroom",
+    "intro": "مريم تصف صفّها. اقرأ النص وتخيّل الصورة. هل تستطيع رسمها؟",
+    "paragraphs": [
+      { "en": "This is my classroom. It's big and bright. There are twenty desks and a big board.", "ar": "هذا صفّي. إنه كبير ومضيء. يوجد عشرون مكتبًا وسبورة كبيرة." },
+      { "en": "The teacher's desk is in front of the board. There's a computer on it.", "ar": "مكتب المعلم أمام السبورة. يوجد عليه حاسوب." },
+      { "en": "My desk is next to the window. My friend Hala sits between me and Karim.", "ar": "مكتبي بجانب النافذة. صديقتي هالة تجلس بيني وبين كريم." },
+      { "en": "There's a clock on the wall and there are some books on the shelf behind the teacher's desk. My bag is under my chair.", "ar": "توجد ساعة على الحائط، وتوجد بعض الكتب على الرف خلف مكتب المعلم. حقيبتي تحت كرسيي." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Where is Maryam's desk?", "options": ["In front of the board", "Next to the window", "Behind the door", "Under the clock"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Who sits between Maryam and Karim?", "options": ["The teacher", "Hala", "Omar", "Sara"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Where is Maryam's bag?", "options": ["On the shelf", "On the desk", "Under her chair", "In front of the board"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "انظر حولك! أجب عن الأسئلة عن غرفتك الآن، ثم **صِف مكان 5 أشياء** بصوت عالٍ: `My phone is on the bed…`",
+    "prompts": [
+      { "question": { "en": "Where's your phone now?", "ar": "أين هاتفك الآن؟" }, "model": { "en": "It's on the table, next to my cup.", "ar": "إنه على الطاولة، بجانب كوبي." } },
+      { "question": { "en": "Where are your books?", "ar": "أين كتبك؟" }, "model": { "en": "They're on the shelf.", "ar": "إنها على الرف." } },
+      { "question": { "en": "Where is your school or work?", "ar": "أين مدرستك أو عملك؟" }, "model": { "en": "It's near the city centre, next to a big park.", "ar": "إنه قرب وسط المدينة، بجانب حديقة كبيرة." } },
+      { "question": { "en": "Are you at home now?", "ar": "هل أنت في البيت الآن؟" }, "model": { "en": "Yes, I am. I'm in my bedroom.", "ar": "نعم. أنا في غرفة نومي." } }
+    ],
+    "phrases": [
+      { "en": "Where's the bathroom, please?", "ar": "أين الحمّام من فضلك؟" },
+      { "en": "It's next to the door.", "ar": "إنه بجانب الباب." },
+      { "en": "I'm at home.", "ar": "أنا في البيت." },
+      { "en": "Can you see it?", "ar": "هل تراه؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، واربط الكلمات: «أون ذَ تيبل»، «نِكس تو»، «إنفرانتَف». كرّر 5 مرات ثم سجّل صوتك.",
+    "lines": [
+      { "en": "Where are my keys?", "ar": "أين مفاتيحي؟" },
+      { "en": "They're on the table, next to the bread.", "ar": "إنها على الطاولة، بجانب الخبز." },
+      { "en": "It's under the sofa.", "ar": "إنه تحت الأريكة." },
+      { "en": "My bus is in front of the house.", "ar": "حافلتي أمام البيت." }
+    ]
+  },
+  "writing": {
+    "task": "صِف غرفتك أو صفّك أو مكتبك في **5 جمل على الأقل**. استخدم 5 حروف جر مختلفة على الأقل، وجملة واحدة مع `There is` أو `There are`.",
+    "model": [
+      { "en": "This is my room.", "ar": "هذه غرفتي." },
+      { "en": "My desk is next to the window.", "ar": "مكتبي بجانب النافذة." },
+      { "en": "There's a lamp and a laptop on the desk.", "ar": "يوجد مصباح وحاسوب محمول على المكتب." },
+      { "en": "My books are on the shelf behind the door.", "ar": "كتبي على الرف خلف الباب." },
+      { "en": "My bag is under the bed, and my shoes are in the box.", "ar": "حقيبتي تحت السرير، وحذائي في الصندوق." }
+    ],
+    "checklist": [
+      "استخدمت `on` للسطح و `in` للداخل.",
+      "كتبت `next to` و `in front of` كاملة.",
+      "وضعت `the` قبل المكان: `on the table`.",
+      "استخدمت `is` مع المفرد و `are` مع الجمع."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اختر حرف الجر المناسب", "sentence": "The pens are ___ the box.", "answers": ["in"], "bank": ["in", "on", "under"], "translation": "الأقلام في الصندوق." },
+    { "id": "p2", "type": "fill", "prompt": "اختر حرف الجر المناسب", "sentence": "There's a clock ___ the wall.", "answers": ["on"], "bank": ["in", "on", "under"], "translation": "توجد ساعة على الحائط.", "explanation": "الساعة على سطح الحائط، فنستخدم `on`." },
+    { "id": "p3", "type": "fill", "prompt": "اختر حرف الجر المناسب", "sentence": "The cat is ___ the bed.", "answers": ["under"], "bank": ["in", "on", "under"], "translation": "القطة تحت السرير." },
+    { "id": "p4", "type": "fill", "prompt": "أكمل بكلمة واحدة", "sentence": "The bank is next ___ the café.", "answers": ["to"], "bank": ["to", "of", "at"], "translation": "البنك بجانب المقهى." },
+    { "id": "p5", "type": "fill", "prompt": "أكمل بكلمة واحدة", "sentence": "My father is ___ work.", "answers": ["at"], "bank": ["in", "on", "at"], "translation": "أبي في العمل.", "explanation": "`at work` عبارة ثابتة مثل `at home`." },
+    { "id": "p6", "type": "match", "prompt": "صِل حرف الجر بمعناه", "pairs": [
+      { "left": "under", "right": "تحت" },
+      { "left": "behind", "right": "خلف" },
+      { "left": "in front of", "right": "أمام" },
+      { "left": "between", "right": "بين" },
+      { "left": "next to", "right": "بجانب" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«أنا في البيت»:", "options": ["I'm in home.", "I'm at home.", "I'm at the home.", "I'm on home."], "answer": 1 },
+    { "id": "p8", "type": "mcq", "prompt": "اختر الكلمة الصحيحة", "question": "Where ___ my shoes?", "options": ["is", "are", "am", "be"], "answer": 1, "explanation": "`shoes` جمع، فنقول `Where are`." },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Where's my phone?", "options": ["They're on the sofa.", "It's on the sofa.", "There on the sofa.", "Is on the sofa."], "answer": 1 },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات", "sentence": "The pharmacy is between the bank and the café.", "translation": "الصيدلية بين البنك والمقهى." },
+    { "id": "p11", "type": "order", "prompt": "رتّب الكلمات", "sentence": "There's a bus stop in front of the school.", "translation": "توجد محطة حافلات أمام المدرسة." },
+    { "id": "p12", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«السيارة أمام البيت»:", "options": ["The car is in front the house.", "The car is front of the house.", "The car is in front of the house.", "The car is in the front of house."], "answer": 2 }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "in / on / under", "sentence": "The books are ___ the shelf.", "answers": ["on"] },
+    { "id": "t2", "type": "fill", "prompt": "in / on / under", "sentence": "My keys are ___ my bag.", "answers": ["in"] },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بكلمة واحدة", "sentence": "The children are ___ school now.", "answers": ["at"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "The café is ___ the bank and the shop.", "options": ["next", "between", "behind of", "under"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "The garden is ___ the house. (خلف)", "options": ["in front of", "behind", "between", "on"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "The cat is under the table.", "options": ["القطة على الطاولة.", "القطة تحت الطاولة.", "القطة بجانب الطاولة.", "القطة خلف الطاولة."], "answer": 1 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«الصورة على الحائط»:", "options": ["The picture is in the wall.", "The picture is on the wall.", "The picture is at the wall.", "The picture on the wall is."], "answer": 1 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Where are my keys?", "translation": "أين مفاتيحي؟" },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Where are your books?", "options": ["It's in my bag.", "They're in my bag.", "Their in my bag.", "There in my bag."], "answer": 1 },
+    { "id": "t10", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«تعيش أختي في مصر»:", "options": ["My sister lives in the Egypt.", "My sister lives at Egypt.", "My sister lives in Egypt.", "My sister lives on Egypt."], "answer": 2 }
+  ],
+  "summary": {
+    "points": [
+      "`in` = داخل، `on` = على السطح، `under` = تحت.",
+      "`next to` = بجانب، `near` = قريب من، `between A and B` = بين.",
+      "`behind` = خلف، `in front of` = أمام (لا تنسَ `of`).",
+      "اسأل: `Where is…?` للمفرد و `Where are…?` للجمع، وأجب بـ `It's…` أو `They're…`.",
+      "عبارات ثابتة: `at home` و `at school` و `at work`.",
+      "`in` مع المدن والدول دون `the`: `in Cairo` ، `in Egypt`."
+    ],
+    "phrases": [
+      { "en": "Where are my keys?", "ar": "أين مفاتيحي؟" },
+      { "en": "It's on the table.", "ar": "إنه على الطاولة." },
+      { "en": "The bank is next to the café.", "ar": "البنك بجانب المقهى." },
+      { "en": "I'm at home.", "ar": "أنا في البيت." }
+    ]
+  }
+}

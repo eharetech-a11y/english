@@ -1,0 +1,729 @@
+{
+  "slug": "reported-speech",
+  "level": "b1",
+  "unit": "information",
+  "order": 9,
+  "title": {
+    "en": "Reported Speech"
+  },
+  "description": "Tell people what someone else said: `She said she was tired`, `He told me he would call`, `They asked if I was ready`. Learn tense changes, `say` vs `tell`, and reported questions.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Report statements with a tense change: `'I'm busy.'` → `She said she was busy.`",
+    "Use `say` and `tell` correctly: `say (that)`, `tell someone (that)`.",
+    "Change pronouns and time words: `today` → `that day`, `tomorrow` → `the next day`.",
+    "Report questions with normal word order: `He asked where I lived.`",
+    "Report requests and orders: `She told me to wait.`"
+  ],
+  "grammar": {
+    "intro": "**Direct speech** gives the exact words in quotation marks: `Sara said, \"I'm tired.\"`\n\n**Reported speech** tells the message in our own words, without quotation marks: `Sara said (that) she was tired.`\n\nWhen the reporting verb is in the past (`said`, `told`, `asked`), we usually move the tense **one step back** into the past, because the words were spoken in the past.",
+    "steps": [
+      {
+        "title": "Tense changes: one step back",
+        "body": "After `said` or `told`, move each tense back one step. `that` after `said/told` is optional.",
+        "table": [
+          [
+            "Direct speech",
+            "Reported speech"
+          ],
+          [
+            "\"I work here.\" (present simple)",
+            "He said he worked there. (past simple)"
+          ],
+          [
+            "\"I'm working.\" (present continuous)",
+            "He said he was working. (past continuous)"
+          ],
+          [
+            "\"I finished.\" / \"I've finished.\"",
+            "He said he had finished. (past perfect)"
+          ],
+          [
+            "\"I will help.\"",
+            "He said he would help."
+          ],
+          [
+            "\"I can swim.\"",
+            "He said he could swim."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "\"I live in Rabat.\" → She said she lived in Rabat."
+          },
+          {
+            "en": "\"We're leaving.\" → They said they were leaving."
+          },
+          {
+            "en": "\"I'll call you.\" → He said he would call me."
+          }
+        ],
+        "tip": "If something is still true now, you can keep the present: `She said she lives in Rabat` (she still does)."
+      },
+      {
+        "title": "say or tell?",
+        "body": "Both verbs report statements, but their grammar is different.\n\n**`say`** + (that) + clause: `He said (that) he was hungry.` If you add a person, use `to`: `He said to me...`\n\n**`tell`** + **person** + (that) + clause: `He told me (that) he was hungry.` `tell` always needs a person.",
+        "examples": [
+          {
+            "en": "She said she was sorry."
+          },
+          {
+            "en": "She told her boss she was sorry."
+          },
+          {
+            "en": "He told us a funny story.",
+            "note": "Fixed phrases: `tell a story`, `tell the truth`, `tell a lie`, `tell a joke`."
+          }
+        ]
+      },
+      {
+        "title": "Pronouns, places and time words",
+        "body": "Change pronouns so they make sense from the reporter's point of view. Time and place words often change too, because the time and place are now different.",
+        "table": [
+          [
+            "Direct",
+            "Reported"
+          ],
+          [
+            "today, tonight",
+            "that day, that night"
+          ],
+          [
+            "tomorrow",
+            "the next day / the following day"
+          ],
+          [
+            "yesterday",
+            "the day before / the previous day"
+          ],
+          [
+            "next week, last week",
+            "the following week, the week before"
+          ],
+          [
+            "here, this",
+            "there, that"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "\"I'll see you tomorrow.\" → He said he would see me the next day."
+          },
+          {
+            "en": "\"I met him yesterday.\" → She said she had met him the day before."
+          }
+        ]
+      },
+      {
+        "title": "Reported questions and requests",
+        "body": "In reported questions, use **statement word order** (subject + verb) and **no question mark**. Don't use `do/does/did`.\n\n**Wh- questions:** keep the question word: `\"Where do you live?\"` → `He asked where I lived.`\n**Yes/no questions:** use `if` or `whether`: `\"Are you ready?\"` → `She asked if I was ready.`\n\n**Requests and orders:** `ask / tell` + person + `(not) to` + verb: `\"Please wait.\"` → `She asked me to wait.` `\"Don't touch it!\"` → `He told me not to touch it.`",
+        "examples": [
+          {
+            "en": "\"What time is it?\" → She asked what time it was."
+          },
+          {
+            "en": "\"Do you like football?\" → He asked if I liked football."
+          },
+          {
+            "en": "\"Close the door, please.\" → The teacher asked us to close the door."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Linking said that and told me",
+      "body": "In fast speech, `that` is weak (/ðət/) or disappears completely, and words link together: `He said_(that)_he was_ill.` `She told_me.` Listen for the meaning, not every word.",
+      "examples": [
+        {
+          "en": "He said that he was ill."
+        },
+        {
+          "en": "She told me she'd be late."
+        }
+      ]
+    },
+    {
+      "title": "Contracted would and had",
+      "sound": "/d/",
+      "body": "Both `would` and `had` contract to `'d`: `she'd come` (would) and `she'd gone` (had). The next verb tells you which: base form after `would`, past participle after `had`.",
+      "examples": [
+        {
+          "en": "She said she'd call."
+        },
+        {
+          "en": "She said she'd already called."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He said me that he was busy.",
+      "right": "He told me that he was busy. / He said that he was busy.",
+      "why": "`say` is not followed directly by a person. Use `tell` + person, or `say` without a person."
+    },
+    {
+      "wrong": "She asked me where do I live.",
+      "right": "She asked me where I lived.",
+      "why": "Reported questions use statement word order without `do/does/did`."
+    },
+    {
+      "wrong": "He asked me am I ready.",
+      "right": "He asked me if I was ready.",
+      "why": "Yes/no questions are reported with `if` or `whether`, then subject + verb."
+    },
+    {
+      "wrong": "She told that she will come.",
+      "right": "She said that she would come. / She told me that she would come.",
+      "why": "`tell` needs a person after it, and `will` usually changes to `would` after a past reporting verb."
+    },
+    {
+      "wrong": "The doctor told me don't eat sugar.",
+      "right": "The doctor told me not to eat sugar.",
+      "why": "Report negative orders with `not to` + base form."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "verb",
+      "emoji": "🗣️",
+      "example": {
+        "en": "She explained that the train had been cancelled."
+      },
+      "definition": "to give reasons or details so that someone understands something"
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "verb",
+      "emoji": "🤝",
+      "example": {
+        "en": "He promised that he would never be late again."
+      },
+      "definition": "to say that you will certainly do something"
+    },
+    {
+      "word": "admit",
+      "ipa": "/ədˈmɪt/",
+      "pos": "verb",
+      "emoji": "😳",
+      "example": {
+        "en": "My brother admitted that he had eaten the cake."
+      },
+      "definition": "to agree, often unwillingly, that something bad is true"
+    },
+    {
+      "word": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pos": "verb",
+      "emoji": "😤",
+      "example": {
+        "en": "The guests complained that the room was too noisy."
+      },
+      "definition": "to say that you are unhappy or not satisfied with something"
+    },
+    {
+      "word": "rumour",
+      "ipa": "/ˈruːmə/",
+      "pos": "noun",
+      "emoji": "🤫",
+      "example": {
+        "en": "There's a rumour that the company is closing."
+      },
+      "definition": "a story that people pass on, which may not be true"
+    },
+    {
+      "word": "gossip",
+      "ipa": "/ˈɡɒsɪp/",
+      "pos": "noun",
+      "emoji": "💬",
+      "example": {
+        "en": "Don't believe all the gossip you hear at work."
+      },
+      "definition": "talk about other people's private lives, often unkind or untrue"
+    },
+    {
+      "word": "mention",
+      "ipa": "/ˈmenʃn/",
+      "pos": "verb",
+      "emoji": "☝️",
+      "example": {
+        "en": "Did she mention that she was moving abroad?"
+      },
+      "definition": "to say something briefly, without many details"
+    },
+    {
+      "word": "pass on",
+      "ipa": "/pɑːs ˈɒn/",
+      "pos": "phrase",
+      "emoji": "📨",
+      "example": {
+        "en": "Can you pass on a message to Karim?"
+      },
+      "definition": "to give information that someone gave you to another person"
+    }
+  ],
+  "listening": {
+    "title": "A message for the boss",
+    "intro": "Yasmin missed an important phone call, so her colleague Daniel tells her what the caller said. Listen for the tense changes.",
+    "lines": [
+      {
+        "speaker": "Yasmin",
+        "en": "Did anyone call while I was at lunch?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Yes, Mr Haddad called. He said he was very sorry, but he couldn't come to the meeting tomorrow."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "Oh no. Did he say why?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "He told me his flight had been cancelled because of the storm."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "Did he want to change the date?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "He asked if we were free on Thursday morning. And he asked me to send him the documents by email."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "Did you send them?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Not yet. He told me not to send them until you had checked them."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "Great, thanks. I'll check them now and call him back."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why can't Mr Haddad come to the meeting?",
+        "options": [
+          "He is ill.",
+          "His flight was cancelled.",
+          "He forgot the date.",
+          "He has another meeting."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What did Mr Haddad ask?",
+        "options": [
+          "If they were free on Thursday morning",
+          "Where the office was",
+          "If Yasmin had his phone number",
+          "What time the meeting started"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What were Mr Haddad's exact words about the documents?",
+        "options": [
+          "\"Send the documents now.\"",
+          "\"I won't read the documents.\"",
+          "\"Don't send them until Yasmin has checked them.\"",
+          "\"Yasmin must bring them to the meeting.\""
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": "The job interview",
+    "intro": "Read Karim's message to a friend about his job interview. Notice how he reports the questions and answers.",
+    "paragraphs": [
+      {
+        "en": "Hi Leila! I had my interview at the bank this morning. There were three people on the panel, and they were really friendly."
+      },
+      {
+        "en": "First, they asked me why I wanted to work for them. I told them that I had always been interested in finance and that I liked working with people."
+      },
+      {
+        "en": "Then the manager asked whether I could start in September. I said I could, but I explained that I would need a week off in October for my sister's wedding. She said that wouldn't be a problem."
+      },
+      {
+        "en": "At the end, they told me they would contact me by Friday. They also asked me not to tell anyone about the salary yet, so I can't tell you! Fingers crossed."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What did Karim tell the panel?",
+        "options": [
+          "That he didn't like finance",
+          "That he had always been interested in finance",
+          "That he wanted a high salary",
+          "That he could only work part-time"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What was the manager's direct question?",
+        "options": [
+          "\"Why did you start in September?\"",
+          "\"Can you start in September?\"",
+          "\"Could you start the wedding?\"",
+          "\"Do you need a week off?\""
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why can't Karim tell Leila about the salary?",
+        "options": [
+          "He forgot it.",
+          "They haven't decided it yet.",
+          "The panel asked him not to tell anyone.",
+          "He didn't get the job."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Report what people said using `said`, `told`, `asked` and at least one tense change.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What did your teacher or boss tell you recently?"
+        },
+        "model": {
+          "en": "Last week my teacher told me that my writing was getting better. She said I needed to practise speaking more, and she asked me to join the conversation club on Wednesdays."
+        }
+      },
+      {
+        "question": {
+          "en": "Tell me about a promise someone made to you."
+        },
+        "model": {
+          "en": "When I was ten, my father promised that he would take me to a football match. He said we would go when I finished school with good marks. He kept his promise, and it was the best day of my year."
+        }
+      },
+      {
+        "question": {
+          "en": "What questions did people ask you on your first day at school, work or university?"
+        },
+        "model": {
+          "en": "Everyone asked me where I was from and how long I had lived in the city. One person asked if I wanted to have lunch with her, and now she's my best friend."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "She told me that..."
+      },
+      {
+        "en": "He asked me if..."
+      },
+      {
+        "en": "Apparently, ..."
+      },
+      {
+        "en": "According to..., ..."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Focus on the weak `that`, the contracted `'d`, and linking (`told_me`, `asked_if`).",
+    "lines": [
+      {
+        "en": "He said he was very sorry."
+      },
+      {
+        "en": "He told me his flight had been cancelled."
+      },
+      {
+        "en": "He asked if we were free on Thursday morning."
+      },
+      {
+        "en": "He told me not to send them."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** about an important conversation you had (with a doctor, a teacher, a friend, a stranger). Report what was said: use `said`, `told`, `asked` and at least one other reporting verb (`explained`, `promised`, `admitted`, `complained`). Include at least one reported question and one reported request.",
+    "model": [
+      {
+        "en": "Last month I went to the doctor because I couldn't sleep."
+      },
+      {
+        "en": "She asked me how many cups of coffee I drank every day. I admitted that I usually had five or six."
+      },
+      {
+        "en": "She explained that caffeine stayed in the body for many hours, and she told me not to drink coffee after lunch."
+      },
+      {
+        "en": "I promised that I would try. Now I sleep much better, so she was right!"
+      }
+    ],
+    "checklist": [
+      "`tell` is followed by a person; `say` is not.",
+      "Tenses moved one step back after `said/told/asked`.",
+      "Reported questions use statement word order and no `do/did`.",
+      "Requests and orders use `(not) to` + base form."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct reported sentence.",
+      "question": "\"I'm hungry,\" said Ali.",
+      "options": [
+        "Ali said he is hungry yesterday.",
+        "Ali said he was hungry.",
+        "Ali told he was hungry.",
+        "Ali said me he was hungry."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose say or tell.",
+      "question": "She ___ us that the exam was easy.",
+      "options": [
+        "said",
+        "told",
+        "say",
+        "asked"
+      ],
+      "answer": 1,
+      "explanation": "There is a person (`us`) after the verb, so use `told`."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with said or told.",
+      "sentence": "He ___ that he would be late.",
+      "answers": [
+        "said"
+      ],
+      "bank": [
+        "said",
+        "told"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Report the sentence. Write one word.",
+      "sentence": "\"I will help you.\" → She said she ___ help me.",
+      "answers": [
+        "would"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete the reported question with one word.",
+      "sentence": "\"Are you a student?\" → He asked me ___ I was a student.",
+      "answers": [
+        "if",
+        "whether"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each direct word with its reported form.",
+      "pairs": [
+        {
+          "left": "tomorrow",
+          "right": "the next day"
+        },
+        {
+          "left": "yesterday",
+          "right": "the day before"
+        },
+        {
+          "left": "will",
+          "right": "would"
+        },
+        {
+          "left": "can",
+          "right": "could"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "She asked me where I lived."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He asked me what time is it.",
+        "He asked me what time did it start.",
+        "He asked me what time it was.",
+        "He asked me what time was it?"
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "\"I'm working from home today.\" → Nadia said she ___ from home that day.",
+      "options": [
+        "is working",
+        "was working",
+        "works",
+        "has worked"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "\"Don't be late!\" → My mother told me ___.",
+      "options": [
+        "don't be late",
+        "to not late",
+        "not to be late",
+        "that not be late"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Report the sentence. Write the verb in the correct form.",
+      "sentence": "\"I lost my keys.\" → He said he had ___ his keys.",
+      "answers": [
+        "lost"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with said or told.",
+      "sentence": "The manager ___ me that I had got the job.",
+      "answers": [
+        "told"
+      ],
+      "bank": [
+        "said",
+        "told"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "She told me she'd already called.",
+      "options": [
+        "She told me she'd call.",
+        "She told me she'd already called.",
+        "She told me she already calls.",
+        "She asked me if I'd called."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "\"Do you speak French?\" → The receptionist asked ___.",
+      "options": [
+        "if I spoke French",
+        "do I speak French",
+        "did I speak French",
+        "that I spoke French"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "He told me that he was tired."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "\"Where is the station?\" → A tourist asked me where ___.",
+      "options": [
+        "is the station",
+        "was the station",
+        "the station was",
+        "did the station be"
+      ],
+      "answer": 2,
+      "explanation": "Reported questions use statement word order: subject (`the station`) + verb (`was`)."
+    }
+  ],
+  "summary": {
+    "points": [
+      "After `said / told / asked`, move tenses one step back: `am` → `was`, `will` → `would`, `can` → `could`, past → past perfect.",
+      "`say (that)...` but `tell someone (that)...`.",
+      "Change pronouns and time words: `tomorrow` → `the next day`, `yesterday` → `the day before`.",
+      "Reported questions: statement word order, no `do/did`, `if/whether` for yes/no questions.",
+      "Requests and orders: `ask / tell` + person + `(not) to` + verb."
+    ],
+    "phrases": [
+      {
+        "en": "She said she was busy."
+      },
+      {
+        "en": "He told me he would call."
+      },
+      {
+        "en": "They asked if I was ready."
+      },
+      {
+        "en": "She asked me not to tell anyone."
+      }
+    ]
+  }
+}
