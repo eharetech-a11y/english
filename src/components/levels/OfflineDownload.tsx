@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { tr, type Lang } from "@/lib/i18n";
+import { IconCheck, IconDownload } from "../Icons";
 
 /** Asks the service worker to cache every lesson page of a level for offline use. */
-export function OfflineDownload({ urls, levelId }: { urls: string[]; levelId: string }) {
+export function OfflineDownload({ urls, levelId, lang }: { urls: string[]; levelId: string; lang: Lang }) {
   const [state, setState] = useState<"idle" | "busy" | "done" | "unsupported">("idle");
   const storageKey = `english-path:offline:${levelId}`;
 
@@ -26,7 +28,12 @@ export function OfflineDownload({ urls, levelId }: { urls: string[]; levelId: st
   if (state === "unsupported" || urls.length === 0) return null;
   return (
     <button className="btn-ghost" onClick={download} disabled={state === "busy"}>
-      {state === "busy" ? "⏳ جارٍ التنزيل…" : state === "done" ? "✓ متاح دون إنترنت (تحديث)" : `⬇️ تنزيل ${urls.length} دروس`}
+      {state === "done" ? <IconCheck size={16} className="text-brand-500" /> : <IconDownload size={16} />}
+      {state === "busy"
+        ? tr(lang, "جارٍ التنزيل…", "Downloading…")
+        : state === "done"
+          ? tr(lang, "متاح دون إنترنت", "Available offline")
+          : tr(lang, `تنزيل ${urls.length} دروس`, `Download ${urls.length} lessons`)}
     </button>
   );
 }

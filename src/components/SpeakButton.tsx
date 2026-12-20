@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { speak, stopSpeaking } from "@/lib/tts";
 import { useProgress } from "@/lib/progress/store";
+import { tr, useLang } from "@/lib/i18n";
+import { IconStop, IconTurtle, IconVolume } from "./Icons";
 
 export function SpeakButton({
   text,
@@ -17,6 +19,7 @@ export function SpeakButton({
   size?: "sm" | "md";
   label?: string;
 }) {
+  const lang = useLang();
   const settings = useProgress((p) => p.settings);
   const [playing, setPlaying] = useState(false);
 
@@ -37,18 +40,18 @@ export function SpeakButton({
     });
   }
 
-  const dim = size === "sm" ? "size-8 text-sm" : "size-10 text-base";
+  const dim = size === "sm" ? "size-8" : "size-10";
+  const icon = size === "sm" ? 16 : 18;
   return (
     <button
       type="button"
       onClick={play}
-      className={`${dim} grid shrink-0 place-items-center rounded-full border border-line bg-surface transition hover:border-brand-400 hover:text-brand-600 ${
-        playing ? "border-brand-500 text-brand-600 ring-4 ring-brand-500/15" : "text-muted"
+      className={`${dim} grid shrink-0 place-items-center rounded-full transition ${
+        playing ? "bg-brand-500 text-white" : "bg-brand-50 text-brand-600 hover:bg-brand-100 dark:bg-brand-500/15 dark:text-brand-300"
       }`}
-      aria-label={label ?? `استمع: ${text}`}
-      title={slow ? "استمع ببطء" : "استمع"}
+      aria-label={label ?? `${slow ? tr(lang, "استمع ببطء", "Listen slowly") : tr(lang, "استمع", "Listen")}: ${text}`}
     >
-      <span aria-hidden>{playing ? "■" : slow ? "🐢" : "🔊"}</span>
+      {playing ? <IconStop size={icon - 4} /> : slow ? <IconTurtle size={icon} /> : <IconVolume size={icon} />}
     </button>
   );
 }

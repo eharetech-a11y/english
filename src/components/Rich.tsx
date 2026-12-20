@@ -47,7 +47,6 @@ export function inline(text: string): ReactNode[] {
           className="en-chip cursor-pointer"
           role="button"
           tabIndex={0}
-          title="اضغط للاستماع"
           onClick={() => speak(en)}
           onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && speak(en)}
         >

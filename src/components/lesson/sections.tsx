@@ -4,40 +4,30 @@ import { useEffect, useRef, useState } from "react";
 import type { Lesson } from "@/lib/content/types";
 import { speakSequence } from "@/lib/tts";
 import { useProgress } from "@/lib/progress/store";
+import { tr } from "@/lib/i18n";
 import { ExampleRow } from "../Example";
 import { Rich, inline } from "../Rich";
 import { SpeakButton } from "../SpeakButton";
 import { RecordCompare } from "../RecordCompare";
 import { ExerciseSet } from "../exercises/ExerciseSet";
-import { ArabicHint, useLessonLang } from "./LessonLang";
+import { IconBulb, IconCheck, IconPlay, IconStop, IconTurtle, IconX } from "../Icons";
+import { useLessonLang } from "./LessonLang";
 
-const S = {
-  pronunciation: { ar: "النطق: انتبه لهذه الأصوات", en: "Pronunciation" },
-  mistakes: { ar: "أخطاء شائعة عند المتحدثين بالعربية", en: "Common mistakes for Arabic speakers" },
-  tip: { ar: "نصيحة", en: "Tip" },
-  playAll: { ar: "تشغيل الحوار", en: "Play dialogue" },
-  stop: { ar: "إيقاف", en: "Stop" },
-  showText: { ar: "إظهار النص", en: "Show transcript" },
-  hideText: { ar: "إخفاء النص", en: "Hide transcript" },
-  slow: { ar: "بطيء", en: "Slow" },
-  questions: { ar: "أسئلة الفهم", en: "Comprehension questions" },
-  tapTranslate: { ar: "اضغط على الفقرة لإظهار الترجمة", en: "Tap a paragraph to show the Arabic translation" },
-  showModel: { ar: "أظهر إجابة نموذجية", en: "Show a model answer" },
-  phrases: { ar: "عبارات للحفظ", en: "Phrases to remember" },
-  repeats: { ar: "مرات التكرار", en: "Repetitions" },
-  yourText: { ar: "اكتب هنا بالإنجليزية…", en: "Write here in English…" },
-  sentences: { ar: "جمل", en: "sentences" },
-  checklist: { ar: "راجع نصّك", en: "Check your text" },
-  modelText: { ar: "نص نموذجي", en: "Model text" },
-  saved: { ar: "يُحفظ تلقائيًا على جهازك", en: "Saved automatically on this device" },
-} as const;
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({ title, children }: { title?: string; children: React.ReactNode }) {
   return (
     <section className="card">
-      <h3 className="section-title mb-3">{title}</h3>
+      {title && <h3 className="section-title mb-4">{title}</h3>}
       {children}
     </section>
+  );
+}
+
+function Tip({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="mt-4 flex gap-2.5 rounded-xl bg-brand-50 p-3 text-sm leading-7 text-brand-700 dark:bg-brand-500/15 dark:text-brand-200">
+      <IconBulb size={18} className="mt-1 shrink-0" />
+      <div>{children}</div>
+    </div>
   );
 }
 
@@ -48,25 +38,21 @@ export function ExplanationStep({ lesson }: { lesson: Lesson }) {
   const g = lesson.grammar;
   return (
     <div className="space-y-4">
-      <div className="card">
+      <Section>
         <Rich text={g.intro} className="text-[1.05rem]" />
-        <ArabicHint text={g.hint} />
-      </div>
+      </Section>
 
       {g.steps.map((step, i) => (
-        <section key={i} className="card">
+        <Section key={i}>
           <div className="mb-3 flex items-center gap-3">
-            <span className="grid size-8 shrink-0 place-items-center rounded-full bg-brand-600 text-sm font-bold text-white">
-              {i + 1}
-            </span>
+            <span className="grid size-7 shrink-0 place-items-center rounded-full bg-brand-500 text-xs font-bold text-white">{i + 1}</span>
             <h3 className="section-title">{inline(step.title)}</h3>
           </div>
           <Rich text={step.body} />
-          <ArabicHint text={step.hint} />
           {step.table && (
             <div className="mt-4 overflow-x-auto rounded-xl border border-line">
               <table className="w-full text-sm" dir="ltr" lang="en">
-                <thead className="bg-canvas">
+                <thead className="bg-soft">
                   <tr>
                     {step.table[0].map((h, j) => (
                       <th key={j} className="px-3 py-2 text-start font-semibold" dir="auto">
@@ -96,31 +82,25 @@ export function ExplanationStep({ lesson }: { lesson: Lesson }) {
               ))}
             </div>
           )}
-          {step.tip && (
-            <p className="mt-4 rounded-xl bg-brand-50 p-3 text-sm leading-7 text-brand-900 dark:bg-brand-900/30 dark:text-brand-100">
-              <strong>💡 {S.tip[lang]}: </strong>
-              {inline(step.tip)}
-            </p>
-          )}
-        </section>
+          {step.tip && <Tip>{inline(step.tip)}</Tip>}
+        </Section>
       ))}
 
       {lesson.pronunciation.length > 0 && (
-        <Section title={`🗣️ ${S.pronunciation[lang]}`}>
-          <div className="space-y-5">
+        <Section title={tr(lang, "النطق", "Pronunciation")}>
+          <div className="space-y-6">
             {lesson.pronunciation.map((p, i) => (
               <div key={i}>
                 <h4 className="font-bold">
                   {inline(p.title)}{" "}
                   {p.sound && (
-                    <bdi lang="en" dir="ltr" className="font-mono text-brand-600 dark:text-brand-300">
+                    <bdi lang="en" dir="ltr" className="font-mono text-sm font-medium text-accent-500">
                       {p.sound}
                     </bdi>
                   )}
                 </h4>
-                <Rich text={p.body} className="mt-1 text-[0.95rem]" />
-                <ArabicHint text={p.hint} />
-                <div className="mt-2 space-y-2">
+                <Rich text={p.body} className="mt-1 text-[0.95rem] text-muted" />
+                <div className="mt-3 space-y-2">
                   {p.examples.map((ex, j) => (
                     <ExampleRow key={j} ex={ex} />
                   ))}
@@ -132,18 +112,17 @@ export function ExplanationStep({ lesson }: { lesson: Lesson }) {
       )}
 
       {lesson.mistakes.length > 0 && (
-        <Section title={`⚠️ ${S.mistakes[lang]}`}>
-          <ul className="space-y-3">
+        <Section title={tr(lang, "أخطاء شائعة", "Common mistakes")}>
+          <ul className="divide-y divide-line">
             {lesson.mistakes.map((m, i) => (
-              <li key={i} className="rounded-xl border border-line p-3">
-                <p dir="ltr" lang="en" className="text-start">
-                  <span className="text-rose-600 line-through decoration-2">✗ {m.wrong}</span>
+              <li key={i} className="py-3 first:pt-0 last:pb-0">
+                <p dir="ltr" lang="en" className="flex items-center gap-2 text-start text-muted line-through decoration-accent-500 decoration-2">
+                  <IconX size={16} className="shrink-0 text-accent-500" /> {m.wrong}
                 </p>
-                <p dir="ltr" lang="en" className="text-start font-semibold text-emerald-700 dark:text-emerald-400">
-                  ✓ {m.right}
+                <p dir="ltr" lang="en" className="mt-1 flex items-center gap-2 text-start font-semibold">
+                  <IconCheck size={16} className="shrink-0 text-brand-500" /> {m.right}
                 </p>
                 <p className="mt-1 text-sm leading-7 text-muted">{inline(m.why)}</p>
-                <ArabicHint text={m.hint} />
               </li>
             ))}
           </ul>
@@ -160,8 +139,8 @@ export function VocabularyStep({ lesson }: { lesson: Lesson }) {
   return (
     <ul className="grid gap-3 sm:grid-cols-2">
       {lesson.vocabulary.map((v) => (
-        <li key={v.word} className="card flex gap-3">
-          <div className="grid size-16 shrink-0 place-items-center overflow-hidden rounded-xl bg-canvas text-4xl" aria-hidden>
+        <li key={v.word} className="card flex gap-4 p-4">
+          <div className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-soft text-3xl" aria-hidden>
             {v.image ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={v.image} alt="" className="size-full object-cover" loading="lazy" />
@@ -170,38 +149,37 @@ export function VocabularyStep({ lesson }: { lesson: Lesson }) {
             )}
           </div>
           <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-2" dir="ltr">
-              <span lang="en" className="text-lg font-bold">
-                {v.word}
-              </span>
-              {v.ipa && (
-                <span lang="en" className="font-mono text-xs text-muted">
-                  {v.ipa}
-                </span>
-              )}
-              <span className="ms-auto flex gap-1">
-                <SpeakButton text={v.word} audio={v.audio} size="sm" />
-                <SpeakButton text={v.word} slow size="sm" />
-              </span>
-            </div>
-            {arabicVisible && (
-              <p lang="ar" dir="rtl" className="font-semibold text-brand-700 dark:text-brand-300">
-                {v.ar}
-              </p>
-            )}
-            <div className="mt-2 flex items-start gap-2 text-sm">
-              <SpeakButton text={v.example.en} size="sm" />
-              <div>
-                <p lang="en" dir="ltr" className="text-start">
-                  {v.example.en}
+            <div className="flex items-start gap-2" dir="ltr">
+              <div className="min-w-0 flex-1">
+                <p lang="en" className="text-lg font-bold leading-tight">
+                  {v.word}
                 </p>
-                {arabicVisible && (
-                  <p lang="ar" dir="rtl" className="text-muted">
-                    {v.example.ar}
+                {v.ipa && (
+                  <p lang="en" className="font-mono text-xs text-muted">
+                    {v.ipa}
                   </p>
                 )}
               </div>
+              <SpeakButton text={v.word} audio={v.audio} size="sm" />
+              <SpeakButton text={v.word} slow size="sm" />
             </div>
+            {arabicVisible && v.ar ? (
+              <p lang="ar" dir="rtl" className="mt-1 font-semibold text-brand-600 dark:text-brand-300">
+                {v.ar}
+              </p>
+            ) : v.definition ? (
+              <p lang="en" dir="ltr" className="mt-1 text-start text-sm text-brand-600 dark:text-brand-300">
+                {v.definition}
+              </p>
+            ) : null}
+            <p lang="en" dir="ltr" className="mt-2 text-start text-sm">
+              {v.example.en}
+            </p>
+            {arabicVisible && v.example.ar && (
+              <p lang="ar" dir="rtl" className="text-sm text-muted">
+                {v.example.ar}
+              </p>
+            )}
           </div>
         </li>
       ))}
@@ -247,51 +225,47 @@ export function ListeningStep({ lesson }: { lesson: Lesson }) {
   // The roadmap's 3-pass method: no text -> with text -> no text.
   const passGuide =
     lang === "ar"
-      ? ["الاستماع 1: استمع دون نص وحاول فهم الفكرة العامة.", "الاستماع 2: أظهر النص واستمع مع القراءة.", "الاستماع 3: أخفِ النص واستمع مرة أخيرة.", "ممتاز! الآن أجب عن الأسئلة."]
+      ? ["الاستماع 1: دون نص، افهم الفكرة العامة.", "الاستماع 2: أظهر النص واستمع مع القراءة.", "الاستماع 3: أخفِ النص واستمع مرة أخيرة.", "ممتاز! أجب الآن عن الأسئلة."]
       : ["Pass 1: listen without the text for the main idea.", "Pass 2: show the transcript and follow along.", "Pass 3: hide the text and listen once more.", "Great! Now answer the questions."];
 
   return (
     <div className="space-y-4">
-      <Section title={`🎧 ${l.title}`}>
-        <Rich text={l.intro} />
-        <ArabicHint text={l.hint} />
-        <p className="mt-3 rounded-xl bg-brand-50 p-3 text-sm font-medium text-brand-900 dark:bg-brand-900/30 dark:text-brand-100">
-          {passGuide[Math.min(plays, 3)]}
-        </p>
-        <div className="mt-3 flex flex-wrap gap-2">
+      <Section title={l.title}>
+        <Rich text={l.intro} className="text-muted" />
+
+        <div className="mt-4 flex flex-wrap items-center gap-2">
           {cancel ? (
             <button className="btn-primary" onClick={() => cancel()}>
-              ■ {S.stop[lang]}
+              <IconStop size={14} /> {tr(lang, "إيقاف", "Stop")}
             </button>
           ) : (
             <>
               <button className="btn-primary" onClick={() => play()}>
-                ▶ {S.playAll[lang]}
+                <IconPlay size={14} /> {tr(lang, "تشغيل", "Play")}
               </button>
               <button className="btn-ghost" onClick={() => play(true)}>
-                🐢 {S.slow[lang]}
+                <IconTurtle size={16} /> {tr(lang, "بطيء", "Slow")}
               </button>
             </>
           )}
           <button className="btn-ghost" onClick={() => setShowText((s) => !s)} aria-pressed={showText}>
-            {showText ? S.hideText[lang] : S.showText[lang]}
+            {showText ? tr(lang, "إخفاء النص", "Hide text") : tr(lang, "إظهار النص", "Show text")}
           </button>
-          <span className="chip ms-auto">🔁 {plays}</span>
         </div>
+        <p className="mt-3 text-sm font-medium text-brand-600 dark:text-brand-300">
+          {passGuide[Math.min(plays, 3)]} <span className="text-muted">({plays}/3)</span>
+        </p>
 
-        <ol className="mt-4 space-y-2">
+        <ol className="mt-4 space-y-1">
           {l.lines.map((line, i) => (
-            <li
-              key={i}
-              className={`flex items-start gap-3 rounded-xl p-2 transition ${active === i ? "bg-brand-50 ring-2 ring-brand-400 dark:bg-brand-900/30" : ""}`}
-            >
+            <li key={i} className={`flex items-start gap-3 rounded-xl p-2 transition ${active === i ? "bg-brand-50 dark:bg-brand-500/15" : ""}`}>
               <SpeakButton text={line.en} audio={line.audio} size="sm" />
               <div className="min-w-0 flex-1">
-                <p dir="ltr" lang="en" className="text-start">
-                  <strong>{line.speaker}: </strong>
-                  {showText ? line.en : <span className="select-none tracking-widest text-muted">••• ••• •••</span>}
+                <p dir="ltr" lang="en" className="text-start leading-8">
+                  <strong className="text-muted">{line.speaker}: </strong>
+                  {showText ? line.en : <span className="select-none tracking-widest text-gray">••• ••• •••</span>}
                 </p>
-                {showText && arabicVisible && (
+                {showText && arabicVisible && line.ar && (
                   <p lang="ar" dir="rtl" className="text-sm text-muted">
                     {line.ar}
                   </p>
@@ -302,7 +276,7 @@ export function ListeningStep({ lesson }: { lesson: Lesson }) {
         </ol>
       </Section>
 
-      <Section title={S.questions[lang]}>
+      <Section title={tr(lang, "أسئلة الفهم", "Questions")}>
         <ExerciseSet items={l.questions} />
       </Section>
     </div>
@@ -317,40 +291,46 @@ export function ReadingStep({ lesson }: { lesson: Lesson }) {
   const [open, setOpen] = useState<Set<number>>(new Set());
   return (
     <div className="space-y-4">
-      <Section title={`📖 ${r.title}`}>
-        <Rich text={r.intro} className="mb-3 text-sm text-muted" />
-        {arabicVisible && <p className="mb-3 text-xs text-muted">{S.tapTranslate[lang]}</p>}
-        <div className="space-y-3">
+      <Section title={r.title}>
+        <Rich text={r.intro} className="mb-4 text-sm text-muted" />
+        <div className="space-y-2">
           {r.paragraphs.map((p, i) => (
             <div key={i} className="flex items-start gap-3">
               <SpeakButton text={p.en} audio={p.audio} size="sm" />
-              <button
-                type="button"
-                className="flex-1 rounded-xl p-2 text-start hover:bg-canvas"
-                onClick={() =>
-                  setOpen((s) => {
-                    const n = new Set(s);
-                    if (n.has(i)) n.delete(i);
-                    else n.add(i);
-                    return n;
-                  })
-                }
-                aria-expanded={open.has(i)}
-              >
-                <p lang="en" dir="ltr" className="text-start text-[1.05rem] leading-8">
+              {arabicVisible && p.ar ? (
+                <button
+                  type="button"
+                  className="flex-1 rounded-xl px-2 py-1 text-start hover:bg-soft"
+                  onClick={() =>
+                    setOpen((s) => {
+                      const n = new Set(s);
+                      if (n.has(i)) n.delete(i);
+                      else n.add(i);
+                      return n;
+                    })
+                  }
+                  aria-expanded={open.has(i)}
+                >
+                  <p lang="en" dir="ltr" className="text-start text-[1.05rem] leading-8">
+                    {p.en}
+                  </p>
+                  {open.has(i) && (
+                    <p lang="ar" dir="rtl" className="mt-1 text-sm leading-7 text-muted">
+                      {p.ar}
+                    </p>
+                  )}
+                </button>
+              ) : (
+                <p lang="en" dir="ltr" className="flex-1 px-2 py-1 text-start text-[1.05rem] leading-8">
                   {p.en}
                 </p>
-                {arabicVisible && open.has(i) && (
-                  <p lang="ar" dir="rtl" className="mt-1 text-sm leading-7 text-muted">
-                    {p.ar}
-                  </p>
-                )}
-              </button>
+              )}
             </div>
           ))}
         </div>
+        {arabicVisible && <p className="mt-3 text-xs text-muted">اضغط على أي فقرة لإظهار الترجمة.</p>}
       </Section>
-      <Section title={S.questions[lang]}>
+      <Section title={tr(lang, "أسئلة الفهم", "Questions")}>
         <ExerciseSet items={r.questions} />
       </Section>
     </div>
@@ -368,21 +348,20 @@ export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivit
 
   return (
     <div className="space-y-4">
-      <Section title={lang === "ar" ? "🎤 المحادثة: أجب بصوت عالٍ" : "🎤 Speaking: answer out loud"}>
-        <Rich text={sp.intro} />
-        <ArabicHint text={sp.hint} />
-        <ol className="mt-4 space-y-4">
+      <Section title={tr(lang, "المحادثة", "Speaking")}>
+        <Rich text={sp.intro} className="text-muted" />
+        <ol className="mt-4 space-y-3">
           {sp.prompts.map((p, i) => (
-            <li key={i} className="rounded-xl border border-line p-3">
+            <li key={i} className="space-y-2 rounded-xl border border-line p-3">
               <ExampleRow ex={p.question} />
               {shown.has(i) ? (
-                <div className="mt-3 space-y-2">
+                <>
                   <ExampleRow ex={p.model} />
                   <RecordCompare target={p.model.en} onDone={onActivity} />
-                </div>
+                </>
               ) : (
-                <button className="btn-ghost mt-3" onClick={() => setShown((s) => new Set(s).add(i))}>
-                  {S.showModel[lang]}
+                <button className="btn-ghost w-full" onClick={() => setShown((s) => new Set(s).add(i))}>
+                  {tr(lang, "أظهر إجابة نموذجية", "Show a model answer")}
                 </button>
               )}
             </li>
@@ -390,7 +369,7 @@ export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivit
         </ol>
       </Section>
 
-      <Section title={`💬 ${S.phrases[lang]}`}>
+      <Section title={tr(lang, "عبارات مفيدة", "Useful phrases")}>
         <div className="space-y-2">
           {sp.phrases.map((ph, i) => (
             <ExampleRow key={i} ex={ph} />
@@ -398,10 +377,9 @@ export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivit
         </div>
       </Section>
 
-      <Section title={lang === "ar" ? "🔁 تمرين الظل (Shadowing)" : "🔁 Shadowing"}>
-        <Rich text={sh.intro} />
-        <ArabicHint text={sh.hint} />
-        <ol className="mt-4 space-y-4">
+      <Section title={tr(lang, "تمرين الظل (Shadowing)", "Shadowing")}>
+        <Rich text={sh.intro} className="text-muted" />
+        <ol className="mt-4 space-y-3">
           {sh.lines.map((line, i) => (
             <li key={i} className="space-y-2 rounded-xl border border-line p-3">
               <div className="flex items-center gap-2">
@@ -411,17 +389,15 @@ export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivit
                 <SpeakButton text={line.en} slow size="sm" />
               </div>
               <RecordCompare target={line.en} audio={line.audio} onDone={onActivity} />
-              <div className="flex items-center gap-2 text-sm">
-                <span className="text-muted">{S.repeats[lang]}:</span>
+              <div className="flex items-center gap-2 text-xs text-muted">
+                <span>{tr(lang, "التكرار", "Repeats")}</span>
                 {Array.from({ length: 5 }, (_, k) => (
                   <button
                     key={k}
                     type="button"
                     aria-label={`${k + 1}`}
                     onClick={() => setReps((r) => ({ ...r, [i]: (r[i] ?? 0) === k + 1 ? k : k + 1 }))}
-                    className={`size-6 rounded-full border-2 ${
-                      (reps[i] ?? 0) > k ? "border-emerald-500 bg-emerald-500" : "border-line"
-                    }`}
+                    className={`size-5 rounded-full border-2 transition ${(reps[i] ?? 0) > k ? "border-brand-500 bg-brand-500" : "border-line"}`}
                   />
                 ))}
               </div>
@@ -451,9 +427,8 @@ export function WritingStep({ lesson }: { lesson: Lesson }) {
 
   return (
     <div className="space-y-4">
-      <Section title={lang === "ar" ? "✍️ الكتابة" : "✍️ Writing"}>
+      <Section title={tr(lang, "الكتابة", "Writing")}>
         <Rich text={w.task} />
-        <ArabicHint text={w.hint} />
         <textarea
           lang="en"
           dir="ltr"
@@ -463,25 +438,25 @@ export function WritingStep({ lesson }: { lesson: Lesson }) {
             localStorage.setItem(storageKey, e.target.value);
           }}
           rows={7}
-          placeholder={S.yourText[lang]}
+          placeholder={tr(lang, "اكتب هنا بالإنجليزية…", "Write here…")}
           spellCheck
-          className="mt-4 w-full rounded-xl border-2 border-line bg-surface p-3 text-base leading-7 outline-none focus:border-brand-500"
+          className="mt-4 w-full rounded-xl border border-line bg-soft p-3 text-base leading-7 outline-none focus:border-brand-500"
         />
         <div className="mt-1 flex justify-between text-xs text-muted">
-          <span>{S.saved[lang]}</span>
-          <span className={count >= w.minSentences ? "font-bold text-emerald-600" : ""} dir="ltr">
-            {count} / {w.minSentences} {S.sentences[lang]}
+          <span>{tr(lang, "يُحفظ تلقائيًا", "Saved automatically")}</span>
+          <span className={count >= w.minSentences ? "font-bold text-brand-500" : ""} dir="ltr">
+            {count} / {w.minSentences} {tr(lang, "جمل", "sentences")}
           </span>
         </div>
       </Section>
-      <Section title={`✅ ${S.checklist[lang]}`}>
-        <ul className="space-y-2">
+      <Section title={tr(lang, "راجع نصّك", "Checklist")}>
+        <ul className="space-y-1">
           {w.checklist.map((c, i) => (
             <li key={i}>
               <label className="flex cursor-pointer items-start gap-3 rounded-lg p-1">
                 <input
                   type="checkbox"
-                  className="mt-1.5 size-4 accent-brand-600"
+                  className="mt-1.5 size-4 accent-brand-500"
                   checked={checks[i]}
                   onChange={() => setChecks((cs) => cs.map((v, j) => (j === i ? !v : v)))}
                 />
@@ -490,8 +465,8 @@ export function WritingStep({ lesson }: { lesson: Lesson }) {
             </li>
           ))}
         </ul>
-        <button className="btn-ghost mt-3" onClick={() => setShowModel((s) => !s)}>
-          {S.modelText[lang]}
+        <button className="btn-ghost mt-4" onClick={() => setShowModel((s) => !s)}>
+          {showModel ? tr(lang, "إخفاء النص النموذجي", "Hide model text") : tr(lang, "عرض نص نموذجي", "Show model text")}
         </button>
         {showModel && (
           <div className="mt-3 space-y-2">

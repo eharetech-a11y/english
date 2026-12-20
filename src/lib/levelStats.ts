@@ -23,3 +23,13 @@ export function levelStats(level: LevelWithStatus, p: Progress) {
 export function nextLesson(level: LevelWithStatus, p: Progress) {
   return levelLessons(level).find((l) => l.available && !p.lessons[`${level.id}/${l.slug}`]?.completedAt) ?? null;
 }
+
+/** Arabic title only on Arabic pages (A0–A1); English everywhere else. */
+export function localTitle(title: { en: string; ar?: string }, lang: "ar" | "en") {
+  return lang === "ar" && title.ar ? title.ar : title.en;
+}
+
+/** "duration · words" in the page language (A0–A1 stores English versions separately). */
+export function levelSummary(level: { duration: string; words: string; durationEn?: string; wordsEn?: string }, lang: "ar" | "en") {
+  return lang === "en" && level.durationEn ? `${level.durationEn} · ${level.wordsEn ?? level.words}` : `${level.duration} · ${level.words}`;
+}

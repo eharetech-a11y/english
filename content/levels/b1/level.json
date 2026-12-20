@@ -1,17 +1,6 @@
 {
   "id": "b1",
   "cefr": "B1",
-  "title": { "en": "Intermediate", "ar": "المستوى المتوسط" },
-  "explanationLang": "en",
-  "duration": "4–6 أشهر",
-  "words": "2,500–3,500 كلمة",
-  "color": "#8b5cf6",
-  "goals": [
-    "التحدث بطلاقة معقولة في المواضيع المألوفة.",
-    "وصف التجارب، وإبداء الرأي، وشرح الخطط والأسباب.",
-    "فهم النقاط الرئيسية في الكلام الواضح بالسرعة العادية.",
-    "قراءة نصوص مباشرة وكتابة فقرات مترابطة. معرفة حوالي 2,500–3,500 كلمة."
-  ],
   "grammar": [
     "Present perfect vs past simple",
     "Present perfect continuous",
@@ -26,7 +15,6 @@
     "Used to / would",
     "Linking words: although, however, while"
   ],
-  "vocabularyTopics": ["العمل", "التعليم", "البيئة", "الإعلام", "الصحة", "العلاقات", "الثقافة", "الأفعال المركبة", "المتلازمات اللفظية", "عائلات الكلمات"],
   "skillsAdvice": {
     "listening": "Podcasts at normal speed with transcripts, vlogs, TED-Ed. Listen for gist, then details, then read the transcript and listen again.",
     "speaking": "2–3 sessions a week with a tutor or partner. Talk for 2–3 minutes without stopping. Record a daily 2-minute voice note.",
@@ -35,20 +23,6 @@
     "shadowing": "1–3 minute authentic clips: listen, read the transcript, mark stress and pauses, shadow slowly, then at normal speed, then record and compare.",
     "vocabulary": "Use an English-English dictionary. Learn phrasal verbs, collocations and word families (decide, decision, decisive)."
   },
-  "weeklyPlan": [
-    { "day": "Mon", "dayAr": "الإثنين", "task": "قواعد + تمارين + 10 كلمات جديدة داخل عبارات" },
-    { "day": "Tue", "dayAr": "الثلاثاء", "task": "استماع (بودكاست) + 15 دقيقة ظل" },
-    { "day": "Wed", "dayAr": "الأربعاء", "task": "كتابة (مقال أو إيميل) + تصحيح ذاتي" },
-    { "day": "Thu", "dayAr": "الخميس", "task": "جلسة محادثة مع معلم أو شريك" },
-    { "day": "Fri", "dayAr": "الجمعة", "task": "قراءة مقال + تلخيصه شفهيًا وكتابيًا" },
-    { "day": "Sat", "dayAr": "السبت", "task": "مراجعة + جزء من اختبار تجريبي (استماع أو قراءة)" },
-    { "day": "Sun", "dayAr": "الأحد", "task": "انغماس: مسلسلات، يوتيوب، هوايات بالإنجليزية" }
-  ],
-  "progressCheck": [
-    "هل أستطيع التحدث عن موضوع لمدة دقيقتين بتوقفات قليلة؟",
-    "هل أستطيع متابعة فيديو TED-Ed قصير دون ترجمة؟",
-    "هل أستطيع كتابة فقرة رأي من 150 كلمة بأدوات ربط؟"
-  ],
   "resources": [
     "English Grammar in Use (Intermediate), Murphy",
     "Cambridge B1 Preliminary (PET) practice tests",
@@ -58,43 +32,160 @@
     "Netflix with English subtitles (Language Reactor)",
     "italki, Preply, Cambly"
   ],
+  "title": {
+    "en": "Intermediate"
+  },
+  "explanationLang": "en",
+  "duration": "4–6 months",
+  "words": "2,500–3,500 words",
+  "goals": [
+    "Speak with reasonable fluency on familiar topics.",
+    "Describe experiences, give opinions, and explain plans and reasons.",
+    "Understand the main points of clear standard speech.",
+    "Read straightforward texts and write connected paragraphs. Know about 2,500–3,500 words."
+  ],
+  "vocabularyTopics": [
+    "Work",
+    "Education",
+    "Environment",
+    "Media",
+    "Health",
+    "Relationships",
+    "Culture",
+    "Phrasal verbs",
+    "Collocations",
+    "Word families"
+  ],
+  "weeklyPlan": [
+    {
+      "day": "Monday",
+      "task": "Grammar + exercises + 10 new words in phrases"
+    },
+    {
+      "day": "Tuesday",
+      "task": "Listening (podcast) + 15 min shadowing"
+    },
+    {
+      "day": "Wednesday",
+      "task": "Writing (essay or email) + self-correction"
+    },
+    {
+      "day": "Thursday",
+      "task": "Speaking session with a tutor or partner"
+    },
+    {
+      "day": "Friday",
+      "task": "Read an article + summarise it aloud and in writing"
+    },
+    {
+      "day": "Saturday",
+      "task": "Review + mock test section (listening or reading)"
+    },
+    {
+      "day": "Sunday",
+      "task": "Immersion: series, YouTube, hobbies in English"
+    }
+  ],
+  "progressCheck": [
+    "Can I talk about a topic for 2 minutes with few pauses?",
+    "Can I follow a short TED-Ed video without subtitles?",
+    "Can I write a 150-word opinion paragraph with linking words?"
+  ],
   "units": [
     {
       "id": "experiences",
-      "title": { "en": "Life Experiences", "ar": "تجارب الحياة" },
+      "title": {
+        "en": "Life Experiences"
+      },
       "description": "Present perfect vs past simple, present perfect continuous, and talking about your life so far.",
       "lessons": [
-        { "slug": "present-perfect-vs-past-simple", "title": { "en": "Present Perfect vs Past Simple", "ar": "المضارع التام مقابل الماضي البسيط" } },
-        { "slug": "present-perfect-continuous", "title": { "en": "Present Perfect Continuous", "ar": "المضارع التام المستمر" } }
+        {
+          "slug": "present-perfect-vs-past-simple",
+          "title": {
+            "en": "Present Perfect vs Past Simple"
+          }
+        },
+        {
+          "slug": "present-perfect-continuous",
+          "title": {
+            "en": "Present Perfect Continuous"
+          }
+        }
       ]
     },
     {
       "id": "stories",
-      "title": { "en": "Telling Stories", "ar": "رواية القصص" },
+      "title": {
+        "en": "Telling Stories"
+      },
       "description": "Past continuous, past perfect, used to / would.",
       "lessons": [
-        { "slug": "past-continuous-past-perfect", "title": { "en": "Past Continuous & Past Perfect", "ar": "الماضي المستمر والماضي التام" } },
-        { "slug": "used-to-would", "title": { "en": "Used To & Would", "ar": "العادات في الماضي" } }
+        {
+          "slug": "past-continuous-past-perfect",
+          "title": {
+            "en": "Past Continuous & Past Perfect"
+          }
+        },
+        {
+          "slug": "used-to-would",
+          "title": {
+            "en": "Used To & Would"
+          }
+        }
       ]
     },
     {
       "id": "possibilities",
-      "title": { "en": "Plans & Possibilities", "ar": "الخطط والاحتمالات" },
+      "title": {
+        "en": "Plans & Possibilities"
+      },
       "description": "Future forms, first and second conditionals, modals of probability.",
       "lessons": [
-        { "slug": "future-forms", "title": { "en": "Future Forms", "ar": "صيغ المستقبل" } },
-        { "slug": "first-second-conditionals", "title": { "en": "First & Second Conditionals", "ar": "الجمل الشرطية الأولى والثانية" } },
-        { "slug": "modals-of-probability", "title": { "en": "Might, Must, Can't", "ar": "أفعال الاحتمال" } }
+        {
+          "slug": "future-forms",
+          "title": {
+            "en": "Future Forms"
+          }
+        },
+        {
+          "slug": "first-second-conditionals",
+          "title": {
+            "en": "First & Second Conditionals"
+          }
+        },
+        {
+          "slug": "modals-of-probability",
+          "title": {
+            "en": "Might, Must, Can't"
+          }
+        }
       ]
     },
     {
       "id": "information",
-      "title": { "en": "News & Information", "ar": "الأخبار والمعلومات" },
+      "title": {
+        "en": "News & Information"
+      },
       "description": "Passive voice, reported speech, relative clauses, linking words.",
       "lessons": [
-        { "slug": "passive-voice", "title": { "en": "The Passive Voice", "ar": "المبني للمجهول" } },
-        { "slug": "reported-speech", "title": { "en": "Reported Speech", "ar": "الكلام المنقول" } },
-        { "slug": "relative-clauses", "title": { "en": "Who, Which, That, Where", "ar": "جمل الصلة" } }
+        {
+          "slug": "passive-voice",
+          "title": {
+            "en": "The Passive Voice"
+          }
+        },
+        {
+          "slug": "reported-speech",
+          "title": {
+            "en": "Reported Speech"
+          }
+        },
+        {
+          "slug": "relative-clauses",
+          "title": {
+            "en": "Who, Which, That, Where"
+          }
+        }
       ]
     }
   ]

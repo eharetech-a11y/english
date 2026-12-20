@@ -6,11 +6,38 @@ import type { LevelId } from "@/lib/content/types";
 import { scorePlacement, type PlacementQuestion } from "@/lib/placement";
 import { savePlacement } from "@/lib/progress/store";
 import { SpeakButton } from "../SpeakButton";
+import { arrow, tr, useUiLang } from "@/lib/i18n";
 
 const LEVEL_NAME: Record<LevelId, string> = { "a0-a1": "A0–A1", a2: "A2", b1: "B1", b2: "B2" };
 const DONT_KNOW = -1;
 
 export function PlacementTest({ questions }: { questions: PlacementQuestion[] }) {
+  return (
+    <div className="mx-auto max-w-2xl px-4 py-6">
+      <Intro count={questions.length} />
+      <Runner questions={questions} />
+    </div>
+  );
+}
+
+function Intro({ count }: { count: number }) {
+  const lang = useUiLang();
+  return (
+    <>
+      <h1 className="text-2xl font-extrabold">{tr(lang, "اختبار تحديد المستوى", "Placement test")}</h1>
+      <p className="mt-1 text-sm leading-7 text-muted">
+        {tr(
+          lang,
+          `${count} سؤالًا من A1 إلى B2 (قواعد، مفردات، قراءة، استماع). اختر «لا أعرف» بدل التخمين. حوالي 10 دقائق.`,
+          `${count} questions from A1 to B2 (grammar, vocabulary, reading, listening). Choose "I don't know" instead of guessing. About 10 minutes.`,
+        )}
+      </p>
+    </>
+  );
+}
+
+function Runner({ questions }: { questions: PlacementQuestion[] }) {
+  const lang = useUiLang();
   const [i, setI] = useState(-1);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [result, setResult] = useState<ReturnType<typeof scorePlacement> | null>(null);
@@ -31,12 +58,15 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
   if (i === -1) {
     return (
       <div className="card mt-6 text-center">
-        <p className="text-5xl">📝</p>
-        <p className="mt-3 leading-7">
-          الأسئلة مرتّبة من الأسهل إلى الأصعب. ستحصل في النهاية على المستوى المناسب للبدء، ويمكنك إعادة الاختبار كل 4 أسابيع لقياس تقدّمك.
+        <p className="leading-7">
+          {tr(
+            lang,
+            "الأسئلة من الأسهل إلى الأصعب. في النهاية تحصل على المستوى المناسب للبدء. أعد الاختبار كل 4 أسابيع لقياس تقدّمك.",
+            "Questions go from easy to hard. At the end you get the right level to start at. Retake it every 4 weeks to measure progress.",
+          )}
         </p>
         <button className="btn-primary mt-5" onClick={() => setI(0)}>
-          ابدأ الاختبار
+          {tr(lang, "ابدأ الاختبار", "Start the test")}
         </button>
       </div>
     );
@@ -45,8 +75,8 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
   if (result) {
     return (
       <div className="card mt-6">
-        <p className="text-center text-sm text-muted">مستواك المقترح للبدء</p>
-        <p className="my-2 text-center text-5xl font-extrabold text-brand-600" lang="en">
+        <p className="text-center text-sm text-muted">{tr(lang, "مستواك المقترح للبدء", "Your suggested starting level")}</p>
+        <p className="my-2 text-center text-5xl font-extrabold text-accent-500" lang="en">
           {LEVEL_NAME[result.level]}
         </p>
         <ul className="mt-4 space-y-2">
@@ -58,8 +88,8 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
                 <span className="w-14 font-bold" lang="en">
                   {LEVEL_NAME[l]}
                 </span>
-                <div className="h-2 flex-1 overflow-hidden rounded-full bg-canvas">
-                  <div className={`h-full rounded-full ${pct >= 70 ? "bg-emerald-500" : "bg-amber-500"}`} style={{ width: `${pct}%` }} />
+                <div className="h-2 flex-1 overflow-hidden rounded-full bg-soft">
+                  <div className={`h-full rounded-full ${pct >= 70 ? "bg-brand-500" : "bg-gray"}`} style={{ width: `${pct}%` }} />
                 </div>
                 <span className="w-16 text-end" dir="ltr">
                   {correct}/{total}
@@ -69,11 +99,15 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
           })}
         </ul>
         <p className="mt-4 text-sm leading-7 text-muted">
-          تنتقل إلى المستوى التالي عندما تحصل على 70% أو أكثر في أسئلته. اخترنا لك مستواك الحالي، ويمكنك تغييره من صفحة أي مستوى.
+          {tr(
+            lang,
+            "تنتقل إلى المستوى التالي عندما تحصل على 70% أو أكثر في أسئلته. يمكنك تغيير مستواك من صفحة أي مستوى.",
+            "You pass a level with 70% or more on its questions. You can change your level from any level page.",
+          )}
         </p>
         <div className="mt-5 flex justify-center gap-2">
           <Link href={`/levels/${result.level}`} className="btn-primary">
-            ابدأ {LEVEL_NAME[result.level]} ←
+            {tr(lang, "ابدأ", "Start")} {LEVEL_NAME[result.level]} {arrow(lang)}
           </Link>
           <button
             className="btn-ghost"
@@ -83,7 +117,7 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
               setI(0);
             }}
           >
-            أعد الاختبار
+            {tr(lang, "أعد الاختبار", "Retake")}
           </button>
         </div>
       </div>
@@ -94,7 +128,7 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
   return (
     <div className="card mt-6">
       <div className="mb-4 flex items-center gap-3">
-        <div className="h-2 flex-1 overflow-hidden rounded-full bg-canvas">
+        <div className="h-2 flex-1 overflow-hidden rounded-full bg-soft">
           <div className="h-full rounded-full bg-brand-500 transition-all" style={{ width: `${(i / questions.length) * 100}%` }} />
         </div>
         <span className="text-xs font-semibold text-muted" dir="ltr">
@@ -108,14 +142,14 @@ export function PlacementTest({ questions }: { questions: PlacementQuestion[] })
         </div>
         <div className="mt-4 grid gap-2">
           {q.options.map((o, k) => (
-            <button key={k} onClick={() => answer(k)} className="min-h-12 rounded-xl border-2 border-line bg-surface px-4 text-start font-medium hover:border-brand-400">
+            <button key={k} onClick={() => answer(k)} className="min-h-12 rounded-xl border-2 border-line bg-surface px-4 text-start font-medium hover:border-brand-300">
               {o}
             </button>
           ))}
         </div>
       </div>
       <button onClick={() => answer(DONT_KNOW)} className="btn mt-3 w-full text-muted hover:text-ink">
-        لا أعرف
+        {tr(lang, "لا أعرف", "I don't know")}
       </button>
     </div>
   );

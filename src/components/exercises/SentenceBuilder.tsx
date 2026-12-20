@@ -36,7 +36,7 @@ export function SentenceBuilder({ ex, onAnswer }: { ex: OrderExercise; onAnswer:
         dir="ltr"
         lang="en"
         className={`flex min-h-14 flex-wrap items-center gap-2 rounded-xl border-2 border-dashed p-2 ${
-          result === null ? "border-line" : result ? "border-emerald-500" : "border-rose-500"
+          result === null ? "border-line" : result ? "border-brand-500" : "border-accent-500"
         }`}
       >
         {chosen.map((i) => (
@@ -45,7 +45,7 @@ export function SentenceBuilder({ ex, onAnswer }: { ex: OrderExercise; onAnswer:
             type="button"
             disabled={result !== null}
             onClick={() => setChosen((c) => c.filter((x) => x !== i))}
-            className="rounded-lg bg-brand-600 px-3 py-1.5 font-semibold text-white"
+            className="rounded-lg bg-brand-500 px-3 py-1.5 font-semibold text-white"
           >
             {words[i].w}
           </button>
@@ -58,7 +58,7 @@ export function SentenceBuilder({ ex, onAnswer }: { ex: OrderExercise; onAnswer:
             type="button"
             disabled={chosen.includes(i) || result !== null}
             onClick={() => setChosen((c) => [...c, i])}
-            className="rounded-lg border-2 border-line bg-surface px-3 py-1.5 font-semibold transition hover:border-brand-400 disabled:opacity-30"
+            className="rounded-lg border-2 border-line bg-surface px-3 py-1.5 font-semibold transition hover:border-brand-300 disabled:opacity-30"
           >
             {w}
           </button>

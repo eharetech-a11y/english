@@ -1,16 +1,17 @@
 {
   "id": "a2",
   "cefr": "A2",
-  "title": { "en": "Elementary", "ar": "المستوى الأساسي" },
-  "explanationLang": "ar",
-  "duration": "3–4 أشهر",
-  "words": "1,500–2,000 كلمة",
-  "color": "#0ea5e9",
+  "title": {
+    "en": "Elementary"
+  },
+  "explanationLang": "en",
+  "duration": "3–4 months",
+  "words": "1,500–2,000 words",
   "goals": [
-    "التحدث عن الحياة اليومية والأحداث الماضية والخطط المستقبلية.",
-    "التعامل مع مواقف بسيطة: التسوق، السفر، المطاعم، والسؤال عن الطريق.",
-    "فهم الفكرة الرئيسية في المحادثات البطيئة والواضحة.",
-    "معرفة حوالي 1,500–2,000 كلمة."
+    "Talk about daily life, past events and future plans.",
+    "Handle simple situations: shopping, travel, restaurants, directions.",
+    "Understand the main idea of slow, clear conversations.",
+    "Know about 1,500–2,000 words."
   ],
   "grammar": [
     "Past simple (regular & irregular)",
@@ -24,28 +25,60 @@
     "Object pronouns",
     "Conjunctions: and, but, because, so"
   ],
-  "vocabularyTopics": ["السفر", "التسوق", "الصحة", "وقت الفراغ", "المواصلات", "حياة المدينة", "المشاعر", "الدراسة والعمل", "التكنولوجيا", "الأفعال المركبة الشائعة"],
+  "vocabularyTopics": [
+    "Travel",
+    "Shopping",
+    "Health",
+    "Free time",
+    "Transport",
+    "City life",
+    "Feelings",
+    "School and work",
+    "Technology",
+    "Common phrasal verbs (get up, turn on)"
+  ],
   "skillsAdvice": {
-    "listening": "بودكاست للمتعلمين وحوارات قصيرة. افهم الفكرة العامة أولًا، ثم التفاصيل.",
-    "speaking": "صِف تجاربك الماضية («Yesterday I…»)، ومثّل مواقف: طلب الطعام، السؤال عن الطريق، حجز غرفة. ابدأ تبادلًا لغويًا أو درسًا أسبوعيًا.",
-    "reading": "قصص متدرجة مستوى 2–3، وأخبار مبسطة للمتعلمين.",
-    "writing": "رسائل قصيرة وإيميلات ويوميات من 6–10 جمل.",
-    "shadowing": "مقاطع حوار من دقيقة. كرّر المقطع نفسه 3–5 أيام، وسجّل صوتك وقارنه بالأصل.",
-    "vocabulary": "تعلّم الأفعال الشاذة في مجموعات (go–went–gone)."
+    "listening": "Learner podcasts, short dialogues and slow YouTube videos. Listen for the gist first, then for details.",
+    "speaking": "Describe past experiences (\"Yesterday I…\", \"Last weekend I…\"). Role-play ordering food, asking for directions and booking a room. Start a language exchange or a weekly 30-minute tutor lesson.",
+    "reading": "Graded readers level 2–3 and simple news for learners.",
+    "writing": "Short emails, messages and a daily diary of 6–10 sentences.",
+    "shadowing": "Use 1-minute dialogues or short talks. Shadow the same clip for 3–5 days, then move on. Record yourself and compare with the original.",
+    "vocabulary": "Learn irregular verbs in groups (go – went – gone)."
   },
   "weeklyPlan": [
-    { "day": "Mon", "dayAr": "الإثنين", "task": "موضوع قواعد + تمارين" },
-    { "day": "Tue", "dayAr": "الثلاثاء", "task": "استماع (الفكرة العامة ثم التفاصيل) + 10 دقائق ظل" },
-    { "day": "Wed", "dayAr": "الأربعاء", "task": "مفردات حسب الموضوع + كتابة فقرة قصيرة" },
-    { "day": "Thu", "dayAr": "الخميس", "task": "محادثة (معلم أو شريك تبادل) + تسجيل صوتك" },
-    { "day": "Fri", "dayAr": "الجمعة", "task": "قراءة + تلخيصها بصوت عالٍ في 5 جمل" },
-    { "day": "Sat", "dayAr": "السبت", "task": "مراجعة + اختبار تدريبي بمستوى A2" },
-    { "day": "Sun", "dayAr": "الأحد", "task": "انغماس ممتع: فيلم مع ترجمة إنجليزية، موسيقى" }
+    {
+      "day": "Monday",
+      "task": "Grammar topic + exercises"
+    },
+    {
+      "day": "Tuesday",
+      "task": "Listening (gist, then details) + 10 min shadowing"
+    },
+    {
+      "day": "Wednesday",
+      "task": "Vocabulary by topic + write a short paragraph"
+    },
+    {
+      "day": "Thursday",
+      "task": "Speaking (tutor or exchange partner) + record yourself"
+    },
+    {
+      "day": "Friday",
+      "task": "Reading + summarise it aloud in 5 sentences"
+    },
+    {
+      "day": "Saturday",
+      "task": "Review + A2 practice test"
+    },
+    {
+      "day": "Sunday",
+      "task": "Fun immersion: a film with English subtitles, music"
+    }
   ],
   "progressCheck": [
-    "هل أستطيع أن أحكي قصة قصيرة عن عطلة نهاية الأسبوع الماضية؟",
-    "هل أستطيع متابعة الفكرة الرئيسية في بودكاست بطيء؟",
-    "هل أستطيع كتابة إيميل بسيط من 80–100 كلمة؟"
+    "Can I tell a short story about last weekend?",
+    "Can I follow the main idea of a slow podcast?",
+    "Can I write a simple email of 80–100 words?"
   ],
   "resources": [
     "BBC Learning English: 6 Minute English, English at Work",
@@ -58,42 +91,110 @@
   "units": [
     {
       "id": "the-past",
-      "title": { "en": "Telling Stories in the Past", "ar": "الحديث عن الماضي" },
-      "description": "الماضي البسيط بالأفعال المنتظمة والشاذة، وحكاية ما فعلته.",
+      "title": {
+        "en": "Telling Stories in the Past"
+      },
+      "description": "Past simple with regular and irregular verbs, and telling what you did.",
       "lessons": [
-        { "slug": "past-simple-regular", "title": { "en": "Past Simple: Regular Verbs", "ar": "الماضي البسيط: الأفعال المنتظمة" } },
-        { "slug": "past-simple-irregular", "title": { "en": "Past Simple: Irregular Verbs", "ar": "الماضي البسيط: الأفعال الشاذة" } },
-        { "slug": "last-weekend", "title": { "en": "What Did You Do Last Weekend?", "ar": "ماذا فعلت في عطلة نهاية الأسبوع؟" } }
+        {
+          "slug": "past-simple-regular",
+          "title": {
+            "en": "Past Simple: Regular Verbs"
+          }
+        },
+        {
+          "slug": "past-simple-irregular",
+          "title": {
+            "en": "Past Simple: Irregular Verbs"
+          }
+        },
+        {
+          "slug": "last-weekend",
+          "title": {
+            "en": "What Did You Do Last Weekend?"
+          }
+        }
       ]
     },
     {
       "id": "now-and-future",
-      "title": { "en": "Now and the Future", "ar": "الآن والمستقبل" },
-      "description": "المضارع المستمر، going to و will، والخطط.",
+      "title": {
+        "en": "Now and the Future"
+      },
+      "description": "Present continuous, going to and will, and making plans.",
       "lessons": [
-        { "slug": "present-continuous", "title": { "en": "Present Continuous vs Simple", "ar": "المضارع المستمر والبسيط" } },
-        { "slug": "going-to-will", "title": { "en": "Going to & Will", "ar": "المستقبل: going to و will" } },
-        { "slug": "making-plans", "title": { "en": "Making Plans", "ar": "وضع الخطط" } }
+        {
+          "slug": "present-continuous",
+          "title": {
+            "en": "Present Continuous vs Simple"
+          }
+        },
+        {
+          "slug": "going-to-will",
+          "title": {
+            "en": "Going to & Will"
+          }
+        },
+        {
+          "slug": "making-plans",
+          "title": {
+            "en": "Making Plans"
+          }
+        }
       ]
     },
     {
       "id": "shopping-and-comparing",
-      "title": { "en": "Shopping & Comparing", "ar": "التسوق والمقارنة" },
-      "description": "المقارنة والتفضيل، المعدود وغير المعدود، some/any، much/many.",
+      "title": {
+        "en": "Shopping & Comparing"
+      },
+      "description": "Comparatives and superlatives, countable and uncountable nouns, some/any, much/many.",
       "lessons": [
-        { "slug": "comparatives-superlatives", "title": { "en": "Bigger, the Biggest", "ar": "صيغ المقارنة والتفضيل" } },
-        { "slug": "some-any-much-many", "title": { "en": "Some, Any, Much, Many", "ar": "المعدود وغير المعدود" } },
-        { "slug": "at-the-shop", "title": { "en": "At the Shop & Restaurant", "ar": "في المتجر والمطعم" } }
+        {
+          "slug": "comparatives-superlatives",
+          "title": {
+            "en": "Bigger, the Biggest"
+          }
+        },
+        {
+          "slug": "some-any-much-many",
+          "title": {
+            "en": "Some, Any, Much, Many"
+          }
+        },
+        {
+          "slug": "at-the-shop",
+          "title": {
+            "en": "At the Shop & Restaurant"
+          }
+        }
       ]
     },
     {
       "id": "rules-and-experiences",
-      "title": { "en": "Rules, Advice & Experiences", "ar": "القواعد والنصائح والتجارب" },
-      "description": "must, should, have to، والمضارع التام الأساسي (ever, never, already, yet).",
+      "title": {
+        "en": "Rules, Advice & Experiences"
+      },
+      "description": "Must, should, have to, and the basic present perfect (ever, never, already, yet).",
       "lessons": [
-        { "slug": "must-should-have-to", "title": { "en": "Must, Should, Have To", "ar": "الوجوب والنصيحة" } },
-        { "slug": "present-perfect-basics", "title": { "en": "Have You Ever…?", "ar": "المضارع التام: هل سبق لك…؟" } },
-        { "slug": "travel-and-directions", "title": { "en": "Travel & Directions", "ar": "السفر والسؤال عن الطريق" } }
+        {
+          "slug": "must-should-have-to",
+          "title": {
+            "en": "Must, Should, Have To"
+          }
+        },
+        {
+          "slug": "present-perfect-basics",
+          "title": {
+            "en": "Have You Ever…?"
+          }
+        },
+        {
+          "slug": "travel-and-directions",
+          "title": {
+            "en": "Travel & Directions"
+          }
+        }
       ]
     }
   ]

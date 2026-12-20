@@ -13,23 +13,25 @@ import {
   useProgress,
 } from "@/lib/progress/store";
 import { stopSpeaking } from "@/lib/tts";
+import { arrow, arrowBack, tr } from "@/lib/i18n";
 import { ExampleRow } from "../Example";
 import { inline } from "../Rich";
 import { ExerciseSet } from "../exercises/ExerciseSet";
-import { ArabicHintToggle, LessonLangProvider } from "./LessonLang";
+import { IconCheck, IconClock } from "../Icons";
+import { LessonLangProvider } from "./LessonLang";
 import { ExplanationStep, ListeningStep, ReadingStep, SpeakingStep, VocabularyStep, WritingStep } from "./sections";
 import { t } from "./strings";
 
 const STEPS = [
-  { id: "explain", icon: "📘", ar: "الشرح", en: "Explanation" },
-  { id: "vocab", icon: "🔤", ar: "المفردات", en: "Vocabulary" },
-  { id: "listen", icon: "🎧", ar: "الاستماع", en: "Listening" },
-  { id: "read", icon: "📖", ar: "القراءة", en: "Reading" },
-  { id: "practice", icon: "🧩", ar: "التدريب", en: "Practice" },
-  { id: "speak", icon: "🎤", ar: "المحادثة والظل", en: "Speaking & shadowing" },
-  { id: "write", icon: "✍️", ar: "الكتابة", en: "Writing" },
-  { id: "test", icon: "📝", ar: "الاختبار", en: "Test" },
-  { id: "summary", icon: "⭐", ar: "الملخّص", en: "Summary" },
+  { id: "explain", ar: "الشرح", en: "Lesson" },
+  { id: "vocab", ar: "المفردات", en: "Vocabulary" },
+  { id: "listen", ar: "الاستماع", en: "Listening" },
+  { id: "read", ar: "القراءة", en: "Reading" },
+  { id: "practice", ar: "التدريب", en: "Practice" },
+  { id: "speak", ar: "المحادثة", en: "Speaking" },
+  { id: "write", ar: "الكتابة", en: "Writing" },
+  { id: "test", ar: "الاختبار", en: "Test" },
+  { id: "summary", ar: "الملخّص", en: "Summary" },
 ] as const;
 
 type StepId = (typeof STEPS)[number]["id"];
@@ -41,7 +43,7 @@ export function LessonPlayer({
 }: {
   lesson: Lesson;
   level: Pick<LevelMeta, "id" | "cefr" | "title">;
-  next?: { slug: string; title: { en: string; ar: string } } | null;
+  next?: { slug: string; title: { en: string; ar?: string } } | null;
 }) {
   const lang = lesson.explanationLang;
   const key = lessonKey(lesson.level, lesson.slug);
@@ -71,6 +73,7 @@ export function LessonPlayer({
 
   const index = STEPS.findIndex((s) => s.id === step);
   const done = new Set(lp?.steps ?? []);
+  const title = lang === "ar" && lesson.title.ar ? lesson.title.ar : lesson.title.en;
 
   function finishStep() {
     completeStep(lesson.level, lesson.slug, step);
@@ -78,76 +81,75 @@ export function LessonPlayer({
     if (index + 1 < STEPS.length) go(STEPS[index + 1].id);
   }
 
-  const arrowNext = lang === "ar" ? "←" : "→";
-  const arrowPrev = lang === "ar" ? "→" : "←";
-
   return (
     <LessonLangProvider lang={lang}>
-      <article className="mx-auto max-w-3xl px-4 pb-8 pt-4">
+      <article className="mx-auto max-w-3xl px-4 pt-5 pb-8">
         {/* Header */}
-        <header className="mb-4">
-          <nav className="mb-2 text-sm text-muted" aria-label="breadcrumb">
-            <Link href="/levels" className="hover:text-ink">
-              {lang === "ar" ? "المستويات" : "Levels"}
-            </Link>
-            <span className="mx-1.5">/</span>
-            <Link href={`/levels/${level.id}`} className="hover:text-ink" lang="en">
+        <header className="mb-5">
+          <nav className="mb-2 flex items-center gap-1.5 text-sm text-muted" aria-label="breadcrumb">
+            <Link href={`/levels/${level.id}`} className="font-semibold text-brand-600 hover:underline dark:text-brand-300" lang="en">
               {level.cefr}
             </Link>
+            <span>·</span>
+            <span className="flex items-center gap-1">
+              <IconClock size={14} /> {lesson.minutes} {tr(lang, "دقيقة", "min")}
+            </span>
+            {lp?.completedAt && (
+              <>
+                <span>·</span>
+                <span className="flex items-center gap-1 font-semibold text-brand-500">
+                  <IconCheck size={14} /> {tr(lang, "مكتمل", "Completed")}
+                </span>
+              </>
+            )}
           </nav>
-          <h1 className="text-2xl font-extrabold sm:text-3xl">{lang === "ar" ? lesson.title.ar : lesson.title.en}</h1>
+          <h1 className="text-2xl font-extrabold sm:text-3xl">{title}</h1>
           {lang === "ar" && (
-            <p className="font-semibold text-brand-600 dark:text-brand-300">
+            <p className="mt-0.5 font-semibold text-muted">
               <bdi lang="en">{lesson.title.en}</bdi>
             </p>
           )}
-          <p className="mt-2 leading-7 text-muted">{inline(lesson.description)}</p>
-          <div className="mt-3 flex flex-wrap items-center gap-2">
-            <span className="chip">⏱️ {lesson.minutes} {lang === "ar" ? "دقيقة" : "min"}</span>
-            {lp?.completedAt && <span className="chip border-emerald-300 text-emerald-700 dark:text-emerald-300">✓ {lang === "ar" ? "مكتمل" : "Completed"}</span>}
-            {lang === "en" && <ArabicHintToggle />}
-          </div>
-          {step === "explain" && (
-            <div className="card mt-4">
-              <h2 className="mb-2 font-bold">{lang === "ar" ? "🎯 في نهاية هذا الدرس ستستطيع:" : "🎯 By the end of this lesson you can:"}</h2>
-              <ul className="list-inside list-disc space-y-1 leading-7">
-                {lesson.objectives.map((o, i) => (
-                  <li key={i}>{inline(o)}</li>
-                ))}
-              </ul>
-            </div>
-          )}
+          <p className="mt-3 leading-7 text-muted">{inline(lesson.description)}</p>
         </header>
 
-        {/* Step navigation */}
-        <nav
-          className="sticky top-14 z-20 -mx-4 mb-4 overflow-x-auto border-b border-line bg-canvas/90 px-4 py-2 backdrop-blur [scrollbar-width:none]"
-          aria-label={lang === "ar" ? "خطوات الدرس" : "Lesson steps"}
-        >
-          <ol className="flex w-max gap-1.5">
+        {/* Stepper */}
+        <nav className="sticky top-14 z-20 -mx-4 mb-5 border-b border-line bg-canvas/95 px-4 pt-3 pb-3 backdrop-blur" aria-label={tr(lang, "خطوات الدرس", "Lesson steps")}>
+          <div className="mb-2 flex items-center justify-between text-sm">
+            <span className="font-bold">{STEPS[index][lang]}</span>
+            <span className="text-muted" dir="ltr">
+              {index + 1} / {STEPS.length}
+            </span>
+          </div>
+          <ol className="flex gap-1">
             {STEPS.map((s, i) => (
-              <li key={s.id}>
+              <li key={s.id} className="flex-1">
                 <button
                   type="button"
                   onClick={() => go(s.id)}
+                  aria-label={`${i + 1}. ${s[lang]}`}
                   aria-current={s.id === step ? "step" : undefined}
-                  className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition ${
-                    s.id === step
-                      ? "bg-brand-600 text-white"
-                      : done.has(s.id)
-                        ? "bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-100"
-                        : "bg-surface text-muted hover:text-ink"
+                  className={`block h-1.5 w-full rounded-full transition ${
+                    s.id === step ? "bg-accent-500" : done.has(s.id) ? "bg-brand-500" : "bg-line hover:bg-gray"
                   }`}
-                >
-                  <span aria-hidden>{done.has(s.id) && s.id !== step ? "✓" : s.icon}</span>
-                  <span className="whitespace-nowrap">
-                    <bdi className="opacity-70">{i + 1}</bdi> {s[lang]}
-                  </span>
-                </button>
+                />
               </li>
             ))}
           </ol>
         </nav>
+
+        {step === "explain" && (
+          <section className="card mb-4">
+            <p className="eyebrow mb-2">{tr(lang, "أهداف الدرس", "Objectives")}</p>
+            <ul className="space-y-1.5">
+              {lesson.objectives.map((o, i) => (
+                <li key={i} className="flex gap-2 leading-7">
+                  <IconCheck size={18} className="mt-1 shrink-0 text-brand-500" />
+                  <span>{inline(o)}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Step content */}
         <div key={step}>
@@ -164,12 +166,12 @@ export function LessonPlayer({
                   completeStep(lesson.level, lesson.slug, "practice");
                 }}
                 renderResult={(_, restart) => (
-                  <div className="mt-4 flex justify-center gap-2">
+                  <div className="mt-5 flex justify-center gap-2">
                     <button className="btn-ghost" onClick={restart}>
                       {t("retry", lang)}
                     </button>
                     <button className="btn-primary" onClick={() => go("speak")}>
-                      {t("next", lang)} {arrowNext}
+                      {t("next", lang)} {arrow(lang)}
                     </button>
                   </div>
                 )}
@@ -180,12 +182,12 @@ export function LessonPlayer({
           {step === "write" && <WritingStep lesson={lesson} />}
           {step === "test" && (
             <section className="card">
-              <h2 className="section-title mb-1">{lang === "ar" ? "📝 اختبار نهاية الدرس" : "📝 End-of-lesson test"}</h2>
-              <p className="mb-4 text-sm text-muted">
-                {lang === "ar" ? "تحتاج 70% أو أكثر لإكمال الدرس." : "Score 70% or more to complete the lesson."}
+              <h2 className="section-title">{tr(lang, "اختبار نهاية الدرس", "End-of-lesson test")}</h2>
+              <p className="mt-1 mb-5 text-sm text-muted">
+                {tr(lang, "تحتاج 70% أو أكثر لإكمال الدرس.", "Score 70% or more to complete the lesson.")}
                 {lp?.testScore !== undefined && (
-                  <span className="ms-2 font-semibold" dir="ltr">
-                    ({lang === "ar" ? "أفضل نتيجة" : "best"}: {Math.round(lp.testScore * 100)}%)
+                  <span className="ms-1 font-semibold text-ink" dir="ltr">
+                    ({tr(lang, "أفضل نتيجة", "best")}: {Math.round(lp.testScore * 100)}%)
                   </span>
                 )}
               </p>
@@ -197,15 +199,15 @@ export function LessonPlayer({
                 }}
                 renderResult={(score, restart) => (
                   <div className="mt-4">
-                    <p className={`font-semibold ${score >= PASS_MARK ? "text-emerald-600" : "text-rose-600"}`}>
+                    <p className={`font-semibold ${score >= PASS_MARK ? "text-brand-500" : "text-accent-500"}`}>
                       {score >= PASS_MARK ? t("passed", lang) : t("failed", lang)}
                     </p>
-                    <div className="mt-4 flex justify-center gap-2">
+                    <div className="mt-5 flex justify-center gap-2">
                       <button className="btn-ghost" onClick={restart}>
                         {t("retry", lang)}
                       </button>
                       <button className="btn-primary" onClick={() => go("summary")}>
-                        {STEPS[8][lang]} {arrowNext}
+                        {STEPS[8][lang]} {arrow(lang)}
                       </button>
                     </div>
                   </div>
@@ -216,18 +218,18 @@ export function LessonPlayer({
           {step === "summary" && (
             <div className="space-y-4">
               <section className="card">
-                <h2 className="section-title mb-3">{lang === "ar" ? "⭐ ملخّص الدرس" : "⭐ Lesson summary"}</h2>
+                <h2 className="section-title mb-3">{tr(lang, "ملخّص الدرس", "Summary")}</h2>
                 <ul className="space-y-2">
                   {lesson.summary.points.map((p, i) => (
                     <li key={i} className="flex gap-2 leading-7">
-                      <span className="text-emerald-600">✓</span>
+                      <IconCheck size={18} className="mt-1 shrink-0 text-brand-500" />
                       <span>{inline(p)}</span>
                     </li>
                   ))}
                 </ul>
               </section>
               <section className="card">
-                <h3 className="mb-3 font-bold">{lang === "ar" ? "عبارات الدرس الأساسية" : "Key phrases"}</h3>
+                <h3 className="section-title mb-3">{tr(lang, "العبارات الأساسية", "Key phrases")}</h3>
                 <div className="space-y-2">
                   {lesson.summary.phrases.map((ex, i) => (
                     <ExampleRow key={i} ex={ex} />
@@ -235,47 +237,35 @@ export function LessonPlayer({
                 </div>
               </section>
               <section className="card flex flex-wrap items-center gap-3">
-                <div className="flex-1">
+                <div className="min-w-48 flex-1">
                   <p className="font-bold">
                     {lp?.completedAt
-                      ? lang === "ar"
-                        ? "🎉 أكملت هذا الدرس!"
-                        : "🎉 Lesson completed!"
-                      : lang === "ar"
-                        ? "لم تجتز الاختبار بعد."
-                        : "You haven't passed the test yet."}
+                      ? tr(lang, "أكملت هذا الدرس!", "Lesson completed!")
+                      : tr(lang, "لم تجتز الاختبار بعد.", "You haven't passed the test yet.")}
                   </p>
                   <p className="text-sm text-muted">
-                    {lang === "ar"
-                      ? "أُضيفت مفردات الدرس إلى بطاقات المراجعة. راجعها غدًا."
-                      : "The lesson's words are now in your review deck. Review them tomorrow."}
+                    {tr(lang, "أُضيفت مفردات الدرس إلى المراجعة. راجعها غدًا.", "The lesson's words are in your review deck. Review them tomorrow.")}
                   </p>
                 </div>
                 <Link href="/review" className="btn-ghost">
-                  🃏 {lang === "ar" ? "المراجعة" : "Review"}
+                  {tr(lang, "المراجعة", "Review")}
                 </Link>
-                {next ? (
-                  <Link href={`/levels/${level.id}/${next.slug}`} className="btn-primary">
-                    {lang === "ar" ? "الدرس التالي" : "Next lesson"} {arrowNext}
-                  </Link>
-                ) : (
-                  <Link href={`/levels/${level.id}`} className="btn-primary">
-                    {lang === "ar" ? "العودة إلى المستوى" : "Back to level"}
-                  </Link>
-                )}
+                <Link href={next ? `/levels/${level.id}/${next.slug}` : `/levels/${level.id}`} className="btn-primary">
+                  {next ? tr(lang, "الدرس التالي", "Next lesson") : tr(lang, "العودة إلى المستوى", "Back to level")} {arrow(lang)}
+                </Link>
               </section>
             </div>
           )}
         </div>
 
-        {/* Bottom step controls (not for steps with their own flow) */}
+        {/* Bottom controls (steps with their own flow have none) */}
         {step !== "practice" && step !== "test" && step !== "summary" && (
           <div className="mt-6 flex items-center justify-between gap-2">
             <button className="btn-ghost" onClick={() => index > 0 && go(STEPS[index - 1].id)} disabled={index === 0}>
-              {arrowPrev} {t("prev", lang)}
+              {arrowBack(lang)} {t("prev", lang)}
             </button>
             <button className="btn-primary" onClick={finishStep}>
-              {done.has(step) ? t("next", lang) : lang === "ar" ? "أنهيت هذه الخطوة" : "Mark done"} {arrowNext}
+              {done.has(step) ? t("next", lang) : tr(lang, "أنهيت هذه الخطوة", "Done, continue")} {arrow(lang)}
             </button>
           </div>
         )}

@@ -3,34 +3,53 @@
 /* Dark mode is class-based so the user's choice can override the OS setting. */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * Palette (5 colours):
+ *   blue   #4F6BED  primary
+ *   pink   #EC4FB5  accent
+ *   navy   #0B1222  text (light) / background (dark)
+ *   gray   #9198AD  secondary
+ *   white  #F4F4FB  background (light) / text (dark)
+ * Lighter/darker steps of the same hues are derived for states and contrast.
+ */
 @theme {
   --font-sans: var(--font-arabic), var(--font-latin), ui-sans-serif, system-ui, sans-serif;
   --font-latin: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  --color-brand-50: #eef6ff;
-  --color-brand-100: #d9eaff;
-  --color-brand-200: #bcdaff;
-  --color-brand-300: #8ec2ff;
-  --color-brand-400: #599fff;
-  --color-brand-500: #3479fc;
-  --color-brand-600: #1e5bf1;
-  --color-brand-700: #1746de;
-  --color-brand-800: #193ab4;
-  --color-brand-900: #1a368e;
+  --color-brand-50: #eef1fd;
+  --color-brand-100: #dde3fb;
+  --color-brand-200: #bcc7f7;
+  --color-brand-300: #95a6f3;
+  --color-brand-400: #7189f0;
+  --color-brand-500: #4f6bed;
+  --color-brand-600: #3f57d6;
+  --color-brand-700: #3346b3;
 
+  --color-accent-50: #fdeaf6;
+  --color-accent-100: #fbd3ec;
+  --color-accent-500: #ec4fb5;
+  --color-accent-600: #d23a9c;
+
+  --color-navy: #0b1222;
+  --color-gray: #9198ad;
+  --color-snow: #f4f4fb;
+
+  /* Semantic tokens (switch in dark mode) */
+  --color-canvas: #f4f4fb;
   --color-surface: #ffffff;
-  --color-canvas: #f6f7fb;
-  --color-line: #e5e7ef;
-  --color-ink: #141826;
-  --color-muted: #5b6275;
+  --color-line: #e4e6f0;
+  --color-ink: #0b1222;
+  --color-muted: #646b80; /* darker step of #9198AD so small text stays readable */
+  --color-soft: #eef0f7;
 }
 
 .dark {
-  --color-surface: #161a26;
-  --color-canvas: #0d1018;
-  --color-line: #262b3b;
-  --color-ink: #eef0f6;
-  --color-muted: #9aa1b5;
+  --color-canvas: #0b1222;
+  --color-surface: #131b2f;
+  --color-line: #222b42;
+  --color-ink: #f4f4fb;
+  --color-muted: #9198ad;
+  --color-soft: #1a2339;
 }
 
 @layer base {
@@ -44,35 +63,50 @@
   body {
     @apply bg-canvas text-ink antialiased;
   }
-  /* English text inside Arabic pages always uses the Latin font and LTR direction. */
   [lang="en"] {
     font-family: var(--font-latin);
   }
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-brand-500;
   }
+  /* Set by the inline script when the page language must switch on load:
+     hide content until React has rendered the right language (failsafe after 1.2s). */
+  html.ui-pending #main,
+  html.ui-pending header {
+    visibility: hidden;
+    animation: ui-reveal 0s linear 1.2s forwards;
+  }
+}
+
+@keyframes ui-reveal {
+  to {
+    visibility: visible;
+  }
 }
 
 @utility card {
-  @apply rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-5;
+  @apply rounded-2xl border border-line bg-surface p-5;
 }
 @utility btn {
-  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50;
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
 }
 @utility btn-primary {
-  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+  @apply btn bg-brand-500 text-white hover:bg-brand-600;
 }
 @utility btn-ghost {
-  @apply btn border border-line bg-surface text-ink hover:bg-canvas;
+  @apply btn border border-line bg-surface text-ink hover:bg-soft;
 }
 @utility chip {
-  @apply inline-flex items-center gap-1 rounded-full border border-line bg-surface px-2.5 py-1 text-xs font-medium text-muted;
+  @apply inline-flex items-center gap-1.5 rounded-full bg-soft px-2.5 py-1 text-xs font-medium text-muted;
 }
 @utility en-chip {
-  @apply mx-0.5 inline-block rounded-md bg-brand-50 px-1.5 py-0.5 font-semibold text-brand-800 dark:bg-brand-900/40 dark:text-brand-200;
+  @apply mx-0.5 inline-block rounded-md bg-brand-50 px-1.5 py-0.5 font-semibold text-brand-700 dark:bg-brand-500/15 dark:text-brand-300;
 }
 @utility section-title {
-  @apply text-lg font-bold sm:text-xl;
+  @apply text-lg font-bold;
+}
+@utility eyebrow {
+  @apply text-xs font-semibold tracking-wide text-muted uppercase;
 }
 
 @media (prefers-reduced-motion: reduce) {

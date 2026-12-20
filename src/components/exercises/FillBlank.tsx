@@ -48,7 +48,7 @@ export function FillBlank({ ex, onAnswer }: { ex: FillExercise; onAnswer: (corre
             autoComplete="off"
             spellCheck={false}
             className={`mx-1 w-32 rounded-lg border-2 bg-surface px-2 py-1 text-center outline-none ${
-              result === null ? "border-brand-300 focus:border-brand-600" : result ? "border-emerald-500" : "border-rose-500"
+              result === null ? "border-brand-300 focus:border-brand-600" : result ? "border-brand-500" : "border-accent-500"
             }`}
           />
           {after}

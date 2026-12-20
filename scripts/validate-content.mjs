@@ -9,6 +9,7 @@ import path from "node:path";
 const ROOT = path.join(process.cwd(), "content");
 const LEVELS = ["a0-a1", "a2", "b1", "b2"];
 const SKILLS = ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"];
+const ARABIC = /[\u0600-\u06FF]/;
 const errors = [];
 const warnings = [];
 
@@ -65,15 +66,19 @@ function checkLesson(file, level, listed) {
   for (const key of ["title", "description", "explanationLang", "objectives", "grammar", "vocabulary", "listening", "reading", "speaking", "shadowing", "writing", "practice", "test", "summary"]) {
     if (l[key] === undefined) err(where, `missing "${key}"`);
   }
-  const expectedLang = level === "b1" || level === "b2" ? "en" : "ar";
+  // Arabic is used only for A0–A1. Everything else must be English only.
+  const expectedLang = level === "a0-a1" ? "ar" : "en";
   if (l.explanationLang !== expectedLang) err(where, `explanationLang should be "${expectedLang}" for ${level}`);
+  if (expectedLang === "en" && ARABIC.test(JSON.stringify(l))) err(where, "contains Arabic text, but only A0–A1 may use Arabic");
   for (const s of l.skills ?? []) if (!SKILLS.includes(s)) err(where, `unknown skill "${s}"`);
   if ((l.vocabulary ?? []).length < 6) warn(where, "fewer than 6 vocabulary items");
   const words = new Set();
   for (const v of l.vocabulary ?? []) {
     if (words.has(v.word.toLowerCase())) err(where, `duplicate vocabulary word "${v.word}"`);
     words.add(v.word.toLowerCase());
-    if (!v.example?.en || !v.example?.ar) err(where, `vocabulary "${v.word}" needs an example with en + ar`);
+    if (!v.example?.en) err(where, `vocabulary "${v.word}" needs an English example`);
+    if (expectedLang === "ar" && (!v.ar || !v.example?.ar)) err(where, `vocabulary "${v.word}" needs an Arabic meaning and example translation`);
+    if (expectedLang === "en" && !v.definition) err(where, `vocabulary "${v.word}" needs an English definition`);
   }
   if ((l.test ?? []).length < 5) warn(where, "end-of-lesson test has fewer than 5 items");
   const ids = new Set();
@@ -82,7 +87,6 @@ function checkLesson(file, level, listed) {
   for (const ex of l.test ?? []) checkExercise(`${where} test`, ex, testIds);
   const qIds = new Set();
   for (const ex of [...(l.listening?.questions ?? []), ...(l.reading?.questions ?? [])]) checkExercise(`${where} questions`, ex, qIds);
-  if (expectedLang === "en" && !l.grammar?.steps?.some((s) => s.hint)) warn(where, "no Arabic hints in grammar steps");
   // Unbalanced inline markup breaks rendering.
   const text = JSON.stringify(l);
   if ((text.match(/`/g) ?? []).length % 2) err(where, "odd number of ` characters (unclosed English chip)");
@@ -98,6 +102,8 @@ for (const level of LEVELS) {
   const meta = read(metaFile);
   if (meta.id !== level) err(metaFile, `id should be "${level}"`);
   if (meta.weeklyPlan?.length !== 7) err(metaFile, "weeklyPlan must have 7 days");
+  if (level !== "a0-a1" && ARABIC.test(JSON.stringify(meta))) err(metaFile, "contains Arabic text, but only A0–A1 may use Arabic");
+  if ((level === "a0-a1") !== (meta.explanationLang === "ar")) err(metaFile, "explanationLang must be \"ar\" for a0-a1 and \"en\" otherwise");
   const listed = new Set(meta.units.flatMap((u) => u.lessons.map((x) => x.slug)));
   const lessonsDir = path.join(dir, "lessons");
   const files = existsSync(lessonsDir) ? readdirSync(lessonsDir).filter((f) => f.endsWith(".json")) : [];

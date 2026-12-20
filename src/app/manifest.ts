@@ -2,17 +2,17 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "English Path – تعلّم الإنجليزية من A0 إلى B2",
+    name: "English Path · A0 to B2",
     short_name: "English Path",
-    description: "تعلّم الإنجليزية خطوة بخطوة من الصفر حتى B2، مع شرح بالعربية ودروس تعمل دون إنترنت.",
+    description: "A step-by-step English course from A0 to B2. Works offline.",
     start_url: "/",
     scope: "/",
     display: "standalone",
-    dir: "rtl",
-    lang: "ar",
+    dir: "auto",
+    lang: "en",
     orientation: "portrait",
-    background_color: "#f6f7fb",
-    theme_color: "#1e5bf1",
+    background_color: "#f4f4fb",
+    theme_color: "#4f6bed",
     categories: ["education"],
     icons: [
       { src: "/icons/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" },

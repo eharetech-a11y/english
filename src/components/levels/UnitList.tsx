@@ -2,18 +2,23 @@
 
 import Link from "next/link";
 import type { LevelWithStatus } from "@/lib/content/server";
-import { setCurrentLevel, useProgress } from "@/lib/progress/store";
+import { setCurrentLevel, useHydrated, useProgress } from "@/lib/progress/store";
+import { localTitle } from "@/lib/levelStats";
+import { levelLang, tr } from "@/lib/i18n";
+import { IconCheck } from "../Icons";
 
 export function UnitList({ level }: { level: LevelWithStatus }) {
+  const lang = levelLang(level.id);
   const lessons = useProgress((p) => p.lessons);
   const currentLevel = useProgress((p) => p.currentLevel);
+  const hydrated = useHydrated();
   let n = 0;
 
   return (
     <div className="space-y-4">
-      {currentLevel !== level.id && (
+      {hydrated && currentLevel !== level.id && (
         <button className="btn-ghost w-full" onClick={() => setCurrentLevel(level.id)}>
-          اجعل {level.cefr} مستواي الحالي
+          {tr(lang, `اجعل ${level.cefr} مستواي الحالي`, `Make ${level.cefr} my current level`)}
         </button>
       )}
       {level.units.map((unit, ui) => {
@@ -22,17 +27,14 @@ export function UnitList({ level }: { level: LevelWithStatus }) {
           <section key={unit.id} className="card">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs font-semibold text-muted">الوحدة {ui + 1}</p>
-                <h2 className="text-lg font-bold">{level.explanationLang === "ar" ? unit.title.ar : unit.title.en}</h2>
-                <p lang="en" className="text-sm text-muted">
-                  {level.explanationLang === "ar" ? unit.title.en : unit.title.ar}
-                </p>
+                <p className="eyebrow">{tr(lang, `الوحدة ${ui + 1}`, `Unit ${ui + 1}`)}</p>
+                <h2 className="mt-0.5 text-lg font-bold">{localTitle(unit.title, lang)}</h2>
+                <p className="mt-1 text-sm leading-6 text-muted">{unit.description}</p>
               </div>
-              <span className="chip" dir="ltr">
+              <span className="chip shrink-0" dir="ltr">
                 {done}/{unit.lessons.length}
               </span>
             </div>
-            <p className="mt-2 text-sm leading-7 text-muted">{unit.description}</p>
             <ol className="mt-3 divide-y divide-line">
               {unit.lessons.map((l) => {
                 n += 1;
@@ -41,26 +43,28 @@ export function UnitList({ level }: { level: LevelWithStatus }) {
                 const inner = (
                   <>
                     <span
-                      className={`grid size-9 shrink-0 place-items-center rounded-full text-sm font-bold ${
+                      className={`grid size-8 shrink-0 place-items-center rounded-full text-xs font-bold ${
                         status === "done"
-                          ? "bg-emerald-500 text-white"
+                          ? "bg-brand-500 text-white"
                           : status === "started"
-                            ? "bg-brand-100 text-brand-700 dark:bg-brand-900/50 dark:text-brand-200"
-                            : "bg-canvas text-muted"
+                            ? "border-2 border-brand-500 text-brand-600 dark:text-brand-300"
+                            : "bg-soft text-muted"
                       }`}
                     >
-                      {status === "done" ? "✓" : n}
+                      {status === "done" ? <IconCheck size={16} /> : n}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block font-semibold">{level.explanationLang === "ar" ? l.title.ar : l.title.en}</span>
-                      <span lang="en" className="block text-xs text-muted">
-                        {level.explanationLang === "ar" ? l.title.en : l.title.ar}
-                      </span>
+                      <span className="block font-semibold">{localTitle(l.title, lang)}</span>
+                      {lang === "ar" && (
+                        <span lang="en" className="block text-xs text-muted">
+                          {l.title.en}
+                        </span>
+                      )}
                     </span>
                     {!l.available ? (
-                      <span className="chip">قريبًا</span>
+                      <span className="chip">{tr(lang, "قريبًا", "Soon")}</span>
                     ) : status === "started" ? (
-                      <span className="text-xs font-medium text-brand-600" dir="ltr">
+                      <span className="text-xs font-semibold text-brand-500" dir="ltr">
                         {lp!.steps.length}/9
                       </span>
                     ) : null}
@@ -69,11 +73,11 @@ export function UnitList({ level }: { level: LevelWithStatus }) {
                 return (
                   <li key={l.slug}>
                     {l.available ? (
-                      <Link href={`/levels/${level.id}/${l.slug}`} className="-mx-2 flex items-center gap-3 rounded-xl px-2 py-3 hover:bg-canvas">
+                      <Link href={`/levels/${level.id}/${l.slug}`} className="-mx-2 flex items-center gap-3 rounded-xl px-2 py-3 hover:bg-soft">
                         {inner}
                       </Link>
                     ) : (
-                      <div className="flex items-center gap-3 py-3 opacity-60">{inner}</div>
+                      <div className="flex items-center gap-3 py-3 opacity-50">{inner}</div>
                     )}
                   </li>
                 );

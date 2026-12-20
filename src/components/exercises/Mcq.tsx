@@ -33,12 +33,12 @@ export function Mcq({ ex, onAnswer }: { ex: McqExercise; onAnswer: (correct: boo
               disabled={done}
               className={`min-h-12 rounded-xl border-2 px-4 py-2 text-start font-medium transition [unicode-bidi:plaintext] ${
                 state === "correct"
-                  ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30"
+                  ? "border-brand-500 bg-brand-50 dark:bg-brand-500/15"
                   : state === "wrong"
-                    ? "border-rose-500 bg-rose-50 dark:bg-rose-900/30"
+                    ? "border-accent-500 bg-accent-50 dark:bg-accent-500/15"
                     : state === "dim"
                       ? "border-line opacity-60"
-                      : "border-line bg-surface hover:border-brand-400"
+                      : "border-line bg-surface hover:border-brand-300"
               }`}
             >
               {inline(o)}

@@ -46,9 +46,9 @@ export function Matching({ ex, onAnswer }: { ex: MatchExercise; onAnswer: (corre
                 onClick={() => setSelected(i)}
                 className={`min-h-12 w-full rounded-xl border-2 px-3 py-2 font-semibold transition ${
                   matched.has(i)
-                    ? "border-emerald-400 bg-emerald-50 opacity-70 dark:bg-emerald-900/30"
+                    ? "border-brand-300 bg-brand-50 opacity-60 dark:bg-brand-500/15"
                     : selected === i
-                      ? "border-brand-500 bg-brand-50 dark:bg-brand-900/40"
+                      ? "border-brand-500 bg-brand-50 dark:bg-brand-500/20"
                       : "border-line bg-surface hover:border-brand-300"
                 }`}
               >
@@ -67,9 +67,9 @@ export function Matching({ ex, onAnswer }: { ex: MatchExercise; onAnswer: (corre
                 onClick={() => pickRight(r)}
                 className={`min-h-12 w-full rounded-xl border-2 px-3 py-2 font-medium transition ${
                   matchedRights.has(r)
-                    ? "border-emerald-400 bg-emerald-50 opacity-70 dark:bg-emerald-900/30"
+                    ? "border-brand-300 bg-brand-50 opacity-60 dark:bg-brand-500/15"
                     : flash === r
-                      ? "border-rose-500 bg-rose-50 dark:bg-rose-900/30"
+                      ? "border-accent-500 bg-accent-50 dark:bg-accent-500/15"
                       : "border-line bg-surface hover:border-brand-300"
                 }`}
               >
@@ -80,7 +80,7 @@ export function Matching({ ex, onAnswer }: { ex: MatchExercise; onAnswer: (corre
         </ul>
       </div>
       {done && (
-        <p role="status" className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm font-bold text-emerald-900 dark:bg-emerald-900/25 dark:text-emerald-100">
+        <p role="status" className="mt-4 rounded-xl bg-brand-50 p-3 text-sm font-bold text-brand-700 dark:bg-brand-500/15 dark:text-brand-200">
           {t("correct", lang)} {mistakes > 0 && `(${mistakes} ✗)`}
         </p>
       )}

@@ -11,9 +11,11 @@ import {
   useProgress,
 } from "@/lib/progress/store";
 import { englishVoices, speak } from "@/lib/tts";
+import { tr, useUiLang } from "@/lib/i18n";
 import { SYNC_ENABLED, createSyncCode, getSyncCode, pullProgress, pushProgress, setSyncCode } from "@/lib/progress/sync";
 
 export function Settings() {
+  const lang = useUiLang();
   const settings = useProgress((p) => p.settings);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -40,10 +42,10 @@ export function Settings() {
   return (
     <>
       <section className="card space-y-4">
-        <h2 className="section-title">⚙️ الإعدادات</h2>
+        <h2 className="section-title">{tr(lang, "الإعدادات", "Settings")}</h2>
         <div>
           <label htmlFor="voice" className="mb-1 block text-sm font-semibold">
-            صوت النطق
+            {tr(lang, "صوت النطق", "Voice")}
           </label>
           <div className="flex gap-2">
             <select
@@ -53,7 +55,7 @@ export function Settings() {
               onChange={(e) => updateSettings({ voice: e.target.value || undefined })}
               dir="ltr"
             >
-              <option value="">تلقائي (Auto)</option>
+              <option value="">Auto</option>
               {voices.map((v) => (
                 <option key={v.voiceURI} value={v.voiceURI}>
                   {v.name} ({v.lang})
@@ -61,13 +63,13 @@ export function Settings() {
               ))}
             </select>
             <button className="btn-ghost" onClick={() => speak("Hello! Nice to meet you.", { voice: settings.voice, rate: settings.rate })}>
-              🔊 تجربة
+              {tr(lang, "تجربة", "Test")}
             </button>
           </div>
         </div>
         <div>
           <label htmlFor="rate" className="mb-1 block text-sm font-semibold">
-            سرعة النطق: <span dir="ltr">{settings.rate.toFixed(2)}×</span>
+            {tr(lang, "سرعة النطق", "Speech speed")}: <span dir="ltr">{settings.rate.toFixed(2)}×</span>
           </label>
           <input
             id="rate"
@@ -77,12 +79,12 @@ export function Settings() {
             step={0.05}
             value={settings.rate}
             onChange={(e) => updateSettings({ rate: Number(e.target.value) })}
-            className="w-full accent-brand-600"
+            className="w-full accent-brand-500"
           />
         </div>
         <div>
           <label htmlFor="goal" className="mb-1 block text-sm font-semibold">
-            الهدف اليومي (عدد الأنشطة)
+            {tr(lang, "الهدف اليومي (عدد الأنشطة)", "Daily goal (activities)")}
           </label>
           <input
             id="goal"
@@ -94,30 +96,25 @@ export function Settings() {
             className="min-h-11 w-28 rounded-xl border border-line bg-surface px-3"
           />
         </div>
-        <label className="flex items-center gap-3">
-          <input
-            type="checkbox"
-            className="size-5 accent-brand-600"
-            checked={settings.arHints}
-            onChange={(e) => updateSettings({ arHints: e.target.checked })}
-          />
-          <span>إظهار التلميحات العربية في دروس B1 و B2</span>
-        </label>
       </section>
 
-      {SYNC_ENABLED && <SyncPanel onMessage={setMsg} />}
+      {SYNC_ENABLED && <SyncPanel onMessage={setMsg} lang={lang} />}
 
       <section className="card space-y-3">
-        <h2 className="section-title">💾 بياناتك</h2>
+        <h2 className="section-title">{tr(lang, "بياناتك", "Your data")}</h2>
         <p className="text-sm leading-7 text-muted">
-          يُحفظ تقدّمك على هذا الجهاز (IndexedDB) ويعمل دون إنترنت. صدّر نسخة احتياطية أو انقلها إلى جهاز آخر.
+          {tr(
+            lang,
+            "يُحفظ تقدّمك على هذا الجهاز ويعمل دون إنترنت. صدّر نسخة احتياطية أو انقلها إلى جهاز آخر.",
+            "Your progress is saved on this device and works offline. Export a backup or move it to another device.",
+          )}
         </p>
         <div className="flex flex-wrap gap-2">
           <button className="btn-ghost" onClick={download}>
-            ⬇️ تصدير
+            {tr(lang, "تصدير", "Export")}
           </button>
           <button className="btn-ghost" onClick={() => fileRef.current?.click()}>
-            ⬆️ استيراد
+            {tr(lang, "استيراد", "Import")}
           </button>
           <input
             ref={fileRef}
@@ -129,24 +126,24 @@ export function Settings() {
               if (!file) return;
               try {
                 importProgress(await file.text());
-                setMsg("تم استيراد التقدّم ودمجه بنجاح.");
+                setMsg(tr(lang, "تم استيراد التقدّم ودمجه.", "Progress imported and merged."));
               } catch {
-                setMsg("الملف غير صالح.");
+                setMsg(tr(lang, "الملف غير صالح.", "Invalid file."));
               }
               e.target.value = "";
             }}
           />
           <button
-            className="btn text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/20"
+            className="btn text-accent-600 hover:bg-accent-50 dark:text-accent-500 dark:hover:bg-accent-500/15"
             onClick={() => {
-              if (confirm("حذف كل التقدّم على هذا الجهاز؟ لا يمكن التراجع.")) resetProgress();
+              if (confirm(tr(lang, "حذف كل التقدّم على هذا الجهاز؟ لا يمكن التراجع.", "Delete all progress on this device? This cannot be undone."))) resetProgress();
             }}
           >
-            🗑️ حذف التقدّم
+            {tr(lang, "حذف التقدّم", "Reset progress")}
           </button>
         </div>
         {msg && (
-          <p role="status" className="text-sm font-medium text-brand-700 dark:text-brand-300">
+          <p role="status" className="text-sm font-medium text-brand-600 dark:text-brand-300">
             {msg}
           </p>
         )}
@@ -155,7 +152,7 @@ export function Settings() {
   );
 }
 
-function SyncPanel({ onMessage }: { onMessage: (m: string) => void }) {
+function SyncPanel({ onMessage, lang }: { onMessage: (m: string) => void; lang: "ar" | "en" }) {
   const [code, setCode] = useState<string | null>(null);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -167,13 +164,13 @@ function SyncPanel({ onMessage }: { onMessage: (m: string) => void }) {
     const c = createSyncCode();
     setCode(c);
     const ok = await pushProgress(c, getProgress());
-    onMessage(ok ? "تم تفعيل المزامنة. احتفظ بالرمز في مكان آمن." : "تعذّر الاتصال بالخادم، سنحاول لاحقًا.");
+    onMessage(ok ? tr(lang, "تم تفعيل المزامنة. احتفظ بالرمز في مكان آمن.", "Sync is on. Keep this code somewhere safe.") : tr(lang, "تعذّر الاتصال بالخادم.", "Could not reach the server."));
     setBusy(false);
   }
 
   async function link() {
     const c = input.trim().toLowerCase();
-    if (!/^[a-f0-9]{32}$/.test(c)) return onMessage("الرمز غير صحيح.");
+    if (!/^[a-f0-9]{32}$/.test(c)) return onMessage(tr(lang, "الرمز غير صحيح.", "Invalid code."));
     setBusy(true);
     try {
       const remote = await pullProgress(c);
@@ -181,20 +178,20 @@ function SyncPanel({ onMessage }: { onMessage: (m: string) => void }) {
       setCode(c);
       if (remote) applyRemote(remote);
       await pushProgress(c, getProgress());
-      onMessage("تم ربط هذا الجهاز ودمج التقدّم.");
+      onMessage(tr(lang, "تم ربط هذا الجهاز ودمج التقدّم.", "Device linked and progress merged."));
     } catch {
-      onMessage("تعذّرت المزامنة. تحقّق من الاتصال.");
+      onMessage(tr(lang, "تعذّرت المزامنة. تحقّق من الاتصال.", "Sync failed. Check your connection."));
     }
     setBusy(false);
   }
 
   return (
     <section className="card space-y-3">
-      <h2 className="section-title">☁️ المزامنة بين الأجهزة (اختياري)</h2>
+      <h2 className="section-title">{tr(lang, "المزامنة بين الأجهزة", "Sync across devices")}</h2>
       {code ? (
         <>
-          <p className="text-sm text-muted">رمز المزامنة الخاص بك (أدخله على جهاز آخر). لا تشاركه مع أحد:</p>
-          <code className="block select-all break-all rounded-xl bg-canvas p-3 text-sm" dir="ltr">
+          <p className="text-sm text-muted">{tr(lang, "رمز المزامنة (أدخله على جهاز آخر). لا تشاركه مع أحد:", "Your sync code (enter it on another device). Keep it private:")}</p>
+          <code className="block select-all break-all rounded-xl bg-soft p-3 text-sm" dir="ltr">
             {code}
           </code>
           <button
@@ -204,24 +201,24 @@ function SyncPanel({ onMessage }: { onMessage: (m: string) => void }) {
               setCode(null);
             }}
           >
-            إيقاف المزامنة على هذا الجهاز
+            {tr(lang, "إيقاف المزامنة على هذا الجهاز", "Stop syncing on this device")}
           </button>
         </>
       ) : (
         <>
           <button className="btn-primary" onClick={enable} disabled={busy}>
-            تفعيل المزامنة
+            {tr(lang, "تفعيل المزامنة", "Turn on sync")}
           </button>
           <div className="flex gap-2">
             <input
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="لديك رمز؟ ألصقه هنا"
+              placeholder={tr(lang, "لديك رمز؟ ألصقه هنا", "Have a code? Paste it here")}
               className="min-h-11 flex-1 rounded-xl border border-line bg-surface px-3"
               dir="ltr"
             />
             <button className="btn-ghost" onClick={link} disabled={busy}>
-              ربط
+              {tr(lang, "ربط", "Link")}
             </button>
           </div>
         </>

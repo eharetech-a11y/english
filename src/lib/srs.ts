@@ -8,10 +8,13 @@ export type Grade = 0 | 3 | 4 | 5;
 export interface Card {
   id: string; // "<level>/<lesson>/<word>"
   word: string;
-  ar: string;
+  /** Arabic meaning (A0–A1) or English definition (A2–B2). */
+  meaning: string;
+  /** @deprecated older cards stored the meaning here */
+  ar?: string;
   ipa?: string;
   emoji?: string;
-  example: { en: string; ar: string };
+  example: { en: string; ar?: string };
   level: string;
   lesson: string;
   due: number; // epoch ms
@@ -54,8 +57,9 @@ export function isDue(card: Card, now = Date.now()) {
 }
 
 /** Human-readable preview of the next interval for a grade (shown on the buttons). */
-export function previewInterval(card: Card, grade: Grade): string {
+export function previewInterval(card: Card, grade: Grade, lang: "ar" | "en"): string {
   const next = review(card, grade, 0);
-  if (grade === 0) return "10 د";
+  if (grade === 0) return lang === "ar" ? "10 د" : "10 min";
+  if (lang === "en") return next.interval === 1 ? "1 day" : `${next.interval} days`;
   return next.interval === 1 ? "يوم" : `${next.interval} يوم`;
 }

@@ -3,116 +3,105 @@
 import Link from "next/link";
 import type { LevelWithStatus } from "@/lib/content/server";
 import { liveStreak, useHydrated, useProgress } from "@/lib/progress/store";
-import { levelStats, nextLesson } from "@/lib/levelStats";
-import { dayKey, lastNDays, weekdayIndex } from "@/lib/dates";
+import { levelStats, localTitle, nextLesson } from "@/lib/levelStats";
+import { dayKey, weekdayIndex } from "@/lib/dates";
 import { isDue } from "@/lib/srs";
+import { arrow, tr, useUiLang } from "@/lib/i18n";
+import { IconCalendar, IconCards, IconCompass, IconFlame } from "../Icons";
 
 export function Dashboard({ levels }: { levels: LevelWithStatus[] }) {
+  const lang = useUiLang();
   const p = useProgress((s) => s);
   const hydrated = useHydrated();
   const level = levels.find((l) => l.id === p.currentLevel) ?? levels[0];
   const stats = levelStats(level, p);
   const next = nextLesson(level, p);
   // Date-dependent values are computed only on the client (the page itself is static).
-  const today = level.weeklyPlan[hydrated ? weekdayIndex() : 0];
+  const today = hydrated ? level.weeklyPlan[weekdayIndex()] : null;
   const due = Object.values(p.cards).filter((c) => isDue(c)).length;
-  const streak = liveStreak(p);
   const todayCount = hydrated ? (p.activity[dayKey()] ?? 0) : 0;
-  const week = hydrated ? lastNDays(7) : [];
+  const v = (x: React.ReactNode) => (hydrated ? x : "–");
 
   return (
-    <div className="mx-auto max-w-5xl space-y-5 px-4 py-5">
-      {/* Hero */}
-      <section className="overflow-hidden rounded-3xl bg-gradient-to-bl from-brand-600 to-brand-800 p-5 text-white shadow-lg sm:p-7">
-        <p className="text-sm opacity-80">مرحبًا بك 👋</p>
-        <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">رحلتك من الصفر حتى B2</h1>
-        <p className="mt-2 max-w-xl leading-7 opacity-90">
-          ساعة يوميًا أفضل من سبع ساعات مرة في الأسبوع. تعلّم المهارات الأربع معًا، وراجع باستمرار، وتكلّم من الأسبوع الأول.
-        </p>
-        <div className="mt-5 flex flex-wrap gap-2">
-          {next ? (
-            <Link href={`/levels/${level.id}/${next.slug}`} className="btn bg-white text-brand-700 hover:bg-brand-50">
-              {stats.completed ? "تابع" : "ابدأ"}: {next.title.ar} ←
-            </Link>
-          ) : (
-            <Link href={`/levels/${level.id}`} className="btn bg-white text-brand-700 hover:bg-brand-50">
-              تصفّح المستوى {level.cefr} ←
-            </Link>
-          )}
-          {!p.placement && hydrated && (
-            <Link href="/placement" className="btn border border-white/40 text-white hover:bg-white/10">
-              🧭 اختبار تحديد المستوى
-            </Link>
-          )}
+    <div className="mx-auto max-w-5xl space-y-6 px-4 py-6">
+      <h1 className="text-2xl font-extrabold">{tr(lang, "مرحبًا بك 👋", "Welcome back 👋")}</h1>
+
+      {/* Continue */}
+      <section className="card">
+        <div className="flex items-center justify-between">
+          <p className="eyebrow">
+            {tr(lang, "مستواك الحالي", "Current level")} · <bdi lang="en">{level.cefr}</bdi>
+          </p>
+          <span className="text-sm text-muted" dir="ltr">
+            {v(`${stats.completed}/${stats.total}`)}
+          </span>
         </div>
+        <div className="mt-3 h-2 overflow-hidden rounded-full bg-soft">
+          <div className="h-full rounded-full bg-brand-500 transition-all" style={{ width: `${stats.percent}%` }} />
+        </div>
+        {next ? (
+          <div className="mt-5 flex flex-wrap items-center gap-4">
+            <div className="min-w-0 flex-1">
+              <p className="text-sm text-muted">{stats.completed ? tr(lang, "تابع من حيث توقفت", "Continue where you left off") : tr(lang, "ابدأ أول درس", "Start your first lesson")}</p>
+              <p className="mt-0.5 truncate text-lg font-bold">{localTitle(next.title, lang)}</p>
+            </div>
+            <Link href={`/levels/${level.id}/${next.slug}`} className="btn-primary">
+              {stats.completed ? tr(lang, "تابع", "Continue") : tr(lang, "ابدأ", "Start")} {arrow(lang)}
+            </Link>
+          </div>
+        ) : (
+          <div className="mt-5 flex items-center justify-between gap-4">
+            <p className="text-muted">{tr(lang, "لا توجد دروس جديدة متاحة الآن.", "No new lessons available right now.")}</p>
+            <Link href={`/levels/${level.id}`} className="btn-ghost">
+              {tr(lang, "عرض المستوى", "View level")}
+            </Link>
+          </div>
+        )}
       </section>
 
       {/* Stats */}
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="إحصائيات">
-        <Stat icon="🔥" label="أيام متتالية" value={hydrated ? streak : "–"} sub={`أطول سلسلة: ${p.streak.longest}`} />
-        <Stat icon="🃏" label="بطاقات للمراجعة" value={hydrated ? due : "–"} sub={`${Object.keys(p.cards).length} بطاقة`} href="/review" />
-        <Stat icon="✅" label={`دروس ${level.cefr}`} value={hydrated ? `${stats.completed}/${stats.total}` : "–"} sub={`${stats.percent}%`} />
-        <Stat icon="🎯" label="نشاط اليوم" value={hydrated ? `${Math.min(todayCount, p.settings.dailyGoal)}/${p.settings.dailyGoal}` : "–"} sub="هدف يومي" />
+      <section className="grid grid-cols-3 gap-3" aria-label={tr(lang, "إحصائيات", "Stats")}>
+        <Stat icon={<IconFlame size={18} />} accent label={tr(lang, "أيام متتالية", "Day streak")} value={v(liveStreak(p))} />
+        <Stat icon={<IconCards size={18} />} label={tr(lang, "للمراجعة", "Cards due")} value={v(due)} href="/review" />
+        <Stat icon={<IconCalendar size={18} />} label={tr(lang, "نشاط اليوم", "Today")} value={v(`${Math.min(todayCount, p.settings.dailyGoal)}/${p.settings.dailyGoal}`)} />
       </section>
 
-      <div className="grid gap-5 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2">
         {/* Today */}
         <section className="card">
           <div className="flex items-center justify-between">
-            <h2 className="section-title">📅 مهمة اليوم</h2>
+            <h2 className="section-title">{tr(lang, "مهمة اليوم", "Today's task")}</h2>
             <Link href="/plan" className="text-sm font-semibold text-brand-600 dark:text-brand-300">
-              الخطة الأسبوعية
+              {tr(lang, "الخطة", "Plan")}
             </Link>
           </div>
-          <p className="mt-3 text-sm text-muted">{hydrated ? today.dayAr : "…"}</p>
-          <p className="mt-1 min-h-16 text-lg font-semibold leading-8">{hydrated ? today.task : ""}</p>
-          <div className="mt-4 rounded-xl bg-canvas p-3 text-sm leading-7">
-            <p className="mb-1 font-bold">⏱️ الروتين اليومي (60–90 دقيقة)</p>
-            <ul className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
-              <li>15 د — المفردات والبطاقات</li>
-              <li>15 د — القواعد وتمارينها</li>
-              <li>20 د — الاستماع + 10 د ظل</li>
-              <li>15 د — المحادثة والتسجيل</li>
-              <li>10 د — قراءة أو كتابة</li>
-            </ul>
-          </div>
-          <div className="mt-4 flex h-16 items-end justify-between gap-1" aria-label="نشاط آخر 7 أيام">
-            {week.map((d) => {
-              const n = p.activity[d] ?? 0;
-              return (
-                <div key={d} className="flex flex-1 flex-col items-center gap-1">
-                  <div
-                    className={`w-full rounded-md ${n ? "bg-brand-500" : "bg-canvas"}`}
-                    style={{ height: `${Math.max(8, Math.min(48, n * 4))}px` }}
-                    title={`${d}: ${n}`}
-                  />
-                  <span className="text-[10px] text-muted">{d.slice(8)}</span>
-                </div>
-              );
-            })}
-          </div>
+          <p className="mt-4 text-sm text-muted">{today?.day ?? "…"}</p>
+          <p className="mt-1 min-h-14 text-lg font-semibold leading-8">{today?.task ?? ""}</p>
         </section>
 
         {/* Levels */}
         <section className="card">
-          <h2 className="section-title mb-3">📚 المستويات</h2>
-          <ul className="space-y-3">
+          <h2 className="section-title mb-3">{tr(lang, "المستويات", "Levels")}</h2>
+          <ul className="space-y-1">
             {levels.map((l) => {
               const s = levelStats(l, p);
               return (
                 <li key={l.id}>
-                  <Link href={`/levels/${l.id}`} className="block rounded-xl p-2 hover:bg-canvas">
-                    <div className="flex items-center justify-between text-sm">
-                      <span className="font-bold">
-                        <bdi lang="en">{l.cefr}</bdi> · {l.title.ar}
-                      </span>
-                      <span className="text-muted" dir="ltr">
-                        {s.completed}/{s.total}
-                      </span>
+                  <Link href={`/levels/${l.id}`} className="-mx-2 flex items-center gap-3 rounded-xl px-2 py-2 hover:bg-soft">
+                    <span
+                      className={`w-14 shrink-0 text-sm font-bold ${l.id === level.id ? "text-accent-500" : "text-brand-600 dark:text-brand-300"}`}
+                      lang="en"
+                    >
+                      {l.cefr}
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <div className="h-1.5 overflow-hidden rounded-full bg-soft">
+                        <div className="h-full rounded-full bg-brand-500" style={{ width: `${s.percent}%` }} />
+                      </div>
                     </div>
-                    <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-canvas">
-                      <div className="h-full rounded-full" style={{ width: `${s.percent}%`, background: l.color }} />
-                    </div>
+                    <span className="w-12 text-end text-xs text-muted" dir="ltr">
+                      {s.completed}/{s.total}
+                    </span>
                   </Link>
                 </li>
               );
@@ -120,27 +109,38 @@ export function Dashboard({ levels }: { levels: LevelWithStatus[] }) {
           </ul>
         </section>
       </div>
+
+      {hydrated && !p.placement && (
+        <Link href="/placement" className="card flex items-center gap-4 hover:border-brand-300">
+          <span className="grid size-10 place-items-center rounded-xl bg-accent-50 text-accent-500 dark:bg-accent-500/15">
+            <IconCompass />
+          </span>
+          <span className="flex-1">
+            <span className="block font-bold">{tr(lang, "لست متأكدًا من مستواك؟", "Not sure about your level?")}</span>
+            <span className="block text-sm text-muted">{tr(lang, "خذ اختبار تحديد المستوى (10 دقائق).", "Take the 10-minute placement test.")}</span>
+          </span>
+          <span className="text-muted">{arrow(lang)}</span>
+        </Link>
+      )}
     </div>
   );
 }
 
-function Stat({ icon, label, value, sub, href }: { icon: string; label: string; value: React.ReactNode; sub?: string; href?: string }) {
+function Stat({ icon, label, value, href, accent }: { icon: React.ReactNode; label: string; value: React.ReactNode; href?: string; accent?: boolean }) {
   const body = (
     <>
-      <p className="text-sm text-muted">
-        <span aria-hidden>{icon}</span> {label}
-      </p>
-      <p className="mt-1 text-2xl font-extrabold" dir="ltr">
+      <span className={accent ? "text-accent-500" : "text-brand-500"}>{icon}</span>
+      <p className="mt-2 text-2xl font-extrabold" dir="ltr">
         {value}
       </p>
-      {sub && <p className="text-xs text-muted">{sub}</p>}
+      <p className="text-xs text-muted">{label}</p>
     </>
   );
   return href ? (
-    <Link href={href} className="card block hover:border-brand-300">
+    <Link href={href} className="card block p-4 hover:border-brand-300">
       {body}
     </Link>
   ) : (
-    <div className="card">{body}</div>
+    <div className="card p-4">{body}</div>
   );
 }

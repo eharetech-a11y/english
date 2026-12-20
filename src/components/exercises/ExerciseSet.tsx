@@ -83,7 +83,7 @@ export function ExerciseSet({
   return (
     <div>
       <div className="mb-4 flex items-center gap-3">
-        <div className="h-2 flex-1 overflow-hidden rounded-full bg-canvas">
+        <div className="h-2 flex-1 overflow-hidden rounded-full bg-soft">
           <div
             className="h-full rounded-full bg-brand-500 transition-all"
             style={{ width: `${((index + (answered ? 1 : 0)) / items.length) * 100}%` }}

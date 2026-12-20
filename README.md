@@ -2,8 +2,10 @@
 
 A mobile-first, offline-capable English-learning PWA for Arabic speakers, built on a CEFR roadmap (A0–A1 → A2 → B1 → B2).
 
-- **A0–A2:** lessons explained in Arabic (full RTL), with English examples and Arabic translations.
-- **B1–B2:** lessons explained in English, with an optional **Arabic hints** toggle.
+- **A0–A1:** the only Arabic level. Lessons are explained in Arabic (full RTL), with English examples and Arabic translations.
+- **A2, B1, B2:** English only, with no Arabic anywhere. Vocabulary uses English `definition`s instead of translations.
+- **Shared pages** (home, review, plan, progress, placement) use the learner's current level's language: Arabic for A0–A1, English otherwise.
+- **Palette:** blue `#4F6BED` (primary), pink `#EC4FB5` (accent), navy `#0B1222`, gray `#9198AD`, off-white `#F4F4FB`, defined as tokens in `src/app/globals.css`.
 - Every lesson has 9 steps covering 7 skills: explanation (grammar, pronunciation, common mistakes) → vocabulary → listening → reading → practice → speaking & shadowing → writing → test → summary.
 
 **Stack:** Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS 4. There are no other runtime dependencies.
@@ -82,7 +84,7 @@ src/
   components/
     lesson/LessonPlayer.tsx      ← 9-step lesson flow
     lesson/sections.tsx          ← explanation, vocab, listening, reading, speaking/shadowing, writing
-    lesson/LessonLang.tsx        ← ar/en lesson direction + Arabic hint toggle
+    lesson/LessonLang.tsx        ← ar/en lesson language + direction
     exercises/                   ← Mcq, FillBlank, Matching, SentenceBuilder, ExerciseSet
     RecordCompare.tsx            ← record → play back → compare with model (+ word score)
     review/Flashcards.tsx, placement/, plan/, progress/, dashboard/, levels/
@@ -121,7 +123,7 @@ The other units are listed in each `level.json` and show as **«قريبًا» (
 3. Run `npm run validate:content`.
 4. Deploy, or call `POST /api/revalidate` with `{"tag":"level:<level>"}`. New lessons are rendered on first request (`dynamicParams`) and then cached.
 
-Inline markup in any text: `**bold**`, and `` `English text` `` makes an LTR chip the learner can tap to hear. In B1/B2 lessons, add `hint` fields (Arabic) to grammar steps, notes and mistakes.
+Inline markup in any text: `**bold**`, and `` `English text` `` makes an LTR chip the learner can tap to hear. Lessons in A2–B2 must contain no Arabic: `npm run validate:content` fails if any is found.
 
 ---
 
@@ -149,7 +151,7 @@ With `NEXT_PUBLIC_SYNC_ENABLED=true`, the Progress page offers a **sync code** (
 ## Features checklist
 
 - 4 levels → units → lessons, generated from the roadmap (goals, grammar, vocabulary topics, skills advice, resources)
-- Arabic RTL lessons (A0–A2), English lessons with an Arabic hint toggle (B1–B2)
+- Arabic RTL lessons for A0–A1; English-only lessons for A2–B2
 - Step-by-step explanations, pronunciation notes, common mistakes for Arabic speakers
 - Vocabulary with TTS (normal + slow), IPA, examples, emoji or image
 - Quizzes, fill-in-the-blank, matching, sentence building, listening questions

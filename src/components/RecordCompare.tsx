@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { speak, stopSpeaking } from "@/lib/tts";
 import { useProgress } from "@/lib/progress/store";
 import { useLessonLang } from "./lesson/LessonLang";
+import { IconMic, IconPlay, IconStop, IconVolume } from "./Icons";
 
 /* Minimal typings for the Web Speech recognition API (not in TS's DOM lib everywhere). */
 interface RecognitionResultEvent {
@@ -158,37 +159,37 @@ export function RecordCompare({ target, audio, onDone }: { target: string; audio
   const cmp = transcript ? compareWords(target, transcript) : null;
 
   return (
-    <div className="rounded-xl border border-line bg-canvas/60 p-3">
+    <div className="rounded-xl bg-soft p-3">
       <div className="flex flex-wrap items-center gap-2">
         <button
           type="button"
           className="btn-ghost min-h-10"
           onClick={() => speak(target, { audio, voice: settings.voice, rate: settings.rate })}
         >
-          🔊 {L.model[lang]}
+          <IconVolume size={16} /> {L.model[lang]}
         </button>
         {state !== "recording" ? (
-          <button type="button" className="btn min-h-10 bg-rose-600 text-white hover:bg-rose-700" onClick={start}>
-            ● {L.record[lang]}
+          <button type="button" className="btn min-h-10 bg-accent-500 text-white hover:bg-accent-600" onClick={start}>
+            <IconMic size={16} /> {L.record[lang]}
           </button>
         ) : (
-          <button type="button" className="btn min-h-10 animate-pulse bg-rose-600 text-white" onClick={stop}>
-            ■ {L.stop[lang]}
+          <button type="button" className="btn min-h-10 animate-pulse bg-accent-500 text-white" onClick={stop}>
+            <IconStop size={14} /> {L.stop[lang]}
           </button>
         )}
         {state === "ready" && (
           <>
             <button type="button" className="btn-ghost min-h-10" onClick={() => playMine()}>
-              ▶ {L.mine[lang]}
+              <IconPlay size={14} /> {L.mine[lang]}
             </button>
             <button type="button" className="btn-primary min-h-10" onClick={compare}>
-              ⇄ {L.compare[lang]}
+              {L.compare[lang]}
             </button>
           </>
         )}
       </div>
-      {state === "recording" && <p className="mt-2 text-sm font-medium text-rose-600">{L.recording[lang]}</p>}
-      {state === "error" && <p className="mt-2 text-sm text-rose-600">{error}</p>}
+      {state === "recording" && <p className="mt-2 text-sm font-medium text-accent-600">{L.recording[lang]}</p>}
+      {state === "error" && <p className="mt-2 text-sm text-accent-600">{error}</p>}
       {cmp && state !== "recording" && (
         <div className="mt-3 text-sm">
           <p className="text-muted">
@@ -200,8 +201,8 @@ export function RecordCompare({ target, audio, onDone }: { target: string; audio
                 key={i}
                 className={`rounded-md px-1.5 py-0.5 font-semibold ${
                   r.ok
-                    ? "bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-100"
-                    : "bg-rose-100 text-rose-900 dark:bg-rose-900/40 dark:text-rose-100"
+                    ? "bg-brand-100 text-brand-700 dark:bg-brand-500/20 dark:text-brand-200"
+                    : "bg-accent-100 text-accent-600 dark:bg-accent-500/20 dark:text-accent-100"
                 }`}
               >
                 {r.word}

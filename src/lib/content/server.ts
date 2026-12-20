@@ -31,17 +31,14 @@ async function readJson<T>(relPath: string, tags: string[]): Promise<T | null> {
     if (!res.ok) throw new Error(`Content fetch failed (${res.status}) for ${relPath}`);
     return (await res.json()) as T;
   }
+  const file = path.join(CONTENT_DIR, relPath);
+  // The file's mtime + size are part of the cache key, so an edited file is never served
+  // from a stale cache (the Data Cache survives rebuilds, including Vercel's build cache).
+  const stat = await fs.stat(file).catch(() => null);
+  if (!stat) return null;
   return unstable_cache(
-    async () => {
-      try {
-        const raw = await fs.readFile(path.join(CONTENT_DIR, relPath), "utf8");
-        return JSON.parse(raw) as T;
-      } catch (err) {
-        if ((err as NodeJS.ErrnoException).code === "ENOENT") return null;
-        throw err;
-      }
-    },
-    ["content-file", relPath],
+    async () => JSON.parse(await fs.readFile(file, "utf8")) as T,
+    ["content-file", relPath, String(stat.mtimeMs), String(stat.size)],
     { revalidate: CONTENT_REVALIDATE, tags: ["content", ...tags] },
   )();
 }

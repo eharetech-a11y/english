@@ -21,7 +21,7 @@ export async function generateMetadata(props: PageProps<"/levels/[level]/[lesson
   const lesson = await getLesson(level, slug);
   if (!lesson) return {};
   return {
-    title: lesson.explanationLang === "ar" ? `${lesson.title.ar} (${lesson.title.en})` : lesson.title.en,
+    title: lesson.explanationLang === "ar" && lesson.title.ar ? `${lesson.title.ar} (${lesson.title.en})` : lesson.title.en,
     description: lesson.description.replace(/[`*]/g, ""),
   };
 }

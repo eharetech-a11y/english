@@ -32,7 +32,7 @@ export interface Progress {
   placement?: { level: LevelId; date: string; score: number };
   plan: Record<string, boolean[]>; // "<level>:<isoWeek>" -> 7 days done
   checks: Record<string, boolean[]>; // level -> progress-check answers
-  settings: { arHints: boolean; rate: number; voice?: string; dailyGoal: number };
+  settings: { rate: number; voice?: string; dailyGoal: number };
   updatedAt: number;
 }
 
@@ -47,7 +47,7 @@ export const defaultProgress: Progress = {
   cards: {},
   plan: {},
   checks: {},
-  settings: { arHints: false, rate: 0.9, dailyGoal: 10 },
+  settings: { rate: 0.9, dailyGoal: 10 },
   updatedAt: 0,
 };
 
@@ -200,10 +200,10 @@ export function addCards(level: LevelId, slug: string, items: VocabItem[]) {
         cards[id] = newCard({
           id,
           word: v.word,
-          ar: v.ar,
+          meaning: v.ar ?? v.definition ?? "",
           ipa: v.ipa,
           emoji: v.emoji,
-          example: { en: v.example.en, ar: v.example.ar },
+          example: level === "a0-a1" ? { en: v.example.en, ar: v.example.ar } : { en: v.example.en },
           level,
           lesson: slug,
         });

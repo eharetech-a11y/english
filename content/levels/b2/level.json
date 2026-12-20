@@ -1,17 +1,6 @@
 {
   "id": "b2",
   "cefr": "B2",
-  "title": { "en": "Upper-Intermediate", "ar": "فوق المتوسط" },
-  "explanationLang": "en",
-  "duration": "6–9 أشهر",
-  "words": "4,000–6,000 كلمة",
-  "color": "#f43f5e",
-  "goals": [
-    "التحدث بطلاقة وعفوية مع المتحدثين الأصليين في مواضيع كثيرة.",
-    "فهم الأفكار الرئيسية في النصوص المعقدة والكلام السريع.",
-    "كتابة نصوص واضحة ومفصلة: مقالات، تقارير، إيميلات رسمية.",
-    "إبداء الرأي والدفاع عنه ومناقشة الإيجابيات والسلبيات. معرفة 4,000–6,000 كلمة."
-  ],
   "grammar": [
     "All conditionals & mixed conditionals",
     "Advanced passive, causative (have something done)",
@@ -23,7 +12,6 @@
     "Participle clauses",
     "Discourse markers & cohesion"
   ],
-  "vocabularyTopics": ["قائمة الكلمات الأكاديمية", "التعابير الاصطلاحية", "المتلازمات", "الرسمي مقابل غير الرسمي", "السياسة", "العلوم", "الاقتصاد", "المجتمع", "التكنولوجيا", "الثقافة"],
   "skillsAdvice": {
     "listening": "Native-speed podcasts, news, documentaries, series without subtitles. Practise British, American and Australian accents.",
     "speaking": "Debates, presentations, discussion clubs. Speak for 3–5 minutes with a clear structure. Work on fillers (well, actually) and intonation.",
@@ -32,21 +20,6 @@
     "shadowing": "3–5 minute talks and interviews with speed, emotion and natural intonation. Chunk shadowing: copy full phrases, then reuse them in your own sentences.",
     "vocabulary": "Keep a notebook of expressions from real material; check natural phrases with Ludwig or a collocation dictionary."
   },
-  "weeklyPlan": [
-    { "day": "Mon", "dayAr": "الإثنين", "task": "قواعد (موضوع متقدم) + مراجعة المفردات" },
-    { "day": "Tue", "dayAr": "الثلاثاء", "task": "بودكاست بسرعة طبيعية + 20 دقيقة ظل" },
-    { "day": "Wed", "dayAr": "الأربعاء", "task": "كتابة مقال + تحرير وإعادة كتابة" },
-    { "day": "Thu", "dayAr": "الخميس", "task": "محادثة مع معلم أو نادٍ + تسجيل حديث لمدة 3 دقائق" },
-    { "day": "Fri", "dayAr": "الجمعة", "task": "قراءة مقالات طويلة + مناقشتها مع شخص" },
-    { "day": "Sat", "dayAr": "السبت", "task": "اختبار تجريبي كامل (قراءة، استماع، كتابة، محادثة)" },
-    { "day": "Sun", "dayAr": "الأحد", "task": "انغماس: مسلسلات، كتب، قنوات يوتيوب دون ترجمة" }
-  ],
-  "progressCheck": [
-    "هل أفهم معظم حلقة مسلسل على Netflix دون ترجمة؟",
-    "هل أستطيع مناقشة خبر لمدة 5 دقائق مع متحدث أصلي؟",
-    "هل أستطيع كتابة مقال واضح من 250 كلمة ببنية جيدة؟",
-    "هل أنجح في اختبار B2 تجريبي بنسبة 70% أو أكثر؟"
-  ],
   "resources": [
     "Cambridge B2 First (FCE) or IELTS 5.5–6.5 books",
     "Advanced Grammar in Use, English Vocabulary in Use (Upper-Intermediate)",
@@ -56,35 +29,146 @@
     "italki, Preply, Discord/Meetup English clubs",
     "Grammarly or LanguageTool for writing feedback"
   ],
+  "title": {
+    "en": "Upper-Intermediate"
+  },
+  "explanationLang": "en",
+  "duration": "6–9 months",
+  "words": "4,000–6,000 words",
+  "goals": [
+    "Speak fluently and spontaneously with native speakers on many topics.",
+    "Understand the main ideas of complex texts and fast speech.",
+    "Write clear, detailed texts: essays, reports and formal emails.",
+    "Express and defend opinions and argue pros and cons. Know about 4,000–6,000 words."
+  ],
+  "vocabularyTopics": [
+    "Academic Word List",
+    "Idioms",
+    "Collocations",
+    "Formal vs informal register",
+    "Politics",
+    "Science",
+    "Economy",
+    "Society",
+    "Technology",
+    "Culture"
+  ],
+  "weeklyPlan": [
+    {
+      "day": "Monday",
+      "task": "Grammar (advanced topic) + vocabulary review"
+    },
+    {
+      "day": "Tuesday",
+      "task": "Native-speed podcast + 20 min shadowing"
+    },
+    {
+      "day": "Wednesday",
+      "task": "Write an essay + edit and rewrite"
+    },
+    {
+      "day": "Thursday",
+      "task": "Speaking with a tutor or club + record a 3-minute talk"
+    },
+    {
+      "day": "Friday",
+      "task": "Read long articles + discuss them with someone"
+    },
+    {
+      "day": "Saturday",
+      "task": "Full mock test (reading, listening, writing, speaking)"
+    },
+    {
+      "day": "Sunday",
+      "task": "Immersion: series, books, YouTube without subtitles"
+    }
+  ],
+  "progressCheck": [
+    "Can I understand most of a Netflix series without subtitles?",
+    "Can I discuss a news topic for 5 minutes with a native speaker?",
+    "Can I write a clear 250-word essay with a good structure?",
+    "Can I pass a B2 practice test with 70% or more?"
+  ],
   "units": [
     {
       "id": "hypotheticals",
-      "title": { "en": "Hypotheticals & Regrets", "ar": "الافتراضات والندم" },
+      "title": {
+        "en": "Hypotheticals & Regrets"
+      },
       "description": "Third and mixed conditionals, wish / if only, past modals.",
       "lessons": [
-        { "slug": "third-mixed-conditionals", "title": { "en": "Third & Mixed Conditionals", "ar": "الشرط الثالث والمختلط" } },
-        { "slug": "wish-if-only", "title": { "en": "Wish & If Only", "ar": "التمني" } },
-        { "slug": "past-modals", "title": { "en": "Should Have, Could Have", "ar": "أفعال الماضي الناقصة" } }
+        {
+          "slug": "third-mixed-conditionals",
+          "title": {
+            "en": "Third & Mixed Conditionals"
+          }
+        },
+        {
+          "slug": "wish-if-only",
+          "title": {
+            "en": "Wish & If Only"
+          }
+        },
+        {
+          "slug": "past-modals",
+          "title": {
+            "en": "Should Have, Could Have"
+          }
+        }
       ]
     },
     {
       "id": "advanced-structures",
-      "title": { "en": "Advanced Structures", "ar": "تراكيب متقدمة" },
+      "title": {
+        "en": "Advanced Structures"
+      },
       "description": "Advanced passive, causative, inversion, participle clauses.",
       "lessons": [
-        { "slug": "causative-have-done", "title": { "en": "Have Something Done", "ar": "صيغة السببية" } },
-        { "slug": "inversion", "title": { "en": "Inversion for Emphasis", "ar": "التقديم والتأخير للتوكيد" } },
-        { "slug": "participle-clauses", "title": { "en": "Participle Clauses", "ar": "جمل اسم الفاعل والمفعول" } }
+        {
+          "slug": "causative-have-done",
+          "title": {
+            "en": "Have Something Done"
+          }
+        },
+        {
+          "slug": "inversion",
+          "title": {
+            "en": "Inversion for Emphasis"
+          }
+        },
+        {
+          "slug": "participle-clauses",
+          "title": {
+            "en": "Participle Clauses"
+          }
+        }
       ]
     },
     {
       "id": "argument",
-      "title": { "en": "Building an Argument", "ar": "بناء الحجة" },
+      "title": {
+        "en": "Building an Argument"
+      },
       "description": "Reporting verbs, discourse markers, formal vs informal register, essay structure.",
       "lessons": [
-        { "slug": "reporting-verbs", "title": { "en": "Reporting Verbs", "ar": "أفعال النقل" } },
-        { "slug": "discourse-markers", "title": { "en": "Discourse Markers & Cohesion", "ar": "أدوات الربط والتماسك" } },
-        { "slug": "opinion-essay", "title": { "en": "Writing an Opinion Essay", "ar": "كتابة مقال رأي" } }
+        {
+          "slug": "reporting-verbs",
+          "title": {
+            "en": "Reporting Verbs"
+          }
+        },
+        {
+          "slug": "discourse-markers",
+          "title": {
+            "en": "Discourse Markers & Cohesion"
+          }
+        },
+        {
+          "slug": "opinion-essay",
+          "title": {
+            "en": "Writing an Opinion Essay"
+          }
+        }
       ]
     }
   ]

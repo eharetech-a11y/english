@@ -11,8 +11,8 @@ export function Feedback({ correct, answer, explanation }: { correct: boolean; a
       role="status"
       className={`mt-4 rounded-xl p-3 text-sm leading-7 ${
         correct
-          ? "bg-emerald-50 text-emerald-900 dark:bg-emerald-900/25 dark:text-emerald-100"
-          : "bg-rose-50 text-rose-900 dark:bg-rose-900/25 dark:text-rose-100"
+          ? "bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-200"
+          : "bg-accent-50 text-accent-600 dark:bg-accent-500/15 dark:text-accent-100"
       }`}
     >
       <p className="font-bold">{correct ? t("correct", lang) : t("wrong", lang)}</p>
