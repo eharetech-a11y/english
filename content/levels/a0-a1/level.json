@@ -1,0 +1,109 @@
+{
+  "id": "a0-a1",
+  "cefr": "A0–A1",
+  "title": { "en": "Absolute Beginner", "ar": "مبتدئ تمامًا" },
+  "explanationLang": "ar",
+  "duration": "2–3 أشهر",
+  "words": "500–800 كلمة",
+  "color": "#10b981",
+  "goals": [
+    "قراءة وكتابة الحروف والأرقام والأيام والشهور والألوان.",
+    "التعريف بنفسك، وطرح أسئلة شخصية بسيطة والإجابة عنها.",
+    "فهم الكلام البطيء والبسيط عن الأشياء المألوفة.",
+    "معرفة حوالي 500–800 كلمة."
+  ],
+  "grammar": [
+    "To be (am/is/are)",
+    "Subject pronouns",
+    "Articles a/an/the",
+    "Plural nouns",
+    "This/that/these/those",
+    "Present simple",
+    "There is / there are",
+    "Can / can't",
+    "Possessives (my, your, 's)",
+    "Prepositions (in, on, at, under, next to)",
+    "Question words"
+  ],
+  "vocabularyTopics": ["التحيات", "العائلة", "الأرقام", "الوقت", "الروتين اليومي", "الطعام والمشروبات", "البيت والغرف", "الملابس", "المهن", "الهوايات", "الطقس", "أجزاء الجسم"],
+  "skillsAdvice": {
+    "listening": "استمع إلى صوت بطيء وواضح مع ترجمة. استمع إلى الحوار 3 مرات: دون نص، ثم مع النص، ثم دون نص مرة أخرى.",
+    "speaking": "احفظ 30–50 عبارة للنجاة («Can you repeat that?»). صِف الأشياء من حولك بصوت عالٍ، واقرأ جملًا قصيرة يوميًا.",
+    "reading": "اقرأ نصوصًا قصيرة جدًا وقصصًا متدرجة (Starter/Level 1).",
+    "writing": "اكتب 3–5 جمل يوميًا عن نفسك وروتينك.",
+    "shadowing": "اختر مقاطع من 20–30 ثانية بكلام بطيء. استمع، كرّر قطعة قطعة، ثم تكلّم مع الصوت. ركّز على النطق لا على السرعة.",
+    "vocabulary": "ابدأ بأكثر 500 كلمة شيوعًا، وتعلّمها داخل عبارات لا منفردة."
+  },
+  "weeklyPlan": [
+    { "day": "Mon", "dayAr": "الإثنين", "task": "موضوع قواعد جديد + 10 كلمات جديدة" },
+    { "day": "Tue", "dayAr": "الثلاثاء", "task": "تمرين استماع + تمرين الظل (Shadowing)" },
+    { "day": "Wed", "dayAr": "الأربعاء", "task": "تمارين القواعد + كتابة 5 جمل" },
+    { "day": "Thu", "dayAr": "الخميس", "task": "تمرين محادثة: صِف يومك وسجّل صوتك" },
+    { "day": "Fri", "dayAr": "الجمعة", "task": "قراءة قصة متدرجة + مراجعة الكلمات" },
+    { "day": "Sat", "dayAr": "السبت", "task": "مراجعة الأسبوع كله + اختبار قصير" },
+    { "day": "Sun", "dayAr": "الأحد", "task": "راحة أو استماع خفيف وممتع (أغانٍ، رسوم متحركة)" }
+  ],
+  "progressCheck": [
+    "هل أستطيع التعريف بنفسي لمدة دقيقة دون توقف؟",
+    "هل أفهم الأسئلة البسيطة عني؟",
+    "هل أستطيع كتابة فقرة قصيرة عن عائلتي؟"
+  ],
+  "resources": [
+    "BBC Learning English: English You Need, Basic English",
+    "Duolingo or Busuu (for routine, not as the only method)",
+    "Essential Grammar in Use (Raymond Murphy)",
+    "Oxford Picture Dictionary",
+    "Anki or Quizlet (flashcards)",
+    "YouTube: English with Lucy (beginner), Learn English with TV Series"
+  ],
+  "units": [
+    {
+      "id": "first-steps",
+      "title": { "en": "First Steps", "ar": "الخطوات الأولى" },
+      "description": "التحية، الحروف، فعل الكينونة، الأرقام، وأدوات التنكير: الأساس الذي يُبنى عليه كل شيء.",
+      "lessons": [
+        { "slug": "hello-and-introductions", "title": { "en": "Hello! Introducing Yourself", "ar": "مرحبًا! التحية والتعريف بالنفس" } },
+        { "slug": "the-alphabet", "title": { "en": "The Alphabet & Spelling", "ar": "الحروف الإنجليزية وتهجئة اسمك" } },
+        { "slug": "verb-to-be", "title": { "en": "The Verb To Be: am / is / are", "ar": "فعل الكينونة: am / is / are" } },
+        { "slug": "numbers-and-age", "title": { "en": "Numbers 0–20 & Age", "ar": "الأرقام من 0 إلى 20 والسؤال عن العمر" } },
+        { "slug": "articles-a-an", "title": { "en": "A / An & Things Around You", "ar": "أداتا التنكير a / an والأشياء من حولك" } }
+      ]
+    },
+    {
+      "id": "my-world",
+      "title": { "en": "My World", "ar": "عالمي" },
+      "description": "الإشارة إلى الأشياء، الجمع، الملكية، العائلة، والألوان.",
+      "lessons": [
+        { "slug": "this-that-these-those", "title": { "en": "This, That, These, Those", "ar": "أسماء الإشارة" } },
+        { "slug": "plural-nouns", "title": { "en": "Plural Nouns", "ar": "جمع الأسماء" } },
+        { "slug": "possessives", "title": { "en": "My, Your, His… & 's", "ar": "صفات الملكية والـ 's" } },
+        { "slug": "my-family", "title": { "en": "My Family", "ar": "عائلتي" } },
+        { "slug": "colors-and-clothes", "title": { "en": "Colours & Clothes", "ar": "الألوان والملابس" } }
+      ]
+    },
+    {
+      "id": "daily-life",
+      "title": { "en": "Daily Life", "ar": "الحياة اليومية" },
+      "description": "المضارع البسيط، الروتين اليومي، الوقت والأيام، والطعام.",
+      "lessons": [
+        { "slug": "present-simple-affirmative", "title": { "en": "Present Simple: I work, she works", "ar": "المضارع البسيط: الإثبات" } },
+        { "slug": "present-simple-negative-questions", "title": { "en": "Present Simple: Negatives & Questions", "ar": "المضارع البسيط: النفي والسؤال" } },
+        { "slug": "daily-routine", "title": { "en": "My Daily Routine", "ar": "روتيني اليومي" } },
+        { "slug": "time-days-months", "title": { "en": "Time, Days & Months", "ar": "الوقت والأيام والشهور" } },
+        { "slug": "food-and-drinks", "title": { "en": "Food & Drinks", "ar": "الطعام والمشروبات" } }
+      ]
+    },
+    {
+      "id": "places-and-abilities",
+      "title": { "en": "Places & Abilities", "ar": "الأماكن والقدرات" },
+      "description": "There is/are، حروف الجر، البيت، can/can't، وأدوات الاستفهام.",
+      "lessons": [
+        { "slug": "there-is-there-are", "title": { "en": "There Is / There Are", "ar": "يوجد: There is / There are" } },
+        { "slug": "prepositions-of-place", "title": { "en": "In, On, Under, Next To", "ar": "حروف الجر للمكان" } },
+        { "slug": "my-house", "title": { "en": "My House", "ar": "بيتي وغرفه" } },
+        { "slug": "can-cant", "title": { "en": "Can / Can't", "ar": "القدرة: can / can't" } },
+        { "slug": "question-words", "title": { "en": "What, Where, Who, When, How", "ar": "أدوات الاستفهام" } }
+      ]
+    }
+  ]
+}

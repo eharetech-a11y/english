@@ -1,0 +1,280 @@
+{
+  "slug": "articles-a-an",
+  "level": "a0-a1",
+  "unit": "first-steps",
+  "order": 5,
+  "title": { "en": "A / An & Things Around You", "ar": "أداتا التنكير a / an والأشياء من حولك" },
+  "description": "لماذا نقول `a book` ولكن `an apple`؟ تعلّم أداتي التنكير، وأسماء الأشياء من حولك، وكيف تسأل `What's this?`، وكيف تذكر مهنتك بشكل صحيح.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تستخدم `a` و `an` قبل الاسم المفرد.",
+    "تختار بين `a` و `an` حسب **الصوت** لا الحرف: `an hour` و `a university`.",
+    "تذكر المهنة مع الأداة: `I'm a teacher`.",
+    "تسأل وتجيب: `What's this? It's an umbrella.`",
+    "تسمّي 12 شيئًا من حولك."
+  ],
+  "grammar": {
+    "intro": "في العربية نعرف أن «كتاب» نكرة و«الكتاب» معرفة. الإنجليزية مثلها، لكن **النكرة المفردة تحتاج كلمة قبلها**: `a` أو `an` (بمعنى «واحد» أو «أيّ»).\n\n«هذا كتاب» = `This is a book`.\n\nإذا قلت `This is book` فالجملة **ناقصة**، وهذا أكثر خطأ يقع فيه المتحدثون بالعربية في البداية. سنتعلم اليوم كيف نتجنبه.",
+    "steps": [
+      {
+        "title": "a + اسم مفرد",
+        "body": "نضع `a` قبل **الاسم المفرد المعدود** عندما نذكره لأول مرة أو نتحدث عن أي واحد منه.\n\n`a` تُنطق غالبًا خفيفة جدًا «أَ» /ə/، وليست «إيه».\n\nيمكن أن تأتي صفة بين `a` والاسم: `a big house` (بيت كبير)، وفي الإنجليزية **الصفة قبل الاسم** دائمًا، عكس العربية.",
+        "examples": [
+          { "en": "a book", "ar": "كتاب" },
+          { "en": "This is a pen.", "ar": "هذا قلم." },
+          { "en": "I have a car.", "ar": "لديّ سيارة." },
+          { "en": "It's a big house.", "ar": "إنه بيت كبير.", "note": "الصفة `big` قبل الاسم `house`." }
+        ]
+      },
+      {
+        "title": "an قبل الصوت المتحرك",
+        "body": "إذا بدأ الاسم (أو الصفة التي قبله) **بصوت متحرك** نستخدم `an` بدل `a`. والسبب بسيط: النطق يصبح أسهل. جرّب أن تقول «أَ آبل» ثم «أَن آبل»، أيهما أسهل؟\n\nالحروف المتحركة كما تعلمنا في الدرس الثاني: `A E I O U`.",
+        "table": [
+          ["a + consonant sound", "an + vowel sound"],
+          ["a pen", "an apple"],
+          ["a dog", "an egg"],
+          ["a bag", "an orange"],
+          ["a teacher", "an engineer"],
+          ["a small car", "an old car"]
+        ],
+        "examples": [
+          { "en": "an apple", "ar": "تفاحة" },
+          { "en": "an egg", "ar": "بيضة" },
+          { "en": "an umbrella", "ar": "مظلة" },
+          { "en": "It's an old phone.", "ar": "إنه هاتف قديم.", "note": "`old` تبدأ بصوت متحرك، فنقول `an` رغم أن `phone` تبدأ بحرف ساكن." }
+        ]
+      },
+      {
+        "title": "القاعدة الذهبية: الصوت لا الحرف",
+        "body": "المهم هو **أول صوت تسمعه**، لا أول حرف تكتبه:\n\n• `an hour` (ساعة): حرف `h` هنا **صامت** لا يُنطق، والكلمة تبدأ بصوت «آوَر».\n• `a university` (جامعة): تبدأ بحرف `u` لكن صوتها «يو»، وهذا صوت ساكن.\n• `a European city` و `a uniform` (زي موحد): للسبب نفسه.\n\nلا تقلق، هذه الكلمات قليلة. استمع إليها وستتعود عليها.",
+        "examples": [
+          { "en": "an hour", "ar": "ساعة (مدة زمنية)", "note": "h صامتة." },
+          { "en": "a university", "ar": "جامعة", "note": "تبدأ بصوت «يو»." },
+          { "en": "an honest man", "ar": "رجل صادق", "note": "h صامتة." },
+          { "en": "a house", "ar": "بيت", "note": "هنا h تُنطق، فنستخدم a." }
+        ],
+        "tip": "قل الكلمة بصوت عالٍ: إذا بدأت بـ «أ، إ، أو» فاستخدم `an`. وإذا بدأت بأي صوت آخر (حتى «يو») فاستخدم `a`."
+      },
+      {
+        "title": "المهن: I'm a teacher",
+        "body": "في العربية نقول «أنا معلّم»، أما في الإنجليزية فلا بد من `a` أو `an` قبل المهنة المفردة:\n\n`I'm a teacher.` و `She's an engineer.`\n\nوفي الجمع **لا نستخدم** `a/an`، لأن معناهما «واحد»: `They're teachers.`",
+        "examples": [
+          { "en": "I'm a nurse.", "ar": "أنا ممرّض." },
+          { "en": "My father is an artist.", "ar": "أبي فنان." },
+          { "en": "She's an accountant.", "ar": "هي محاسبة." },
+          { "en": "They're doctors.", "ar": "هم أطباء.", "note": "جمع، فلا نستخدم `a`." }
+        ]
+      },
+      {
+        "title": "What's this? / What's that?",
+        "body": "للسؤال عن شيء: \n• **قريب** منك: `What's this?` (ما هذا؟)\n• **بعيد** عنك: `What's that?` (ما ذلك؟)\n\nوالإجابة: `It's a…` أو `It's an…`\n\nوإذا لم تعرف الكلمة بالإنجليزية فاسأل: `What's this in English?` (ما هذا بالإنجليزية؟). هذه أهم جملة للتعلم!\n\n**لمحة:** عندما نذكر الشيء مرة ثانية، أو يكون معروفًا للطرفين، نستخدم `the` (مثل «الـ» في العربية): `It's a pen. The pen is blue.` وسنتعلم `the` بالتفصيل لاحقًا.",
+        "examples": [
+          { "en": "What's this? It's a key.", "ar": "ما هذا؟ إنه مفتاح." },
+          { "en": "What's that? It's an airplane.", "ar": "ما ذلك؟ إنها طائرة." },
+          { "en": "What's this in English?", "ar": "ما هذا بالإنجليزية؟" },
+          { "en": "It's a pen. The pen is blue.", "ar": "إنه قلم. القلم أزرق." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "a الخفيفة",
+      "sound": "/ə/",
+      "body": "في الكلام الطبيعي لا نقول «إيه بوك»، بل نقول `a` خفيفة جدًا وسريعة «أَ» ملتصقة بالكلمة التالية: «أَبوك». هذا الصوت الخفيف /ə/ اسمه **schwa** وهو أكثر صوت شائع في الإنجليزية.",
+      "examples": [
+        { "en": "a book", "ar": "كتاب" },
+        { "en": "It's a cat.", "ar": "إنها قطة." },
+        { "en": "I'm a student.", "ar": "أنا طالب." }
+      ]
+    },
+    {
+      "title": "الربط: an apple",
+      "body": "صوت `n` في `an` **ينتقل** إلى الكلمة التالية: `an apple` تُنطق «أَ-نابل»، و `an egg` تُنطق «أَ-نِغ». هذا هو سبب وجود `an` أصلًا: لتسهيل الانتقال.",
+      "examples": [
+        { "en": "an apple", "ar": "تفاحة" },
+        { "en": "an orange", "ar": "برتقالة" },
+        { "en": "It's an umbrella.", "ar": "إنها مظلة." }
+      ]
+    },
+    {
+      "title": "h الصامتة في hour",
+      "body": "في `hour` و `honest` لا ننطق `h` أبدًا. `hour` تُنطق مثل `our` (لنا) تمامًا: «آوَر».",
+      "examples": [
+        { "en": "an hour", "ar": "ساعة" },
+        { "en": "one hour, two hours", "ar": "ساعة، ساعتان" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This is book.",
+      "right": "This is a book.",
+      "why": "الاسم المفرد المعدود لا يقف وحده. العربية لا تحتاج أداة للنكرة، لذلك ننساها كثيرًا."
+    },
+    {
+      "wrong": "I'm teacher.",
+      "right": "I'm a teacher.",
+      "why": "المهنة المفردة تحتاج `a/an`."
+    },
+    {
+      "wrong": "a apple / a egg",
+      "right": "an apple / an egg",
+      "why": "قبل الصوت المتحرك نستخدم `an`."
+    },
+    {
+      "wrong": "an university",
+      "right": "a university",
+      "why": "`university` تبدأ بصوت «يو» وهو صوت ساكن. القاعدة بالصوت لا بالحرف."
+    },
+    {
+      "wrong": "They're a students.",
+      "right": "They're students.",
+      "why": "`a/an` للمفرد فقط، لأن معناهما «واحد»."
+    },
+    {
+      "wrong": "a car big",
+      "right": "a big car",
+      "why": "في الإنجليزية الصفة **قبل** الاسم، عكس العربية «سيارة كبيرة»."
+    }
+  ],
+  "vocabulary": [
+    { "word": "book", "ipa": "/bʊk/", "ar": "كتاب", "pos": "noun", "emoji": "📕", "example": { "en": "It's a good book.", "ar": "إنه كتاب جيد." } },
+    { "word": "pen", "ipa": "/pen/", "ar": "قلم", "pos": "noun", "emoji": "🖊️", "example": { "en": "Can I have a pen, please?", "ar": "هل يمكنني أخذ قلم من فضلك؟" } },
+    { "word": "bag", "ipa": "/bæɡ/", "ar": "حقيبة", "pos": "noun", "emoji": "👜", "example": { "en": "This is a new bag.", "ar": "هذه حقيبة جديدة." } },
+    { "word": "key", "ipa": "/kiː/", "ar": "مفتاح", "pos": "noun", "emoji": "🔑", "example": { "en": "Is this your key?", "ar": "هل هذا مفتاحك؟" } },
+    { "word": "phone", "ipa": "/foʊn/", "ar": "هاتف", "pos": "noun", "emoji": "📱", "example": { "en": "I have a new phone.", "ar": "لديّ هاتف جديد." } },
+    { "word": "chair", "ipa": "/tʃer/", "ar": "كرسي", "pos": "noun", "emoji": "🪑", "example": { "en": "It's a comfortable chair.", "ar": "إنه كرسي مريح." } },
+    { "word": "table", "ipa": "/ˈteɪbl/", "ar": "طاولة", "pos": "noun", "emoji": "🍽️", "example": { "en": "The book is on the table.", "ar": "الكتاب على الطاولة." } },
+    { "word": "apple", "ipa": "/ˈæpl/", "ar": "تفاحة", "pos": "noun", "emoji": "🍎", "example": { "en": "I eat an apple every day.", "ar": "آكل تفاحة كل يوم." } },
+    { "word": "egg", "ipa": "/eɡ/", "ar": "بيضة", "pos": "noun", "emoji": "🥚", "example": { "en": "I want an egg for breakfast.", "ar": "أريد بيضة للفطور." } },
+    { "word": "orange", "ipa": "/ˈɔːrɪndʒ/", "ar": "برتقالة / برتقالي", "pos": "noun", "emoji": "🍊", "example": { "en": "Is that an orange?", "ar": "هل تلك برتقالة؟" } },
+    { "word": "umbrella", "ipa": "/ʌmˈbrelə/", "ar": "مظلة", "pos": "noun", "emoji": "☂️", "example": { "en": "Take an umbrella. It's raining.", "ar": "خذ مظلة. إنها تمطر." } },
+    { "word": "hour", "ipa": "/ˈaʊər/", "ar": "ساعة (مدة)", "pos": "noun", "emoji": "⏳", "example": { "en": "The class is an hour long.", "ar": "مدة الدرس ساعة." } },
+    { "word": "watch", "ipa": "/wɑːtʃ/", "ar": "ساعة يد", "pos": "noun", "emoji": "⌚", "example": { "en": "It's a nice watch.", "ar": "إنها ساعة جميلة." } },
+    { "word": "notebook", "ipa": "/ˈnoʊtbʊk/", "ar": "دفتر", "pos": "noun", "emoji": "📓", "example": { "en": "Write the words in a notebook.", "ar": "اكتب الكلمات في دفتر." } }
+  ],
+  "listening": {
+    "title": "What's this in English?",
+    "intro": "ليلى تتعلم أسماء الأشياء مع صديقتها جين. استمع ولاحظ متى تقول جين `a` ومتى تقول `an`.",
+    "lines": [
+      { "speaker": "Layla", "en": "Jane, what's this in English?", "ar": "جين، ما هذا بالإنجليزية؟" },
+      { "speaker": "Jane", "en": "It's an umbrella.", "ar": "إنها مظلة." },
+      { "speaker": "Layla", "en": "An umbrella. OK! And what's that?", "ar": "مظلة. حسنًا! وما ذلك؟" },
+      { "speaker": "Jane", "en": "That's a notebook.", "ar": "ذلك دفتر." },
+      { "speaker": "Layla", "en": "Is this a watch?", "ar": "هل هذه ساعة يد؟" },
+      { "speaker": "Jane", "en": "No, it isn't. It's a phone! An old phone.", "ar": "لا. إنه هاتف! هاتف قديم." },
+      { "speaker": "Layla", "en": "Ha ha! And this is an orange.", "ar": "ها ها! وهذه برتقالة." },
+      { "speaker": "Jane", "en": "Yes! Very good, Layla.", "ar": "نعم! ممتاز يا ليلى." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is the first object?", "options": ["A notebook", "An umbrella", "A watch", "An orange"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Is the third object a watch?", "options": ["Yes, it is.", "No, it's a phone.", "No, it's a notebook.", "No, it's an orange."], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How does Jane describe the phone?", "options": ["A new phone", "An old phone", "A big phone", "A small phone"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "What's in my bag?",
+    "intro": "اقرأ النص وضع خطًا في ذهنك تحت كل `a` و `an`. لماذا اختار الكاتب كل واحدة؟",
+    "paragraphs": [
+      { "en": "This is my bag. It's a big black bag.", "ar": "هذه حقيبتي. إنها حقيبة سوداء كبيرة." },
+      { "en": "In my bag, there's a phone, a notebook and a pen.", "ar": "في حقيبتي يوجد هاتف ودفتر وقلم." },
+      { "en": "There's an apple and an orange for lunch, and a bottle of water.", "ar": "ويوجد تفاحة وبرتقالة للغداء، وزجاجة ماء." },
+      { "en": "There's also an umbrella. It's November in London!", "ar": "ويوجد أيضًا مظلة. إنه شهر نوفمبر في لندن!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What colour is the bag?", "options": ["Red", "Black", "Blue", "White"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "What fruit is in the bag?", "options": ["An apple and a banana", "An orange and an egg", "An apple and an orange", "Two apples"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Why is there an umbrella?", "options": ["It's hot.", "It's November in London.", "It's a gift.", "It's new."], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "انظر حولك الآن! أجب عن الأسئلة، ثم **سمِّ 5 أشياء في غرفتك** بصوت عالٍ مع `a` أو `an`.",
+    "prompts": [
+      { "question": { "en": "What's in your bag?", "ar": "ماذا في حقيبتك؟" }, "model": { "en": "There's a phone, a key and an umbrella.", "ar": "يوجد هاتف ومفتاح ومظلة." } },
+      { "question": { "en": "What's your job?", "ar": "ما وظيفتك؟" }, "model": { "en": "I'm an accountant.", "ar": "أنا محاسب." } },
+      { "question": { "en": "What's this? (🍎)", "ar": "ما هذا؟ (🍎)" }, "model": { "en": "It's an apple.", "ar": "إنها تفاحة." } },
+      { "question": { "en": "What's that? (⌚)", "ar": "ما ذلك؟ (⌚)" }, "model": { "en": "That's a watch.", "ar": "تلك ساعة يد." } }
+    ],
+    "phrases": [
+      { "en": "What's this in English?", "ar": "ما هذا بالإنجليزية؟" },
+      { "en": "Can I borrow a pen?", "ar": "هل يمكنني استعارة قلم؟" },
+      { "en": "I need an hour.", "ar": "أحتاج ساعة." },
+      { "en": "What does it mean?", "ar": "ماذا تعني؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وانتبه إلى أن `a` خفيفة جدًا «أَ»، وأن `n` في `an` تلتصق بالكلمة التالية «أَ-نابل». كرّر 5 مرات ثم سجّل وقارن.",
+    "lines": [
+      { "en": "What's this in English?", "ar": "ما هذا بالإنجليزية؟" },
+      { "en": "It's an umbrella.", "ar": "إنها مظلة." },
+      { "en": "That's a notebook.", "ar": "ذلك دفتر." },
+      { "en": "It's a phone. An old phone.", "ar": "إنه هاتف. هاتف قديم." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن الأشياء في حقيبتك أو على مكتبك، وجملة عن مهنتك أو دراستك. استخدم `a` و `an`، وصفة واحدة على الأقل (`big`، `small`، `new`، `old`).",
+    "model": [
+      { "en": "This is my desk.", "ar": "هذا مكتبي." },
+      { "en": "There's a laptop and a notebook on it.", "ar": "عليه حاسوب محمول ودفتر." },
+      { "en": "There's an old lamp, too.", "ar": "ويوجد أيضًا مصباح قديم." },
+      { "en": "I have an orange and a cup of tea.", "ar": "لديّ برتقالة وكوب شاي." },
+      { "en": "I'm a student at a university in Doha.", "ar": "أنا طالب في جامعة في الدوحة." }
+    ],
+    "checklist": [
+      "كل اسم مفرد معدود قبله `a` أو `an` (أو `my`، `the`…).",
+      "استخدمت `an` قبل الصوت المتحرك: `an orange` ، `an old…`.",
+      "الصفة قبل الاسم: `an old lamp` وليس `a lamp old`.",
+      "لم أضع `a` قبل الجمع."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اكتب a أو an", "sentence": "It's ___ book.", "answers": ["a"], "bank": ["a", "an"], "translation": "إنه كتاب." },
+    { "id": "p2", "type": "fill", "prompt": "اكتب a أو an", "sentence": "It's ___ egg.", "answers": ["an"], "bank": ["a", "an"], "translation": "إنها بيضة." },
+    { "id": "p3", "type": "fill", "prompt": "اكتب a أو an", "sentence": "She's ___ engineer.", "answers": ["an"], "bank": ["a", "an"], "translation": "هي مهندسة." },
+    { "id": "p4", "type": "fill", "prompt": "اكتب a أو an", "sentence": "I need ___ hour.", "answers": ["an"], "bank": ["a", "an"], "translation": "أحتاج ساعة.", "explanation": "حرف `h` في `hour` صامت، فالكلمة تبدأ بصوت متحرك." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب a أو an", "sentence": "He's at ___ university.", "answers": ["a"], "bank": ["a", "an"], "translation": "هو في جامعة.", "explanation": "`university` تبدأ بصوت «يو»." },
+    { "id": "p6", "type": "match", "prompt": "صِل الصورة بالكلمة", "pairs": [
+      { "left": "🔑", "right": "a key" },
+      { "left": "☂️", "right": "an umbrella" },
+      { "left": "🍊", "right": "an orange" },
+      { "left": "🪑", "right": "a chair" },
+      { "left": "⌚", "right": "a watch" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["I'm doctor.", "I'm a doctor.", "I'm an doctor.", "I'm a doctors."], "answer": 1 },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["It's a old car.", "It's an old car.", "It's an car old.", "It's old a car."], "answer": 1 },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات", "sentence": "What's this in English?", "translation": "ما هذا بالإنجليزية؟" },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات", "sentence": "It's a big house.", "translation": "إنه بيت كبير." },
+    { "id": "p11", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هم معلّمون»:", "options": ["They're a teachers.", "They're teachers.", "They're an teachers.", "They're teacher."], "answer": 1 }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "a أو an", "sentence": "It's ___ apple.", "answers": ["an"] },
+    { "id": "t2", "type": "fill", "prompt": "a أو an", "sentence": "That's ___ pen.", "answers": ["a"] },
+    { "id": "t3", "type": "fill", "prompt": "a أو an", "sentence": "My brother is ___ artist.", "answers": ["an"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "___ hour", "options": ["a", "an"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "___ uniform", "options": ["a", "an"], "answer": 0 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "It's an umbrella.", "options": ["إنها مظلة.", "إنه مفتاح.", "إنها برتقالة.", "إنه دفتر."], "answer": 0 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«أنا ممرّض»:", "options": ["I'm nurse.", "I nurse.", "I'm a nurse.", "I'm an nurse."], "answer": 2 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "She's an English teacher.", "translation": "هي معلّمة إنجليزية." },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«إنها سيارة كبيرة»:", "options": ["It's a car big.", "It's big a car.", "It's a big car.", "It's an big car."], "answer": 2 }
+  ],
+  "summary": {
+    "points": [
+      "الاسم المفرد المعدود يحتاج `a` أو `an`: `This is a book`، لا `This is book`.",
+      "`a` قبل الصوت الساكن، و `an` قبل الصوت المتحرك (`A E I O U`).",
+      "القاعدة بالصوت: `an hour` (h صامتة)، و `a university` (صوت «يو»).",
+      "المهن المفردة: `I'm a teacher` و `She's an engineer`، والجمع دون أداة: `They're teachers`.",
+      "الصفة قبل الاسم: `a big car`.",
+      "اسأل: `What's this?` / `What's that?` / `What's this in English?`"
+    ],
+    "phrases": [
+      { "en": "What's this? It's a key.", "ar": "ما هذا؟ إنه مفتاح." },
+      { "en": "It's an apple.", "ar": "إنها تفاحة." },
+      { "en": "I'm a student.", "ar": "أنا طالب." },
+      { "en": "What's this in English?", "ar": "ما هذا بالإنجليزية؟" }
+    ]
+  }
+}

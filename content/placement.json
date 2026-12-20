@@ -1,0 +1,29 @@
+[
+  { "id": "a1-1", "level": "a0-a1", "skill": "grammar", "question": "My sister ___ a nurse.", "options": ["am", "is", "are", "be"], "answer": 1 },
+  { "id": "a1-2", "level": "a0-a1", "skill": "grammar", "question": "I have ___ umbrella.", "options": ["a", "an", "the", "—"], "answer": 1 },
+  { "id": "a1-3", "level": "a0-a1", "skill": "vocabulary", "question": "It's 8 a.m. You say: \"Good ___!\"", "options": ["night", "evening", "morning", "afternoon"], "answer": 2 },
+  { "id": "a1-4", "level": "a0-a1", "skill": "listening", "audioText": "How old are you?", "question": "Listen. What is the best answer?", "options": ["I'm fine, thanks.", "I'm from Iraq.", "I'm twenty-two.", "My name is Sami."], "answer": 2 },
+  { "id": "a1-5", "level": "a0-a1", "skill": "grammar", "question": "___ you like coffee?", "options": ["Are", "Does", "Do", "Is"], "answer": 2 },
+  { "id": "a1-6", "level": "a0-a1", "skill": "grammar", "question": "There ___ two books on the table.", "options": ["is", "are", "am", "be"], "answer": 1 },
+
+  { "id": "a2-1", "level": "a2", "skill": "grammar", "question": "Yesterday I ___ to the market.", "options": ["go", "goes", "went", "gone"], "answer": 2 },
+  { "id": "a2-2", "level": "a2", "skill": "grammar", "question": "This phone is ___ than my old one.", "options": ["more cheap", "cheaper", "cheapest", "the cheaper"], "answer": 1 },
+  { "id": "a2-3", "level": "a2", "skill": "grammar", "question": "Look! It ___.", "options": ["rains", "is raining", "rained", "rain"], "answer": 1 },
+  { "id": "a2-4", "level": "a2", "skill": "grammar", "question": "We don't have ___ milk. Can you buy some?", "options": ["many", "any", "a", "some"], "answer": 1 },
+  { "id": "a2-5", "level": "a2", "skill": "listening", "audioText": "I'm going to visit my grandparents next weekend.", "question": "Listen. When is the visit?", "options": ["Last weekend", "Today", "Next weekend", "Every weekend"], "answer": 2 },
+  { "id": "a2-6", "level": "a2", "skill": "reading", "question": "\"You must wear a seatbelt.\" This means wearing a seatbelt is…", "options": ["a good idea", "not allowed", "necessary", "not necessary"], "answer": 2 },
+
+  { "id": "b1-1", "level": "b1", "skill": "grammar", "question": "I ___ here since 2019.", "options": ["live", "am living", "have lived", "lived"], "answer": 2 },
+  { "id": "b1-2", "level": "b1", "skill": "grammar", "question": "If I ___ more time, I would learn to play the oud.", "options": ["have", "had", "will have", "would have"], "answer": 1 },
+  { "id": "b1-3", "level": "b1", "skill": "grammar", "question": "The bridge ___ in 1932.", "options": ["built", "was built", "has built", "is building"], "answer": 1 },
+  { "id": "b1-4", "level": "b1", "skill": "vocabulary", "question": "I've decided to ___ smoking. It's bad for my health.", "options": ["give up", "give in", "look after", "find out"], "answer": 0 },
+  { "id": "b1-5", "level": "b1", "skill": "listening", "audioText": "Although the hotel was expensive, the service was disappointing.", "question": "Listen. What did the speaker think of the hotel?", "options": ["Cheap and good", "Expensive but excellent", "Expensive and disappointing", "Cheap but disappointing"], "answer": 2 },
+  { "id": "b1-6", "level": "b1", "skill": "grammar", "question": "She told me that she ___ tired.", "options": ["is", "was", "has", "will"], "answer": 1 },
+
+  { "id": "b2-1", "level": "b2", "skill": "grammar", "question": "If she had left earlier, she ___ the train.", "options": ["would catch", "will catch", "would have caught", "had caught"], "answer": 2 },
+  { "id": "b2-2", "level": "b2", "skill": "grammar", "question": "I wish I ___ so much money last month.", "options": ["didn't spend", "hadn't spent", "wouldn't spend", "haven't spent"], "answer": 1 },
+  { "id": "b2-3", "level": "b2", "skill": "grammar", "question": "Never ___ such a beautiful sunset.", "options": ["I have seen", "have I seen", "I saw", "did I saw"], "answer": 1 },
+  { "id": "b2-4", "level": "b2", "skill": "vocabulary", "question": "The government has been criticised for failing to ___ the issue.", "options": ["address", "speak", "say", "tell"], "answer": 0 },
+  { "id": "b2-5", "level": "b2", "skill": "grammar", "question": "We're having our kitchen ___ next week.", "options": ["paint", "painting", "painted", "to paint"], "answer": 2 },
+  { "id": "b2-6", "level": "b2", "skill": "listening", "audioText": "By the time we get there, the film will have started.", "question": "Listen. What will happen?", "options": ["They will arrive before the film starts.", "The film will start after they arrive.", "The film will already be playing when they arrive.", "The film was cancelled."], "answer": 2 }
+]

@@ -1,0 +1,293 @@
+{
+  "slug": "verb-to-be",
+  "level": "a0-a1",
+  "unit": "first-steps",
+  "order": 3,
+  "title": { "en": "The Verb To Be: am / is / are", "ar": "فعل الكينونة: am / is / are" },
+  "description": "أهم فعل في اللغة الإنجليزية! تعلّم الضمائر، ومتى تستخدم `am` و `is` و `are`، والاختصارات، والنفي، والسؤال مع الإجابة القصيرة.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تعرف ضمائر الفاعل: `I, you, he, she, it, we, they`.",
+    "تختار الفعل الصحيح: `I am` ، `he is` ، `they are`.",
+    "تستخدم الاختصارات: `I'm` ، `she's` ، `we're`.",
+    "تنفي: `I'm not` ، `he isn't` ، `they aren't`.",
+    "تسأل وتجيب: `Are you tired? Yes, I am.`"
+  ],
+  "grammar": {
+    "intro": "في العربية نقول «أنا طالب» و«هي معلّمة» **دون فعل**. أما في الإنجليزية فالجملة **لا تكتمل** دون فعل، لذلك نضع فعل الكينونة `be` بمعنى «يكون».\n\nله ثلاثة أشكال في المضارع: `am` و `is` و `are`، ونختار الشكل حسب **الفاعل**.\n\n«أنا طالب» = `I am a student`. وكلمة `am` هنا لا تُترجم، لكنها **ضرورية**.",
+    "steps": [
+      {
+        "title": "ضمائر الفاعل (Subject pronouns)",
+        "body": "الضمائر في الإنجليزية أبسط من العربية: لا يوجد مثنى، ولا فرق بين المذكر والمؤنث في `you` و `they`.\n\n**انتبه:** `it` للأشياء والحيوانات (غالبًا) والطقس، ولا مقابل مباشر لها في العربية لأن العربية تقول «هو» أو «هي» لكل شيء.",
+        "table": [
+          ["Pronoun", "المعنى", "مثال"],
+          ["I", "أنا", "I am a student."],
+          ["you", "أنتَ / أنتِ / أنتما / أنتم / أنتنّ", "You are my friend."],
+          ["he", "هو (للمذكر من البشر)", "He is a doctor."],
+          ["she", "هي (للمؤنث من البشر)", "She is a teacher."],
+          ["it", "هو / هي (لغير العاقل)", "It is a book."],
+          ["we", "نحن", "We are from Libya."],
+          ["they", "هم / هنّ / هما", "They are students."]
+        ],
+        "examples": [
+          { "en": "This is my bag. It is new.", "ar": "هذه حقيبتي. هي جديدة.", "note": "الحقيبة شيء، فنستخدم `it` وليس `she`." },
+          { "en": "This is my brother. He is ten.", "ar": "هذا أخي. هو في العاشرة." },
+          { "en": "Ali and Mona are friends. They are from Iraq.", "ar": "علي ومنى صديقان. هما من العراق." }
+        ]
+      },
+      {
+        "title": "am / is / are: القاعدة",
+        "body": "القاعدة بسيطة، احفظها هكذا:\n\n• `I` ← **am** (فقط مع I)\n• `he / she / it` ← **is** (للمفرد)\n• `you / we / they` ← **are**\n\nوالاسم المفرد يأخذ `is` مثل `he`: `Sara is…` و `My phone is…`.\nوالاسم الجمع يأخذ `are` مثل `they`: `The books are…`.",
+        "table": [
+          ["Subject", "be", "مثال", "الترجمة"],
+          ["I", "am", "I am happy.", "أنا سعيد."],
+          ["he / she / it", "is", "She is tired.", "هي متعبة."],
+          ["you / we / they", "are", "We are ready.", "نحن جاهزون."]
+        ],
+        "examples": [
+          { "en": "I am a nurse.", "ar": "أنا ممرّض." },
+          { "en": "Karim is a student.", "ar": "كريم طالب." },
+          { "en": "The weather is hot today.", "ar": "الطقس حار اليوم." },
+          { "en": "My parents are at home.", "ar": "والداي في البيت." }
+        ],
+        "tip": "`you` تأخذ `are` دائمًا، حتى لو كنت تخاطب شخصًا واحدًا: `You are my best friend`."
+      },
+      {
+        "title": "الاختصارات (Contractions)",
+        "body": "في الكلام اليومي والرسائل نختصر الفعل ونضع **فاصلة عليا** `'` مكان الحرف المحذوف:\n\nالاختصار **ليس عاميًا**، بل هو الطريقة الطبيعية للكلام. أما الشكل الكامل `I am` فنستخدمه في الكتابة الرسمية أو للتأكيد.",
+        "table": [
+          ["Full form", "Short form", "النطق التقريبي"],
+          ["I am", "I'm", "آيم"],
+          ["you are", "you're", "يور"],
+          ["he is", "he's", "هيز"],
+          ["she is", "she's", "شيز"],
+          ["it is", "it's", "إتس"],
+          ["we are", "we're", "وير"],
+          ["they are", "they're", "ذير"]
+        ],
+        "examples": [
+          { "en": "I'm hungry.", "ar": "أنا جائع." },
+          { "en": "She's my sister.", "ar": "هي أختي." },
+          { "en": "It's cold.", "ar": "الجو بارد." },
+          { "en": "They're late.", "ar": "هم متأخرون." }
+        ]
+      },
+      {
+        "title": "النفي: not",
+        "body": "للنفي نضع `not` **بعد** الفعل `be`:\n\n`I am not` ← `I'm not`\n`he is not` ← `he isn't` أو `he's not`\n`they are not` ← `they aren't` أو `they're not`\n\n**ملاحظة:** لا يوجد اختصار `amn't`. نقول `I'm not` فقط.",
+        "examples": [
+          { "en": "I'm not tired.", "ar": "لست متعبًا." },
+          { "en": "He isn't a teacher. He's a doctor.", "ar": "هو ليس معلّمًا. هو طبيب." },
+          { "en": "We aren't from Egypt.", "ar": "لسنا من مصر." },
+          { "en": "It isn't expensive.", "ar": "إنه ليس غاليًا." }
+        ]
+      },
+      {
+        "title": "السؤال والإجابة القصيرة",
+        "body": "للسؤال **نقدّم الفعل** على الفاعل:\n\n`You are tired.` ← `Are you tired?`\n`She is a student.` ← `Is she a student?`\n\nوالإجابة القصيرة تكرر الفعل:\n• `Yes, I am.` / `No, I'm not.`\n• `Yes, she is.` / `No, she isn't.`\n• `Yes, they are.` / `No, they aren't.`\n\n**مهم:** في الإجابة **بنعم** لا نختصر: نقول `Yes, I am` وليس `Yes, I'm`.",
+        "examples": [
+          { "en": "Are you a student? Yes, I am.", "ar": "هل أنت طالب؟ نعم." },
+          { "en": "Is he from Sudan? No, he isn't.", "ar": "هل هو من السودان؟ لا." },
+          { "en": "Are they at school? Yes, they are.", "ar": "هل هم في المدرسة؟ نعم." },
+          { "en": "Is it cold today? No, it isn't. It's hot.", "ar": "هل الجو بارد اليوم؟ لا، إنه حار." }
+        ],
+        "tip": "الإجابة بـ `Yes` أو `No` وحدها صحيحة لكنها جافة قليلًا. الإجابة القصيرة `Yes, I am` أكثر طبيعية وأدبًا."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "الاختصارات تُنطق مقطعًا واحدًا",
+      "body": "`I'm` ليست «آي-أم» بل مقطع واحد «آيم». وكذلك `he's` «هيز» و `she's` «شيز». استمع وقارن الشكل الكامل بالمختصر.",
+      "examples": [
+        { "en": "I am. I'm.", "ar": "الشكل الكامل ثم المختصر" },
+        { "en": "she is. she's.", "ar": "الشكل الكامل ثم المختصر" },
+        { "en": "I'm not sure.", "ar": "لست متأكدًا." }
+      ]
+    },
+    {
+      "title": "they're و there و their",
+      "sound": "/ðer/",
+      "body": "هذه الكلمات الثلاث تُنطق **بالطريقة نفسها** تقريبًا: «ذير» بصوت **«ذ»** (مثل «ذهب»)، لكن معانيها مختلفة:\n• `they're` = they are (هم يكونون)\n• `there` = هناك\n• `their` = ـهم (ملكية)\n\nصوت `th` في `they` هو «ذ» وليس «د» أو «ز».",
+      "examples": [
+        { "en": "They're from Oman.", "ar": "هم من عُمان." },
+        { "en": "Put it there.", "ar": "ضعه هناك." },
+        { "en": "This is their car.", "ar": "هذه سيارتهم." }
+      ]
+    },
+    {
+      "title": "نغمة السؤال",
+      "body": "في أسئلة `Yes/No` مثل `Are you OK?` ترتفع نبرة الصوت ↗ في آخر السؤال. أما في الجملة العادية فتنخفض ↘.",
+      "examples": [
+        { "en": "Are you OK?", "ar": "هل أنت بخير؟ (النبرة ترتفع)" },
+        { "en": "Yes, I'm OK.", "ar": "نعم، أنا بخير. (النبرة تنخفض)" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She teacher.",
+      "right": "She is a teacher.",
+      "why": "في العربية «هي معلّمة» دون فعل، لكن الإنجليزية تحتاج `is`. ونحتاج أيضًا `a` قبل المهنة، كما سنتعلم في الدرس الخامس."
+    },
+    {
+      "wrong": "I am agree.",
+      "right": "I agree.",
+      "why": "خطأ شائع جدًا! `agree` (يوافق) فعل، فلا نضع معه `am`. ونقول أيضًا `I like…` وليس `I am like…`."
+    },
+    {
+      "wrong": "The book is good. She is new.",
+      "right": "The book is good. It is new.",
+      "why": "الأشياء نشير إليها بـ `it`، حتى لو كانت مؤنثة في العربية مثل «السيارة» و«الحقيبة»."
+    },
+    {
+      "wrong": "You is my friend.",
+      "right": "You are my friend.",
+      "why": "`you` تأخذ `are` دائمًا، مفردًا أو جمعًا."
+    },
+    {
+      "wrong": "Yes, I'm.",
+      "right": "Yes, I am.",
+      "why": "لا نختصر في نهاية الإجابة القصيرة بنعم. أما في النفي فنختصر: `No, I'm not`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "happy", "ipa": "/ˈhæpi/", "ar": "سعيد", "pos": "adj", "emoji": "😀", "example": { "en": "I'm happy today.", "ar": "أنا سعيد اليوم." } },
+    { "word": "tired", "ipa": "/ˈtaɪərd/", "ar": "متعب", "pos": "adj", "emoji": "😴", "example": { "en": "Are you tired?", "ar": "هل أنت متعب؟" } },
+    { "word": "hungry", "ipa": "/ˈhʌŋɡri/", "ar": "جائع", "pos": "adj", "emoji": "🍽️", "example": { "en": "We're hungry.", "ar": "نحن جائعون." } },
+    { "word": "busy", "ipa": "/ˈbɪzi/", "ar": "مشغول", "pos": "adj", "emoji": "📅", "example": { "en": "She's very busy.", "ar": "هي مشغولة جدًا." } },
+    { "word": "ready", "ipa": "/ˈredi/", "ar": "جاهز", "pos": "adj", "emoji": "✅", "example": { "en": "Are you ready?", "ar": "هل أنت جاهز؟" } },
+    { "word": "late", "ipa": "/leɪt/", "ar": "متأخر", "pos": "adj", "emoji": "⏰", "example": { "en": "Sorry, I'm late.", "ar": "آسف، تأخرت." } },
+    { "word": "doctor", "ipa": "/ˈdɑːktər/", "ar": "طبيب", "pos": "noun", "emoji": "👨‍⚕️", "example": { "en": "He's a doctor.", "ar": "هو طبيب." } },
+    { "word": "engineer", "ipa": "/ˌendʒɪˈnɪr/", "ar": "مهندس", "pos": "noun", "emoji": "👷", "example": { "en": "My sister is an engineer.", "ar": "أختي مهندسة." } },
+    { "word": "at home", "ipa": "/æt hoʊm/", "ar": "في البيت", "pos": "phrase", "emoji": "🏠", "example": { "en": "They're at home.", "ar": "هم في البيت." } },
+    { "word": "married", "ipa": "/ˈmærid/", "ar": "متزوج", "pos": "adj", "emoji": "💍", "example": { "en": "Is he married?", "ar": "هل هو متزوج؟" } },
+    { "word": "cold", "ipa": "/koʊld/", "ar": "بارد", "pos": "adj", "emoji": "🥶", "example": { "en": "It's cold today.", "ar": "الجو بارد اليوم." } },
+    { "word": "hot", "ipa": "/hɑːt/", "ar": "حار", "pos": "adj", "emoji": "🥵", "example": { "en": "The tea is hot.", "ar": "الشاي ساخن." } }
+  ],
+  "listening": {
+    "title": "A photo of my family",
+    "intro": "ريم تُري صديقها مازن صورة. استمع وحاول أن تعرف: **من في الصورة؟ وما مهنة كل شخص؟**",
+    "lines": [
+      { "speaker": "Mazen", "en": "Is this your family?", "ar": "هل هذه عائلتك؟" },
+      { "speaker": "Reem", "en": "Yes, it is. This is my brother, Sami.", "ar": "نعم. هذا أخي سامي." },
+      { "speaker": "Mazen", "en": "Is he a student?", "ar": "هل هو طالب؟" },
+      { "speaker": "Reem", "en": "No, he isn't. He's an engineer.", "ar": "لا. هو مهندس." },
+      { "speaker": "Mazen", "en": "And who are they?", "ar": "ومن هؤلاء؟" },
+      { "speaker": "Reem", "en": "They're my parents. My mom is a doctor and my dad is a teacher.", "ar": "هذان والداي. أمي طبيبة وأبي معلّم." },
+      { "speaker": "Mazen", "en": "Are they in Cairo?", "ar": "هل هما في القاهرة؟" },
+      { "speaker": "Reem", "en": "No, they aren't. They're in Alexandria.", "ar": "لا. هما في الإسكندرية." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Is Sami a student?", "options": ["Yes, he is.", "No, he isn't. He's an engineer.", "No, he isn't. He's a doctor.", "Yes, she is."], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is Reem's mom?", "options": ["A teacher", "An engineer", "A doctor", "A student"], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where are Reem's parents?", "options": ["In Cairo", "In Alexandria", "At school", "In London"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My English class",
+    "intro": "اقرأ النص وابحث عن كل `am` و `is` و `are`. كم مرة تكررت؟",
+    "paragraphs": [
+      { "en": "Hello! I'm Tariq. I'm from Libya, but I'm in London now. I'm a student.", "ar": "مرحبًا! أنا طارق. أنا من ليبيا، لكنني في لندن الآن. أنا طالب." },
+      { "en": "My English class is small. We are eight students. We're from five countries.", "ar": "فصل الإنجليزية عندي صغير. نحن ثمانية طلاب. نحن من خمس دول." },
+      { "en": "Our teacher is Emma. She's from Scotland. She's very friendly, and she isn't strict.", "ar": "معلّمتنا إيما. هي من اسكتلندا. هي ودودة جدًا، وليست صارمة." },
+      { "en": "My friends Ken and Yuki are from Japan. They're funny. The class is great!", "ar": "صديقاي كين ويوكي من اليابان. هما مضحكان. الفصل رائع!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Where is Tariq now?", "options": ["In Libya", "In London", "In Japan", "In Scotland"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "How many students are in the class?", "options": ["Five", "Six", "Eight", "Ten"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Is Emma strict?", "options": ["Yes, she is.", "No, she isn't.", "Yes, he is.", "No, they aren't."], "answer": 1 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "Ken and Yuki are…", "options": ["teachers", "from Scotland", "funny", "from Libya"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب بجمل كاملة باستخدام `am` و `is` و `are`، ثم سجّل وقارن. حاول أن تستخدم الاختصارات.",
+    "prompts": [
+      { "question": { "en": "Are you a student?", "ar": "هل أنت طالب؟" }, "model": { "en": "Yes, I am. I'm a student.", "ar": "نعم. أنا طالب." } },
+      { "question": { "en": "Are you tired today?", "ar": "هل أنت متعب اليوم؟" }, "model": { "en": "No, I'm not. I'm happy!", "ar": "لا. أنا سعيد!" } },
+      { "question": { "en": "Who is your best friend?", "ar": "من أعز أصدقائك؟" }, "model": { "en": "My best friend is Ali. He's from Bahrain.", "ar": "أعز أصدقائي علي. هو من البحرين." } },
+      { "question": { "en": "Is it hot or cold today?", "ar": "هل الجو حار أم بارد اليوم؟" }, "model": { "en": "It's hot today.", "ar": "الجو حار اليوم." } }
+    ],
+    "phrases": [
+      { "en": "Sorry, I'm late.", "ar": "آسف، تأخرت." },
+      { "en": "I'm not sure.", "ar": "لست متأكدًا." },
+      { "en": "Are you OK?", "ar": "هل أنت بخير؟" },
+      { "en": "I'm ready.", "ar": "أنا جاهز." }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. ركّز على **الاختصارات** (`I'm` و `he's` و `they're`) وعلى **نبرة السؤال** التي ترتفع في آخره. كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "Is this your family? Yes, it is.", "ar": "هل هذه عائلتك؟ نعم." },
+      { "en": "He isn't a student. He's an engineer.", "ar": "هو ليس طالبًا. هو مهندس." },
+      { "en": "They're my parents.", "ar": "هذان والداي." },
+      { "en": "Are you tired? No, I'm not.", "ar": "هل أنت متعب؟ لا." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن نفسك وعن شخصين تعرفهما. استخدم `am` و `is` و `are`، وجملة نفي واحدة على الأقل (`isn't` / `aren't` / `I'm not`).",
+    "model": [
+      { "en": "I'm Rania. I'm a nurse.", "ar": "أنا رانيا. أنا ممرّضة." },
+      { "en": "I'm not married.", "ar": "لست متزوجة." },
+      { "en": "My brother is Fadi. He's a student.", "ar": "أخي فادي. هو طالب." },
+      { "en": "My parents are in Beirut.", "ar": "والداي في بيروت." },
+      { "en": "They aren't old. They're very active!", "ar": "هما ليسا كبيرين في السن. هما نشيطان جدًا!" }
+    ],
+    "checklist": [
+      "كل جملة فيها `am` أو `is` أو `are`.",
+      "`I` مع `am` فقط، و `he/she/it` مع `is`، و `you/we/they` مع `are`.",
+      "استخدمت جملة نفي واحدة على الأقل.",
+      "استخدمت `it` للأشياء، لا `he` أو `she`."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اختر am أو is أو are", "sentence": "I ___ a student.", "answers": ["am"], "bank": ["am", "is", "are"], "translation": "أنا طالب." },
+    { "id": "p2", "type": "fill", "prompt": "اختر am أو is أو are", "sentence": "She ___ from Yemen.", "answers": ["is"], "bank": ["am", "is", "are"], "translation": "هي من اليمن." },
+    { "id": "p3", "type": "fill", "prompt": "اختر am أو is أو are", "sentence": "We ___ very busy.", "answers": ["are"], "bank": ["am", "is", "are"], "translation": "نحن مشغولون جدًا." },
+    { "id": "p4", "type": "fill", "prompt": "اختر am أو is أو are", "sentence": "The books ___ on the table.", "answers": ["are"], "bank": ["am", "is", "are"], "translation": "الكتب على الطاولة.", "explanation": "`The books` جمع، مثل `they`، فنستخدم `are`." },
+    { "id": "p5", "type": "mcq", "prompt": "اختر الضمير الصحيح", "question": "My car is old. ___ is red.", "options": ["He", "She", "It", "They"], "answer": 2, "explanation": "السيارة شيء، فنستخدم `it`." },
+    { "id": "p6", "type": "match", "prompt": "صِل الشكل الكامل بالمختصر", "pairs": [
+      { "left": "I am", "right": "I'm" },
+      { "left": "she is", "right": "she's" },
+      { "left": "they are", "right": "they're" },
+      { "left": "is not", "right": "isn't" },
+      { "left": "are not", "right": "aren't" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "اختر الإجابة القصيرة الصحيحة", "question": "Is Hana a doctor?", "options": ["Yes, she's.", "Yes, she is.", "Yes, he is.", "Yes, she are."], "answer": 1 },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين سؤال", "sentence": "Are you from Algeria?", "translation": "هل أنت من الجزائر؟" },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة نفي", "sentence": "He isn't a teacher.", "translation": "هو ليس معلّمًا." },
+    { "id": "p10", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["I am agree with you.", "I agree with you.", "I'm agree with you.", "I is agree."], "answer": 1 },
+    { "id": "p11", "type": "fill", "prompt": "اكتب «لستُ» بالإنجليزية", "sentence": "___ hungry.", "answers": ["I'm not", "I am not"], "translation": "لست جائعًا.", "explanation": "`I am not` ← `I'm not`. لا يوجد `amn't`." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بـ am / is / are", "sentence": "You ___ my best friend.", "answers": ["are"], "translation": "أنت أعز أصدقائي." },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بـ am / is / are", "sentence": "It ___ cold today.", "answers": ["is"], "translation": "الجو بارد اليوم." },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الصحيح", "question": "Omar and I ___ engineers.", "options": ["am", "is", "are", "be"], "answer": 2, "explanation": "`Omar and I` = `we` ← `are`." },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«هو طبيب» بالإنجليزية:", "options": ["He doctor.", "He is doctor.", "He's a doctor.", "He are a doctor."], "answer": 2 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر الإجابة المناسبة", "question": "🔊 استمع إلى السؤال:", "audioText": "Are you tired?", "options": ["Yes, I am.", "Yes, he is.", "Yes, I'm.", "Yes, you are."], "answer": 0 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Is she married?", "translation": "هل هي متزوجة؟" },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "They aren't at home.", "translation": "هم ليسوا في البيت." },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الضمير المناسب", "question": "This is my phone. ___ is new.", "options": ["She", "He", "It", "They"], "answer": 2 },
+    { "id": "t9", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Are they students? No, they ___.", "answers": ["aren't", "are not"], "translation": "هل هم طلاب؟ لا." }
+  ],
+  "summary": {
+    "points": [
+      "الإنجليزية تحتاج فعلًا في كل جملة: «أنا طالب» = `I am a student`.",
+      "`I` ← `am`، و `he/she/it` ← `is`، و `you/we/they` ← `are`.",
+      "`it` للأشياء والطقس، حتى لو كانت مؤنثة في العربية.",
+      "الاختصارات طبيعية: `I'm` و `she's` و `they're`، والنفي: `isn't` و `aren't` و `I'm not`.",
+      "للسؤال نقدّم الفعل: `Are you…?` والإجابة: `Yes, I am.` / `No, I'm not.`",
+      "لا تقل `I am agree`، بل `I agree`."
+    ],
+    "phrases": [
+      { "en": "I'm a student.", "ar": "أنا طالب." },
+      { "en": "She isn't at home.", "ar": "هي ليست في البيت." },
+      { "en": "Are you ready? Yes, I am.", "ar": "هل أنت جاهز؟ نعم." },
+      { "en": "It's cold today.", "ar": "الجو بارد اليوم." },
+      { "en": "They're from Tunisia.", "ar": "هم من تونس." }
+    ]
+  }
+}

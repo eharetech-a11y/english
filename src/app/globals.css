@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* Dark mode is class-based so the user's choice can override the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-arabic), var(--font-latin), ui-sans-serif, system-ui, sans-serif;
+  --font-latin: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-200: #bcdaff;
+  --color-brand-300: #8ec2ff;
+  --color-brand-400: #599fff;
+  --color-brand-500: #3479fc;
+  --color-brand-600: #1e5bf1;
+  --color-brand-700: #1746de;
+  --color-brand-800: #193ab4;
+  --color-brand-900: #1a368e;
+
+  --color-surface: #ffffff;
+  --color-canvas: #f6f7fb;
+  --color-line: #e5e7ef;
+  --color-ink: #141826;
+  --color-muted: #5b6275;
+}
+
+.dark {
+  --color-surface: #161a26;
+  --color-canvas: #0d1018;
+  --color-line: #262b3b;
+  --color-ink: #eef0f6;
+  --color-muted: #9aa1b5;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-canvas text-ink antialiased;
+  }
+  /* English text inside Arabic pages always uses the Latin font and LTR direction. */
+  [lang="en"] {
+    font-family: var(--font-latin);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@utility card {
+  @apply rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-5;
+}
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-surface text-ink hover:bg-canvas;
+}
+@utility chip {
+  @apply inline-flex items-center gap-1 rounded-full border border-line bg-surface px-2.5 py-1 text-xs font-medium text-muted;
+}
+@utility en-chip {
+  @apply mx-0.5 inline-block rounded-md bg-brand-50 px-1.5 py-0.5 font-semibold text-brand-800 dark:bg-brand-900/40 dark:text-brand-200;
+}
+@utility section-title {
+  @apply text-lg font-bold sm:text-xl;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}

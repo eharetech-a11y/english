@@ -1,0 +1,286 @@
+{
+  "slug": "the-alphabet",
+  "level": "a0-a1",
+  "unit": "first-steps",
+  "order": 2,
+  "title": { "en": "The Alphabet & Spelling", "ar": "الحروف الإنجليزية وتهجئة اسمك" },
+  "description": "تعرّف على الحروف الـ26: أسماؤها، الحروف الكبيرة والصغيرة، الحروف التي يخلط بينها المتحدثون بالعربية، وكيف تتهجّى اسمك وبريدك الإلكتروني.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تعرف أسماء الحروف الـ26 بالترتيب.",
+    "تميّز بين الحرف الكبير `A` والصغير `a`.",
+    "تفرّق بين الحروف المتشابهة: `E` و `I`، `G` و `J`، `P` و `B`، `V` و `F`.",
+    "تتهجّى اسمك: `How do you spell your name?`",
+    "تقول بريدك الإلكتروني باستخدام `at` و `dot`."
+  ],
+  "grammar": {
+    "intro": "الإنجليزية تُكتب **من اليسار إلى اليمين** ⬅️ عكس العربية، ولها **26 حرفًا** فقط.\n\nكل حرف له **اسم** (مثل «ألف، باء» في العربية) وله **صوت** داخل الكلمات. اليوم نتعلم **أسماء** الحروف، لأننا نحتاجها لنتهجّى الأسماء والعناوين. أما أصوات الحروف داخل الكلمات فسنتعلمها تدريجيًا في كل درس.\n\nاضغط 🔊 بجانب كل مثال لتسمع النطق.",
+    "steps": [
+      {
+        "title": "الحروف الكبيرة والصغيرة",
+        "body": "لكل حرف شكلان: **كبير** `A B C` و**صغير** `a b c`.\n\nنستخدم الحرف **الكبير** في:\n• بداية الجملة: `Hello!`\n• أسماء الأشخاص والأماكن: `Sara` و `Cairo`\n• الضمير `I` (أنا) دائمًا\n• أيام الأسبوع والشهور: `Monday` و `May`\n\nوباقي الكتابة بالحروف **الصغيرة**.",
+        "table": [
+          ["Capital", "Small", "Capital", "Small"],
+          ["A", "a", "N", "n"],
+          ["B", "b", "O", "o"],
+          ["C", "c", "P", "p"],
+          ["D", "d", "Q", "q"],
+          ["E", "e", "R", "r"],
+          ["F", "f", "S", "s"],
+          ["G", "g", "T", "t"],
+          ["H", "h", "U", "u"],
+          ["I", "i", "V", "v"],
+          ["J", "j", "W", "w"],
+          ["K", "k", "X", "x"],
+          ["L", "l", "Y", "y"],
+          ["M", "m", "Z", "z"]
+        ],
+        "examples": [
+          { "en": "A, B, C, D, E, F, G.", "ar": "الحروف من A إلى G" },
+          { "en": "H, I, J, K, L, M, N, O, P.", "ar": "الحروف من H إلى P" },
+          { "en": "Q, R, S, T, U, V.", "ar": "الحروف من Q إلى V" },
+          { "en": "W, X, Y, Z.", "ar": "الحروف من W إلى Z" }
+        ],
+        "tip": "الأطفال في البلدان الناطقة بالإنجليزية يحفظون الحروف بأغنية `The Alphabet Song`. ابحث عنها واستمع إليها، فهي تساعدك على الحفظ بسرعة!"
+      },
+      {
+        "title": "احفظ الحروف في مجموعات حسب الصوت",
+        "body": "أسهل طريقة لحفظ أسماء الحروف هي تجميعها حسب **الصوت المشترك** في اسمها. كل سطر في الجدول يشترك في صوت واحد:",
+        "table": [
+          ["Sound", "Letters", "النطق التقريبي"],
+          ["/eɪ/", "A H J K", "إيه، إيتش، جيه، كيه"],
+          ["/iː/", "B C D E G P T V Z(US)", "بي، سي، دي، إي، جي، بي، تي، ڤي، زي"],
+          ["/e/", "F L M N S X Z(UK)", "إف، إل، إم، إن، إس، إكس، زِد"],
+          ["/aɪ/", "I Y", "آي، واي"],
+          ["/oʊ/", "O", "أو"],
+          ["/uː/", "Q U W", "كيو، يو، دَبل يو"],
+          ["/ɑːr/", "R", "آر"]
+        ],
+        "examples": [
+          { "en": "A, H, J, K.", "ar": "مجموعة /eɪ/" },
+          { "en": "B, C, D, E, G, P, T, V.", "ar": "مجموعة /iː/" },
+          { "en": "F, L, M, N, S, X.", "ar": "مجموعة /e/" },
+          { "en": "I, Y. O. Q, U, W. R.", "ar": "باقي المجموعات" }
+        ],
+        "tip": "حرف `Z` يُنطق «زي» في أمريكا و«زِد» في بريطانيا. الاثنان صحيحان."
+      },
+      {
+        "title": "الحروف المتحركة (Vowels)",
+        "body": "في الإنجليزية 5 حروف متحركة: `A E I O U`، وباقي الحروف ساكنة (consonants).\n\nالحروف المتحركة تشبه **الحركات** في العربية (الفتحة والضمة والكسرة)، لكنها تُكتب داخل الكلمة كحروف كاملة. لذلك لا يمكن أن تُكتب كلمة إنجليزية دون حرف متحرك تقريبًا: `cat` ، `bed` ، `sit` ، `hot` ، `cup`.\n\nسنحتاج هذه المعلومة في الدرس الخامس عند تعلّم `a` و `an`.",
+        "examples": [
+          { "en": "A, E, I, O, U.", "ar": "الحروف المتحركة الخمسة" },
+          { "en": "cat, bed, sit, hot, cup", "ar": "قطة، سرير، يجلس، حار، كوب" }
+        ]
+      },
+      {
+        "title": "كيف تتهجّى اسمك؟",
+        "body": "في الفنادق والمطارات والهاتف، يسألك الناس كثيرًا: `How do you spell your name?` (كيف تتهجّى اسمك؟) أو `Can you spell that, please?`\n\nأجب بأسماء الحروف واحدًا واحدًا. إذا تكرر حرف مرتين متتاليتين نقول `double`: في `Youssef` نقول: Y, O, U, double S, E, F.",
+        "examples": [
+          { "en": "How do you spell your name?", "ar": "كيف تتهجّى اسمك؟" },
+          { "en": "It's A, H, M, E, D. Ahmed.", "ar": "إنه A, H, M, E, D. أحمد." },
+          { "en": "Y, O, U, double S, E, F.", "ar": "يوسف: الحرف S مكرر مرتين." },
+          { "en": "Can you spell that, please?", "ar": "هل يمكنك تهجئة ذلك من فضلك؟" }
+        ],
+        "tip": "الأسماء العربية يمكن كتابتها بأكثر من طريقة (`Mohamed` و `Muhammad` و `Mohammed`)، لذلك يسألك الناس عن التهجئة دائمًا. احفظ تهجئة اسمك كما هي في جواز سفرك."
+      },
+      {
+        "title": "البريد الإلكتروني: at و dot",
+        "body": "عند قول بريدك الإلكتروني:\n• `@` نقول `at`\n• `.` نقول `dot`\n• `_` نقول `underscore`\n• `-` نقول `dash` أو `hyphen`\n\nمثال: `sara.ali@mail.com` نقولها: sara dot ali at mail dot com.",
+        "examples": [
+          { "en": "What's your email address?", "ar": "ما بريدك الإلكتروني؟" },
+          { "en": "It's sara dot ali at mail dot com.", "ar": "إنه sara.ali@mail.com" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "E أم I؟ الخطأ الأشهر",
+      "sound": "/iː/ ≠ /aɪ/",
+      "body": "اسم الحرف `E` يُنطق «إي» (مثل ياء ممدودة)، أما اسم الحرف `I` فيُنطق «آي». كثير من المبتدئين يعكسونهما لأن شكل `I` يشبه «ي».\n\nتذكّر: `I` تعني أيضًا «أنا» وتُنطق «آي».",
+      "examples": [
+        { "en": "E. E. E.", "ar": "إي" },
+        { "en": "I. I. I.", "ar": "آي" },
+        { "en": "E, I. E, I.", "ar": "قارن بينهما" }
+      ]
+    },
+    {
+      "title": "G و J",
+      "sound": "/dʒiː/ ≠ /dʒeɪ/",
+      "body": "الحرفان يبدآن بصوت «ج»: `G` تُنطق «جي» و `J` تُنطق «جيه». الفرق في الحركة الأخيرة فقط. اربطها بالمجموعات: `G` مع `B C D` و `J` مع `A H K`.",
+      "examples": [
+        { "en": "G. J. G. J.", "ar": "جي، جيه" },
+        { "en": "B, C, D, G. A, H, J, K.", "ar": "كل حرف مع مجموعته" }
+      ]
+    },
+    {
+      "title": "V ليس F",
+      "sound": "/v/",
+      "body": "صوت `V` غير موجود في العربية. هو مثل `F` تمامًا (الأسنان العلوية على الشفة السفلى)، لكن مع **اهتزاز الحلق**. ضع يدك على حلقك: مع `V` تشعر بالاهتزاز، ومع `F` لا.\n\nوكذلك `P` مثل `B` ولكن دون اهتزاز ومع دفعة هواء، كما تعلمنا في الدرس الأول.",
+      "examples": [
+        { "en": "F, V. F, V.", "ar": "إف، ڤي" },
+        { "en": "very, van, five", "ar": "جدًا، شاحنة صغيرة، خمسة" },
+        { "en": "P, B. P, B.", "ar": "بي (بهواء)، بي (باهتزاز)" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "my name is sara.",
+      "right": "My name is Sara.",
+      "why": "بداية الجملة والأسماء تُكتب بحرف كبير. العربية ليس فيها حروف كبيرة، لذلك ننسى هذا كثيرًا."
+    },
+    {
+      "wrong": "i am from egypt.",
+      "right": "I am from Egypt.",
+      "why": "الضمير `I` يُكتب كبيرًا **دائمًا**، حتى في منتصف الجملة. وأسماء البلدان تبدأ بحرف كبير."
+    },
+    {
+      "wrong": "Ahmed: A, H, M, I, D",
+      "right": "Ahmed: A, H, M, E, D",
+      "why": "صوت «إي» في اسم الحرف `E` وليس `I`. راجع تمرين النطق."
+    },
+    {
+      "wrong": "Youssef: Y, O, U, S, S, E, F",
+      "right": "Youssef: Y, O, U, double S, E, F",
+      "why": "الطريقة الأوضح والأكثر طبيعية عند تكرار الحرف هي `double S`. والطريقة الأولى ليست خطأ كبيرًا، لكنها أقل وضوحًا."
+    }
+  ],
+  "vocabulary": [
+    { "word": "letter", "ipa": "/ˈletər/", "ar": "حرف", "pos": "noun", "emoji": "🔤", "example": { "en": "A is the first letter.", "ar": "A هو الحرف الأول." } },
+    { "word": "alphabet", "ipa": "/ˈælfəbet/", "ar": "الأبجدية", "pos": "noun", "emoji": "🔡", "example": { "en": "The English alphabet has 26 letters.", "ar": "الأبجدية الإنجليزية فيها 26 حرفًا." } },
+    { "word": "spell", "ipa": "/spel/", "ar": "يتهجّى", "pos": "verb", "emoji": "🗣️", "example": { "en": "How do you spell your name?", "ar": "كيف تتهجّى اسمك؟" } },
+    { "word": "word", "ipa": "/wɜːrd/", "ar": "كلمة", "pos": "noun", "emoji": "📝", "example": { "en": "This word is new.", "ar": "هذه الكلمة جديدة." } },
+    { "word": "capital letter", "ipa": "/ˈkæpɪtl ˈletər/", "ar": "حرف كبير", "pos": "noun", "emoji": "🅰️", "example": { "en": "Names start with a capital letter.", "ar": "الأسماء تبدأ بحرف كبير." } },
+    { "word": "vowel", "ipa": "/ˈvaʊəl/", "ar": "حرف متحرك", "pos": "noun", "emoji": "🎵", "example": { "en": "A, E, I, O and U are vowels.", "ar": "A وE وI وO وU حروف متحركة." } },
+    { "word": "double", "ipa": "/ˈdʌbl/", "ar": "مزدوج / مكرر مرتين", "pos": "adj", "emoji": "✌️", "example": { "en": "Anna has a double N.", "ar": "اسم Anna فيه حرف N مكرر." } },
+    { "word": "again", "ipa": "/əˈɡen/", "ar": "مرة أخرى", "pos": "adv", "emoji": "🔁", "example": { "en": "Say it again, please.", "ar": "قلها مرة أخرى من فضلك." } },
+    { "word": "email address", "ipa": "/ˈiːmeɪl əˈdres/", "ar": "عنوان البريد الإلكتروني", "pos": "noun", "emoji": "📧", "example": { "en": "What's your email address?", "ar": "ما عنوان بريدك الإلكتروني؟" } },
+    { "word": "first name", "ipa": "/ˈfɜːrst neɪm/", "ar": "الاسم الأول", "pos": "noun", "emoji": "🪪", "example": { "en": "My first name is Nadia.", "ar": "اسمي الأول نادية." } },
+    { "word": "last name", "ipa": "/ˈlæst neɪm/", "ar": "اسم العائلة", "pos": "noun", "emoji": "👨‍👩‍👧", "example": { "en": "My last name is Haddad.", "ar": "اسم عائلتي حدّاد." } }
+  ],
+  "listening": {
+    "title": "At the language school",
+    "intro": "نادية تسجّل في مدرسة لغات. موظف الاستقبال يسألها عن اسمها وبريدها. استمع وركّز على **التهجئة**.",
+    "lines": [
+      { "speaker": "Receptionist", "en": "Good morning! What's your first name, please?", "ar": "صباح الخير! ما اسمك الأول من فضلك؟" },
+      { "speaker": "Nadia", "en": "Nadia.", "ar": "نادية." },
+      { "speaker": "Receptionist", "en": "How do you spell that?", "ar": "كيف تتهجّينه؟" },
+      { "speaker": "Nadia", "en": "N, A, D, I, A.", "ar": "N, A, D, I, A." },
+      { "speaker": "Receptionist", "en": "Thank you. And your last name?", "ar": "شكرًا. واسم عائلتك؟" },
+      { "speaker": "Nadia", "en": "Haddad. H, A, double D, A, D.", "ar": "حدّاد. H, A, D مكررة, A, D." },
+      { "speaker": "Receptionist", "en": "Great. What's your email address?", "ar": "ممتاز. ما بريدك الإلكتروني؟" },
+      { "speaker": "Nadia", "en": "It's nadia dot h at mail dot com.", "ar": "إنه nadia.h@mail.com" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is Nadia's last name?", "options": ["Hadad", "Haddad", "Hadded", "Hadid"], "answer": 1, "explanation": "قالت: `H, A, double D, A, D` أي `Haddad`." },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is Nadia's email address?", "options": ["nadia@mail.com", "nadia.h@mail.com", "h.nadia@mail.com", "nadia_h@mail.com"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "When is this conversation?", "options": ["In the morning", "In the evening", "At night", "In the afternoon"], "answer": 0, "explanation": "الموظف قال `Good morning!`." }
+    ]
+  },
+  "reading": {
+    "title": "The English alphabet",
+    "intro": "نص قصير عن الأبجدية. اقرأه بصوت عالٍ، ولاحظ الحروف الكبيرة في بداية الجمل والأسماء.",
+    "paragraphs": [
+      { "en": "The English alphabet has 26 letters. Five letters are vowels: A, E, I, O and U.", "ar": "الأبجدية الإنجليزية فيها 26 حرفًا. خمسة حروف منها متحركة: A وE وI وO وU." },
+      { "en": "English is written from left to right. Arabic is written from right to left.", "ar": "الإنجليزية تُكتب من اليسار إلى اليمين. والعربية تُكتب من اليمين إلى اليسار." },
+      { "en": "Names of people, cities and countries start with a capital letter: Omar, Dubai, Kuwait.", "ar": "أسماء الأشخاص والمدن والبلدان تبدأ بحرف كبير: Omar وDubai وKuwait." },
+      { "en": "The word 'I' is always a capital letter.", "ar": "كلمة I (أنا) تُكتب دائمًا بحرف كبير." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "How many letters are in the English alphabet?", "options": ["28", "26", "25", "24"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "How many vowels are there?", "options": ["Three", "Four", "Five", "Six"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Which word always has a capital letter?", "options": ["you", "I", "my", "name"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب بصوت عالٍ ثم قارن بالنموذج. غيّر الإجابة النموذجية لتناسب اسمك أنت.",
+    "prompts": [
+      { "question": { "en": "What's your first name?", "ar": "ما اسمك الأول؟" }, "model": { "en": "My first name is Khalid.", "ar": "اسمي الأول خالد." } },
+      { "question": { "en": "How do you spell that?", "ar": "كيف تتهجّاه؟" }, "model": { "en": "K, H, A, L, I, D.", "ar": "K, H, A, L, I, D." } },
+      { "question": { "en": "What's your last name?", "ar": "ما اسم عائلتك؟" }, "model": { "en": "My last name is Mansour. M, A, N, S, O, U, R.", "ar": "اسم عائلتي منصور. M, A, N, S, O, U, R." } },
+      { "question": { "en": "Say the vowels, please.", "ar": "قل الحروف المتحركة من فضلك." }, "model": { "en": "A, E, I, O, U.", "ar": "A, E, I, O, U." } }
+    ],
+    "phrases": [
+      { "en": "How do you spell that?", "ar": "كيف تتهجّى ذلك؟" },
+      { "en": "Can you say that again, please?", "ar": "هل يمكنك قولها مرة أخرى من فضلك؟" },
+      { "en": "Is that with a B or a P?", "ar": "هل هي بحرف B أم P؟" },
+      { "en": "What does this word mean?", "ar": "ماذا تعني هذه الكلمة؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد الحروف مع الصوت كأنك تغني. ابدأ بالسرعة البطيئة 🐢، ثم بالسرعة العادية. كرّر كل سطر 5 مرات، ثم سجّل صوتك وقارن.\n\nانتبه بشكل خاص إلى: `E` و `I`، و `G` و `J`، و `V`.",
+    "lines": [
+      { "en": "A, B, C, D, E, F, G.", "ar": "A إلى G" },
+      { "en": "H, I, J, K, L, M, N, O, P.", "ar": "H إلى P" },
+      { "en": "Q, R, S, T, U, V, W, X, Y, Z.", "ar": "Q إلى Z" },
+      { "en": "How do you spell your name?", "ar": "كيف تتهجّى اسمك؟" }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **3 إلى 5 جمل**: اسمك الأول، اسم عائلتك، وتهجئتهما، وبلدك. انتبه للحروف الكبيرة!\n\nمثال على التهجئة: `My first name is Omar: O, M, A, R.`",
+    "model": [
+      { "en": "My first name is Huda: H, U, D, A.", "ar": "اسمي الأول هدى: H, U, D, A." },
+      { "en": "My last name is Saleh: S, A, L, E, H.", "ar": "اسم عائلتي صالح: S, A, L, E, H." },
+      { "en": "I'm from Kuwait.", "ar": "أنا من الكويت." },
+      { "en": "My email is huda dot saleh at mail dot com.", "ar": "بريدي الإلكتروني huda.saleh@mail.com" }
+    ],
+    "checklist": [
+      "بدأت كل جملة بحرف كبير.",
+      "كتبت `I` كبيرة دائمًا.",
+      "الأسماء والبلدان تبدأ بحرف كبير.",
+      "فصلت الحروف في التهجئة بفواصل: `O, M, A, R`."
+    ],
+    "minSentences": 3
+  },
+  "practice": [
+    { "id": "p1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "كم حرفًا في الأبجدية الإنجليزية؟", "options": ["24", "26", "28", "30"], "answer": 1 },
+    { "id": "p2", "type": "mcq", "prompt": "استمع واختر الحرف", "question": "🔊 أي حرف سمعت؟", "audioText": "The letter E.", "options": ["I", "E", "A", "Y"], "answer": 1 },
+    { "id": "p3", "type": "mcq", "prompt": "استمع واختر الحرف", "question": "🔊 أي حرف سمعت؟", "audioText": "The letter J.", "options": ["G", "J", "Y", "H"], "answer": 1 },
+    { "id": "p4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "أي مجموعة كلها حروف متحركة؟", "options": ["A, B, C", "A, E, I, O, U", "B, D, F, G", "W, X, Y, Z"], "answer": 1 },
+    { "id": "p5", "type": "match", "prompt": "صِل الحرف الكبير بالصغير", "pairs": [
+      { "left": "G", "right": "g" },
+      { "left": "Q", "right": "q" },
+      { "left": "R", "right": "r" },
+      { "left": "D", "right": "d" },
+      { "left": "B", "right": "b" }
+    ] },
+    { "id": "p6", "type": "mcq", "prompt": "أي جملة مكتوبة بشكل صحيح؟", "question": "اختر الكتابة الصحيحة:", "options": ["my name is ali.", "My name is ali.", "My name is Ali.", "my Name Is Ali."], "answer": 2 },
+    { "id": "p7", "type": "fill", "prompt": "أكمل السؤال", "sentence": "How do you ___ your name?", "answers": ["spell"], "bank": ["spell", "say", "name"], "translation": "كيف تتهجّى اسمك؟" },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Can you spell that, please?", "translation": "هل يمكنك تهجئة ذلك من فضلك؟" },
+    { "id": "p9", "type": "mcq", "prompt": "كيف تتهجّى Anna؟", "question": "Anna:", "options": ["A, N, A", "A, double N, A", "E, N, N, E", "A, M, M, A"], "answer": 1 },
+    { "id": "p10", "type": "fill", "prompt": "كيف تقول @ ؟", "sentence": "omar ___ mail dot com", "answers": ["at"], "bank": ["at", "dot", "in"], "translation": "omar@mail.com" }
+  ],
+  "test": [
+    { "id": "t1", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 أي حرف سمعت؟", "audioText": "The letter G.", "options": ["J", "G", "Z", "C"], "answer": 1 },
+    { "id": "t2", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 أي حرف سمعت؟", "audioText": "The letter I.", "options": ["E", "A", "I", "Y"], "answer": 2 },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الإجابة", "question": "أي حرف يأتي بعد M؟", "options": ["L", "N", "O", "P"], "answer": 1 },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الكتابة الصحيحة", "question": "اختر الجملة الصحيحة:", "options": ["i'm from qatar.", "I'm from Qatar.", "I'm From qatar.", "i'm From Qatar."], "answer": 1 },
+    { "id": "t5", "type": "match", "prompt": "صِل الرمز بطريقة قوله", "pairs": [
+      { "left": "@", "right": "at" },
+      { "left": ".", "right": "dot" },
+      { "left": "LL", "right": "double L" }
+    ] },
+    { "id": "t6", "type": "fill", "prompt": "أكمل", "sentence": "A, E, I, O and U are ___.", "answers": ["vowels"], "bank": ["vowels", "names", "words"], "translation": "A وE وI وO وU حروف متحركة." },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "How do you spell your name?", "translation": "كيف تتهجّى اسمك؟" },
+    { "id": "t8", "type": "mcq", "prompt": "استمع واختر الاسم", "question": "🔊 أي اسم سمعت؟", "audioText": "S, A, M, I, R.", "options": ["Samer", "Samir", "Samar", "Sameer"], "answer": 1 }
+  ],
+  "summary": {
+    "points": [
+      "الأبجدية الإنجليزية 26 حرفًا، وتُكتب من اليسار إلى اليمين.",
+      "الحروف المتحركة: `A E I O U`.",
+      "الحرف الكبير في: بداية الجملة، الأسماء، الأماكن، و `I` دائمًا.",
+      "احفظ الحروف في مجموعات الصوت: `A H J K` و `B C D E G P T V`…",
+      "انتبه: `E` «إي» و `I` «آي»، و `G` «جي» و `J` «جيه».",
+      "للتهجئة: `How do you spell that?` ونقول `double` للحرف المكرر، و `at` و `dot` في البريد."
+    ],
+    "phrases": [
+      { "en": "How do you spell your name?", "ar": "كيف تتهجّى اسمك؟" },
+      { "en": "It's A, H, M, E, D.", "ar": "إنه A, H, M, E, D." },
+      { "en": "Can you say that again, please?", "ar": "هل يمكنك قولها مرة أخرى؟" },
+      { "en": "What's your email address?", "ar": "ما بريدك الإلكتروني؟" }
+    ]
+  }
+}

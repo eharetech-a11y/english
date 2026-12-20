@@ -1,0 +1,278 @@
+{
+  "slug": "hello-and-introductions",
+  "level": "a0-a1",
+  "unit": "first-steps",
+  "order": 1,
+  "title": { "en": "Hello! Introducing Yourself", "ar": "مرحبًا! التحية والتعريف بالنفس" },
+  "description": "أول درس لك: كيف تُلقي التحية، وتقول اسمك ومن أين أنت، وتسأل الآخرين عن أسمائهم بجمل بسيطة وصحيحة.",
+  "explanationLang": "ar",
+  "minutes": 45,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تُلقي التحية حسب وقت اليوم: `Good morning` و `Good evening`.",
+    "تقول اسمك: `My name is…` أو `I'm…`.",
+    "تقول من أين أنت: `I'm from…`.",
+    "تسأل: `What's your name?` و `Where are you from?`.",
+    "تستخدم 4 عبارات للنجاة عندما لا تفهم."
+  ],
+  "grammar": {
+    "intro": "أهلًا بك في أول درس! 🎉\n\nفي الإنجليزية، أول ما تحتاجه هو أن **تُلقي التحية** و**تعرّف بنفسك**. سنتعلم اليوم جملًا قصيرة جدًا، لكنك ستستخدمها كل يوم.\n\nلا تقلق من القواعد الآن: احفظ الجمل كما هي، وكرّرها بصوت عالٍ. اضغط على أي كلمة إنجليزية مثل `Hello` لتسمع نطقها.",
+    "steps": [
+      {
+        "title": "التحية: Hello و Hi",
+        "body": "أسهل طريقة لإلقاء التحية هي `Hello` (مرحبًا). وهناك كلمة أقصر وأكثر ودّية هي `Hi`، نستخدمها مع الأصدقاء والزملاء.\n\nوعند المغادرة نقول `Goodbye` أو باختصار `Bye`. ومع الأصدقاء نقول أيضًا `See you!` (أراك لاحقًا).",
+        "examples": [
+          { "en": "Hello!", "ar": "مرحبًا!", "note": "تصلح في كل المواقف." },
+          { "en": "Hi, Sara!", "ar": "أهلًا يا سارة!", "note": "ودّية وغير رسمية." },
+          { "en": "Goodbye, Mr. Ali.", "ar": "مع السلامة يا أستاذ علي.", "note": "رسمية أكثر." },
+          { "en": "Bye! See you tomorrow.", "ar": "مع السلامة! أراك غدًا." }
+        ],
+        "tip": "في الإنجليزية لا نكرّر التحية مثل «السلام عليكم / وعليكم السلام». إذا قال لك أحد `Hello` فقط ردّ بـ `Hello` أو `Hi`."
+      },
+      {
+        "title": "التحية حسب وقت اليوم",
+        "body": "مثل «صباح الخير» و«مساء الخير» في العربية، تتغير التحية في الإنجليزية حسب الوقت:\n\n**انتبه:** `Good night` ليست تحية عند اللقاء! نقولها فقط عند **المغادرة ليلًا** أو **قبل النوم** (تصبح على خير).",
+        "table": [
+          ["Greeting", "الوقت", "المعنى"],
+          ["Good morning", "من الصباح حتى 12 ظهرًا", "صباح الخير"],
+          ["Good afternoon", "من 12 ظهرًا حتى 6 مساءً تقريبًا", "طاب يومك / مساء الخير"],
+          ["Good evening", "من 6 مساءً تقريبًا", "مساء الخير"],
+          ["Good night", "عند المغادرة ليلًا أو قبل النوم", "تصبح على خير"]
+        ],
+        "examples": [
+          { "en": "Good morning, everyone!", "ar": "صباح الخير للجميع!" },
+          { "en": "Good evening. Welcome!", "ar": "مساء الخير. أهلًا بك!" },
+          { "en": "Good night, Mom.", "ar": "تصبحين على خير يا أمي." }
+        ]
+      },
+      {
+        "title": "قل اسمك: My name is… / I'm…",
+        "body": "لتقول اسمك عندك طريقتان صحيحتان:\n\n**1.** `My name is` + اسمك ← «اسمي…»\n**2.** `I'm` + اسمك ← «أنا…»\n\n`I'm` هي اختصار `I am`. المتحدثون يستخدمون الاختصار أكثر في الكلام اليومي.\n\nولتسأل شخصًا عن اسمه: `What's your name?` (ما اسمك؟). و `What's` اختصار `What is`.",
+        "examples": [
+          { "en": "My name is Ahmed.", "ar": "اسمي أحمد." },
+          { "en": "I'm Fatima.", "ar": "أنا فاطمة." },
+          { "en": "What's your name?", "ar": "ما اسمك؟" },
+          { "en": "My name's Youssef.", "ar": "اسمي يوسف.", "note": "`name's` اختصار `name is` في الكلام السريع." }
+        ],
+        "tip": "في العربية نقول «اسمي أحمد» دون فعل. أما في الإنجليزية فلا بد من `is`: قل `My name is Ahmed`، ولا تقل `My name Ahmed`."
+      },
+      {
+        "title": "من أين أنت؟ I'm from…",
+        "body": "لتقول بلدك أو مدينتك استخدم: `I'm from` + اسم البلد أو المدينة.\n\nوالسؤال هو: `Where are you from?` (من أين أنت؟).\n\nأسماء البلدان والمدن تبدأ دائمًا **بحرف كبير** في الكتابة: `Egypt` و `Morocco` و `Riyadh`.",
+        "examples": [
+          { "en": "Where are you from?", "ar": "من أين أنت؟" },
+          { "en": "I'm from Egypt.", "ar": "أنا من مصر." },
+          { "en": "I'm from Casablanca, in Morocco.", "ar": "أنا من الدار البيضاء، في المغرب." },
+          { "en": "I'm from Saudi Arabia.", "ar": "أنا من السعودية." }
+        ]
+      },
+      {
+        "title": "تشرّفنا! و كيف حالك؟",
+        "body": "عندما تقابل شخصًا **لأول مرة** تقول: `Nice to meet you.` (تشرّفت بمعرفتك). والرد: `Nice to meet you too.` (وأنا أيضًا).\n\nولتسأل عن الحال: `How are you?` والإجابات الشائعة:\n• `I'm fine, thank you.` (بخير، شكرًا)\n• `I'm good, thanks.` (بخير، شكرًا: أكثر شيوعًا في الكلام اليومي)\n• `Not bad.` (لست سيئًا)\n\nثم ارجع السؤال بـ `And you?` (وأنت؟).",
+        "examples": [
+          { "en": "Nice to meet you.", "ar": "تشرّفت بمعرفتك." },
+          { "en": "Nice to meet you too.", "ar": "وأنا أيضًا تشرّفت بمعرفتك." },
+          { "en": "How are you?", "ar": "كيف حالك؟" },
+          { "en": "I'm good, thanks. And you?", "ar": "بخير، شكرًا. وأنت؟" }
+        ],
+        "tip": "`How are you?` ليس سؤالًا حقيقيًا عن صحتك غالبًا، بل تحية. أجب بإجابة قصيرة وإيجابية."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "صوت P ليس B",
+      "sound": "/p/",
+      "body": "العربية لا تحتوي على صوت `P`، لذلك يقول كثيرون `blease` بدل `please`.\n\n**الحل:** أغلق شفتيك، ثم افتحهما مع **دفعة هواء** قوية دون أن يهتز حلقك. ضع يدك أمام فمك: مع `P` تشعر بالهواء، ومع `B` لا تشعر به تقريبًا.",
+      "examples": [
+        { "en": "please", "ar": "من فضلك" },
+        { "en": "pen / Ben", "ar": "قلم / اسم بن", "note": "قارن بين الكلمتين." },
+        { "en": "Nice to meet you, Peter.", "ar": "تشرّفت بمعرفتك يا بيتر." }
+      ]
+    },
+    {
+      "title": "TH في thank you مثل حرف «ث»",
+      "sound": "/θ/",
+      "body": "الخبر الجيد: هذا الصوت موجود في العربية! إنه حرف **«ث»** كما في «ثلاثة». في بعض اللهجات يُنطق «ث» تاءً أو سينًا، فيقول البعض `tank you` أو `sank you`.\n\nأخرج طرف لسانك قليلًا بين أسنانك وقل «ث».",
+      "examples": [
+        { "en": "thank you", "ar": "شكرًا لك" },
+        { "en": "thanks", "ar": "شكرًا" }
+      ]
+    },
+    {
+      "title": "الربط بين الكلمات: meet you",
+      "body": "في الكلام الطبيعي تلتصق الكلمات ببعضها. `meet you` تُنطق تقريبًا «ميتشو»، و `Nice to meet you` تبدو كأنها كلمة واحدة: «نايس-تو-ميتشو».\n\nاستمع بالسرعة البطيئة ثم بالسرعة العادية، ولاحظ الفرق.",
+      "examples": [
+        { "en": "Nice to meet you.", "ar": "تشرّفت بمعرفتك." },
+        { "en": "What's your name?", "ar": "ما اسمك؟", "note": "تُنطق تقريبًا «واتس-يور-نيم»." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "My name Ahmed.",
+      "right": "My name is Ahmed.",
+      "why": "في العربية لا نستخدم فعلًا في «اسمي أحمد»، لكن في الإنجليزية يجب أن تضع `is` بين `My name` والاسم."
+    },
+    {
+      "wrong": "I from Egypt.",
+      "right": "I'm from Egypt.",
+      "why": "لا تحذف `am`. قل `I am` أو اختصارها `I'm`."
+    },
+    {
+      "wrong": "Good night! (عند الوصول مساءً)",
+      "right": "Good evening!",
+      "why": "`Good night` للوداع ليلًا أو قبل النوم فقط. عند اللقاء مساءً قل `Good evening`."
+    },
+    {
+      "wrong": "What your name?",
+      "right": "What's your name?",
+      "why": "السؤال يحتاج `is`: `What is your name?` واختصارها `What's`."
+    },
+    {
+      "wrong": "Where you are from?",
+      "right": "Where are you from?",
+      "why": "في السؤال يأتي الفعل `are` قبل `you`. وسنشرح هذا بالتفصيل في درس فعل الكينونة."
+    }
+  ],
+  "vocabulary": [
+    { "word": "hello", "ipa": "/həˈloʊ/", "ar": "مرحبًا", "pos": "interj", "emoji": "👋", "example": { "en": "Hello, I'm Sara.", "ar": "مرحبًا، أنا سارة." } },
+    { "word": "goodbye", "ipa": "/ɡʊdˈbaɪ/", "ar": "مع السلامة", "pos": "interj", "emoji": "🚪", "example": { "en": "Goodbye, see you tomorrow!", "ar": "مع السلامة، أراك غدًا!" } },
+    { "word": "name", "ipa": "/neɪm/", "ar": "اسم", "pos": "noun", "emoji": "🏷️", "example": { "en": "My name is Omar.", "ar": "اسمي عمر." } },
+    { "word": "morning", "ipa": "/ˈmɔːrnɪŋ/", "ar": "صباح", "pos": "noun", "emoji": "🌅", "example": { "en": "Good morning, teacher!", "ar": "صباح الخير يا أستاذ!" } },
+    { "word": "evening", "ipa": "/ˈiːvnɪŋ/", "ar": "مساء", "pos": "noun", "emoji": "🌆", "example": { "en": "Good evening, everyone.", "ar": "مساء الخير للجميع." } },
+    { "word": "friend", "ipa": "/frend/", "ar": "صديق", "pos": "noun", "emoji": "🤝", "example": { "en": "This is my friend, Lina.", "ar": "هذه صديقتي لينا." } },
+    { "word": "teacher", "ipa": "/ˈtiːtʃər/", "ar": "معلّم / أستاذ", "pos": "noun", "emoji": "👩‍🏫", "example": { "en": "Our teacher is from London.", "ar": "معلّمنا من لندن." } },
+    { "word": "student", "ipa": "/ˈstuːdnt/", "ar": "طالب", "pos": "noun", "emoji": "🎒", "example": { "en": "I'm a student.", "ar": "أنا طالب." } },
+    { "word": "country", "ipa": "/ˈkʌntri/", "ar": "بلد / دولة", "pos": "noun", "emoji": "🗺️", "example": { "en": "Morocco is a beautiful country.", "ar": "المغرب بلد جميل." } },
+    { "word": "thank you", "ipa": "/ˈθæŋk juː/", "ar": "شكرًا لك", "pos": "phrase", "emoji": "🙏", "example": { "en": "Thank you very much!", "ar": "شكرًا جزيلًا!" } },
+    { "word": "please", "ipa": "/pliːz/", "ar": "من فضلك", "pos": "adv", "emoji": "🙂", "example": { "en": "Slowly, please.", "ar": "ببطء، من فضلك." } },
+    { "word": "nice", "ipa": "/naɪs/", "ar": "لطيف / جميل", "pos": "adj", "emoji": "😊", "example": { "en": "Nice to meet you!", "ar": "تشرّفت بمعرفتك!" } }
+  ],
+  "listening": {
+    "title": "First day in class",
+    "intro": "سارة وعمر يلتقيان لأول مرة في درس اللغة الإنجليزية. استمع إلى الحوار، وحاول أن تفهم: **ما اسم كل منهما؟ ومن أين هو؟**",
+    "lines": [
+      { "speaker": "Sara", "en": "Hi! I'm Sara.", "ar": "أهلًا! أنا سارة." },
+      { "speaker": "Omar", "en": "Hello, Sara. My name is Omar.", "ar": "مرحبًا يا سارة. اسمي عمر." },
+      { "speaker": "Sara", "en": "Nice to meet you, Omar.", "ar": "تشرّفت بمعرفتك يا عمر." },
+      { "speaker": "Omar", "en": "Nice to meet you too. Where are you from?", "ar": "وأنا أيضًا. من أين أنتِ؟" },
+      { "speaker": "Sara", "en": "I'm from Jordan. And you?", "ar": "أنا من الأردن. وأنت؟" },
+      { "speaker": "Omar", "en": "I'm from Tunisia.", "ar": "أنا من تونس." },
+      { "speaker": "Sara", "en": "Oh, cool! How are you today?", "ar": "رائع! كيف حالك اليوم؟" },
+      { "speaker": "Omar", "en": "I'm good, thanks. A little nervous!", "ar": "بخير، شكرًا. متوتر قليلًا!" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where is Sara from?", "options": ["Tunisia", "Jordan", "Egypt", "Morocco"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where is Omar from?", "options": ["Tunisia", "Jordan", "Oman", "Iraq"], "answer": 0 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How is Omar today?", "options": ["He's sad.", "He's tired.", "He's good, but a little nervous.", "He's angry."], "answer": 2, "explanation": "قال عمر: `I'm good, thanks. A little nervous!` و `nervous` تعني متوتر." },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What does Sara say when she meets Omar?", "options": ["Good night.", "Goodbye.", "Nice to meet you.", "See you!"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "Hi, I'm Lina!",
+    "intro": "اقرأ النص بصوت عالٍ أولًا، ثم اضغط على كل فقرة لترى الترجمة إذا احتجت.",
+    "paragraphs": [
+      { "en": "Hi! My name is Lina. I'm from Amman, in Jordan.", "ar": "مرحبًا! اسمي لينا. أنا من عمّان، في الأردن." },
+      { "en": "I'm a student. My English teacher is Mr. Brown. He's from Canada.", "ar": "أنا طالبة. معلّم اللغة الإنجليزية عندي هو السيد براون. هو من كندا." },
+      { "en": "My best friend is Nour. She's from Lebanon. She's very nice.", "ar": "أعز صديقاتي هي نور. هي من لبنان. هي لطيفة جدًا." },
+      { "en": "In the morning, I say 'Good morning' to my teacher. In the evening, I say 'Good night' to my family.", "ar": "في الصباح أقول «صباح الخير» لمعلّمي. وفي المساء أقول «تصبحون على خير» لعائلتي." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Lina is from…", "options": ["Lebanon", "Canada", "Jordan", "Egypt"], "answer": 2 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Who is from Canada?", "options": ["Lina", "Nour", "Mr. Brown", "Lina's family"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Nour is Lina's…", "options": ["teacher", "best friend", "sister", "mother"], "answer": 1 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "When does Lina say 'Good night'?", "options": ["In the morning", "At school", "In the evening, to her family", "When she meets a friend"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن كل سؤال **بصوت عالٍ** قبل أن ترى الإجابة النموذجية. ثم سجّل صوتك وقارنه بالنموذج. لا بأس بالأخطاء، المهم أن تتكلم!",
+    "prompts": [
+      { "question": { "en": "What's your name?", "ar": "ما اسمك؟" }, "model": { "en": "My name is Karim. Nice to meet you!", "ar": "اسمي كريم. تشرّفت بمعرفتك!" } },
+      { "question": { "en": "Where are you from?", "ar": "من أين أنت؟" }, "model": { "en": "I'm from Algeria. I'm from Oran.", "ar": "أنا من الجزائر. أنا من وهران." } },
+      { "question": { "en": "How are you today?", "ar": "كيف حالك اليوم؟" }, "model": { "en": "I'm good, thanks. And you?", "ar": "بخير، شكرًا. وأنت؟" } },
+      { "question": { "en": "Are you a student or a teacher?", "ar": "هل أنت طالب أم معلّم؟" }, "model": { "en": "I'm a student.", "ar": "أنا طالب." } }
+    ],
+    "phrases": [
+      { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" },
+      { "en": "Sorry, I don't understand.", "ar": "آسف، لا أفهم." },
+      { "en": "Slowly, please.", "ar": "ببطء، من فضلك." },
+      { "en": "How do you say 'شكرًا' in English?", "ar": "كيف تقول «شكرًا» بالإنجليزية؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "**تمرين الظل** يعني أن تكرر بعد المتحدث مباشرة، كأنك ظلّه. الطريقة للمبتدئين:\n\n**1.** استمع إلى الجملة مرة واحدة.\n**2.** استمع بالسرعة البطيئة 🐢 وكرّر قطعة قطعة.\n**3.** تكلّم **مع** الصوت في الوقت نفسه.\n**4.** سجّل صوتك وقارنه بالأصل.\n\nكرّر كل جملة 5 مرات. ركّز على **النطق** لا على السرعة.",
+    "lines": [
+      { "en": "Hi! I'm Sara.", "ar": "أهلًا! أنا سارة." },
+      { "en": "Nice to meet you.", "ar": "تشرّفت بمعرفتك." },
+      { "en": "Where are you from?", "ar": "من أين أنت؟" },
+      { "en": "I'm good, thanks. And you?", "ar": "بخير، شكرًا. وأنت؟" }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **3 إلى 5 جمل** تعرّف فيها بنفسك. استخدم:\n`Hello` ، `My name is…` ، `I'm from…` ، `I'm a…` (student / teacher…)",
+    "model": [
+      { "en": "Hello! My name is Mariam.", "ar": "مرحبًا! اسمي مريم." },
+      { "en": "I'm from Rabat, in Morocco.", "ar": "أنا من الرباط، في المغرب." },
+      { "en": "I'm a student.", "ar": "أنا طالبة." },
+      { "en": "My teacher is Mr. Smith. He's from England.", "ar": "معلّمي هو السيد سميث. هو من إنجلترا." },
+      { "en": "Nice to meet you!", "ar": "تشرّفت بمعرفتكم!" }
+    ],
+    "checklist": [
+      "كل جملة تبدأ بحرف كبير وتنتهي بنقطة `.` أو علامة تعجب `!`.",
+      "كتبت `I` (أنا) دائمًا بحرف كبير.",
+      "استخدمت `is` أو `am` في كل جملة: `My name is…` و `I'm…`.",
+      "أسماء الأشخاص والبلدان تبدأ بحرف كبير: `Mariam` و `Morocco`."
+    ],
+    "minSentences": 3
+  },
+  "practice": [
+    { "id": "p1", "type": "mcq", "prompt": "اختر التحية المناسبة", "question": "الساعة 8 صباحًا وأنت تدخل الفصل. ماذا تقول؟", "options": ["Good night!", "Good morning!", "Good evening!", "Goodbye!"], "answer": 1 },
+    { "id": "p2", "type": "mcq", "prompt": "اختر الرد المناسب", "question": "Nice to meet you!", "options": ["Nice to meet you too.", "I'm from Egypt.", "Good night.", "My name is."], "answer": 0 },
+    { "id": "p3", "type": "fill", "prompt": "أكمل الجملة", "sentence": "My name ___ Hassan.", "answers": ["is"], "bank": ["is", "am", "are"], "translation": "اسمي حسن.", "explanation": "مع `My name` نستخدم `is`." },
+    { "id": "p4", "type": "fill", "prompt": "أكمل الجملة", "sentence": "I'm ___ Iraq.", "answers": ["from"], "bank": ["from", "in", "name"], "translation": "أنا من العراق." },
+    { "id": "p5", "type": "match", "prompt": "صِل كل عبارة بمعناها", "pairs": [
+      { "left": "Good morning", "right": "صباح الخير" },
+      { "left": "Goodbye", "right": "مع السلامة" },
+      { "left": "Thank you", "right": "شكرًا لك" },
+      { "left": "How are you?", "right": "كيف حالك؟" },
+      { "left": "Good night", "right": "تصبح على خير" }
+    ] },
+    { "id": "p6", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "What's your name?", "translation": "ما اسمك؟" },
+    { "id": "p7", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "Where are you from?", "translation": "من أين أنت؟" },
+    { "id": "p8", "type": "fill", "prompt": "أكمل السؤال", "sentence": "How ___ you?", "answers": ["are"], "bank": ["is", "are", "am"], "translation": "كيف حالك؟" },
+    { "id": "p9", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["I from Syria.", "I'm from Syria.", "I is from Syria.", "Me from Syria."], "answer": 1 },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "Nice to meet you too.", "translation": "وأنا أيضًا تشرّفت بمعرفتك." }
+  ],
+  "test": [
+    { "id": "t1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "صديقك يغادر بيتك الساعة 11 ليلًا. ماذا تقول؟", "options": ["Good morning!", "Good evening!", "Good night!", "Hello!"], "answer": 2 },
+    { "id": "t2", "type": "mcq", "prompt": "استمع واختر المعنى", "question": "🔊 ماذا سمعت؟", "audioText": "Where are you from?", "options": ["ما اسمك؟", "من أين أنت؟", "كيف حالك؟", "مع السلامة"], "answer": 1 },
+    { "id": "t3", "type": "fill", "prompt": "أكمل الجملة", "sentence": "___ name is Salma.", "answers": ["My"], "translation": "اسمي سلمى." },
+    { "id": "t4", "type": "fill", "prompt": "أكمل الحوار", "sentence": "A: How are you? B: I'm ___, thanks.", "answers": ["good", "fine"], "translation": "أ: كيف حالك؟ ب: أنا بخير، شكرًا." },
+    { "id": "t5", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "اختر الجملة الصحيحة:", "options": ["My name Ali.", "What your name?", "My name is Ali.", "I Ali."], "answer": 2 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "I'm from Saudi Arabia.", "translation": "أنا من السعودية." },
+    { "id": "t7", "type": "match", "prompt": "صِل السؤال بالإجابة", "pairs": [
+      { "left": "What's your name?", "right": "I'm Laila." },
+      { "left": "Where are you from?", "right": "I'm from Oman." },
+      { "left": "How are you?", "right": "I'm fine, thanks." }
+    ] },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "لم تفهم ما قاله المعلّم. ماذا تقول؟", "options": ["Nice to meet you.", "Can you repeat that, please?", "Good night.", "I'm from Egypt."], "answer": 1 }
+  ],
+  "summary": {
+    "points": [
+      "التحية: `Hello` / `Hi`، والوداع: `Goodbye` / `Bye`.",
+      "`Good morning` صباحًا، `Good afternoon` بعد الظهر، `Good evening` مساءً، و `Good night` للوداع ليلًا فقط.",
+      "قل اسمك: `My name is…` أو `I'm…`، ولا تحذف `is` أبدًا.",
+      "قل بلدك: `I'm from…`، واسأل: `Where are you from?`.",
+      "عند اللقاء الأول: `Nice to meet you` ← `Nice to meet you too`.",
+      "صوت `P` فيه دفعة هواء، وهو مختلف عن `B`."
+    ],
+    "phrases": [
+      { "en": "Hi! My name is Ahmed.", "ar": "أهلًا! اسمي أحمد." },
+      { "en": "I'm from Egypt.", "ar": "أنا من مصر." },
+      { "en": "Nice to meet you.", "ar": "تشرّفت بمعرفتك." },
+      { "en": "How are you? I'm good, thanks.", "ar": "كيف حالك؟ بخير، شكرًا." },
+      { "en": "Can you repeat that, please?", "ar": "هل يمكنك التكرار من فضلك؟" }
+    ]
+  }
+}

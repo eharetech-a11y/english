@@ -1,0 +1,246 @@
+{
+  "slug": "present-perfect-vs-past-simple",
+  "level": "b1",
+  "unit": "experiences",
+  "order": 1,
+  "title": { "en": "Present Perfect vs Past Simple", "ar": "المضارع التام مقابل الماضي البسيط" },
+  "description": "Learn when to say `I have been` and when to say `I went`: finished time vs. unfinished time, life experiences, and recent news.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Use the present perfect for life experiences: `Have you ever been to Japan?`",
+    "Use the past simple for finished times: `I went there in 2019.`",
+    "Choose the right tense with time expressions: `yesterday` vs `so far`.",
+    "Use `for` and `since` with the present perfect.",
+    "Tell a short story that starts in the present perfect and continues in the past simple."
+  ],
+  "grammar": {
+    "intro": "Both tenses talk about the past, so why does English need two?\n\nThe **past simple** looks at a **finished** time: the event is in a box labelled `yesterday`, `in 2019` or `last week`.\n\nThe **present perfect** connects the past to **now**: the time period is still open (`today`, `this year`, `in my life`), or the result matters now.",
+    "hint": "العربية تستخدم الماضي («ذهبتُ») في الحالتين، لذلك يخلط المتعلم العربي بينهما. اسأل نفسك: **هل الوقت انتهى ومحدد؟** ← ماضٍ بسيط. **هل الوقت مفتوح حتى الآن أو غير مذكور؟** ← مضارع تام.",
+    "steps": [
+      {
+        "title": "Form",
+        "body": "**Past simple:** verb + `-ed`, or the irregular past form (`went`, `saw`, `ate`).\n**Present perfect:** `have / has` + past participle (`been`, `seen`, `eaten`).\n\nIn questions we use `did` with the past simple and `have/has` with the present perfect.",
+        "hint": "التصريف الثالث للفعل (past participle) هو الذي يأتي بعد `have/has`. احفظ الأفعال الشاذة في ثلاثيات: `go – went – gone`.",
+        "table": [
+          ["", "Past simple", "Present perfect"],
+          ["+", "I visited Rome.", "I've visited Rome."],
+          ["–", "I didn't visit Rome.", "I haven't visited Rome."],
+          ["?", "Did you visit Rome?", "Have you visited Rome?"]
+        ],
+        "examples": [
+          { "en": "She went to Paris last summer.", "ar": "ذهبت إلى باريس الصيف الماضي." },
+          { "en": "She has been to Paris twice.", "ar": "لقد زارت باريس مرتين." }
+        ]
+      },
+      {
+        "title": "Life experiences: ever / never",
+        "body": "When **when** doesn't matter, only **whether** something happened in your life, use the present perfect. Your life is an unfinished time period.\n\nAs soon as you give a finished time or details of a specific event, switch to the past simple.",
+        "hint": "سؤال «هل سبق لك…؟» = `Have you ever…?` والإجابة الأولى بالمضارع التام، ثم تفاصيل القصة (متى؟ كيف؟) بالماضي البسيط.",
+        "examples": [
+          { "en": "Have you ever eaten sushi?", "ar": "هل سبق أن أكلت السوشي؟" },
+          { "en": "Yes, I have. I ate it in Dubai last year.", "ar": "نعم. أكلته في دبي العام الماضي.", "note": "Experience → present perfect. Specific event → past simple." },
+          { "en": "I've never seen snow.", "ar": "لم أرَ الثلج قط." }
+        ]
+      },
+      {
+        "title": "Finished vs unfinished time expressions",
+        "body": "Time expressions are your best clue.",
+        "hint": "الكلمات في العمود الأيسر تعني أن الوقت انتهى، والتي في العمود الأيمن تعني أنه مستمر حتى الآن.",
+        "table": [
+          ["Past simple (finished)", "Present perfect (up to now)"],
+          ["yesterday, last week", "today, this week (not over)"],
+          ["in 2020, two days ago", "so far, recently, lately"],
+          ["when I was a child", "ever, never, before"],
+          ["What time…? When…?", "already, yet, just"]
+        ],
+        "examples": [
+          { "en": "I called her yesterday.", "ar": "اتصلت بها أمس." },
+          { "en": "I've called her three times today.", "ar": "اتصلت بها ثلاث مرات اليوم.", "note": "Today isn't over, so more calls are possible." },
+          { "en": "When did you arrive?", "ar": "متى وصلت؟", "note": "Never `When have you arrived?`" }
+        ],
+        "tip": "A question with `When…?` almost always takes the past simple."
+      },
+      {
+        "title": "for and since",
+        "body": "With states that started in the past and continue now, use the present perfect with `for` (a period) or `since` (a starting point).",
+        "hint": "«أعيش هنا منذ خمس سنوات» لا تُترجم بالمضارع `I live here since…` بل بالمضارع التام: `I've lived here for five years`. هذا من أشهر أخطاء العرب في هذا المستوى.",
+        "examples": [
+          { "en": "I've lived in Amman for five years.", "ar": "أعيش في عمّان منذ خمس سنوات." },
+          { "en": "She's worked here since 2021.", "ar": "تعمل هنا منذ 2021." },
+          { "en": "How long have you known him?", "ar": "منذ متى تعرفه؟" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Contracted have / has",
+      "body": "In natural speech `have` and `has` are almost invisible: `I've`, `she's`, `we've`. Listen for the small /v/ or /z/ sound, because it's the only difference between `I've lived` and `I lived`.",
+      "hint": "استمع جيدًا للصوت الصغير /v/ في `I've`، فهو الفرق الوحيد أحيانًا بين الزمنين.",
+      "examples": [
+        { "en": "I lived there. I've lived there.", "ar": "عشت هناك. / عشت هناك (وما زلت)." },
+        { "en": "She's been to Spain.", "ar": "لقد زارت إسبانيا." }
+      ]
+    },
+    {
+      "title": "been: strong and weak",
+      "sound": "/bɪn/",
+      "body": "In American English `been` usually sounds like `bin` /bɪn/. In British English it can also be /biːn/. Both are correct.",
+      "examples": [
+        { "en": "Have you ever been to Egypt?", "ar": "هل سبق أن زرت مصر؟" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have visited London last year.",
+      "right": "I visited London last year.",
+      "why": "`last year` is a finished time, so use the past simple.",
+      "hint": "لا تجمع المضارع التام مع وقت منتهٍ محدد."
+    },
+    {
+      "wrong": "I live here since 2018.",
+      "right": "I've lived here since 2018.",
+      "why": "For a situation from the past until now, use the present perfect with `since/for`.",
+      "hint": "«منذ» مع حالة مستمرة ← `have lived` لا `live`."
+    },
+    {
+      "wrong": "When have you finished?",
+      "right": "When did you finish?",
+      "why": "`When` asks about a specific finished time."
+    },
+    {
+      "wrong": "Did you ever try Moroccan food?",
+      "right": "Have you ever tried Moroccan food?",
+      "why": "For life experiences, British English uses the present perfect. (American speakers sometimes use `Did you ever…?` informally.)"
+    }
+  ],
+  "vocabulary": [
+    { "word": "experience", "ipa": "/ɪkˈspɪriəns/", "ar": "تجربة / خبرة", "pos": "noun", "emoji": "🌍", "example": { "en": "It was an amazing experience.", "ar": "كانت تجربة مذهلة." } },
+    { "word": "abroad", "ipa": "/əˈbrɔːd/", "ar": "في الخارج", "pos": "adv", "emoji": "✈️", "example": { "en": "Have you ever lived abroad?", "ar": "هل سبق أن عشت في الخارج؟" } },
+    { "word": "achieve", "ipa": "/əˈtʃiːv/", "ar": "يحقّق", "pos": "verb", "emoji": "🏆", "example": { "en": "She has achieved a lot this year.", "ar": "لقد حققت الكثير هذا العام." } },
+    { "word": "so far", "ipa": "/soʊ fɑːr/", "ar": "حتى الآن", "pos": "phrase", "emoji": "📍", "example": { "en": "So far, I've read three books this month.", "ar": "حتى الآن قرأت ثلاثة كتب هذا الشهر." } },
+    { "word": "recently", "ipa": "/ˈriːsntli/", "ar": "مؤخرًا", "pos": "adv", "emoji": "🆕", "example": { "en": "Have you seen any good films recently?", "ar": "هل شاهدت أفلامًا جيدة مؤخرًا؟" } },
+    { "word": "get used to", "ipa": "/ɡet ˈjuːst tə/", "ar": "يعتاد على", "pos": "phrase", "emoji": "🔄", "example": { "en": "I've finally got used to the cold weather.", "ar": "اعتدت أخيرًا على الطقس البارد." } },
+    { "word": "homesick", "ipa": "/ˈhoʊmsɪk/", "ar": "مشتاق إلى الوطن", "pos": "adj", "emoji": "🏡", "example": { "en": "I felt homesick in my first month.", "ar": "شعرت بالحنين إلى الوطن في شهري الأول." } },
+    { "word": "challenge", "ipa": "/ˈtʃælɪndʒ/", "ar": "تحدٍّ", "pos": "noun", "emoji": "🧗", "example": { "en": "Learning a language is a big challenge.", "ar": "تعلّم لغة تحدٍّ كبير." } }
+  ],
+  "listening": {
+    "title": "A year in Canada",
+    "intro": "Hana is talking to her friend Adam about living abroad. Listen for which tense each speaker uses and why.",
+    "hint": "لاحظ: هناء تبدأ بالمضارع التام للتجربة العامة، ثم تنتقل للماضي البسيط عند ذكر تفاصيل محددة.",
+    "lines": [
+      { "speaker": "Adam", "en": "How long have you lived in Toronto now?", "ar": "منذ متى تعيشين في تورونتو الآن؟" },
+      { "speaker": "Hana", "en": "I've been here for just over a year.", "ar": "أنا هنا منذ أكثر من سنة بقليل." },
+      { "speaker": "Adam", "en": "Have you got used to the winters?", "ar": "هل اعتدتِ على الشتاء؟" },
+      { "speaker": "Hana", "en": "Not really! Last January was minus twenty-five. I didn't leave the house for a week.", "ar": "ليس تمامًا! يناير الماضي كانت الحرارة سالب 25. لم أغادر البيت لأسبوع." },
+      { "speaker": "Adam", "en": "Have you made many friends?", "ar": "هل كوّنت أصدقاء كثيرين؟" },
+      { "speaker": "Hana", "en": "Yes, I have. I met most of them at a language exchange in the spring.", "ar": "نعم. قابلت معظمهم في لقاء تبادل لغوي في الربيع." },
+      { "speaker": "Adam", "en": "And have you ever felt homesick?", "ar": "وهل شعرتِ بالحنين إلى الوطن؟" },
+      { "speaker": "Hana", "en": "Of course. I felt really homesick during Ramadan, but my neighbours invited me for iftar. It was lovely.", "ar": "بالطبع. شعرت بحنين شديد في رمضان، لكن جيراني دعوني للإفطار. كان ذلك جميلًا." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "Choose the correct answer.", "question": "How long has Hana lived in Toronto?", "options": ["Less than a year", "A little more than a year", "Two years", "Since last January"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "Choose the correct answer.", "question": "Where did she meet most of her friends?", "options": ["At work", "At a language exchange", "At university", "In her neighbourhood"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "Choose the correct answer.", "question": "Why does Hana say 'I didn't leave the house' and not 'I haven't left the house'?", "options": ["Because it's negative", "Because it happened at a finished time (last January)", "Because it's informal", "Both are wrong"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My language journey",
+    "intro": "Read the blog post. Notice how the writer moves between the two tenses.",
+    "paragraphs": [
+      { "en": "I've been learning English for three years. I started when I moved to a new job that required daily emails with clients abroad.", "ar": "أتعلم الإنجليزية منذ ثلاث سنوات. بدأت عندما انتقلت إلى وظيفة جديدة تتطلب إيميلات يومية مع عملاء في الخارج." },
+      { "en": "At first, it was very hard. I didn't understand phone calls, and I spent hours writing a single email.", "ar": "في البداية كان الأمر صعبًا جدًا. لم أكن أفهم المكالمات، وكنت أقضي ساعات في كتابة إيميل واحد." },
+      { "en": "Since then, I've improved a lot. I've read twelve graded readers, and I've had more than fifty lessons with an online tutor.", "ar": "منذ ذلك الحين تحسّنت كثيرًا. قرأت اثنتي عشرة قصة متدرجة، وأخذت أكثر من خمسين درسًا مع معلم عبر الإنترنت." },
+      { "en": "Last month, I gave my first presentation in English. I was nervous, but it went well. I've never felt so proud.", "ar": "الشهر الماضي قدّمت أول عرض تقديمي بالإنجليزية. كنت متوترًا، لكنه مرّ بشكل جيد. لم أشعر بهذا الفخر من قبل." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "According to the text…", "question": "Why did the writer start learning English?", "options": ["For travel", "For a new job", "For university", "For fun"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "According to the text…", "question": "Which sentence describes a finished event?", "options": ["I've read twelve graded readers.", "Last month, I gave my first presentation.", "I've improved a lot.", "I've been learning English for three years."], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "According to the text…", "question": "How did the writer feel after the presentation?", "options": ["Disappointed", "Bored", "Proud", "Angry"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–60 seconds. Start with the present perfect, then add details in the past simple.",
+    "hint": "ابدأ بجملة عامة بالمضارع التام، ثم أضف تفاصيل (متى؟ أين؟ ماذا حدث؟) بالماضي البسيط.",
+    "prompts": [
+      { "question": { "en": "Have you ever travelled abroad?", "ar": "هل سبق أن سافرت إلى الخارج؟" }, "model": { "en": "Yes, I have. I've been to Turkey twice. The last time, I went to Istanbul with my family and we took a boat trip on the Bosphorus.", "ar": "نعم. زرت تركيا مرتين. في المرة الأخيرة ذهبت إلى إسطنبول مع عائلتي وقمنا برحلة بالقارب في البوسفور." } },
+      { "question": { "en": "What's the best book you've read this year?", "ar": "ما أفضل كتاب قرأته هذا العام؟" }, "model": { "en": "I've read about six books this year. The best one was a novel I read in the summer. I finished it in two days!", "ar": "قرأت حوالي ستة كتب هذا العام. أفضلها رواية قرأتها في الصيف. أنهيتها في يومين!" } },
+      { "question": { "en": "How long have you studied English?", "ar": "منذ متى تدرس الإنجليزية؟" }, "model": { "en": "I've studied English since I was at school, but I started taking it seriously two years ago.", "ar": "أدرس الإنجليزية منذ أيام المدرسة، لكنني بدأت آخذها بجدية قبل سنتين." } }
+    ],
+    "phrases": [
+      { "en": "I've never done that before.", "ar": "لم أفعل ذلك من قبل." },
+      { "en": "That reminds me of the time I…", "ar": "هذا يذكّرني بالمرة التي…" },
+      { "en": "As far as I remember, …", "ar": "على حد ما أتذكر، …" },
+      { "en": "It was one of the best experiences I've ever had.", "ar": "كانت من أفضل التجارب التي مررت بها." }
+    ]
+  },
+  "shadowing": {
+    "intro": "B1 shadowing: 1) listen once for meaning, 2) mark the stressed words and pauses, 3) shadow slowly, 4) shadow at normal speed, 5) record and compare. Focus on the contracted `I've` and on linking (`been_here`, `most_of_them`).",
+    "hint": "ركّز على الإيقاع والنبرة وربط الكلمات، لا على كل كلمة منفردة.",
+    "lines": [
+      { "en": "I've been here for just over a year.", "ar": "أنا هنا منذ أكثر من سنة بقليل." },
+      { "en": "I met most of them at a language exchange in the spring.", "ar": "قابلت معظمهم في لقاء تبادل لغوي في الربيع." },
+      { "en": "I've never felt so proud.", "ar": "لم أشعر بهذا الفخر من قبل." },
+      { "en": "It was one of the best experiences I've ever had.", "ar": "كانت من أفضل التجارب التي مررت بها." }
+    ]
+  },
+  "writing": {
+    "task": "Write a paragraph of **120–150 words** about an important experience in your life. Begin with the present perfect (`I've always wanted to…`, `I've been to…`) and tell the story in the past simple. Use at least two linking words (`however`, `although`, `after that`).",
+    "hint": "فقرة واحدة مترابطة: جملة افتتاحية بالمضارع التام، ثم القصة بالماضي البسيط، ثم جملة ختامية عن أثر التجربة الآن.",
+    "model": [
+      { "en": "I've travelled to several countries, but my trip to Japan in 2022 was the most memorable.", "ar": "سافرت إلى عدة دول، لكن رحلتي إلى اليابان عام 2022 كانت الأكثر رسوخًا في الذاكرة." },
+      { "en": "I went there for a two-week course. Although I didn't speak any Japanese, people were incredibly patient with me.", "ar": "ذهبت إليها لدورة مدتها أسبوعان. ورغم أنني لم أكن أتكلم اليابانية، كان الناس صبورين معي بشكل مذهل." },
+      { "en": "Since then, I've tried to be more patient with foreigners in my own city.", "ar": "منذ ذلك الحين أحاول أن أكون أكثر صبرًا مع الأجانب في مدينتي." }
+    ],
+    "checklist": [
+      "No finished time expression (`yesterday`, `in 2022`) with the present perfect.",
+      "Used `for` or `since` correctly at least once.",
+      "Used at least two linking words.",
+      "Checked irregular verbs (`go – went – gone`)."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "mcq", "prompt": "Choose the correct tense.", "question": "I ___ my keys. I can't find them anywhere!", "options": ["lost", "have lost", "was losing", "had lose"], "answer": 1, "explanation": "The result matters now: I don't have them." },
+    { "id": "p2", "type": "mcq", "prompt": "Choose the correct tense.", "question": "We ___ to Spain in 2019.", "options": ["have gone", "went", "have been", "go"], "answer": 1 },
+    { "id": "p3", "type": "fill", "prompt": "Complete with for or since.", "sentence": "She has worked here ___ 2020.", "answers": ["since"], "bank": ["for", "since"] },
+    { "id": "p4", "type": "fill", "prompt": "Complete with for or since.", "sentence": "I've known him ___ ten years.", "answers": ["for"], "bank": ["for", "since"] },
+    { "id": "p5", "type": "fill", "prompt": "Write the correct form of the verb in brackets.", "sentence": "Have you ever ___ (eat) camel meat?", "answers": ["eaten"] },
+    { "id": "p6", "type": "match", "prompt": "Match each expression with what it signals.", "pairs": [
+      { "left": "two days ago", "right": "a finished time" },
+      { "left": "so far", "right": "up to now" },
+      { "left": "When did…?", "right": "a specific past moment" },
+      { "left": "Have you ever…?", "right": "a life experience" }
+    ] },
+    { "id": "p7", "type": "order", "prompt": "Put the words in order.", "sentence": "How long have you lived in Cairo?", "translation": "منذ متى تعيش في القاهرة؟" },
+    { "id": "p8", "type": "mcq", "prompt": "Which sentence is correct?", "question": "Choose the correct sentence:", "options": ["I live here since 2018.", "I've lived here since 2018.", "I lived here since 2018.", "I'm living here since 2018."], "answer": 1 }
+  ],
+  "test": [
+    { "id": "t1", "type": "mcq", "prompt": "Choose the correct option.", "question": "___ you ever ___ a famous person?", "options": ["Did / meet", "Have / met", "Have / meet", "Did / met"], "answer": 1 },
+    { "id": "t2", "type": "mcq", "prompt": "Choose the correct option.", "question": "When ___ you ___ your degree?", "options": ["have / finished", "did / finish", "did / finished", "have / finish"], "answer": 1 },
+    { "id": "t3", "type": "fill", "prompt": "Write the past participle.", "sentence": "She's ___ (write) three novels.", "answers": ["written"] },
+    { "id": "t4", "type": "fill", "prompt": "for or since?", "sentence": "We've been friends ___ we were children.", "answers": ["since"] },
+    { "id": "t5", "type": "mcq", "prompt": "Listen and choose what you heard.", "question": "🔊 Listen:", "audioText": "I've lived there for two years.", "options": ["I lived there for two years.", "I've lived there for two years.", "I live there for two years.", "I'd lived there for two years."], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "Choose the correct option.", "question": "I ___ three cups of coffee today, and it's only 10 a.m.!", "options": ["had", "have had", "was having", "have"], "answer": 1 },
+    { "id": "t7", "type": "order", "prompt": "Put the words in order.", "sentence": "I've never been to Morocco.", "translation": "لم أزر المغرب قط." },
+    { "id": "t8", "type": "mcq", "prompt": "Choose the correct option.", "question": "Shakespeare ___ many plays.", "options": ["has written", "wrote", "has wrote", "writes"], "answer": 1, "explanation": "Shakespeare is dead, so his life is a finished period." }
+  ],
+  "summary": {
+    "points": [
+      "Past simple = finished time: `yesterday`, `in 2020`, `ago`, `When…?`",
+      "Present perfect = past connected to now: experiences (`ever/never`), unfinished time (`today`, `so far`), results.",
+      "Experience first (present perfect), then details (past simple).",
+      "`for` + period, `since` + starting point, with the present perfect: `I've lived here since 2018`.",
+      "Listen for the small `'ve` / `'s`: it changes the meaning."
+    ],
+    "phrases": [
+      { "en": "Have you ever been to…?", "ar": "هل سبق أن زرت…؟" },
+      { "en": "I've lived here for five years.", "ar": "أعيش هنا منذ خمس سنوات." },
+      { "en": "I went there last summer.", "ar": "ذهبت إلى هناك الصيف الماضي." },
+      { "en": "It's one of the best experiences I've ever had.", "ar": "إنها من أفضل التجارب التي مررت بها." }
+    ]
+  }
+}
