@@ -61,9 +61,7 @@ export function UnitList({ level }: { level: LevelWithStatus }) {
                         </span>
                       )}
                     </span>
-                    {!l.available ? (
-                      <span className="chip">{tr(lang, "قريبًا", "Soon")}</span>
-                    ) : status === "started" ? (
+                    {l.available && status === "started" ? (
                       <span className="text-xs font-semibold text-brand-500" dir="ltr">
                         {lp!.steps.length}/9
                       </span>
