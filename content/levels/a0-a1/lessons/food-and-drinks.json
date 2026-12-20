@@ -1,0 +1,296 @@
+{
+  "slug": "food-and-drinks",
+  "level": "a0-a1",
+  "unit": "daily-life",
+  "order": 15,
+  "title": { "en": "Food & Drinks", "ar": "الطعام والمشروبات" },
+  "description": "تعلّم أسماء الطعام والمشروبات، ولماذا نقول `an apple` لكن `some bread`، وكيف تقول `a cup of tea` و `a glass of water`، وكيف تتكلم عمّا تحب، وكيف تطلب في المقهى أو المطعم بأدب: `I'd like…, please`.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تسمّي 12 نوعًا من الطعام والشراب: `bread` ، `rice` ، `chicken` ، `juice`…",
+    "تفرّق بين الأسماء المعدودة (`an apple, two apples`) وغير المعدودة (`water, rice`).",
+    "تستخدم `some` والأوعية: `a cup of tea` ، `a glass of water` ، `a piece of cake`.",
+    "تتكلم عن الطعام بشكل عام دون `the`: `I like coffee`.",
+    "تطلب بأدب: `I'd like a glass of juice, please.`"
+  ],
+  "grammar": {
+    "intro": "الطعام موضوع ممتع وعملي، لكنه يحمل قاعدة مهمة: في الإنجليزية بعض الأسماء **تُعدّ** (`one apple, two apples`) وبعضها **لا يُعدّ** (`water, rice, bread`).\n\nفي العربية نقول «خبز» و«أرز» و«ماء» دون مشكلة، لكن في الإنجليزية لا نقول `a bread` ولا `rices`.\n\nوهناك فرق آخر مهم: في العربية نقول «أحب **ال**قهوة» عندما نتكلم بشكل عام، أما في الإنجليزية فنقول `I like coffee` **دون `the`**.",
+    "steps": [
+      {
+        "title": "الأسماء المعدودة (Countable)",
+        "body": "الأسماء المعدودة أشياء نستطيع أن نعدّها: تفاحة، تفاحتان، ثلاث تفاحات.\n\n• في المفرد تحتاج `a` أو `an`: `a banana` ، `an apple` ، `an egg`.\n• في الجمع نضيف `-s` كما تعلمت في درس الجمع: `two bananas` ، `three eggs`.",
+        "table": [
+          ["Singular", "Plural", "المعنى"],
+          ["an apple", "apples", "تفاحة / تفاح"],
+          ["a banana", "bananas", "موزة / موز"],
+          ["an egg", "eggs", "بيضة / بيض"],
+          ["an orange", "oranges", "برتقالة / برتقال"],
+          ["a sandwich", "sandwiches", "شطيرة / شطائر"],
+          ["a tomato", "tomatoes", "طماطم"]
+        ],
+        "examples": [
+          { "en": "I eat an apple every day.", "ar": "آكل تفاحة كل يوم." },
+          { "en": "She has two eggs for breakfast.", "ar": "هي تتناول بيضتين في الفطور." },
+          { "en": "We need three bananas.", "ar": "نحتاج ثلاث موزات." }
+        ]
+      },
+      {
+        "title": "الأسماء غير المعدودة (Uncountable)",
+        "body": "بعض الأسماء لا نعدّها مباشرة، مثل السوائل والأشياء الصغيرة جدًا أو الكتل:\n`water, milk, tea, coffee, juice, rice, bread, meat, cheese, sugar`.\n\n**قاعدتان:**\n• لا نضع قبلها `a / an`: لا نقول `a water` أو `a bread`.\n• لا نضيف لها `-s`: لا نقول `rices` أو `breads`.\n\nبدلًا من ذلك نستخدم **`some`** (بعض / قليل من): `some water` ، `some bread`.",
+        "table": [
+          ["✘ خطأ", "✔ صحيح", "المعنى"],
+          ["a bread", "some bread", "بعض الخبز"],
+          ["a water", "some water", "بعض الماء"],
+          ["rices", "rice", "أرز"],
+          ["a cheese", "some cheese", "بعض الجبن"]
+        ],
+        "examples": [
+          { "en": "I'd like some water, please.", "ar": "أريد بعض الماء من فضلك." },
+          { "en": "We eat rice every day.", "ar": "نأكل الأرز كل يوم." },
+          { "en": "Do you want some milk? Yes, please.", "ar": "هل تريد بعض الحليب؟ نعم، من فضلك." }
+        ],
+        "tip": "`chicken` و `fish` تأتيان غير معدودتين عندما نقصد **اللحم** الذي نأكله: `I eat chicken`. أما `a chicken` فهي دجاجة كاملة حيّة!"
+      },
+      {
+        "title": "الأوعية والكميات: a cup of / a glass of",
+        "body": "لكي نعدّ الأشياء غير المعدودة نستخدم **وعاءً أو قطعة** + `of`:\n\n`a cup of tea` (كوب شاي) ← `two cups of tea` (كوبان من الشاي)\n\nلاحظ أن `-s` تُضاف إلى الوعاء، لا إلى الشيء: `two glasses of water` وليس `two glass of waters`.",
+        "table": [
+          ["Container", "مثال", "المعنى"],
+          ["a cup of", "a cup of tea / coffee", "فنجان أو كوب شاي / قهوة"],
+          ["a glass of", "a glass of water / juice / milk", "كأس ماء / عصير / حليب"],
+          ["a bottle of", "a bottle of water", "قارورة ماء"],
+          ["a piece of", "a piece of cake / bread", "قطعة كعك / خبز"],
+          ["a bowl of", "a bowl of soup / rice", "صحن (عميق) حساء / أرز"],
+          ["a kilo of", "a kilo of meat / tomatoes", "كيلو لحم / طماطم"]
+        ],
+        "examples": [
+          { "en": "I drink two cups of coffee every day.", "ar": "أشرب كوبين من القهوة كل يوم." },
+          { "en": "A glass of orange juice, please.", "ar": "كأس عصير برتقال من فضلك." },
+          { "en": "She has a bowl of soup for dinner.", "ar": "هي تتناول صحن حساء في العشاء." }
+        ]
+      },
+      {
+        "title": "الكلام بشكل عام: I like coffee (دون the)",
+        "body": "عندما نتكلم عن نوع من الطعام **بشكل عام**:\n\n• الاسم غير المعدود يأتي **دون `the`**: `I like coffee.` (وليس `I like the coffee`)\n• الاسم المعدود يأتي **بالجمع**: `I like apples.` (وليس `I like apple`)\n\nنستخدم `the` فقط لشيء **محدد** أمامنا: `The coffee is very hot.` (هذه القهوة تحديدًا).",
+        "examples": [
+          { "en": "I love tea, but I don't like coffee.", "ar": "أحب الشاي كثيرًا، لكنني لا أحب القهوة." },
+          { "en": "My children like bananas.", "ar": "أطفالي يحبون الموز." },
+          { "en": "Cats like fish.", "ar": "القطط تحب السمك." },
+          { "en": "The soup is cold!", "ar": "الحساء بارد!", "note": "هنا حساء محدد أمامنا، فنستخدم `the`." }
+        ],
+        "tip": "هذه من أكثر أخطاء العرب شيوعًا، لأن العربية تضع «ال» للعموم. تذكّر: العموم في الإنجليزية **دون `the`**."
+      },
+      {
+        "title": "الطلب بأدب في المقهى والمطعم",
+        "body": "للطلب بأدب نستخدم عبارة **`I'd like…`** (اختصار `I would like`) بمعنى «أودّ / أريد من فضلك». هي أكثر أدبًا من `I want`، وأفضل بكثير من `Give me`.\n\nعبارات مفيدة:\n• `What would you like?` = ماذا تريد؟ (يقولها النادل)\n• `I'd like a cup of tea, please.` = أريد كوب شاي من فضلك.\n• `Anything else?` = شيء آخر؟\n• `That's all, thank you.` = هذا كل شيء، شكرًا.\n• `How much is it?` = بكم هذا؟\n• `Here you are.` = تفضّل.\n\nوالوجبات الثلاث دون `a` أو `the`: `breakfast` ، `lunch` ، `dinner`، ونقول `for breakfast` = في الفطور.",
+        "examples": [
+          { "en": "What would you like? I'd like a chicken sandwich, please.", "ar": "ماذا تريد؟ أريد شطيرة دجاج من فضلك." },
+          { "en": "Anything else? Yes, a bottle of water, please.", "ar": "شيء آخر؟ نعم، قارورة ماء من فضلك." },
+          { "en": "How much is it? It's six dollars.", "ar": "بكم هذا؟ ستة دولارات." },
+          { "en": "What do you have for lunch?", "ar": "ماذا تتناول في الغداء؟" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "of خفيفة جدًا",
+      "sound": "/əv/ → /ə/",
+      "body": "في `a cup of tea` و `a glass of water` تُنطق `of` خفيفة جدًا «أڤ» أو «أ» فقط، وتلتصق بالكلمة قبلها: «أ كَبَتي» و «أ غلاسَ ووتر».",
+      "examples": [
+        { "en": "a cup of tea", "ar": "كوب شاي" },
+        { "en": "a glass of water", "ar": "كأس ماء" },
+        { "en": "a piece of cake", "ar": "قطعة كعك" }
+      ]
+    },
+    {
+      "title": "vegetables: ثلاثة مقاطع فقط",
+      "sound": "/ˈvedʒtəbəlz/",
+      "body": "تُكتب بأربعة مقاطع لكنها تُنطق بثلاثة: «ڤِجتَبِلز»، وحرف `e` الثاني صامت. والضغط على المقطع الأول.",
+      "examples": [
+        { "en": "vegetables", "ar": "خضراوات" },
+        { "en": "I eat vegetables every day.", "ar": "آكل الخضراوات كل يوم." }
+      ]
+    },
+    {
+      "title": "I'd like",
+      "sound": "/aɪd laɪk/",
+      "body": "`I'd` تُنطق «آيد» مقطعًا واحدًا، وصوت `d` خفيف جدًا ويلتصق بـ `like`. لا تقل «آي لايك» لأن المعنى يتغير إلى «أحب».",
+      "examples": [
+        { "en": "I like tea.", "ar": "أحب الشاي. (بشكل عام)" },
+        { "en": "I'd like tea, please.", "ar": "أريد شايًا من فضلك. (طلب الآن)" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I want a bread.",
+      "right": "I'd like some bread, please.",
+      "why": "`bread` غير معدود، فلا نضع قبله `a`. نقول `some bread` أو `a piece of bread`. و `I'd like` أكثر أدبًا من `I want`."
+    },
+    {
+      "wrong": "I like the coffee.",
+      "right": "I like coffee.",
+      "why": "عندما نتكلم بشكل عام لا نستخدم `the`، رغم أن العربية تقول «أحب القهوة»."
+    },
+    {
+      "wrong": "I eat a chicken every Friday.",
+      "right": "I eat chicken every Friday.",
+      "why": "`chicken` بمعنى لحم الدجاج غير معدود. أما `a chicken` فهي دجاجة كاملة!"
+    },
+    {
+      "wrong": "I eat rices.",
+      "right": "I eat rice.",
+      "why": "`rice` غير معدود، فلا يأخذ `-s` أبدًا."
+    },
+    {
+      "wrong": "I like apple.",
+      "right": "I like apples.",
+      "why": "الاسم المعدود بشكل عام يأتي بالجمع: `I like apples` ، `I like bananas`."
+    },
+    {
+      "wrong": "Give me water.",
+      "right": "I'd like some water, please.",
+      "why": "`Give me` تبدو أمرًا وقحًا في الإنجليزية. استخدم `I'd like…, please` في المطعم والمقهى."
+    }
+  ],
+  "vocabulary": [
+    { "word": "bread", "ipa": "/bred/", "ar": "خبز", "pos": "noun", "emoji": "🍞", "example": { "en": "We have bread and cheese for breakfast.", "ar": "نتناول الخبز والجبن في الفطور." } },
+    { "word": "rice", "ipa": "/raɪs/", "ar": "أرز", "pos": "noun", "emoji": "🍚", "example": { "en": "My mother cooks rice every day.", "ar": "أمي تطبخ الأرز كل يوم." } },
+    { "word": "milk", "ipa": "/mɪlk/", "ar": "حليب", "pos": "noun", "emoji": "🥛", "example": { "en": "Children need milk.", "ar": "الأطفال يحتاجون الحليب." } },
+    { "word": "juice", "ipa": "/dʒuːs/", "ar": "عصير", "pos": "noun", "emoji": "🧃", "example": { "en": "A glass of orange juice, please.", "ar": "كأس عصير برتقال من فضلك." } },
+    { "word": "meat", "ipa": "/miːt/", "ar": "لحم", "pos": "noun", "emoji": "🥩", "example": { "en": "My brother doesn't eat meat.", "ar": "أخي لا يأكل اللحم." } },
+    { "word": "chicken", "ipa": "/ˈtʃɪkɪn/", "ar": "دجاج", "pos": "noun", "emoji": "🍗", "example": { "en": "I'd like rice with chicken, please.", "ar": "أريد أرزًا بالدجاج من فضلك." } },
+    { "word": "fish", "ipa": "/fɪʃ/", "ar": "سمك", "pos": "noun", "emoji": "🐟", "example": { "en": "We eat fish on Fridays.", "ar": "نأكل السمك أيام الجمعة." } },
+    { "word": "cheese", "ipa": "/tʃiːz/", "ar": "جبن", "pos": "noun", "emoji": "🧀", "example": { "en": "I'd like a cheese sandwich.", "ar": "أريد شطيرة جبن." } },
+    { "word": "vegetables", "ipa": "/ˈvedʒtəbəlz/", "ar": "خضراوات", "pos": "noun", "emoji": "🥦", "example": { "en": "Vegetables are good for you.", "ar": "الخضراوات مفيدة لك." } },
+    { "word": "fruit", "ipa": "/fruːt/", "ar": "فاكهة", "pos": "noun", "emoji": "🍎", "example": { "en": "My sister loves fruit.", "ar": "أختي تحب الفاكهة كثيرًا." } },
+    { "word": "soup", "ipa": "/suːp/", "ar": "حساء / شوربة", "pos": "noun", "emoji": "🍲", "example": { "en": "I have a bowl of soup in the evening.", "ar": "أتناول صحن حساء في المساء." } },
+    { "word": "sandwich", "ipa": "/ˈsænwɪtʃ/", "ar": "شطيرة / ساندويتش", "pos": "noun", "emoji": "🥪", "example": { "en": "He has a sandwich for lunch.", "ar": "هو يتناول شطيرة في الغداء." } }
+  ],
+  "listening": {
+    "title": "At the café",
+    "intro": "نادية في مقهى تطلب من النادل. استمع وحاول أن تعرف: **ماذا تشرب نادية؟ وماذا تأكل؟ وكم تدفع؟**",
+    "lines": [
+      { "speaker": "Waiter", "en": "Good morning! What would you like?", "ar": "صباح الخير! ماذا تريدين؟" },
+      { "speaker": "Nadia", "en": "Good morning. I'd like a cup of tea, please.", "ar": "صباح الخير. أريد كوب شاي من فضلك." },
+      { "speaker": "Waiter", "en": "With milk?", "ar": "بالحليب؟" },
+      { "speaker": "Nadia", "en": "No milk, thanks. But some sugar, please.", "ar": "دون حليب، شكرًا. لكن بعض السكر من فضلك." },
+      { "speaker": "Waiter", "en": "Anything else?", "ar": "شيء آخر؟" },
+      { "speaker": "Nadia", "en": "Yes, a cheese sandwich and a glass of orange juice.", "ar": "نعم، شطيرة جبن وكأس عصير برتقال." },
+      { "speaker": "Waiter", "en": "Here you are. That's nine dollars.", "ar": "تفضّلي. المبلغ تسعة دولارات." },
+      { "speaker": "Nadia", "en": "Here you are. Thank you!", "ar": "تفضّل. شكرًا!" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What does Nadia have in her tea?", "options": ["Milk", "Sugar", "Milk and sugar", "Nothing"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What does Nadia eat?", "options": ["A chicken sandwich", "A cheese sandwich", "Rice and fish", "A piece of cake"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How much is it?", "options": ["Five dollars", "Nine dollars", "Nineteen dollars", "Ten dollars"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "Food in my family",
+    "intro": "اقرأ عن الطعام في عائلة أمل المغربية. ضع خطًا تحت كل اسم طعام أو شراب، ولاحظ أن أغلبها دون `a` ودون `the`.",
+    "paragraphs": [
+      { "en": "My name is Amal. I'm from Morocco. In my family, food is very important.", "ar": "اسمي أمل. أنا من المغرب. في عائلتي، الطعام مهم جدًا." },
+      { "en": "For breakfast, we usually have bread, olive oil, cheese and mint tea.", "ar": "في الفطور نتناول عادةً الخبز وزيت الزيتون والجبن والشاي بالنعناع." },
+      { "en": "For lunch, my mother often cooks couscous with vegetables and meat. My brother doesn't eat meat, so he has couscous with vegetables only.", "ar": "في الغداء تطبخ أمي غالبًا الكسكس بالخضراوات واللحم. أخي لا يأكل اللحم، لذلك يتناول الكسكس بالخضراوات فقط." },
+      { "en": "In the evening, we have a small dinner: soup or eggs. My little sister loves fruit, and she eats two bananas every day. I don't drink coffee. I always drink water or tea.", "ar": "في المساء نتناول عشاءً خفيفًا: حساء أو بيض. أختي الصغيرة تحب الفاكهة كثيرًا، وتأكل موزتين كل يوم. أنا لا أشرب القهوة. أشرب دائمًا الماء أو الشاي." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What do they drink for breakfast?", "options": ["Coffee", "Mint tea", "Milk", "Orange juice"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Who doesn't eat meat?", "options": ["Amal", "Amal's mother", "Amal's brother", "Amal's sister"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "What do they have for dinner?", "options": ["Couscous with meat", "Soup or eggs", "Bread and cheese", "Rice and fish"], "answer": 1 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "What does Amal drink?", "options": ["Coffee", "Water or tea", "Juice", "Milk"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "تكلّم عن طعامك وعن ذوقك، ثم تدرّب على الطلب في المقهى. استخدم `I'd like…, please` في الطلب، و `I like` دون `the` للكلام العام.",
+    "prompts": [
+      { "question": { "en": "What do you have for breakfast?", "ar": "ماذا تتناول في الفطور؟" }, "model": { "en": "I usually have bread, cheese and a cup of tea.", "ar": "أتناول عادةً خبزًا وجبنًا وكوب شاي." } },
+      { "question": { "en": "Do you like fish?", "ar": "هل تحب السمك؟" }, "model": { "en": "Yes, I do. I eat fish every week.", "ar": "نعم. آكل السمك كل أسبوع." } },
+      { "question": { "en": "What's your favourite food?", "ar": "ما طعامك المفضل؟" }, "model": { "en": "My favourite food is rice with chicken.", "ar": "طعامي المفضل الأرز بالدجاج." } },
+      { "question": { "en": "Good evening. What would you like?", "ar": "مساء الخير. ماذا تريد؟ (أنت في مقهى)" }, "model": { "en": "I'd like a glass of orange juice and a sandwich, please.", "ar": "أريد كأس عصير برتقال وشطيرة من فضلك." } }
+    ],
+    "phrases": [
+      { "en": "I'd like a cup of tea, please.", "ar": "أريد كوب شاي من فضلك." },
+      { "en": "Here you are.", "ar": "تفضّل." },
+      { "en": "That's all, thank you.", "ar": "هذا كل شيء، شكرًا." },
+      { "en": "How much is it?", "ar": "بكم هذا؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت كأنك في مقهى. ركّز على `of` الخفيفة في `a cup of tea`، وعلى `I'd like`. كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "Good morning! What would you like?", "ar": "صباح الخير! ماذا تريد؟" },
+      { "en": "I'd like a cup of tea, please.", "ar": "أريد كوب شاي من فضلك." },
+      { "en": "A cheese sandwich and a glass of orange juice.", "ar": "شطيرة جبن وكأس عصير برتقال." },
+      { "en": "Here you are. That's nine dollars.", "ar": "تفضّل. المبلغ تسعة دولارات." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عمّا تأكله وتشربه في يوم عادي، وعمّا تحب ولا تحب. استخدم `for breakfast / lunch / dinner`، ووعاءً واحدًا على الأقل (`a cup of` ، `a glass of`…).",
+    "model": [
+      { "en": "For breakfast, I have bread, eggs and a cup of coffee.", "ar": "في الفطور أتناول خبزًا وبيضًا وكوب قهوة." },
+      { "en": "For lunch, I usually eat rice with chicken or fish.", "ar": "في الغداء آكل عادةً الأرز بالدجاج أو السمك." },
+      { "en": "I drink a lot of water every day.", "ar": "أشرب الكثير من الماء كل يوم." },
+      { "en": "I love fruit, especially apples and oranges.", "ar": "أحب الفاكهة كثيرًا، وخاصة التفاح والبرتقال." },
+      { "en": "I don't like milk.", "ar": "لا أحب الحليب." }
+    ],
+    "checklist": [
+      "لم أضع `a / an` قبل الأسماء غير المعدودة (`bread, rice, water`).",
+      "لم أضف `-s` إلى `rice` و `bread` و `milk`.",
+      "تكلمت بشكل عام دون `the`: `I like coffee`.",
+      "استخدمت وعاءً واحدًا على الأقل: `a cup of` ، `a glass of` ، `a bowl of`."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل الكلمة بمعناها", "pairs": [
+      { "left": "bread", "right": "خبز" },
+      { "left": "rice", "right": "أرز" },
+      { "left": "milk", "right": "حليب" },
+      { "left": "cheese", "right": "جبن" },
+      { "left": "chicken", "right": "دجاج" }
+    ] },
+    { "id": "p2", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "I'd like ___ apple, please.", "answers": ["an"], "bank": ["a", "an", "some"], "translation": "أريد تفاحة من فضلك." },
+    { "id": "p3", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "I'd like ___ water, please.", "answers": ["some"], "bank": ["a", "an", "some"], "translation": "أريد بعض الماء من فضلك.", "explanation": "`water` غير معدود، فنستخدم `some`." },
+    { "id": "p4", "type": "mcq", "prompt": "اختر الصحيح", "question": "أي كلمة غير معدودة؟", "options": ["banana", "egg", "rice", "sandwich"], "answer": 2 },
+    { "id": "p5", "type": "fill", "prompt": "اختر الوعاء المناسب", "sentence": "a ___ of tea", "answers": ["cup"], "bank": ["cup", "piece", "kilo"], "translation": "كوب شاي" },
+    { "id": "p6", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "a ___ of cake", "answers": ["piece"], "bank": ["piece", "glass", "bottle"], "translation": "قطعة كعك" },
+    { "id": "p7", "type": "mcq", "prompt": "اختر الترجمة الصحيحة", "question": "«أحب القهوة» (بشكل عام) بالإنجليزية:", "options": ["I like the coffee.", "I like coffee.", "I am like coffee.", "I like coffees."], "answer": 1, "explanation": "للكلام العام لا نستخدم `the`." },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين طلب مهذب", "sentence": "I'd like a glass of water, please.", "translation": "أريد كأس ماء من فضلك." },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "My brother doesn't eat meat.", "translation": "أخي لا يأكل اللحم." },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الصحيح", "question": "I eat ___ every day.", "options": ["rices", "a rice", "rice", "an rice"], "answer": 2 },
+    { "id": "p11", "type": "fill", "prompt": "اكتب banana بالشكل الصحيح للكلام العام", "sentence": "I like ___.", "answers": ["bananas"], "translation": "أحب الموز.", "explanation": "الاسم المعدود في الكلام العام يأتي بالجمع." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بـ a أو an", "sentence": "She has ___ egg for breakfast.", "answers": ["an"], "translation": "هي تتناول بيضة في الفطور." },
+    { "id": "t2", "type": "mcq", "prompt": "اختر الصحيح", "question": "We need some ___.", "options": ["breads", "bread", "a bread", "an bread"], "answer": 1 },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الصحيح", "question": "a bowl of ___", "options": ["soup", "sandwich", "apple", "egg"], "answer": 0 },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الطلب المهذب", "question": "«أريد كوب شاي من فضلك» بالإنجليزية:", "options": ["Give me tea.", "I'd like a cup of tea, please.", "I want a tea cup.", "I like the tea, please."], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 استمع: ماذا يطلب المتحدث؟", "audioText": "I'd like a bottle of water, please.", "options": ["a glass of water", "a bottle of water", "a cup of tea", "a bottle of juice"], "answer": 1 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Do you like fish?", "translation": "هل تحب السمك؟" },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "We usually have rice for lunch.", "translation": "نتناول الأرز عادةً في الغداء." },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "اختر الجملة الصحيحة:", "options": ["I eat a chicken every day.", "I eat chicken every day.", "I eat chickens meat every day.", "I eat the chicken every day."], "answer": 1 },
+    { "id": "t9", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Do you drink milk? No, I ___.", "answers": ["don't", "do not"], "translation": "هل تشرب الحليب؟ لا." }
+  ],
+  "summary": {
+    "points": [
+      "الأسماء المعدودة تأخذ `a / an` في المفرد و `-s` في الجمع: `an apple, two apples`.",
+      "الأسماء غير المعدودة دون `a` ودون `-s`: `water, rice, bread`، ونستخدم معها `some`.",
+      "الأوعية تساعدنا على العدّ: `a cup of tea` ، `two glasses of water` ، `a piece of cake`.",
+      "للكلام العام لا نستخدم `the`: `I like coffee` ، `I like apples`.",
+      "`chicken` و `fish` كطعام دون `a`: `I eat chicken`.",
+      "اطلب بأدب: `I'd like…, please` وليس `Give me…`."
+    ],
+    "phrases": [
+      { "en": "I'd like a cup of tea, please.", "ar": "أريد كوب شاي من فضلك." },
+      { "en": "Some water, please.", "ar": "بعض الماء من فضلك." },
+      { "en": "I like fish, but I don't like meat.", "ar": "أحب السمك، لكنني لا أحب اللحم." },
+      { "en": "What do you have for breakfast?", "ar": "ماذا تتناول في الفطور؟" },
+      { "en": "How much is it?", "ar": "بكم هذا؟" }
+    ]
+  }
+}

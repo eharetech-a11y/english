@@ -1,0 +1,298 @@
+{
+  "slug": "can-cant",
+  "level": "a0-a1",
+  "unit": "places-and-abilities",
+  "order": 19,
+  "title": { "en": "Can / Can't", "ar": "القدرة: can / can't" },
+  "description": "ماذا تستطيع أن تفعل؟ تعلّم `can` و `can't` للتعبير عن القدرة، وكيف تسأل `Can you swim?`، وكيف تطلب بأدب `Can I…?` و `Can you…?`، والفرق في النطق بين `can` و `can't`.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تعبّر عن القدرة: `I can swim.` و `She can't drive.`",
+    "تستخدم الفعل بعد `can` دون `to` ودون `-s`.",
+    "تسأل وتجيب: `Can you cook? Yes, I can. / No, I can't.`",
+    "تطلب الإذن والمساعدة: `Can I open the window?` و `Can you help me?`",
+    "تسمع الفرق بين `can` الخفيفة و `can't` القوية."
+  ],
+  "grammar": {
+    "intro": "في العربية نقول «أستطيع أن أسبح» أو «أقدر أسبح». في الإنجليزية نقول: `I can swim.`\n\nالخبر الرائع: `can` من **أسهل** الأفعال في الإنجليزية، فهي **لا تتغير أبدًا** مع الفاعل: `I can` ، `he can` ، `they can`. ولا تحتاج `do` أو `does` في السؤال والنفي.\n\nلكن انتبه لثلاثة أخطاء يقع فيها كثير من العرب: إضافة `to` بعدها، وإضافة `-s`، واستخدام `do` معها.",
+    "steps": [
+      {
+        "title": "can + فعل (الإثبات)",
+        "body": "التركيب: **الفاعل** + `can` + **الفعل في صيغته الأساسية**.\n\n• لا نضيف `to`: `I can swim` وليس `I can to swim`.\n• لا نضيف `-s` لا على `can` ولا على الفعل: `She can cook` وليس `She cans cook` ولا `She can cooks`.\n\nقارن مع المضارع البسيط: `She cooks.` (تطبخ) ← `She can cook.` (تستطيع أن تطبخ). الـ `-s` تختفي!",
+        "table": [
+          ["Subject", "can", "Verb", "الترجمة"],
+          ["I", "can", "swim.", "أستطيع السباحة."],
+          ["You", "can", "speak English.", "تستطيع تكلّم الإنجليزية."],
+          ["He / She", "can", "drive.", "يستطيع / تستطيع القيادة."],
+          ["We / They", "can", "cook.", "نستطيع / يستطيعون الطبخ."]
+        ],
+        "examples": [
+          { "en": "I can speak Arabic and English.", "ar": "أستطيع تكلّم العربية والإنجليزية." },
+          { "en": "My sister can draw very well.", "ar": "أختي تستطيع الرسم جيدًا جدًا." },
+          { "en": "Birds can fly.", "ar": "الطيور تستطيع الطيران." },
+          { "en": "He can play the guitar.", "ar": "يستطيع العزف على الغيتار.", "note": "مع الآلات الموسيقية نقول `play the…`." }
+        ]
+      },
+      {
+        "title": "can't (النفي)",
+        "body": "للنفي نقول `cannot` (كلمة واحدة في الكتابة الرسمية)، والاختصار الشائع جدًا: `can't`.\n\nالتركيب: **الفاعل** + `can't` + **الفعل**.\n\nلا نستخدم `don't` أو `doesn't` مع `can`: نقول `I can't swim` وليس `I don't can swim`.",
+        "examples": [
+          { "en": "I can't swim.", "ar": "لا أستطيع السباحة." },
+          { "en": "My grandfather can't read small letters.", "ar": "جدي لا يستطيع قراءة الحروف الصغيرة." },
+          { "en": "We can't come on Friday.", "ar": "لا نستطيع المجيء يوم الجمعة." },
+          { "en": "She cannot drive.", "ar": "هي لا تستطيع القيادة.", "note": "`cannot` تُكتب كلمة واحدة." }
+        ]
+      },
+      {
+        "title": "السؤال والإجابة القصيرة",
+        "body": "للسؤال **نقدّم** `can` على الفاعل، تمامًا مثل `be`:\n\n`You can swim.` ← `Can you swim?`\n`She can cook.` ← `Can she cook?`\n\nوالإجابة القصيرة تكرر `can`:\n• `Yes, I can.` / `No, I can't.`\n• `Yes, she can.` / `No, she can't.`\n\nولا نقول `Do you can…?` أبدًا.",
+        "examples": [
+          { "en": "Can you swim? Yes, I can.", "ar": "هل تستطيع السباحة؟ نعم." },
+          { "en": "Can your brother drive? No, he can't.", "ar": "هل يستطيع أخوك القيادة؟ لا." },
+          { "en": "Can they speak French? Yes, they can.", "ar": "هل يستطيعون تكلّم الفرنسية؟ نعم." },
+          { "en": "What can you cook? I can cook rice and eggs.", "ar": "ماذا تستطيع أن تطبخ؟ أستطيع طبخ الأرز والبيض." }
+        ]
+      },
+      {
+        "title": "Can I…? (طلب الإذن)",
+        "body": "نستخدم `Can I…?` لطلب **الإذن** بأدب، بمعنى «هل يمكنني…؟» أو «هل تسمح لي…؟»:\n\n`Can I open the window?` (هل يمكنني فتح النافذة؟)\n\nالإجابات الشائعة:\n• موافقة: `Yes, of course.` أو `Sure.`\n• رفض مهذب: `Sorry, you can't.` أو `I'm sorry, no.`\n\nأضف `please` لتكون أكثر أدبًا: `Can I have some water, please?`",
+        "examples": [
+          { "en": "Can I sit here? Yes, of course.", "ar": "هل يمكنني الجلوس هنا؟ نعم بالطبع." },
+          { "en": "Can I use your phone, please?", "ar": "هل يمكنني استخدام هاتفك من فضلك؟" },
+          { "en": "Can I have a coffee, please?", "ar": "هل يمكنني أخذ قهوة من فضلك؟", "note": "في المقهى أو المطعم." },
+          { "en": "Can I come in? Sure.", "ar": "هل يمكنني الدخول؟ بالتأكيد." }
+        ]
+      },
+      {
+        "title": "Can you…? (طلب المساعدة)",
+        "body": "نستخدم `Can you…?` لنطلب من شخص **أن يفعل شيئًا** لنا:\n\n`Can you help me, please?` (هل يمكنك مساعدتي من فضلك؟)\n\nوهذه من أهم جمل المتعلم:\n• `Can you repeat that, please?` (هل يمكنك تكرار ذلك؟)\n• `Can you speak slowly, please?` (هل يمكنك التكلم ببطء؟)\n• `Can you spell it, please?` (هل يمكنك تهجئتها؟)\n\n**لاحظ:** `Can you swim?` سؤال عن القدرة، و `Can you help me?` طلب. السياق يوضّح المعنى.",
+        "examples": [
+          { "en": "Can you help me, please?", "ar": "هل يمكنك مساعدتي من فضلك؟" },
+          { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" },
+          { "en": "Can you close the door, please?", "ar": "هل يمكنك إغلاق الباب من فضلك؟" },
+          { "en": "Can you speak slowly, please? My English isn't very good.", "ar": "هل يمكنك التكلم ببطء من فضلك؟ إنجليزيتي ليست جيدة جدًا." }
+        ],
+        "tip": "احفظ `Can you repeat that, please?` و `Can you speak slowly, please?` الآن، فستحتاجهما في كل محادثة!"
+      },
+      {
+        "title": "well و very well و a little",
+        "body": "لوصف **مستوى** القدرة نضع هذه الكلمات **في آخر الجملة**:\n\n• `very well` (جيدًا جدًا)\n• `well` (جيدًا)\n• `a little` (قليلًا)\n• `not very well` (ليس جيدًا)\n\n`I can swim very well.` وليس `I can very well swim`.",
+        "examples": [
+          { "en": "I can speak English a little.", "ar": "أستطيع تكلّم الإنجليزية قليلًا." },
+          { "en": "She can sing very well.", "ar": "هي تستطيع الغناء جيدًا جدًا." },
+          { "en": "I can cook, but not very well.", "ar": "أستطيع الطبخ، لكن ليس جيدًا." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "can الخفيفة في الإثبات",
+      "sound": "/kən/",
+      "body": "في الجملة المثبتة تُنطق `can` **خفيفة وسريعة** «كَن» ويكون الضغط على الفعل: `I can SWIM` = «آي كَن سْوِم». لا تقل «كان» بقوة.",
+      "examples": [
+        { "en": "I can swim.", "ar": "أستطيع السباحة." },
+        { "en": "She can cook.", "ar": "هي تستطيع الطبخ." },
+        { "en": "We can help.", "ar": "نستطيع المساعدة." }
+      ]
+    },
+    {
+      "title": "can't القوية",
+      "sound": "/kænt/ أو /kɑːnt/",
+      "body": "`can't` تُنطق **بقوة** وبصوت أطول: «كانْت» (بريطاني «كاانت»). وكثيرًا ما **لا تُسمع** `t` في آخرها! لذلك اعتمد على **طول الصوت وقوته** لتعرف هل هي `can` أم `can't`.",
+      "examples": [
+        { "en": "I can't swim.", "ar": "لا أستطيع السباحة." },
+        { "en": "I can swim. I can't drive.", "ar": "أستطيع السباحة. لا أستطيع القيادة." },
+        { "en": "He can't come.", "ar": "لا يستطيع المجيء." }
+      ]
+    },
+    {
+      "title": "can القوية في آخر الجملة",
+      "sound": "/kæn/",
+      "body": "في الإجابة القصيرة تكون `can` في آخر الجملة، فتُنطق **كاملة وقوية** «كان»: `Yes, I can.` وكذلك في أول السؤال تُنطق واضحة نسبيًا: `Can you…?`",
+      "examples": [
+        { "en": "Yes, I can.", "ar": "نعم، أستطيع." },
+        { "en": "Can you swim? Yes, I can.", "ar": "هل تستطيع السباحة؟ نعم." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I can to swim.",
+      "right": "I can swim.",
+      "why": "بعد `can` يأتي الفعل مباشرة دون `to`."
+    },
+    {
+      "wrong": "She can speaks English.",
+      "right": "She can speak English.",
+      "why": "الفعل بعد `can` لا يأخذ `-s` حتى مع `he/she/it`."
+    },
+    {
+      "wrong": "He cans drive.",
+      "right": "He can drive.",
+      "why": "`can` لا تتغير أبدًا مع الفاعل."
+    },
+    {
+      "wrong": "Do you can swim?",
+      "right": "Can you swim?",
+      "why": "لا نستخدم `do/does` مع `can`. نقدّم `can` على الفاعل."
+    },
+    {
+      "wrong": "I don't can drive.",
+      "right": "I can't drive.",
+      "why": "النفي بـ `can't` أو `cannot`، وليس `don't can`."
+    },
+    {
+      "wrong": "Can you swim? Yes, I can swim.",
+      "right": "Can you swim? Yes, I can.",
+      "why": "الجملة الطويلة ليست خطأ، لكن الإجابة الطبيعية قصيرة: `Yes, I can.`"
+    },
+    {
+      "wrong": "I can very well cook.",
+      "right": "I can cook very well.",
+      "why": "`very well` تأتي في آخر الجملة."
+    }
+  ],
+  "vocabulary": [
+    { "word": "swim", "ipa": "/swɪm/", "ar": "يسبح", "pos": "verb", "emoji": "🏊", "example": { "en": "Can you swim?", "ar": "هل تستطيع السباحة؟" } },
+    { "word": "drive", "ipa": "/draɪv/", "ar": "يقود (سيارة)", "pos": "verb", "emoji": "🚗", "example": { "en": "My mother can drive.", "ar": "أمي تستطيع القيادة." } },
+    { "word": "cook", "ipa": "/kʊk/", "ar": "يطبخ", "pos": "verb", "emoji": "🧑‍🍳", "example": { "en": "I can cook pasta.", "ar": "أستطيع طبخ المعكرونة." } },
+    { "word": "sing", "ipa": "/sɪŋ/", "ar": "يغنّي", "pos": "verb", "emoji": "🎤", "example": { "en": "She can sing very well.", "ar": "هي تستطيع الغناء جيدًا جدًا." } },
+    { "word": "dance", "ipa": "/dæns/", "ar": "يرقص", "pos": "verb", "emoji": "💃", "example": { "en": "I can't dance.", "ar": "لا أستطيع الرقص." } },
+    { "word": "draw", "ipa": "/drɔː/", "ar": "يرسم", "pos": "verb", "emoji": "✏️", "example": { "en": "My son can draw animals.", "ar": "ابني يستطيع رسم الحيوانات." } },
+    { "word": "ride a bike", "ipa": "/raɪd ə baɪk/", "ar": "يركب دراجة", "pos": "phrase", "emoji": "🚲", "example": { "en": "Can you ride a bike?", "ar": "هل تستطيع ركوب الدراجة؟" } },
+    { "word": "play the guitar", "ipa": "/pleɪ ðə ɡɪˈtɑːr/", "ar": "يعزف على الغيتار", "pos": "phrase", "emoji": "🎸", "example": { "en": "He can play the guitar.", "ar": "يستطيع العزف على الغيتار." } },
+    { "word": "run", "ipa": "/rʌn/", "ar": "يجري / يركض", "pos": "verb", "emoji": "🏃", "example": { "en": "I can run five kilometres.", "ar": "أستطيع الجري خمسة كيلومترات." } },
+    { "word": "speak", "ipa": "/spiːk/", "ar": "يتكلّم (لغة)", "pos": "verb", "emoji": "🗣️", "example": { "en": "Can you speak French?", "ar": "هل تستطيع تكلّم الفرنسية؟" } },
+    { "word": "help", "ipa": "/help/", "ar": "يساعد", "pos": "verb", "emoji": "🤝", "example": { "en": "Can you help me, please?", "ar": "هل يمكنك مساعدتي من فضلك؟" } },
+    { "word": "repeat", "ipa": "/rɪˈpiːt/", "ar": "يكرّر", "pos": "verb", "emoji": "🔁", "example": { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" } },
+    { "word": "use", "ipa": "/juːz/", "ar": "يستخدم", "pos": "verb", "emoji": "💻", "example": { "en": "Can I use your computer?", "ar": "هل يمكنني استخدام حاسوبك؟" } },
+    { "word": "well", "ipa": "/wel/", "ar": "جيدًا", "pos": "adv", "emoji": "👍", "example": { "en": "He can't swim very well.", "ar": "هو لا يستطيع السباحة جيدًا." } }
+  ],
+  "listening": {
+    "title": "A job interview",
+    "intro": "مدير مقهى يسأل ريم عن مهاراتها لوظيفة صيفية. استمع وانتبه جيدًا: هل تقول `can` أم `can't`؟",
+    "lines": [
+      { "speaker": "Manager", "en": "Hello, Reem. Can you speak English?", "ar": "مرحبًا يا ريم. هل تستطيعين تكلّم الإنجليزية؟" },
+      { "speaker": "Reem", "en": "Yes, I can. I can speak Arabic, English and a little French.", "ar": "نعم. أستطيع تكلّم العربية والإنجليزية وقليلًا من الفرنسية." },
+      { "speaker": "Manager", "en": "Very good. Can you cook?", "ar": "جيد جدًا. هل تستطيعين الطبخ؟" },
+      { "speaker": "Reem", "en": "Yes, I can. I can make sandwiches and salads.", "ar": "نعم. أستطيع إعداد الشطائر والسلطات." },
+      { "speaker": "Manager", "en": "Can you make coffee?", "ar": "هل تستطيعين إعداد القهوة؟" },
+      { "speaker": "Reem", "en": "No, I can't. But I can learn!", "ar": "لا. لكنني أستطيع أن أتعلم!" },
+      { "speaker": "Manager", "en": "OK. And can you work on Saturdays?", "ar": "حسنًا. وهل تستطيعين العمل أيام السبت؟" },
+      { "speaker": "Reem", "en": "Yes, I can. But I can't work on Fridays.", "ar": "نعم. لكنني لا أستطيع العمل أيام الجمعة." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How many languages can Reem speak?", "options": ["One", "Two", "Three", "Four"], "answer": 2 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What can't Reem make?", "options": ["Sandwiches", "Salads", "Coffee", "Tea"], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "When can't Reem work?", "options": ["On Saturdays", "On Fridays", "On Mondays", "In the morning"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My family's talents",
+    "intro": "طارق يكتب عن مهارات أفراد عائلته. اقرأ وحدّد: من يستطيع ماذا؟",
+    "paragraphs": [
+      { "en": "Everyone in my family can do something special.", "ar": "كل فرد في عائلتي يستطيع فعل شيء مميز." },
+      { "en": "My father can drive a bus, and he can fix cars. But he can't cook!", "ar": "أبي يستطيع قيادة الحافلة، ويستطيع إصلاح السيارات. لكنه لا يستطيع الطبخ!" },
+      { "en": "My mother can cook very well. She can make bread, cakes and couscous. She can speak three languages, too.", "ar": "أمي تستطيع الطبخ جيدًا جدًا. تستطيع إعداد الخبز والكعك والكسكس. وتستطيع أيضًا تكلّم ثلاث لغات." },
+      { "en": "My little sister Lina is seven. She can't read very well, but she can draw beautiful pictures. And me? I can play the guitar and I can swim, but I can't sing!", "ar": "أختي الصغيرة لينا عمرها سبع سنوات. لا تستطيع القراءة جيدًا، لكنها تستطيع رسم صور جميلة. وأنا؟ أستطيع العزف على الغيتار والسباحة، لكنني لا أستطيع الغناء!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Who can't cook?", "options": ["The mother", "The father", "Lina", "Tarek"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "What can Lina do?", "options": ["Read very well", "Play the guitar", "Draw beautiful pictures", "Drive"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Can Tarek sing?", "options": ["Yes, he can.", "No, he can't.", "Yes, very well.", "We don't know."], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن الأسئلة بصدق، ثم **قل 3 أشياء تستطيع فعلها وشيئين لا تستطيع فعلهما** بصوت عالٍ. انتبه لنطق `can` الخفيفة و `can't` القوية.",
+    "prompts": [
+      { "question": { "en": "Can you swim?", "ar": "هل تستطيع السباحة؟" }, "model": { "en": "Yes, I can. I can swim very well.", "ar": "نعم. أستطيع السباحة جيدًا جدًا." } },
+      { "question": { "en": "What languages can you speak?", "ar": "ما اللغات التي تستطيع تكلّمها؟" }, "model": { "en": "I can speak Arabic and a little English.", "ar": "أستطيع تكلّم العربية وقليلًا من الإنجليزية." } },
+      { "question": { "en": "Can you drive?", "ar": "هل تستطيع القيادة؟" }, "model": { "en": "No, I can't. But my brother can.", "ar": "لا. لكن أخي يستطيع." } },
+      { "question": { "en": "What can you cook?", "ar": "ماذا تستطيع أن تطبخ؟" }, "model": { "en": "I can cook rice, eggs and soup.", "ar": "أستطيع طبخ الأرز والبيض والحساء." } }
+    ],
+    "phrases": [
+      { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" },
+      { "en": "Can you speak slowly, please?", "ar": "هل يمكنك التكلم ببطء من فضلك؟" },
+      { "en": "Can I ask a question?", "ar": "هل يمكنني طرح سؤال؟" },
+      { "en": "Can you help me, please?", "ar": "هل يمكنك مساعدتي من فضلك؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. قل `can` خفيفة «كَن» و `can't` قوية وطويلة «كانْت». كرّر 5 مرات ثم سجّل صوتك وقارن.",
+    "lines": [
+      { "en": "I can speak Arabic and English.", "ar": "أستطيع تكلّم العربية والإنجليزية." },
+      { "en": "I can swim, but I can't drive.", "ar": "أستطيع السباحة، لكنني لا أستطيع القيادة." },
+      { "en": "Can you cook? Yes, I can.", "ar": "هل تستطيع الطبخ؟ نعم." },
+      { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **6 جمل على الأقل** عن مهاراتك ومهارات شخص من عائلتك: 3 أشياء تستطيع فعلها، وشيئان لا تستطيع فعلهما، وجملة عن فرد من العائلة. استخدم `very well` أو `a little` مرة واحدة على الأقل.",
+    "model": [
+      { "en": "I can speak Arabic and English.", "ar": "أستطيع تكلّم العربية والإنجليزية." },
+      { "en": "I can cook very well.", "ar": "أستطيع الطبخ جيدًا جدًا." },
+      { "en": "I can ride a bike.", "ar": "أستطيع ركوب الدراجة." },
+      { "en": "I can't swim and I can't drive.", "ar": "لا أستطيع السباحة ولا القيادة." },
+      { "en": "My brother can play football very well.", "ar": "أخي يستطيع لعب كرة القدم جيدًا جدًا." },
+      { "en": "But he can't cook!", "ar": "لكنه لا يستطيع الطبخ!" }
+    ],
+    "checklist": [
+      "الفعل بعد `can` دون `to`: `I can swim`.",
+      "لا `-s` بعد `can` حتى مع `he/she`: `He can drive`.",
+      "النفي بـ `can't` وليس `don't can`.",
+      "`very well` و `a little` في آخر الجملة."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل الصورة بالنشاط", "pairs": [
+      { "left": "🏊", "right": "swim" },
+      { "left": "🚗", "right": "drive" },
+      { "left": "🎤", "right": "sing" },
+      { "left": "🚲", "right": "ride a bike" },
+      { "left": "🎸", "right": "play the guitar" }
+    ] },
+    { "id": "p2", "type": "fill", "prompt": "اختر الصيغة الصحيحة", "sentence": "She can ___ English very well.", "answers": ["speak"], "bank": ["speak", "speaks", "to speak"], "translation": "هي تستطيع تكلّم الإنجليزية جيدًا جدًا.", "explanation": "بعد `can` الفعل في صيغته الأساسية دون `-s`." },
+    { "id": "p3", "type": "fill", "prompt": "اختر الصيغة الصحيحة", "sentence": "I can ___ a bike.", "answers": ["ride"], "bank": ["ride", "rides", "to ride"], "translation": "أستطيع ركوب الدراجة." },
+    { "id": "p4", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Can your father drive? Yes, he ___.", "answers": ["can"], "bank": ["can", "can't", "does", "is"], "translation": "هل يستطيع أبوك القيادة؟ نعم." },
+    { "id": "p5", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Can you swim? No, I ___.", "answers": ["can't", "cannot"], "bank": ["can", "can't", "don't", "am not"], "translation": "هل تستطيع السباحة؟ لا." },
+    { "id": "p6", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هل تستطيع الطبخ؟»:", "options": ["Do you can cook?", "Can you cook?", "You can cook?", "Can you to cook?"], "answer": 1 },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هو لا يستطيع الرقص»:", "options": ["He doesn't can dance.", "He can't dances.", "He can't dance.", "He cans't dance."], "answer": 2 },
+    { "id": "p8", "type": "mcq", "prompt": "اختر الجملة المناسبة", "question": "أنت في الصف ولم تفهم كلام المعلم. ماذا تقول؟", "options": ["Can I repeat that?", "Can you repeat that, please?", "You can repeat?", "I can repeat that."], "answer": 1 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الجملة المناسبة", "question": "تريد أن تجلس على كرسي فارغ بجانب شخص. ماذا تقول؟", "options": ["Can you sit here?", "Can I sit here?", "I can sit here.", "You can't sit here."], "answer": 1 },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Can you help me, please?", "translation": "هل يمكنك مساعدتي من فضلك؟" },
+    { "id": "p11", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My sister can sing very well.", "translation": "أختي تستطيع الغناء جيدًا جدًا." },
+    { "id": "p12", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 هل سمعت can أم can't؟", "audioText": "I can't drive.", "options": ["can", "can't"], "answer": 1 }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "اكتب الفعل بالصيغة الصحيحة", "sentence": "My brother can ___ (play) the guitar.", "answers": ["play"] },
+    { "id": "t2", "type": "fill", "prompt": "أكمل الإجابة القصيرة", "sentence": "Can they speak French? No, they ___.", "answers": ["can't", "cannot"] },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بكلمة واحدة", "sentence": "___ I open the window, please?", "answers": ["Can"] },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "She ___ swim very well.", "options": ["can", "cans", "can to", "does can"], "answer": 0 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "I ___ drive. I'm only fifteen.", "options": ["can", "can't", "don't can", "not can"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "I can swim, but I can't dance.", "options": ["أستطيع السباحة والرقص.", "لا أستطيع السباحة ولا الرقص.", "أستطيع السباحة، لكنني لا أستطيع الرقص.", "لا أستطيع السباحة، لكنني أستطيع الرقص."], "answer": 2 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«هل تستطيع أختك القيادة؟»:", "options": ["Does your sister can drive?", "Can your sister drive?", "Can your sister drives?", "Your sister can drive?"], "answer": 1 },
+    { "id": "t8", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Can you speak slowly, please?", "translation": "هل يمكنك التكلم ببطء من فضلك؟" },
+    { "id": "t9", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«أستطيع الطبخ جيدًا جدًا»:", "options": ["I can very well cook.", "I very well can cook.", "I can cook very well.", "I can to cook very well."], "answer": 2 },
+    { "id": "t10", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Can I use your phone, please?", "options": ["Yes, of course.", "Yes, I can.", "No, I can't use.", "Yes, you do."], "answer": 0 }
+  ],
+  "summary": {
+    "points": [
+      "`can` = يستطيع، و `can't` / `cannot` = لا يستطيع.",
+      "`can` لا تتغير: `I can` ، `she can` ، `they can`.",
+      "الفعل بعدها دون `to` ودون `-s`: `She can swim`.",
+      "السؤال: `Can you…?` والإجابة: `Yes, I can.` / `No, I can't.` دون `do`.",
+      "`Can I…?` لطلب الإذن، و `Can you…?` لطلب المساعدة.",
+      "النطق: `can` خفيفة «كَن»، و `can't` قوية وطويلة."
+    ],
+    "phrases": [
+      { "en": "I can speak English a little.", "ar": "أستطيع تكلّم الإنجليزية قليلًا." },
+      { "en": "Can you repeat that, please?", "ar": "هل يمكنك تكرار ذلك من فضلك؟" },
+      { "en": "Can I sit here?", "ar": "هل يمكنني الجلوس هنا؟" },
+      { "en": "Yes, of course.", "ar": "نعم، بالطبع." }
+    ]
+  }
+}

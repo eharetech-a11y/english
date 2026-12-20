@@ -1,0 +1,801 @@
+{
+  "slug": "causative-have-done",
+  "level": "b2",
+  "unit": "advanced-structures",
+  "order": 4,
+  "title": {
+    "en": "Have Something Done"
+  },
+  "description": "Talk about services and arrangements: `I had my hair cut`, `We're getting the kitchen painted` and `She had her phone stolen`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Use `have + object + past participle` for services that someone else does for you: `I had my car repaired.`",
+    "Use `get + object + past participle` in informal speech: `I need to get my eyes tested.`",
+    "Use the causative in all tenses: `I'm having`, `I've had`, `I'm going to have`.",
+    "Use `have something done` for unpleasant experiences: `He had his bag stolen.`",
+    "Use the active causatives `have someone do` and `get someone to do`."
+  ],
+  "grammar": {
+    "intro": "Imagine you say `I cut my hair yesterday`. In English, this means you picked up the scissors yourself! If a hairdresser did it, you need the **causative**: `I had my hair cut yesterday`.\n\nThe causative shows that **someone else** performs the action, usually because we arrange or pay for it. The person who does the work is often not mentioned, because it is obvious or unimportant.\n\nThe structure is similar to the passive, and the word order is essential: **have + object + past participle**.",
+    "steps": [
+      {
+        "title": "Form: have + object + past participle",
+        "body": "Put the **object** (the thing that receives the action) between `have` and the past participle. Only `have` changes to show the tense; the participle never changes.\n\nIf you want to say who did the work, add `by`: `I had the report checked by a lawyer.`",
+        "table": [
+          [
+            "Tense",
+            "Example"
+          ],
+          [
+            "Present simple",
+            "I have my car serviced every year."
+          ],
+          [
+            "Present continuous",
+            "We're having our roof repaired."
+          ],
+          [
+            "Past simple",
+            "She had her nails done yesterday."
+          ],
+          [
+            "Present perfect",
+            "Have you had your eyes tested recently?"
+          ],
+          [
+            "Future (going to)",
+            "I'm going to have the walls painted."
+          ],
+          [
+            "Modal",
+            "You should have that tooth checked."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I had my suit cleaned before the wedding.",
+            "note": "A dry cleaner did it."
+          },
+          {
+            "en": "I cleaned my suit before the wedding.",
+            "note": "I did it myself."
+          }
+        ]
+      },
+      {
+        "title": "Questions and negatives",
+        "body": "Because `have` is the main verb here, questions and negatives in simple tenses use `do / does / did`. In continuous and perfect tenses, use the normal auxiliary.",
+        "examples": [
+          {
+            "en": "Where do you have your hair cut?"
+          },
+          {
+            "en": "Did you have the documents translated?"
+          },
+          {
+            "en": "We haven't had the boiler fixed yet."
+          }
+        ],
+        "tip": "Don't say `Had you your hair cut?` That word order is very old-fashioned. Say `Did you have your hair cut?`"
+      },
+      {
+        "title": "get something done",
+        "body": "In informal English, `get` often replaces `have`. The meaning is almost the same, but `get` can suggest more effort, urgency or difficulty in arranging something.",
+        "examples": [
+          {
+            "en": "I must get my passport renewed before the summer."
+          },
+          {
+            "en": "We finally got the internet connected after three weeks."
+          },
+          {
+            "en": "Get your teeth checked. That pain could be serious."
+          }
+        ]
+      },
+      {
+        "title": "Bad experiences",
+        "body": "We also use `have something done` for unpleasant things that happen to us and that we did **not** arrange. The subject is the victim.",
+        "examples": [
+          {
+            "en": "He had his wallet stolen on the metro."
+          },
+          {
+            "en": "We had our flight cancelled at the last minute."
+          },
+          {
+            "en": "She had her application rejected twice."
+          }
+        ]
+      },
+      {
+        "title": "Active causatives: have someone do / get someone to do",
+        "body": "When you want to mention the person who does the job, use the active causative.\n\n**have + person + base verb** (no `to`): a neutral arrangement, often a professional request.\n**get + person + to + verb**: persuading someone to do something.",
+        "table": [
+          [
+            "Structure",
+            "Example",
+            "Meaning"
+          ],
+          [
+            "have sth done",
+            "I had my laptop fixed.",
+            "service, worker not important"
+          ],
+          [
+            "have sb do",
+            "I had the technician fix my laptop.",
+            "I arranged it"
+          ],
+          [
+            "get sb to do",
+            "I got my brother to fix my laptop.",
+            "I persuaded him"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "The manager had her assistant book the tickets."
+          },
+          {
+            "en": "I finally got my son to tidy his room."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Linking in had it done",
+      "body": "In natural speech, the object and participle link together smoothly: `had_it_done` /ˈhædɪt dʌn/, `get_it_fixed` /ˈɡetɪt fɪkst/. The final /t/ of `get` and `it` often becomes a quick tap in American English.",
+      "examples": [
+        {
+          "en": "I had it done last week."
+        },
+        {
+          "en": "You should get it fixed."
+        }
+      ]
+    },
+    {
+      "title": "Past participle endings",
+      "sound": "/t/ /d/ /ɪd/",
+      "body": "The `-ed` participle has three pronunciations: /t/ after voiceless sounds (`fixed`, `checked`), /d/ after voiced sounds (`cleaned`, `repaired`), and /ɪd/ after /t/ or /d/ (`painted`, `decorated`). Clear endings show that you are using the causative.",
+      "examples": [
+        {
+          "en": "I had my car checked."
+        },
+        {
+          "en": "We had the flat painted."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I cut my hair at the barber's yesterday.",
+      "right": "I had my hair cut at the barber's yesterday.",
+      "why": "Arabic commonly uses the simple active verb even when someone else does the job. In English, `I cut my hair` means you did it yourself."
+    },
+    {
+      "wrong": "I had cut my hair.",
+      "right": "I had my hair cut.",
+      "why": "Word order matters: the object goes between `have` and the participle. `I had cut my hair` is the past perfect and means you cut it yourself."
+    },
+    {
+      "wrong": "We're having our house paint.",
+      "right": "We're having our house painted.",
+      "why": "The causative always uses the past participle (`painted`), not the base verb."
+    },
+    {
+      "wrong": "I had the mechanic to check my brakes.",
+      "right": "I had the mechanic check my brakes.",
+      "why": "After `have + person`, use the base verb without `to`. With `get + person`, you do need `to`: `I got the mechanic to check my brakes.`"
+    },
+    {
+      "wrong": "Did you have repaired your phone?",
+      "right": "Did you have your phone repaired?",
+      "why": "Even in questions, the object comes before the participle."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "renovate",
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "verb",
+      "emoji": "🏗️",
+      "example": {
+        "en": "They're having the old farmhouse renovated."
+      },
+      "definition": "to repair and improve an old building"
+    },
+    {
+      "word": "tradesperson",
+      "ipa": "/ˈtreɪdzpɜːrsn/",
+      "pos": "noun",
+      "emoji": "🧑‍🔧",
+      "example": {
+        "en": "It's hard to find a reliable tradesperson at short notice."
+      },
+      "definition": "a skilled worker, such as a plumber or electrician, who does practical jobs"
+    },
+    {
+      "word": "quote",
+      "ipa": "/kwoʊt/",
+      "pos": "noun",
+      "emoji": "🧾",
+      "example": {
+        "en": "Get at least three quotes before you choose a builder."
+      },
+      "definition": "a statement of how much a piece of work will cost"
+    },
+    {
+      "word": "outsource",
+      "ipa": "/ˈaʊtsɔːrs/",
+      "pos": "verb",
+      "emoji": "📤",
+      "example": {
+        "en": "Many companies outsource their accounting."
+      },
+      "definition": "to pay another company or person to do work instead of doing it yourself"
+    },
+    {
+      "word": "maintenance",
+      "ipa": "/ˈmeɪntənəns/",
+      "pos": "noun",
+      "emoji": "🛠️",
+      "example": {
+        "en": "Regular maintenance keeps the car running smoothly."
+      },
+      "definition": "the work of keeping something in good condition"
+    },
+    {
+      "word": "dry cleaner's",
+      "ipa": "/ˌdraɪ ˈkliːnərz/",
+      "pos": "noun",
+      "emoji": "👔",
+      "example": {
+        "en": "I'm taking my coat to the dry cleaner's to have it cleaned."
+      },
+      "definition": "a shop where clothes are cleaned with chemicals instead of water"
+    },
+    {
+      "word": "cost an arm and a leg",
+      "ipa": "/kɔːst ən ɑːrm ən ə leɡ/",
+      "pos": "phrase",
+      "emoji": "💸",
+      "example": {
+        "en": "Having the roof replaced cost an arm and a leg."
+      },
+      "definition": "to be extremely expensive"
+    },
+    {
+      "word": "do-it-yourself",
+      "ipa": "/ˌduː ɪt jərˈself/",
+      "pos": "noun",
+      "emoji": "🔨",
+      "example": {
+        "en": "He's keen on do-it-yourself, so he never pays anyone to fix things."
+      },
+      "definition": "the activity of repairing or decorating your home yourself instead of paying someone (often shortened to DIY)"
+    }
+  ],
+  "listening": {
+    "title": "Getting the flat ready",
+    "intro": "Yasmin and her husband Daniel are preparing to sell their flat. Listen to what they are doing themselves and what they are paying other people to do.",
+    "lines": [
+      {
+        "speaker": "Daniel",
+        "en": "The estate agent is coming on Saturday to take photos. Have we got everything sorted?"
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "Almost. I'm having the living room painted on Thursday. The decorator says it'll take a day."
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Great. What about the bathroom tap? It's still dripping."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "I tried to fix it myself, but I made it worse. So I'm getting a plumber to look at it tomorrow morning."
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Fine. And the carpets? They looked terrible after the party."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "I had them professionally cleaned last week. Didn't you notice?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Oh, sorry! I've been so busy. By the way, I had my car broken into at the station yesterday."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "What? Are you OK? Did they take anything?"
+      },
+      {
+        "speaker": "Daniel",
+        "en": "Just some loose change, but I'll have to get the window replaced, and the garage says it'll cost an arm and a leg."
+      },
+      {
+        "speaker": "Yasmin",
+        "en": "That's awful. Let's get a few quotes before you agree to anything."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Who is going to paint the living room?",
+        "options": [
+          "Yasmin",
+          "Daniel",
+          "A decorator",
+          "The estate agent"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What happened when Yasmin tried to fix the tap?",
+        "options": [
+          "She fixed it perfectly.",
+          "She made the problem worse.",
+          "She hurt her hand.",
+          "She broke the bath."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"I had my car broken into.\" What does this mean?",
+        "options": [
+          "Daniel broke into his own car.",
+          "Daniel paid someone to open his car.",
+          "Someone broke into Daniel's car without his permission.",
+          "Daniel's car broke down."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Yasmin suggest at the end?",
+        "options": [
+          "Repairing the window themselves",
+          "Comparing prices from several garages",
+          "Selling the car",
+          "Calling the police"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "The outsourced life",
+    "intro": "Read the magazine article about how modern city dwellers pay others to do everyday tasks. Notice the causative structures.",
+    "paragraphs": [
+      {
+        "en": "A generation ago, most families did their own cooking, cleaning and repairs. Today, in many big cities, an increasing number of busy professionals have almost everything done for them. They have their groceries delivered, their shirts ironed and even their dogs walked by people they find through smartphone apps."
+      },
+      {
+        "en": "Supporters of this trend argue that it is simply an efficient use of time. \"I earn more per hour than I pay my cleaner,\" says Leena, a 34-year-old consultant. \"If I get my flat cleaned and my meals prepared, I can spend my evenings with my children instead of scrubbing the floor.\""
+      },
+      {
+        "en": "However, critics believe that something valuable is being lost. Basic skills, such as sewing on a button or changing a light bulb, are disappearing. One sociologist points out that many young adults now have simple furniture assembled by professionals because they have never learned to use a screwdriver."
+      },
+      {
+        "en": "There are also concerns about the people who actually do the work. Many delivery riders and cleaners work for low wages, without sick pay or job security. When we have our dinner brought to the door in fifteen minutes, we rarely think about the pressure on the person cycling through the rain."
+      },
+      {
+        "en": "Perhaps the answer lies somewhere in the middle. Having some tasks done by others can free up time for what matters most, but it is worth keeping a few practical skills, and treating those who serve us fairly. After all, nobody wants to be the person who has to have a light bulb changed."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How do many busy professionals find people to do tasks for them?",
+        "options": [
+          "Through newspaper adverts",
+          "Through smartphone apps",
+          "Through their employers",
+          "Through their neighbours"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why does Leena pay for cleaning?",
+        "options": [
+          "She doesn't know how to clean.",
+          "She is allergic to cleaning products.",
+          "She prefers to spend her free time with her children.",
+          "Her employer pays for it."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What concern does the sociologist raise?",
+        "options": [
+          "Furniture is becoming too expensive.",
+          "Young people are losing basic practical skills.",
+          "Professionals work too many hours.",
+          "Apps are not safe to use."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is the writer's conclusion?",
+        "options": [
+          "We should never pay others to do our tasks.",
+          "Outsourcing everything is the best way to live.",
+          "A balance is best, with fair treatment of workers.",
+          "Delivery apps should be banned."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 1–2 minutes. Use the causative in different tenses, and compare what you do yourself with what you have done for you.",
+    "prompts": [
+      {
+        "question": {
+          "en": "What services do you regularly pay for?"
+        },
+        "model": {
+          "en": "I have my hair cut about once a month at a barber's near my office, and I have my car serviced every year before the summer. I don't usually have my clothes dry-cleaned unless it's a suit for a special occasion. Everything else, like cooking and cleaning, I do myself."
+        }
+      },
+      {
+        "question": {
+          "en": "Have you ever had something stolen or damaged?"
+        },
+        "model": {
+          "en": "Yes, unfortunately. A couple of years ago I had my phone stolen on a crowded bus. I didn't notice until I got home. I had to get my bank cards blocked and have a new SIM card sent to me. Since then, I always keep my phone in an inside pocket."
+        }
+      },
+      {
+        "question": {
+          "en": "If you had the money, what would you have done to your home?"
+        },
+        "model": {
+          "en": "First of all, I'd have the kitchen completely redesigned, because it's tiny and quite old. I'd also have solar panels installed on the roof to save energy. And to be honest, I'd get someone to clean the windows every month, because I hate doing it."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I usually get it done at…"
+      },
+      {
+        "en": "I'm having it fixed next week."
+      },
+      {
+        "en": "It cost an arm and a leg."
+      },
+      {
+        "en": "I'd rather do it myself."
+      },
+      {
+        "en": "Could I have this delivered, please?"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the stressed words, 3) shadow phrase by phrase, 4) shadow at natural speed, 5) record and compare. Focus on linking the object and participle (`had_them_cleaned`, `get_the_window_replaced`) and clear `-ed` endings.",
+    "lines": [
+      {
+        "en": "I'm having the living room painted on Thursday."
+      },
+      {
+        "en": "I'm getting a plumber to look at it tomorrow morning."
+      },
+      {
+        "en": "I had them professionally cleaned last week."
+      },
+      {
+        "en": "I had my car broken into at the station yesterday."
+      },
+      {
+        "en": "I'll have to get the window replaced."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write an email of **160–200 words** to a friend describing the preparations for a big event (a wedding, a house move, or opening a small business). Explain what you have already had done, what you are having done now, and what you still need to get done. Use at least **five** causative sentences in different tenses, and **one** `get someone to do` or `have someone do`.",
+    "model": [
+      {
+        "en": "Hi Sara, I hope you're well! Things are crazy here because the café opens in two weeks."
+      },
+      {
+        "en": "We've already had the walls painted and the new sign put up outside."
+      },
+      {
+        "en": "This week we're having the coffee machine installed, which is costing an arm and a leg."
+      },
+      {
+        "en": "I still need to get the menus printed, and I'm going to have the windows cleaned the day before we open."
+      },
+      {
+        "en": "I've also got my cousin to design our logo, so at least that part was free!"
+      },
+      {
+        "en": "I hope you can come to the opening. Let me know!"
+      }
+    ],
+    "checklist": [
+      "The object comes between `have/get` and the past participle.",
+      "Past participles are correct (`painted`, `put`, `installed`).",
+      "The causative is used in at least three different tenses.",
+      "`have someone do` has no `to`; `get someone to do` has `to`.",
+      "The email has a friendly opening and closing.",
+      "Informal linking words (`also`, `still`, `at least`)."
+    ],
+    "minSentences": 7
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "My laptop was very slow, so I ___ last week.",
+      "options": [
+        "had repaired it",
+        "had it repaired",
+        "had it repair",
+        "repaired it had"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "We ___ a new kitchen fitted at the moment, so we're eating out every night.",
+      "options": [
+        "have",
+        "are having",
+        "had",
+        "have had"
+      ],
+      "answer": 1,
+      "explanation": "\"At the moment\" shows the present continuous: are having."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "I need to have my eyes ___ (test). I can't read the board any more.",
+      "answers": [
+        "tested"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "She had her purse ___ (steal) while she was shopping.",
+      "answers": [
+        "stolen"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "I finally got my landlord ___ fix the heating.",
+      "answers": [
+        "to"
+      ],
+      "bank": [
+        "to",
+        "for",
+        "by"
+      ],
+      "explanation": "get + person + to + verb."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each problem with the service you need.",
+      "pairs": [
+        {
+          "left": "My hair is too long.",
+          "right": "I need to have it cut."
+        },
+        {
+          "left": "My jacket has a coffee stain.",
+          "right": "I need to have it dry-cleaned."
+        },
+        {
+          "left": "My tooth hurts.",
+          "right": "I need to have it checked by a dentist."
+        },
+        {
+          "left": "My passport expires next month.",
+          "right": "I need to have it renewed."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "We are having our house painted next week."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence means someone else did the job?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I painted my bedroom.",
+        "I had painted my bedroom.",
+        "I had my bedroom painted.",
+        "I was painting my bedroom."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The boss had his secretary ___ all the meetings.",
+      "options": [
+        "cancel",
+        "to cancel",
+        "cancelled",
+        "cancelling"
+      ],
+      "answer": 0,
+      "explanation": "have + person + base verb (no to)."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Where do you usually ___?",
+      "options": [
+        "cut your hair",
+        "have your hair cut",
+        "have cut your hair",
+        "have your hair cutting"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "They ___ their car stolen twice this year.",
+      "options": [
+        "have had",
+        "have",
+        "are having",
+        "had had"
+      ],
+      "answer": 0,
+      "explanation": "\"This year\" is unfinished time, so the present perfect is used."
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "We're going to have solar panels ___ (install) on the roof.",
+      "answers": [
+        "installed"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "___ you have the documents translated before the interview?",
+      "answers": [
+        "Did",
+        "did"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I had it fixed last week.",
+      "options": [
+        "I fixed it last week.",
+        "I had fixed it last week.",
+        "I had it fixed last week.",
+        "I have it fixed every week."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "I couldn't repair the bike myself, so I got my neighbour ___ it.",
+      "options": [
+        "repair",
+        "to repair",
+        "repaired",
+        "repairing"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "You should get that cough checked by a doctor."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "What does this sentence mean?",
+      "question": "\"Omar had his flight cancelled.\"",
+      "options": [
+        "Omar cancelled the flight himself.",
+        "Omar asked someone to cancel his flight.",
+        "The airline cancelled Omar's flight, which was bad for him.",
+        "Omar's flight was on time."
+      ],
+      "answer": 2
+    }
+  ],
+  "summary": {
+    "points": [
+      "`have + object + past participle` = someone else does the job for you: `I had my car repaired.`",
+      "Only `have` changes tense: `I'm having`, `I've had`, `I'll have` + object + participle.",
+      "`get something done` is more informal and can suggest effort or urgency.",
+      "Bad experiences: `She had her bag stolen.`",
+      "`have someone do` (no `to`) vs `get someone to do` (with `to`)."
+    ],
+    "phrases": [
+      {
+        "en": "I had my hair cut yesterday."
+      },
+      {
+        "en": "We're having the kitchen redone."
+      },
+      {
+        "en": "You should get that checked."
+      },
+      {
+        "en": "I had my phone stolen."
+      }
+    ]
+  }
+}

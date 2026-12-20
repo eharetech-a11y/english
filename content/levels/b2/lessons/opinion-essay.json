@@ -1,0 +1,837 @@
+{
+  "slug": "opinion-essay",
+  "level": "b2",
+  "unit": "argument",
+  "order": 9,
+  "title": {
+    "en": "Writing an Opinion Essay"
+  },
+  "description": "Bring everything together: plan, write and edit a clear opinion essay with a thesis statement, topic sentences, supporting evidence, a counter-argument and a strong conclusion, in a formal register.",
+  "explanationLang": "en",
+  "minutes": 75,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Plan an opinion essay in four or five paragraphs with a clear thesis statement.",
+    "Write topic sentences that state the main idea of each paragraph.",
+    "Support each point with explanation, examples and evidence.",
+    "Acknowledge and rebut a counter-argument: `Admittedly, … However, …`.",
+    "Use a formal register: no contractions, hedging language (`tend to`, `it could be argued`), and precise vocabulary.",
+    "Edit your own essay for structure, cohesion and accuracy."
+  ],
+  "grammar": {
+    "intro": "An **opinion essay** asks you to take a position on a question (`To what extent do you agree…?`, `Do you think…?`) and defend it with reasons. It is the most common writing task in B2 First, IELTS and university courses.\n\nA strong essay is not about long words. It is about **structure**: the reader should know your opinion from the first paragraph, see one clear idea in each body paragraph, and finish with a conclusion that confirms your view.\n\nThis final lesson brings together everything from the course: participle clauses, reporting verbs, discourse markers, conditionals and inversion, all used for one purpose: to argue convincingly.",
+    "steps": [
+      {
+        "title": "The structure of an opinion essay",
+        "body": "Most B2 opinion essays have **four or five paragraphs** and **250–350 words**.\n\n**Introduction:** introduce the topic in general terms, paraphrase the question, and state your opinion in a **thesis statement**.\n**Body paragraphs (2–3):** each begins with a **topic sentence** and develops one reason with explanation and an example.\n**Counter-argument:** present the opposing view fairly, then explain why you still disagree. This can be its own paragraph or part of a body paragraph.\n**Conclusion:** restate your opinion in new words and summarise the main reasons. Do not add new arguments.",
+        "table": [
+          [
+            "Paragraph",
+            "Purpose",
+            "Useful language"
+          ],
+          [
+            "Introduction",
+            "Topic + thesis",
+            "It is often argued that… In my view, …"
+          ],
+          [
+            "Body 1",
+            "First reason",
+            "The main reason why… is that…"
+          ],
+          [
+            "Body 2",
+            "Second reason",
+            "Furthermore, … A further point is that…"
+          ],
+          [
+            "Counter-argument",
+            "Opposing view + rebuttal",
+            "Admittedly, … However, …"
+          ],
+          [
+            "Conclusion",
+            "Restate + summarise",
+            "In conclusion, … For these reasons, …"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "In my view, the benefits of learning a second language at primary school far outweigh the drawbacks.",
+            "note": "A clear thesis statement: the reader knows your position immediately."
+          }
+        ]
+      },
+      {
+        "title": "Thesis statements and topic sentences",
+        "body": "The **thesis statement** is usually the last sentence of the introduction. It answers the question directly and can preview your main reasons.\n\nA **topic sentence** is the first sentence of a body paragraph. It tells the reader what the paragraph is about. Everything else in the paragraph should support it.\n\nA useful pattern for body paragraphs is **PEEL**: **P**oint (topic sentence), **E**xplanation, **E**xample or evidence, **L**ink back to the thesis.",
+        "examples": [
+          {
+            "en": "Weak: Social media is a thing that many people use nowadays.",
+            "note": "Too general: it states no opinion."
+          },
+          {
+            "en": "Strong: Although social media connects people, I believe it does more harm than good to teenagers' mental health.",
+            "note": "Clear position, and it hints at the counter-argument."
+          },
+          {
+            "en": "Topic sentence: The most convincing argument for a sugar tax is its effect on children's health."
+          }
+        ],
+        "tip": "If you can't summarise a paragraph in one sentence, it probably contains two ideas. Split it."
+      },
+      {
+        "title": "Counter-arguments and concession",
+        "body": "Examiners reward essays that **consider the other side**. Showing that you understand opposing views makes your own position stronger, as long as you explain why you still disagree.\n\nUse a two-step pattern: **concede** (accept part of the opposing view), then **rebut** (explain why your view is still stronger).",
+        "table": [
+          [
+            "Concede",
+            "Rebut"
+          ],
+          [
+            "Admittedly, …",
+            "However, …"
+          ],
+          [
+            "It is true that…",
+            "Nevertheless, …"
+          ],
+          [
+            "Opponents of this view argue that…",
+            "This argument overlooks the fact that…"
+          ],
+          [
+            "While it could be argued that…",
+            "…, the evidence suggests otherwise."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Admittedly, a sugar tax may hit low-income families hardest. However, these are also the families most affected by diet-related illness."
+          },
+          {
+            "en": "While it could be argued that homework teaches discipline, there is little evidence that it improves results for young children."
+          }
+        ]
+      },
+      {
+        "title": "Formal register and hedging",
+        "body": "Academic and exam essays use a **formal, impersonal register**.\n\n**Avoid:** contractions (`don't` → `do not`), phrasal verbs where a formal verb exists (`find out` → `discover`), informal words (`a lot of`, `kids`, `stuff`), and direct questions to the reader.\n**Use hedging** to avoid sounding too absolute: `tend to`, `may`, `is likely to`, `it could be argued that`, `in many cases`.\n**Advanced structures** add variety: inversion (`Not only does it…, but it also…`), participle clauses (`Having considered both sides, …`), conditionals (`If governments invested more…`).",
+        "table": [
+          [
+            "Informal",
+            "Formal"
+          ],
+          [
+            "a lot of people think",
+            "it is widely believed that"
+          ],
+          [
+            "kids",
+            "children / young people"
+          ],
+          [
+            "get better",
+            "improve"
+          ],
+          [
+            "Everyone knows that…",
+            "It is generally accepted that…"
+          ],
+          [
+            "This is really bad.",
+            "This is a serious concern."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Not only does public transport reduce pollution, but it also eases congestion.",
+            "note": "Inversion for emphasis."
+          },
+          {
+            "en": "Teenagers who spend hours online tend to sleep less.",
+            "note": "Hedging: `tend to` is more accurate than `always`."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Presenting an argument: emphatic stress",
+      "body": "When you present an opinion aloud, stress the word that carries the contrast or the key point. This helps your listener follow the argument, just as discourse markers help a reader.",
+      "examples": [
+        {
+          "en": "I don't think it's a GOOD idea. I think it's a NECESSARY one."
+        },
+        {
+          "en": "It's not the COST that worries me, it's the EFFECT on children."
+        }
+      ]
+    },
+    {
+      "title": "Formal words with shifting stress",
+      "sound": "/ˈkɒntrəvɜːsi/",
+      "body": "Many words used in essays change stress between noun, verb and adjective. Learn them as families.",
+      "examples": [
+        {
+          "en": "CONtroversy, controVERsial"
+        },
+        {
+          "en": "ARgue, ARgument, arguMENtative"
+        },
+        {
+          "en": "BEnefit, beneFIcial"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Technology is good and it helps people and it makes life easy and also it is important for education.",
+      "right": "Technology has transformed daily life. Not only does it save time, but it has also made education accessible to millions.",
+      "why": "A chain of `and … and … also` sounds like a list, not an argument. Develop one idea at a time and connect ideas with precise markers and structures."
+    },
+    {
+      "wrong": "In this essay I will talk about the advantages and disadvantages and then I will give my opinion.",
+      "right": "In my view, the advantages of a four-day working week clearly outweigh its disadvantages.",
+      "why": "Don't announce what you will do; do it. An opinion essay needs a clear thesis statement in the introduction."
+    },
+    {
+      "wrong": "Everybody knows that social media is destroying society.",
+      "right": "There is growing evidence that excessive use of social media can harm young people's well-being.",
+      "why": "Over-generalised claims weaken an argument. Use hedging and refer to evidence instead of `everybody knows`."
+    },
+    {
+      "wrong": "Kids don't do enough sport, so the government should do something about it.",
+      "right": "Children do not take enough exercise; governments should therefore invest in school sports facilities.",
+      "why": "Avoid informal words (`kids`), contractions and vague phrases (`do something`) in formal essays."
+    },
+    {
+      "wrong": "In conclusion, another reason is that it is cheaper.",
+      "right": "In conclusion, for reasons of cost and public health, I firmly believe that…",
+      "why": "The conclusion summarises and restates your opinion. Never introduce a new argument there."
+    },
+    {
+      "wrong": "Is this fair? Of course not!",
+      "right": "This situation is arguably unfair to younger workers.",
+      "why": "Rhetorical questions and exclamations sound emotional and informal. A formal essay makes its point with statements."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "thesis statement",
+      "ipa": "/ˈθiːsɪs ˌsteɪtmənt/",
+      "pos": "noun",
+      "emoji": "🎯",
+      "example": {
+        "en": "Your thesis statement should appear at the end of the introduction."
+      },
+      "definition": "a sentence that states the main argument or opinion of an essay"
+    },
+    {
+      "word": "outweigh",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "pos": "verb",
+      "emoji": "⚖️",
+      "example": {
+        "en": "The benefits of the scheme far outweigh the costs."
+      },
+      "definition": "to be greater or more important than something else"
+    },
+    {
+      "word": "compelling",
+      "ipa": "/kəmˈpelɪŋ/",
+      "pos": "adj",
+      "emoji": "💪",
+      "example": {
+        "en": "She made a compelling case for reducing class sizes."
+      },
+      "definition": "so convincing that you have to accept it"
+    },
+    {
+      "word": "admittedly",
+      "ipa": "/ədˈmɪtɪdli/",
+      "pos": "adv",
+      "emoji": "🤷",
+      "example": {
+        "en": "Admittedly, the policy is expensive. However, it will save money in the long term."
+      },
+      "definition": "used to accept that something is true, before saying something that reduces its importance"
+    },
+    {
+      "word": "detrimental",
+      "ipa": "/ˌdetrɪˈmentl/",
+      "pos": "adj",
+      "emoji": "⚠️",
+      "example": {
+        "en": "Lack of sleep can be detrimental to students' performance."
+      },
+      "definition": "causing harm or damage"
+    },
+    {
+      "word": "rebut",
+      "ipa": "/rɪˈbʌt/",
+      "pos": "verb",
+      "emoji": "🛡️",
+      "example": {
+        "en": "A good essay acknowledges opposing views and then rebuts them."
+      },
+      "definition": "to prove or argue that a statement or criticism is false"
+    },
+    {
+      "word": "widespread",
+      "ipa": "/ˈwaɪdspred/",
+      "pos": "adj",
+      "emoji": "🌐",
+      "example": {
+        "en": "There is widespread concern about the cost of housing."
+      },
+      "definition": "existing or happening in many places or among many people"
+    },
+    {
+      "word": "implement",
+      "ipa": "/ˈɪmplɪment/",
+      "pos": "verb",
+      "emoji": "🛠️",
+      "example": {
+        "en": "The new rules will be implemented next year."
+      },
+      "definition": "to start using a plan, system or law"
+    },
+    {
+      "word": "in the long run",
+      "ipa": "/ɪn ðə ˈlɒŋ rʌn/",
+      "pos": "phrase",
+      "emoji": "🏃",
+      "example": {
+        "en": "Investing in education pays off in the long run."
+      },
+      "definition": "over a long period of time; in the end"
+    },
+    {
+      "word": "controversial",
+      "ipa": "/ˌkɒntrəˈvɜːʃl/",
+      "pos": "adj",
+      "emoji": "🔥",
+      "example": {
+        "en": "Banning cars from city centres remains a controversial idea."
+      },
+      "definition": "causing a lot of disagreement or public discussion"
+    }
+  ],
+  "listening": {
+    "title": "A writing tutorial",
+    "intro": "A student, Omar, is getting feedback on his opinion essay from his tutor, Ms Clarke. Listen for her advice about structure, register and arguments.",
+    "lines": [
+      {
+        "speaker": "Ms Clarke",
+        "en": "Thanks for sending your essay, Omar. The question was whether cities should ban private cars from their centres. Your ideas are interesting, but the structure needs some work."
+      },
+      {
+        "speaker": "Omar",
+        "en": "Is it the introduction? I wasn't sure how much to write there."
+      },
+      {
+        "speaker": "Ms Clarke",
+        "en": "Partly. You spend six sentences on the history of cars, and the reader doesn't find out your opinion until the second paragraph. Your thesis statement should come at the end of the introduction, and the introduction itself should be no more than three or four sentences."
+      },
+      {
+        "speaker": "Omar",
+        "en": "OK. What about the body paragraphs?"
+      },
+      {
+        "speaker": "Ms Clarke",
+        "en": "Your second paragraph contains three different ideas: pollution, noise and tourism. Each one deserves its own paragraph with an example. At the moment, you just list them, linking everything with 'and'."
+      },
+      {
+        "speaker": "Omar",
+        "en": "I see. And I didn't include the other side at all. Should I?"
+      },
+      {
+        "speaker": "Ms Clarke",
+        "en": "Definitely. Mention that shop owners fear losing customers, and then rebut it. You could point out that in several European cities, footfall actually increased after cars were banned."
+      },
+      {
+        "speaker": "Ms Clarke",
+        "en": "One last thing: watch your register. Phrases like 'loads of cars' and 'it's super annoying' are too informal. Apart from that, your vocabulary is impressive, and your conclusion is very clear. Rewrite it and send it to me by Friday."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What was the problem with Omar's introduction?",
+        "options": [
+          "It was too short.",
+          "It didn't mention cars.",
+          "It was too long and didn't give his opinion.",
+          "It contained a counter-argument."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Ms Clarke say about the second paragraph?",
+        "options": [
+          "It should be deleted.",
+          "It contains too many ideas, which should be separated.",
+          "It needs more statistics about tourism.",
+          "It should be moved to the conclusion."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "How does she suggest Omar rebut the shop owners' concern?",
+        "options": [
+          "By saying shop owners are selfish",
+          "By pointing out that the number of visitors rose in some cities after cars were banned",
+          "By ignoring it completely",
+          "By suggesting shops move outside the city"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Which part of Omar's essay does Ms Clarke praise?",
+        "options": [
+          "His register and his introduction",
+          "His vocabulary and his conclusion",
+          "His counter-argument",
+          "His use of linking words"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "Model essay: Should university education be free?",
+    "intro": "Read this model opinion essay written in answer to the question: 'University education should be free for everyone. To what extent do you agree?' Identify the thesis statement, the topic sentences and the counter-argument.",
+    "paragraphs": [
+      {
+        "en": "In many countries, students graduate with debts that can take decades to repay. As a result, there is growing pressure on governments to abolish tuition fees altogether. In my view, university education should indeed be free, as it benefits not only individuals but society as a whole."
+      },
+      {
+        "en": "The most compelling argument for free higher education is that it promotes equal opportunity. When fees are high, talented young people from low-income families are often discouraged from applying, regardless of their ability. In Germany, for example, where tuition fees were abolished in 2014, the proportion of students from working-class backgrounds has steadily increased. Free education therefore ensures that places are awarded on the basis of merit rather than wealth."
+      },
+      {
+        "en": "Furthermore, a well-educated population brings long-term economic benefits. Graduates tend to earn higher salaries, which means they pay more in taxes over their lifetime. They are also more likely to start businesses and contribute to research and innovation. Seen in this light, public funding for universities is not a cost but an investment."
+      },
+      {
+        "en": "Admittedly, critics argue that free tuition places an unfair burden on taxpayers, many of whom never attended university themselves. They also point out that it could lead to overcrowded lecture halls and lower standards. However, these problems can be addressed through careful planning, such as limiting the number of places in each subject and linking funding to quality. Moreover, all citizens benefit indirectly from the doctors, engineers and teachers that universities produce."
+      },
+      {
+        "en": "In conclusion, although making university free would require significant public investment, I firmly believe that it is justified. By widening access to education and strengthening the economy in the long run, free higher education would create a fairer and more prosperous society."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which sentence is the thesis statement?",
+        "options": [
+          "In many countries, students graduate with debts that can take decades to repay.",
+          "As a result, there is growing pressure on governments to abolish tuition fees altogether.",
+          "In my view, university education should indeed be free, as it benefits not only individuals but society as a whole.",
+          "In Germany, for example, tuition fees were abolished in 2014."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is the main idea of paragraph 2?",
+        "options": [
+          "Free education gives everyone an equal chance, based on ability rather than money.",
+          "German universities are better than other universities.",
+          "Students from rich families get better grades.",
+          "Tuition fees are increasing everywhere."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How does the writer respond to the argument about overcrowding and lower standards?",
+        "options": [
+          "By agreeing that free tuition is a bad idea",
+          "By saying these problems can be solved with careful planning",
+          "By saying standards are not important",
+          "By ignoring the argument"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Which technique does the conclusion use?",
+        "options": [
+          "It introduces a new argument about research.",
+          "It asks the reader a question.",
+          "It restates the opinion and summarises the main reasons.",
+          "It changes the writer's opinion."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "This is your final speaking task of the course. For each question, speak for 2–3 minutes as if in a debate. State your opinion clearly, give two reasons with examples, mention the opposing view and rebut it, then conclude.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Should governments tax sugary drinks?"
+        },
+        "model": {
+          "en": "In my opinion, yes, they should. The main reason is public health: sugary drinks are one of the biggest causes of obesity, especially among children. Several countries that introduced a tax, such as the UK and Mexico, have seen consumption fall significantly. What's more, the money raised can be spent on school sports programmes. Admittedly, some people argue that the tax unfairly affects poorer families. However, these families also suffer most from diet-related illness, so in the long run they would benefit most. All in all, I think a sugar tax is a small price to pay for a healthier population."
+        }
+      },
+      {
+        "question": {
+          "en": "Is it a good idea for teenagers to have part-time jobs?"
+        },
+        "model": {
+          "en": "I'd say it's generally a good idea, as long as the hours are limited. First of all, a part-time job teaches responsibility and the value of money. Having worked in a café at sixteen, I learned more about dealing with people than I ever did at school. Besides, it looks good on a CV. Some people worry that jobs distract teenagers from their studies, and that's a fair point. Even so, ten hours a week is unlikely to affect their grades seriously. So, on balance, I'm in favour."
+        }
+      },
+      {
+        "question": {
+          "en": "Will artificial intelligence create more jobs than it destroys?"
+        },
+        "model": {
+          "en": "That's a controversial question, but I tend to be optimistic. Historically, every major technology, from the steam engine to the internet, has destroyed some jobs while creating new ones that nobody could have imagined. AI is already creating roles in data analysis and software development. That said, I accept that the transition could be painful, particularly for people in routine office jobs. Governments will need to invest heavily in retraining. Overall, though, I believe that in the long run AI will create more opportunities than it removes."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "In my view, … The main reason is that…"
+      },
+      {
+        "en": "Admittedly, … However, …"
+      },
+      {
+        "en": "That's a fair point. Even so, …"
+      },
+      {
+        "en": "On balance, I'm in favour of…"
+      },
+      {
+        "en": "All things considered, …"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: deliver these lines like a confident debater. 1) listen for meaning, 2) mark the stressed words and pauses, 3) shadow phrase by phrase, 4) shadow at full speed with conviction, 5) record yourself and compare. Pause briefly after `Admittedly` and `However`, and stress the key word in each argument.",
+    "lines": [
+      {
+        "en": "In my view, university education should indeed be free."
+      },
+      {
+        "en": "The most compelling argument for free higher education is that it promotes equal opportunity."
+      },
+      {
+        "en": "Seen in this light, public funding for universities is not a cost but an investment."
+      },
+      {
+        "en": "Admittedly, critics argue that free tuition places an unfair burden on taxpayers."
+      },
+      {
+        "en": "In conclusion, I firmly believe that it is justified."
+      }
+    ]
+  },
+  "writing": {
+    "task": "**Final task of the course.** Write a complete **opinion essay of 280–350 words** in answer to this question:\n\n**'Some people believe that the best way to improve public health is to increase the number of sports facilities. Others think that other measures would be more effective. What is your opinion?'**\n\nOrganise your essay in **five paragraphs**: an introduction ending with a clear thesis statement, two body paragraphs each with a topic sentence, explanation and example, one paragraph presenting and rebutting a counter-argument, and a conclusion. Write in a **formal register** and show off what you have learned in B2: use at least one participle clause, one reporting verb with the correct pattern, one inversion or `not only … but also`, one conditional, and a range of discourse markers.",
+    "model": [
+      {
+        "en": "Rates of obesity and heart disease have risen dramatically in recent decades, placing enormous pressure on health services. While building more sports facilities is often proposed as a solution, I believe that education and changes to our food environment would be far more effective."
+      },
+      {
+        "en": "The main reason for my view is that sports facilities tend to be used by people who are already active. A new gym or swimming pool may be welcomed by fitness enthusiasts, but it is unlikely to persuade an inactive office worker to change their habits. Research consistently shows that diet has a greater impact on weight than exercise alone."
+      },
+      {
+        "en": "Furthermore, educating children about nutrition can produce benefits that last a lifetime. Having learned to cook simple, healthy meals at school, young people are far more likely to make good choices as adults. Not only would such programmes improve health, but they would also cost considerably less than building and maintaining new facilities."
+      },
+      {
+        "en": "Admittedly, supporters of sports facilities argue that many neighbourhoods, particularly poorer ones, lack safe places to exercise. This is a valid concern. However, it could be addressed cheaply by opening school playgrounds to the public in the evenings, rather than funding expensive new buildings. Moreover, if governments taxed unhealthy food and used the revenue to make fruit and vegetables cheaper, the effect on public health would be far greater."
+      },
+      {
+        "en": "In conclusion, although sports facilities have a role to play, I am convinced that education and a healthier food environment offer the most effective path to better public health. Only by tackling the causes of poor health, rather than its symptoms, will we see lasting change."
+      }
+    ],
+    "checklist": [
+      "The introduction ends with a clear thesis statement that answers the question.",
+      "Each body paragraph starts with a topic sentence and contains only one main idea.",
+      "Every point is supported with explanation and an example or evidence.",
+      "A counter-argument is presented fairly and then rebutted (`Admittedly, … However, …`).",
+      "The conclusion restates the opinion in new words and adds no new arguments.",
+      "Formal register: no contractions, no informal words (`kids`, `a lot of`, `stuff`), no rhetorical questions.",
+      "Used hedging where appropriate (`tend to`, `is likely to`, `it could be argued`).",
+      "Included at least one participle clause, one reporting verb, one inversion or `not only … but also`, and one conditional.",
+      "Used a range of discourse markers and avoided long `and … and` chains.",
+      "Word count is between 280 and 350, and the essay has been proofread for grammar and spelling."
+    ],
+    "minSentences": 14
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the best thesis statement.",
+      "question": "Question: 'Should mobile phones be banned in schools?' Which is the best thesis statement?",
+      "options": [
+        "Mobile phones are very common nowadays.",
+        "In this essay I will discuss mobile phones in schools.",
+        "In my view, phones should be banned during lessons, as they distract students and encourage cyberbullying.",
+        "Do you think mobile phones should be banned?"
+      ],
+      "answer": 2,
+      "explanation": "It answers the question directly and previews two reasons."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the most formal option.",
+      "question": "Which sentence is most appropriate for an opinion essay?",
+      "options": [
+        "Loads of kids don't get enough sleep.",
+        "A significant number of young people do not get enough sleep.",
+        "Tons of young people don't sleep enough, right?",
+        "Kids just don't sleep enough these days!"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete the concession with one word from the box.",
+      "sentence": "___, the new law will be expensive. However, it will save lives.",
+      "answers": [
+        "Admittedly"
+      ],
+      "bank": [
+        "Admittedly",
+        "Furthermore",
+        "Therefore",
+        "Consequently"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "In my opinion, the advantages of online learning far ___ the disadvantages.",
+      "answers": [
+        "outweigh"
+      ],
+      "bank": [
+        "outweigh",
+        "overweight",
+        "outrun",
+        "overtake"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Rewrite in formal style: replace the contraction with the full form.",
+      "sentence": "Governments ___ (can't) solve this problem alone.",
+      "answers": [
+        "cannot"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each part of the essay with its purpose.",
+      "pairs": [
+        {
+          "left": "Introduction",
+          "right": "introduces the topic and states the opinion"
+        },
+        {
+          "left": "Topic sentence",
+          "right": "states the main idea of a paragraph"
+        },
+        {
+          "left": "Counter-argument",
+          "right": "presents and rebuts the opposing view"
+        },
+        {
+          "left": "Conclusion",
+          "right": "restates the opinion and summarises the reasons"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "In my view, the benefits clearly outweigh the drawbacks."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence belongs in a conclusion?",
+      "question": "Choose the best concluding sentence:",
+      "options": [
+        "Another important point is that cycling is cheap.",
+        "For these reasons, I firmly believe that cities should invest in cycle lanes.",
+        "Some people say that cycling is dangerous.",
+        "For example, Amsterdam has over 500 kilometres of cycle lanes."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the best hedged version.",
+      "question": "'Video games make children violent.' Which version is most appropriate in an academic essay?",
+      "options": [
+        "Video games always make children violent.",
+        "Everyone knows video games make children violent.",
+        "Some studies suggest that violent video games may increase aggression in certain children.",
+        "Video games make children violent, obviously."
+      ],
+      "answer": 2
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Where should the thesis statement usually appear?",
+      "options": [
+        "At the beginning of the conclusion",
+        "At the end of the introduction",
+        "In the middle of the first body paragraph",
+        "In the title"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the best option to complete the rebuttal.",
+      "question": "It is true that electric cars are expensive. ___, prices are falling every year.",
+      "options": [
+        "Furthermore",
+        "For example",
+        "Nevertheless",
+        "As a result"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete the inversion.",
+      "sentence": "Not only ___ recycling protect the environment, but it also creates jobs.",
+      "answers": [
+        "does"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Write the formal word for the informal word in brackets.",
+      "sentence": "Air quality has ___ (got better) since the ban on diesel cars.",
+      "answers": [
+        "improved"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Admittedly, the policy is expensive. However, it will save money in the long run.",
+      "options": [
+        "Admittedly, the policy is expensive. However, it will save money in the long run.",
+        "Additionally, the policy is expensive. However, it will save money in the long run.",
+        "Admittedly, the policy is expensive. Therefore, it will save money in the long run.",
+        "Admittedly, the policy isn't expensive. However, it will save money in the long run."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is the best topic sentence?",
+      "question": "Choose the best topic sentence for a paragraph about the benefits of remote work:",
+      "options": [
+        "I work from home on Mondays.",
+        "One major advantage of remote work is that it eliminates long commutes.",
+        "Remote work, offices, commuting and technology are all important.",
+        "What is remote work?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "For these reasons, I firmly believe that tuition should be free."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Which is the most serious problem in this conclusion?",
+      "question": "'In conclusion, public transport should be free. Another advantage is that it would reduce noise.'",
+      "options": [
+        "It is too formal.",
+        "It introduces a new argument.",
+        "It restates the opinion.",
+        "It is too short to be a conclusion."
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "Structure: introduction with thesis → 2–3 body paragraphs → counter-argument and rebuttal → conclusion.",
+      "One paragraph = one idea, introduced by a topic sentence. Develop it with PEEL: Point, Explanation, Example, Link.",
+      "Concede and rebut: `Admittedly, … However, …` / `While it could be argued that…, …`",
+      "Formal register: no contractions, no `kids` or `a lot of`, no rhetorical questions. Hedge with `tend to`, `may`, `is likely to`.",
+      "The conclusion restates your opinion and summarises; it never adds new arguments.",
+      "Show your full B2 range: participle clauses, reporting verbs, inversion, conditionals and discourse markers, all serving your argument."
+    ],
+    "phrases": [
+      {
+        "en": "In my view, … far outweigh …"
+      },
+      {
+        "en": "The most compelling argument for … is that…"
+      },
+      {
+        "en": "Admittedly, … However, …"
+      },
+      {
+        "en": "For these reasons, I firmly believe that…"
+      }
+    ]
+  }
+}

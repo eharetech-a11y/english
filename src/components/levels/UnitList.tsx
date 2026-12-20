@@ -1,5 +1,6 @@
 "use client";
 
+import { LESSON_STEPS, stepsDone } from "@/lib/lessonSteps";
 import Link from "next/link";
 import type { LevelWithStatus } from "@/lib/content/server";
 import { setCurrentLevel, useHydrated, useProgress } from "@/lib/progress/store";
@@ -63,7 +64,7 @@ export function UnitList({ level }: { level: LevelWithStatus }) {
                     </span>
                     {l.available && status === "started" ? (
                       <span className="text-xs font-semibold text-brand-500" dir="ltr">
-                        {lp!.steps.length}/9
+                        {stepsDone(lp!.steps)}/{LESSON_STEPS.length}
                       </span>
                     ) : null}
                   </>

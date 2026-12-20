@@ -1,0 +1,788 @@
+{
+  "slug": "inversion",
+  "level": "b2",
+  "unit": "advanced-structures",
+  "order": 5,
+  "title": {
+    "en": "Inversion for Emphasis"
+  },
+  "description": "Add drama and formality with inversion: `Never have I seen such a view`, `Not only did she win, but she also broke the record` and `Had I known, I would have come`.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Invert subject and auxiliary after negative adverbials: `Never have I…`, `Rarely do we…`, `Seldom does she…`.",
+    "Use `Not only… but also…` with inversion to add emphasis.",
+    "Use time expressions with inversion: `No sooner had… than…`, `Hardly had… when…`, `Not until… did…`.",
+    "Use restrictive phrases: `Under no circumstances…`, `Only when…`, `At no time…`.",
+    "Use inverted conditionals in formal English: `Had I known…`, `Should you need…`, `Were I to…`."
+  ],
+  "grammar": {
+    "intro": "Normally, English follows a strict order: **subject + verb**. But when a sentence begins with certain **negative or restrictive words** (`never`, `rarely`, `not only`, `only then`), the order changes to the **question order**: auxiliary + subject + main verb.\n\nCompare: `I have never seen such a beautiful sunset.` (neutral) and `Never have I seen such a beautiful sunset.` (dramatic and emphatic).\n\nInversion is typical of **formal writing**, speeches, news reports and storytelling. In everyday conversation it can sound theatrical, but used well, it makes your writing more sophisticated and is highly valued in B2 and C1 exams.",
+    "steps": [
+      {
+        "title": "How to invert",
+        "body": "Move the negative adverbial to the front, then use question word order.\n\nIf there is an auxiliary (`have`, `be`, `can`, `will`), put it before the subject. If there is **no** auxiliary (present or past simple), add `do`, `does` or `did`, exactly as in a question.",
+        "table": [
+          [
+            "Normal order",
+            "Inverted order"
+          ],
+          [
+            "I have never been so embarrassed.",
+            "Never have I been so embarrassed."
+          ],
+          [
+            "We rarely eat out.",
+            "Rarely do we eat out."
+          ],
+          [
+            "She seldom complained.",
+            "Seldom did she complain."
+          ],
+          [
+            "You can't park here under any circumstances.",
+            "Under no circumstances can you park here."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Little did they know that the police were watching them.",
+            "note": "Little = not at all (they didn't know)."
+          },
+          {
+            "en": "At no time was the public in danger."
+          }
+        ],
+        "tip": "With the verb `be` in simple tenses, just invert `be`: `Rarely is he late.` Don't add `do`."
+      },
+      {
+        "title": "Not only… but also",
+        "body": "Inversion happens only in the first clause, after `Not only`. The second clause keeps normal order and usually contains `but (also)`.",
+        "examples": [
+          {
+            "en": "Not only did he forget my birthday, but he also forgot our anniversary."
+          },
+          {
+            "en": "Not only is the hotel cheap, but it is also very close to the beach."
+          },
+          {
+            "en": "Not only have they increased prices, but they have also reduced the service."
+          }
+        ]
+      },
+      {
+        "title": "Time sequences: no sooner, hardly, not until",
+        "body": "These structures describe one event happening immediately after another. They usually use the **past perfect** for the first event.\n\n`No sooner had + subject + participle + than…`\n`Hardly / Scarcely had + subject + participle + when…`\n`Not until + time/clause + inversion in the main clause`",
+        "examples": [
+          {
+            "en": "No sooner had I sat down than the phone rang."
+          },
+          {
+            "en": "Hardly had the film started when the lights came on."
+          },
+          {
+            "en": "Not until I got home did I realise I had lost my keys.",
+            "note": "Inversion is in the main clause, not after `until`."
+          }
+        ],
+        "tip": "`No sooner` goes with `than`, and `Hardly` goes with `when`. Don't mix them."
+      },
+      {
+        "title": "Only + time or condition",
+        "body": "After `Only when`, `Only after`, `Only if` and `Only then`, the inversion happens in the **main clause**, not in the clause that follows `only`.",
+        "examples": [
+          {
+            "en": "Only when the results came out did we understand the scale of the problem."
+          },
+          {
+            "en": "Only after years of practice can you play like a professional."
+          },
+          {
+            "en": "Only then did she realise her mistake."
+          }
+        ]
+      },
+      {
+        "title": "Inverted conditionals",
+        "body": "In formal English, we can drop `if` and invert the auxiliary instead. This is common in business emails, contracts and formal speeches.",
+        "table": [
+          [
+            "With if",
+            "Inverted (formal)"
+          ],
+          [
+            "If I had known…",
+            "Had I known…"
+          ],
+          [
+            "If you should need help…",
+            "Should you need help…"
+          ],
+          [
+            "If I were in your position…",
+            "Were I in your position…"
+          ],
+          [
+            "If she were to resign…",
+            "Were she to resign…"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Had we left earlier, we would have caught the train."
+          },
+          {
+            "en": "Should you have any questions, please do not hesitate to contact me."
+          },
+          {
+            "en": "Had it not been for your help, I would have failed.",
+            "note": "The negative is `Had it not`, never `Hadn't it` in this structure."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Stress on the negative word",
+      "body": "In inverted sentences, the fronted negative word carries strong stress, often followed by a very short pause. This creates the dramatic effect. The auxiliary that follows is usually weak.",
+      "examples": [
+        {
+          "en": "NEVER have I seen anything like it."
+        },
+        {
+          "en": "Not ONLY did she win, but she also broke the record."
+        }
+      ]
+    },
+    {
+      "title": "Rhythm in no sooner… than",
+      "sound": "/nəʊ ˈsuːnə/",
+      "body": "Read `No sooner had I…` as one smooth chunk, with the main stress on `sooner`. Then put a second strong stress on the key verb in the `than` clause to show the contrast between the two events.",
+      "examples": [
+        {
+          "en": "No SOONER had we arrived than it started to RAIN."
+        },
+        {
+          "en": "HARDLY had I closed my eyes when the alarm WENT off."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I have seen such a beautiful place.",
+      "right": "Never have I seen such a beautiful place.",
+      "why": "After a fronted negative adverbial, use question order: auxiliary before subject. Arabic allows flexible word order without changing the verb, so learners often keep subject + verb."
+    },
+    {
+      "wrong": "Rarely we go to the cinema.",
+      "right": "Rarely do we go to the cinema.",
+      "why": "In the present simple there is no auxiliary, so you must add `do / does`, as in a question."
+    },
+    {
+      "wrong": "Not only she speaks French, but also German.",
+      "right": "Not only does she speak French, but she also speaks German.",
+      "why": "Invert after `Not only` with `does`, and use the base verb `speak` after it."
+    },
+    {
+      "wrong": "No sooner had I arrived when it started raining.",
+      "right": "No sooner had I arrived than it started raining.",
+      "why": "`No sooner` is a comparative form, so it goes with `than`. Use `when` with `Hardly` or `Scarcely`."
+    },
+    {
+      "wrong": "Only when I got home I realised.",
+      "right": "Only when I got home did I realise.",
+      "why": "With `Only when`, the inversion goes in the main clause (`did I realise`), not in the time clause."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "seldom",
+      "ipa": "/ˈseldəm/",
+      "pos": "adv",
+      "emoji": "🌙",
+      "example": {
+        "en": "Seldom have I met someone so generous."
+      },
+      "definition": "almost never; very rarely (formal)"
+    },
+    {
+      "word": "unprecedented",
+      "ipa": "/ʌnˈpresɪdentɪd/",
+      "pos": "adj",
+      "emoji": "🚨",
+      "example": {
+        "en": "The city faced unprecedented levels of flooding."
+      },
+      "definition": "never having happened or existed before"
+    },
+    {
+      "word": "breathtaking",
+      "ipa": "/ˈbreθteɪkɪŋ/",
+      "pos": "adj",
+      "emoji": "🏔️",
+      "example": {
+        "en": "Never had she seen such a breathtaking view."
+      },
+      "definition": "extremely beautiful or surprising"
+    },
+    {
+      "word": "under no circumstances",
+      "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+      "pos": "phrase",
+      "emoji": "⛔",
+      "example": {
+        "en": "Under no circumstances should you share your password."
+      },
+      "definition": "never, whatever happens"
+    },
+    {
+      "word": "rhetorical",
+      "ipa": "/rɪˈtɔːrɪkl/",
+      "pos": "adj",
+      "emoji": "🎤",
+      "example": {
+        "en": "Inversion is a rhetorical device that adds emphasis."
+      },
+      "definition": "used to persuade or impress, especially in speeches or writing"
+    },
+    {
+      "word": "astonishing",
+      "ipa": "/əˈstɑːnɪʃɪŋ/",
+      "pos": "adj",
+      "emoji": "😲",
+      "example": {
+        "en": "Not only was the performance astonishing, but it was also free."
+      },
+      "definition": "extremely surprising"
+    },
+    {
+      "word": "in retrospect",
+      "ipa": "/ɪn ˈretrəspekt/",
+      "pos": "phrase",
+      "emoji": "🔙",
+      "example": {
+        "en": "In retrospect, only then did we see how lucky we had been."
+      },
+      "definition": "when thinking now about something that happened in the past"
+    },
+    {
+      "word": "triumph",
+      "ipa": "/ˈtraɪʌmf/",
+      "pos": "noun",
+      "emoji": "🏅",
+      "example": {
+        "en": "Winning the championship was a personal triumph for the coach."
+      },
+      "definition": "a great success or victory, or the feeling of satisfaction it brings"
+    }
+  ],
+  "listening": {
+    "title": "A speech at the awards night",
+    "intro": "Dr Amira Haddad is accepting an award for her team's medical research. Listen to how she uses inversion to make her speech more powerful.",
+    "lines": [
+      {
+        "speaker": "Host",
+        "en": "And this year's award for innovation goes to Dr Amira Haddad and her research team!"
+      },
+      {
+        "speaker": "Amira",
+        "en": "Thank you so much. Never in my wildest dreams did I imagine standing on this stage tonight."
+      },
+      {
+        "speaker": "Amira",
+        "en": "When we began this project eight years ago, we had almost no funding. Not only did we have to borrow equipment, but we also shared a single tiny laboratory with two other departments."
+      },
+      {
+        "speaker": "Amira",
+        "en": "There were many difficult moments. No sooner had we published our first results than another team claimed they had found errors in our data."
+      },
+      {
+        "speaker": "Amira",
+        "en": "Only after two more years of careful testing were we able to prove that our method was correct."
+      },
+      {
+        "speaker": "Amira",
+        "en": "Had it not been for the patience of the volunteers who took part in our trials, none of this would have been possible. At no time did they complain, even when we asked them to come back again and again."
+      },
+      {
+        "speaker": "Amira",
+        "en": "Rarely does a scientist get to see her work make a real difference to people's lives. I feel incredibly lucky."
+      },
+      {
+        "speaker": "Amira",
+        "en": "So, to my team, my family and every single volunteer: this triumph belongs to you. Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What was the team's situation at the start of the project?",
+        "options": [
+          "They had a large budget.",
+          "They had almost no money.",
+          "They had a modern laboratory of their own.",
+          "They worked in another country."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What happened immediately after they published their first results?",
+        "options": [
+          "They received an award.",
+          "Another team said their data contained mistakes.",
+          "The volunteers left the project.",
+          "They got more funding."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"Had it not been for the patience of the volunteers…\" What does this mean?",
+        "options": [
+          "The volunteers were not patient.",
+          "Without the volunteers' patience, the project would have failed.",
+          "The volunteers had no time to help.",
+          "The volunteers should have been more patient."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "\"At no time did they complain.\" What does this tell us about the volunteers?",
+        "options": [
+          "They complained occasionally.",
+          "They never complained.",
+          "They complained at the end.",
+          "They had no time to take part."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "The night the lights went out",
+    "intro": "Read the newspaper feature about a city-wide power cut. Notice how the journalist uses inversion to create drama and emphasis.",
+    "paragraphs": [
+      {
+        "en": "It was 7.42 p.m. on a hot summer evening when the city suddenly went dark. Hardly had the evening rush hour ended when traffic lights, underground trains and millions of air conditioners stopped working at the same moment."
+      },
+      {
+        "en": "Little did residents know that the blackout would last almost thirty hours. Initially, most people assumed it was a local fault. Only when their phone batteries began to die and the news spread by word of mouth did they realise the scale of the problem."
+      },
+      {
+        "en": "Yet what followed was astonishing. Not only did neighbours share food and candles, but many also opened their homes to elderly residents who were struggling in the heat. Seldom has the city seen such a spontaneous display of solidarity."
+      },
+      {
+        "en": "The authorities later insisted that at no time had the hospitals been at risk, as their backup generators had worked perfectly. However, engineers admitted that the network had been operating close to its limit for years, and that the failure was not entirely unexpected."
+      },
+      {
+        "en": "In retrospect, the event served as a warning. Should temperatures continue to rise, experts say, such blackouts could become more common. Under no circumstances, they argue, can the city afford to delay investment in its ageing infrastructure any longer."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How long did the blackout last?",
+        "options": [
+          "A few minutes",
+          "About three hours",
+          "Almost thirty hours",
+          "A whole week"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "When did people understand how serious the problem was?",
+        "options": [
+          "Immediately, when the lights went out",
+          "When their phones started running out of battery and news spread",
+          "When the government made an announcement on TV",
+          "The next morning, when they read the newspaper"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What surprised the journalist?",
+        "options": [
+          "The anger of the residents",
+          "The amount of crime during the blackout",
+          "How much neighbours helped each other",
+          "How quickly the power came back"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What do experts recommend?",
+        "options": [
+          "Buying more air conditioners",
+          "Investing in the power network without delay",
+          "Closing the hospitals in summer",
+          "Moving people out of the city"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 1–2 minutes. Speak as if you were giving a short talk or speech, and use at least two inverted structures in each answer. Don't overuse them: one or two well-placed inversions are more effective than ten.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Describe the most beautiful place you have ever visited."
+        },
+        "model": {
+          "en": "Without a doubt, it was Wadi Rum in Jordan. Never have I seen such a breathtaking landscape. Not only were the red mountains spectacular, but the silence at night was also incredible. Only when you sleep under the stars in the desert do you realise how small you are."
+        }
+      },
+      {
+        "question": {
+          "en": "Talk about a moment when everything went wrong at the same time."
+        },
+        "model": {
+          "en": "Last winter I was supposed to give a presentation at an important conference. No sooner had I arrived at the venue than I realised I had left my laptop on the train. Little did I know that things were about to get worse: the projector didn't work either! Somehow I managed to give the talk from memory."
+        }
+      },
+      {
+        "question": {
+          "en": "Imagine you are writing the rules for a new library. What would you say?"
+        },
+        "model": {
+          "en": "First of all, under no circumstances should visitors eat or drink near the books. Mobile phones must be switched to silent, and at no time should people talk loudly in the reading rooms. Should you need any help, the staff at the front desk will be happy to assist."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Never have I seen anything like it."
+      },
+      {
+        "en": "Not only that, but…"
+      },
+      {
+        "en": "Little did I know that…"
+      },
+      {
+        "en": "Should you need anything, just let me know."
+      },
+      {
+        "en": "Only then did I realise…"
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "B2 shadowing: 1) listen once for meaning, 2) mark the stressed negative words and the short pauses, 3) shadow phrase by phrase, 4) shadow at natural speed with a confident, speech-like tone, 5) record and compare. Stress `never`, `not only` and `no sooner` strongly and keep the auxiliary weak.",
+    "lines": [
+      {
+        "en": "Never in my wildest dreams did I imagine standing on this stage tonight."
+      },
+      {
+        "en": "Not only did we have to borrow equipment, but we also shared a single tiny laboratory."
+      },
+      {
+        "en": "No sooner had we published our first results than another team claimed they had found errors."
+      },
+      {
+        "en": "Had it not been for the volunteers, none of this would have been possible."
+      },
+      {
+        "en": "Rarely does a scientist get to see her work make a real difference."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write a short newspaper feature or a formal speech of **200–250 words** about a dramatic event (a natural disaster, a sporting victory, or a historic moment). Use at least **five different inverted structures**, including one `Not only… but also`, one time sequence (`No sooner… than` or `Hardly… when`), and one inverted conditional (`Had…`, `Should…` or `Were…`). Use them carefully: the text should still sound natural.",
+    "model": [
+      {
+        "en": "Rarely has a small town experienced such an extraordinary weekend."
+      },
+      {
+        "en": "No sooner had the local football team scored the winning goal than thousands of fans poured onto the streets."
+      },
+      {
+        "en": "Not only had the team never reached the final before, but it had also been close to bankruptcy just two years earlier."
+      },
+      {
+        "en": "Only after the celebrations had finished did the players begin to understand what they had achieved."
+      },
+      {
+        "en": "Had the club's owners sold the stadium, as many had expected, this triumph would never have happened."
+      },
+      {
+        "en": "Should the team continue in this form, they may soon be competing in Europe."
+      }
+    ],
+    "checklist": [
+      "Auxiliary comes before the subject after the fronted negative word.",
+      "`do / does / did` is added when there is no other auxiliary.",
+      "`No sooner… than` and `Hardly… when` are paired correctly.",
+      "With `Only when / Not until`, inversion is in the main clause.",
+      "Inverted conditionals have no `if` (`Had I known`, not `If had I known`).",
+      "Inversion is used for emphasis, not in every sentence."
+    ],
+    "minSentences": 8
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Never ___ such a delicious meal.",
+      "options": [
+        "I have eaten",
+        "have I eaten",
+        "I ate",
+        "eaten have I"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Rarely ___ late for meetings.",
+      "options": [
+        "he is",
+        "does he be",
+        "is he",
+        "he does"
+      ],
+      "answer": 2,
+      "explanation": "With be, invert be itself. Don't add does."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "No sooner had we left the house ___ it started to pour with rain.",
+      "answers": [
+        "than"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "Not only ___ she sing beautifully, but she also writes her own songs.",
+      "answers": [
+        "does"
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "___ you require further information, please contact our office.",
+      "answers": [
+        "Should"
+      ],
+      "bank": [
+        "Should",
+        "Had",
+        "Were"
+      ],
+      "explanation": "Formal inverted conditional: Should you require = If you require."
+    },
+    {
+      "id": "p6",
+      "type": "match",
+      "prompt": "Match each beginning with the correct ending.",
+      "pairs": [
+        {
+          "left": "No sooner had the concert started",
+          "right": "than the power went off."
+        },
+        {
+          "left": "Hardly had I fallen asleep",
+          "right": "when the baby started crying."
+        },
+        {
+          "left": "Not until we got home",
+          "right": "did we discover the damage."
+        },
+        {
+          "left": "Under no circumstances",
+          "right": "should you share your password with anyone."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Little did they know about the surprise party."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Only when I saw the photos I understood.",
+        "Only when did I see the photos I understood.",
+        "Only when I saw the photos did I understand.",
+        "Only when I saw the photos understood I."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "prompt": "Choose the sentence with the same meaning.",
+      "question": "If I had known about the traffic, I would have left earlier.",
+      "options": [
+        "Had I known about the traffic, I would have left earlier.",
+        "Did I know about the traffic, I would have left earlier.",
+        "Have I known about the traffic, I would have left earlier.",
+        "Should I have known about the traffic, I left earlier."
+      ],
+      "answer": 0
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Seldom ___ such a talented young player.",
+      "options": [
+        "we have seen",
+        "have we seen",
+        "we saw",
+        "seen we have"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Hardly had the plane taken off ___ the pilot announced an emergency.",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "that"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "Not until she read the letter ___ she understand what had happened.",
+      "answers": [
+        "did"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "___ it not been for your advice, I would have made a terrible mistake.",
+      "answers": [
+        "Had",
+        "had"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Never have I felt so proud.",
+      "options": [
+        "I have never felt so proud.",
+        "Never have I felt so proud.",
+        "Never had I felt so proud.",
+        "Never I have felt so proud."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Not only ___ the exam, but he also got the highest mark in the class.",
+      "options": [
+        "he passed",
+        "did he pass",
+        "he did pass",
+        "passed he"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Under no circumstances should you leave your bag unattended."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Which sentence has the same meaning?",
+      "question": "\"Were I in your position, I would accept the offer.\"",
+      "options": [
+        "When I was in your position, I accepted the offer.",
+        "If I were in your position, I would accept the offer.",
+        "I was in your position, so I accepted the offer.",
+        "I will be in your position and accept the offer."
+      ],
+      "answer": 1
+    }
+  ],
+  "summary": {
+    "points": [
+      "After a fronted negative or restrictive word, use question order: `Never have I…`, `Rarely do we…`.",
+      "Add `do / does / did` if there is no auxiliary; with `be`, just invert `be`.",
+      "`Not only + inversion…, but (subject) also…`",
+      "`No sooner had… than…` / `Hardly had… when…` / `Not until… did…` (inversion in the main clause).",
+      "Formal conditionals: `Had I known…`, `Should you need…`, `Were I to…`."
+    ],
+    "phrases": [
+      {
+        "en": "Never have I seen anything like it."
+      },
+      {
+        "en": "Little did I know…"
+      },
+      {
+        "en": "Should you have any questions, please contact me."
+      },
+      {
+        "en": "Had it not been for you, I would have given up."
+      }
+    ]
+  }
+}

@@ -6,7 +6,7 @@ A mobile-first, offline-capable English-learning PWA for Arabic speakers, built 
 - **A2, B1, B2:** English only, with no Arabic anywhere. Vocabulary uses English `definition`s instead of translations.
 - **Shared pages** (home, review, plan, progress, placement) use the learner's current level's language: Arabic for A0–A1, English otherwise.
 - **Palette:** blue `#4F6BED` (primary), pink `#EC4FB5` (accent), navy `#0B1222`, gray `#9198AD`, off-white `#F4F4FB`, defined as tokens in `src/app/globals.css`.
-- Every lesson has 9 steps covering 7 skills: explanation (grammar, pronunciation, common mistakes) → vocabulary → listening → reading → practice → speaking & shadowing → writing → test → summary.
+- Every lesson follows the same 7 steps at every level: **Grammar** (with pronunciation and common mistakes) → **Vocabulary** → **Listening** (dialogue plus a reading text) → **Shadowing** → **Speaking** → **Writing** → **Review** (practice, end-of-lesson test and summary). The step list lives in `src/lib/lessonSteps.ts`.
 
 **Stack:** Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS 4. There are no other runtime dependencies.
 
@@ -82,7 +82,7 @@ src/
     api/revalidate/route.ts      ← on-demand ISR
     api/sync/route.ts            ← optional progress sync
   components/
-    lesson/LessonPlayer.tsx      ← 9-step lesson flow
+    lesson/LessonPlayer.tsx      ← 7-step lesson flow
     lesson/sections.tsx          ← explanation, vocab, listening, reading, speaking/shadowing, writing
     lesson/LessonLang.tsx        ← ar/en lesson language + direction
     exercises/                   ← Mcq, FillBlank, Matching, SentenceBuilder, ExerciseSet
@@ -102,7 +102,7 @@ src/
 
 ---
 
-## Sample content: the first 5 A0 lessons
+## Content: the first 5 A0 lessons (examples)
 
 | # | Lesson | Grammar focus | Arabic-speaker pitfalls covered |
 |---|---|---|---|
@@ -114,7 +114,7 @@ src/
 
 Each lesson contains: objectives, 3–5 explanation steps with tables and examples, 2–3 pronunciation notes, 4–6 common mistakes, 11–14 vocabulary items (IPA, emoji, example), a dialogue with 3–4 questions, a reading text with questions, speaking prompts with model answers, survival phrases, 4 shadowing lines, a writing task with a checklist and model text, 10–11 practice exercises (MCQ, fill-in, matching, sentence building, listening), an 8–9 item test (pass mark 70%), and a summary.
 
-The other units are listed in each `level.json` and show as **«قريبًا» (coming soon)** until their file exists.
+All 51 lessons listed in the `level.json` files now exist: 20 for A0–A1, 12 for A2, 10 for B1 and 9 for B2. A lesson listed without a file shows faded and can't be opened.
 
 ### Adding a lesson
 
@@ -170,3 +170,8 @@ With `NEXT_PUBLIC_SYNC_ENABLED=true`, the Progress page offers a **sync code** (
 - Text-to-speech quality depends on the voices installed on the device. Choose a voice and speed under **تقدّمي → الإعدادات**. For consistent quality, add recorded MP3s via the `audio` fields.
 - Speech recognition (word score) is not available in Firefox. Recording and comparison still work there.
 - Vocabulary pictures use emoji by default (zero bytes, offline). Set `image: "/images/…"` to use real pictures.
+
+
+git add -A
+git commit -m "Redesign: new palette, Arabic only for A0–A1"
+git push -u origin main

@@ -1,0 +1,311 @@
+{
+  "slug": "time-days-months",
+  "level": "a0-a1",
+  "unit": "daily-life",
+  "order": 14,
+  "title": { "en": "Time, Days & Months", "ar": "الوقت والأيام والشهور" },
+  "description": "كم الساعة؟ تعلّم قراءة الساعة بطريقتين (`half past three` و `three thirty`)، وأيام الأسبوع، وشهور السنة، ومتى نستخدم `at` و `on` و `in` مع الوقت.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تسأل عن الوقت وتجيب: `What time is it? It's three o'clock.`",
+    "تقرأ الساعة: `half past` ، `quarter past` ، `quarter to` ، `ten past`…",
+    "تقرأ الساعة بالطريقة الرقمية: `It's seven thirty`.",
+    "تعرف أيام الأسبوع وشهور السنة وتكتبها بحرف كبير.",
+    "تختار حرف الجر الصحيح: `at five o'clock` ، `on Monday` ، `in May`."
+  ],
+  "grammar": {
+    "intro": "في العربية نسأل «كم الساعة؟»، لكن في الإنجليزية لا نترجمها حرفيًا. نسأل: `What time is it?` (حرفيًا: «أيّ وقت هو؟»)، ونجيب دائمًا بـ `It's…`.\n\nونقرأ الساعة بطريقة **عكس العربية** أحيانًا: نذكر **الدقائق أولًا** ثم الساعة. «الثالثة والنصف» = `half past three` (حرفيًا: «نصف بعد الثالثة»).\n\nوسنتعلم أيضًا الأيام والشهور، وأهم قاعدة: `at` للساعة، و `on` لليوم، و `in` للشهر.",
+    "steps": [
+      {
+        "title": "السؤال عن الوقت و o'clock",
+        "body": "نسأل عن الوقت بإحدى طريقتين:\n• `What time is it?`\n• `What's the time?`\n\nونجيب بـ `It's…` ثم الوقت.\n\nللساعة **الكاملة** فقط نقول `o'clock`: `It's three o'clock` (الثالثة تمامًا). ونستطيع أن نحذفها: `It's three`.\n\nوللتمييز بين الصباح والمساء:\n• `a.m.` = من منتصف الليل إلى الظهر\n• `p.m.` = من الظهر إلى منتصف الليل\n• `noon` = الظهر (12:00)، و `midnight` = منتصف الليل (00:00)",
+        "examples": [
+          { "en": "What time is it? It's nine o'clock.", "ar": "كم الساعة؟ إنها التاسعة." },
+          { "en": "It's seven a.m.", "ar": "إنها السابعة صباحًا." },
+          { "en": "It's seven p.m.", "ar": "إنها السابعة مساءً." },
+          { "en": "It's twelve o'clock. It's noon!", "ar": "إنها الثانية عشرة. إنه الظهر!" }
+        ],
+        "tip": "لا نقول `It's 3 hours` للوقت. كلمة `hour` تعني المدة (ساعة واحدة من الزمن)، أما الوقت فنقول `It's three o'clock`."
+      },
+      {
+        "title": "past و to: الطريقة التقليدية",
+        "body": "• من الدقيقة 1 إلى 30 نستخدم `past` (بعد): `ten past three` = الثالثة وعشر دقائق.\n• من الدقيقة 31 إلى 59 نستخدم `to` (إلا): `ten to four` = الرابعة إلا عشر دقائق.\n\nوكلمتان مهمتان:\n• `half` = نصف (30 دقيقة)\n• `quarter` = ربع (15 دقيقة)\n\n**انتبه:** «الثالثة والنصف» ليست `three and half`، بل `half past three`.",
+        "table": [
+          ["الوقت", "بالإنجليزية", "بالعربية"],
+          ["3:05", "five past three", "الثالثة وخمس دقائق"],
+          ["3:10", "ten past three", "الثالثة وعشر دقائق"],
+          ["3:15", "quarter past three", "الثالثة والربع"],
+          ["3:20", "twenty past three", "الثالثة والثلث"],
+          ["3:30", "half past three", "الثالثة والنصف"],
+          ["3:40", "twenty to four", "الرابعة إلا ثلثًا"],
+          ["3:45", "quarter to four", "الرابعة إلا ربعًا"],
+          ["3:50", "ten to four", "الرابعة إلا عشر دقائق"]
+        ],
+        "examples": [
+          { "en": "It's quarter past eight.", "ar": "إنها الثامنة والربع." },
+          { "en": "It's half past six.", "ar": "إنها السادسة والنصف." },
+          { "en": "It's quarter to ten.", "ar": "إنها العاشرة إلا ربعًا.", "note": "بعد `to` نذكر **الساعة القادمة**: 9:45 = `quarter to ten`." }
+        ],
+        "tip": "في الإنجليزية الأمريكية قد تسمع `a quarter past` و `a quarter to`، والمعنى نفسه."
+      },
+      {
+        "title": "الطريقة الرقمية: three thirty",
+        "body": "هناك طريقة أسهل، مثل قراءة الساعة الرقمية: نقول **الساعة ثم الدقائق**.\n\nتحتاج لها أرقامًا جديدة بعد العشرين:\n`thirty` (30)، `forty` (40)، `fifty` (50)، ونركّبها هكذا: `twenty-five` (25)، `forty-five` (45).\n\nوإذا كانت الدقائق أقل من 10 نقول `oh` بدل الصفر: 7:05 = `seven oh five`.",
+        "table": [
+          ["الوقت", "الطريقة الرقمية", "الطريقة التقليدية"],
+          ["7:05", "seven oh five", "five past seven"],
+          ["7:15", "seven fifteen", "quarter past seven"],
+          ["7:30", "seven thirty", "half past seven"],
+          ["7:45", "seven forty-five", "quarter to eight"],
+          ["7:50", "seven fifty", "ten to eight"]
+        ],
+        "examples": [
+          { "en": "The bus is at seven fifteen.", "ar": "الحافلة في السابعة والربع." },
+          { "en": "It's nine thirty.", "ar": "إنها التاسعة والنصف." },
+          { "en": "My class is at four forty-five.", "ar": "حصتي في الرابعة وخمس وأربعين دقيقة." }
+        ],
+        "tip": "الطريقتان صحيحتان. ابدأ بالرقمية في الكلام لأنها أسهل، وتعلّم التقليدية لتفهم الناس."
+      },
+      {
+        "title": "أيام الأسبوع",
+        "body": "أيام الأسبوع في الإنجليزية تُكتب **دائمًا بحرف كبير** في أولها: `Monday` وليس `monday`.\n\nونستخدم معها حرف الجر **`on`**: `on Monday` (يوم الإثنين).\nوللعادة المتكررة نضيف `-s`: `on Mondays` = كل يوم إثنين.\n\n`the weekend` = عطلة نهاية الأسبوع.",
+        "table": [
+          ["Day", "اليوم", "الاختصار"],
+          ["Monday", "الإثنين", "Mon"],
+          ["Tuesday", "الثلاثاء", "Tue"],
+          ["Wednesday", "الأربعاء", "Wed"],
+          ["Thursday", "الخميس", "Thu"],
+          ["Friday", "الجمعة", "Fri"],
+          ["Saturday", "السبت", "Sat"],
+          ["Sunday", "الأحد", "Sun"]
+        ],
+        "examples": [
+          { "en": "What day is it today? It's Tuesday.", "ar": "ما اليوم؟ إنه الثلاثاء." },
+          { "en": "I don't work on Fridays.", "ar": "لا أعمل أيام الجمعة." },
+          { "en": "See you on Sunday!", "ar": "أراك يوم الأحد!" }
+        ]
+      },
+      {
+        "title": "الشهور و at / on / in",
+        "body": "الشهور أيضًا تُكتب **بحرف كبير** دائمًا، ونستخدم معها **`in`**: `in May` (في مايو / أيار).\n\nفي العربية نستخدم «في» لكل شيء، أما الإنجليزية فتفرّق:\n\n• `at` + الساعة: `at five o'clock` ، `at noon` ، `at night`\n• `on` + اليوم: `on Monday` ، `on Fridays`\n• `in` + الشهر وأجزاء اليوم والسنة: `in June` ، `in the morning` ، `in 2025`\n\nالشهور: `January, February, March, April, May, June, July, August, September, October, November, December`.",
+        "table": [
+          ["Preposition", "نستخدمه مع", "أمثلة"],
+          ["at", "الساعة", "at 7 o'clock, at half past two, at noon"],
+          ["on", "الأيام", "on Monday, on Saturdays"],
+          ["in", "الشهور والسنوات وأجزاء اليوم", "in March, in 2026, in the evening"]
+        ],
+        "examples": [
+          { "en": "My birthday is in April.", "ar": "عيد ميلادي في أبريل (نيسان)." },
+          { "en": "We have English on Mondays at ten o'clock.", "ar": "عندنا الإنجليزية أيام الإثنين في الساعة العاشرة." },
+          { "en": "It's very hot in July and August.", "ar": "الجو حار جدًا في يوليو وأغسطس." }
+        ],
+        "tip": "احفظ الترتيب من الأصغر إلى الأكبر: `at` (ساعة) ← `on` (يوم) ← `in` (شهر / سنة)."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Wednesday: حرف d صامت",
+      "sound": "/ˈwenzdeɪ/",
+      "body": "تُكتب `Wednesday` لكنها تُنطق «وِنزداي»، بمقطعين فقط، وحرف `d` الأول وحرف `e` الثاني **لا يُنطقان**. وهي من أكثر الكلمات التي يخطئ الناس في كتابتها.",
+      "examples": [
+        { "en": "Wednesday", "ar": "الأربعاء" },
+        { "en": "See you on Wednesday.", "ar": "أراك يوم الأربعاء." }
+      ]
+    },
+    {
+      "title": "Tuesday و Thursday",
+      "sound": "/ˈtuːzdeɪ/ /ˈθɜːrzdeɪ/",
+      "body": "لا تخلط بينهما:\n• `Tuesday` تبدأ بصوت «ت»: «تيوزداي».\n• `Thursday` تبدأ بصوت **«ث»** /θ/ (ضع لسانك بين أسنانك): «ثيرزداي».",
+      "examples": [
+        { "en": "Tuesday, Thursday.", "ar": "الثلاثاء، الخميس." },
+        { "en": "My class is on Tuesday, not Thursday.", "ar": "حصتي يوم الثلاثاء، لا الخميس." }
+      ]
+    },
+    {
+      "title": "o'clock و half past",
+      "sound": "/əˈklɑːk/",
+      "body": "في `o'clock` حرف `o` يُنطق خفيفًا جدًا «أ»: «أكلوك». وفي `half past` حرف `l` صامت: «هاف باست»، ونربط الكلمتين بسرعة.",
+      "examples": [
+        { "en": "It's five o'clock.", "ar": "إنها الخامسة." },
+        { "en": "It's half past two.", "ar": "إنها الثانية والنصف." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It's three and half.",
+      "right": "It's half past three.",
+      "why": "ترجمة حرفية لـ «الثالثة والنصف». في الإنجليزية نقول `half past three` أو `three thirty`."
+    },
+    {
+      "wrong": "It's four minus quarter.",
+      "right": "It's quarter to four.",
+      "why": "«الرابعة إلا ربعًا» = `quarter to four`. نستخدم `to` لا `minus`."
+    },
+    {
+      "wrong": "How much is the clock?",
+      "right": "What time is it?",
+      "why": "ترجمة حرفية لـ «كم الساعة؟». `clock` هي الآلة المعلّقة على الحائط، والسؤال الصحيح `What time is it?`"
+    },
+    {
+      "wrong": "I have English in Monday.",
+      "right": "I have English on Monday.",
+      "why": "مع الأيام نستخدم `on` دائمًا، لا `in`."
+    },
+    {
+      "wrong": "My birthday is on May.",
+      "right": "My birthday is in May.",
+      "why": "مع الشهور نستخدم `in`."
+    },
+    {
+      "wrong": "See you on monday in january.",
+      "right": "See you on Monday in January.",
+      "why": "الأيام والشهور تُكتب دائمًا بحرف كبير في الإنجليزية."
+    },
+    {
+      "wrong": "It's half past three o'clock.",
+      "right": "It's half past three.",
+      "why": "`o'clock` للساعة الكاملة فقط (3:00)، فلا نضعها مع `half past` أو `quarter to`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "o'clock", "ipa": "/əˈklɑːk/", "ar": "تمامًا (للساعة الكاملة)", "pos": "adv", "emoji": "🕒", "example": { "en": "It's three o'clock.", "ar": "إنها الثالثة تمامًا." } },
+    { "word": "half past", "ipa": "/hæf pæst/", "ar": "والنصف", "pos": "phrase", "emoji": "🕧", "example": { "en": "It's half past ten.", "ar": "إنها العاشرة والنصف." } },
+    { "word": "quarter past", "ipa": "/ˈkwɔːrtər pæst/", "ar": "والربع", "pos": "phrase", "emoji": "🕒", "example": { "en": "It's quarter past five.", "ar": "إنها الخامسة والربع." } },
+    { "word": "quarter to", "ipa": "/ˈkwɔːrtər tuː/", "ar": "إلا ربعًا", "pos": "phrase", "emoji": "🕘", "example": { "en": "It's quarter to nine.", "ar": "إنها التاسعة إلا ربعًا." } },
+    { "word": "minute", "ipa": "/ˈmɪnɪt/", "ar": "دقيقة", "pos": "noun", "emoji": "⏱️", "example": { "en": "Wait a minute, please.", "ar": "انتظر دقيقة من فضلك." } },
+    { "word": "day", "ipa": "/deɪ/", "ar": "يوم", "pos": "noun", "emoji": "☀️", "example": { "en": "What day is it today?", "ar": "ما اليوم؟" } },
+    { "word": "week", "ipa": "/wiːk/", "ar": "أسبوع", "pos": "noun", "emoji": "🗓️", "example": { "en": "A week has seven days.", "ar": "الأسبوع فيه سبعة أيام." } },
+    { "word": "weekend", "ipa": "/ˈwiːkend/", "ar": "عطلة نهاية الأسبوع", "pos": "noun", "emoji": "🏖️", "example": { "en": "I visit my parents at the weekend.", "ar": "أزور والديّ في عطلة نهاية الأسبوع." } },
+    { "word": "month", "ipa": "/mʌnθ/", "ar": "شهر", "pos": "noun", "emoji": "📅", "example": { "en": "My favourite month is April.", "ar": "شهري المفضل أبريل." } },
+    { "word": "year", "ipa": "/jɪr/", "ar": "سنة", "pos": "noun", "emoji": "🎆", "example": { "en": "A year has twelve months.", "ar": "السنة فيها اثنا عشر شهرًا." } },
+    { "word": "today", "ipa": "/təˈdeɪ/", "ar": "اليوم", "pos": "adv", "emoji": "📌", "example": { "en": "Today is Friday.", "ar": "اليوم الجمعة." } },
+    { "word": "tomorrow", "ipa": "/təˈmɑːroʊ/", "ar": "غدًا", "pos": "adv", "emoji": "➡️", "example": { "en": "Tomorrow is Saturday.", "ar": "غدًا السبت." } }
+  ],
+  "listening": {
+    "title": "What time is it?",
+    "intro": "هند تسأل زميلها زياد عن الوقت. استمع وحاول أن تعرف: **كم الساعة الآن؟ ومتى حصة هند؟ ومتى الحفلة؟**",
+    "lines": [
+      { "speaker": "Hind", "en": "Excuse me, Ziad. What time is it?", "ar": "عفوًا يا زياد. كم الساعة؟" },
+      { "speaker": "Ziad", "en": "It's quarter past four.", "ar": "إنها الرابعة والربع." },
+      { "speaker": "Hind", "en": "Oh no! My English class is at half past four.", "ar": "يا إلهي! حصة الإنجليزية في الرابعة والنصف." },
+      { "speaker": "Ziad", "en": "Is your class every day?", "ar": "هل حصتك كل يوم؟" },
+      { "speaker": "Hind", "en": "No, it isn't. It's on Mondays and Wednesdays.", "ar": "لا. إنها أيام الإثنين والأربعاء." },
+      { "speaker": "Ziad", "en": "Are you free on Saturday? It's my birthday!", "ar": "هل أنتِ متفرغة يوم السبت؟ إنه عيد ميلادي!" },
+      { "speaker": "Hind", "en": "Really? Happy birthday! What time is the party?", "ar": "حقًا؟ عيد ميلاد سعيد! في أي ساعة الحفلة؟" },
+      { "speaker": "Ziad", "en": "At seven o'clock in the evening. See you on Saturday!", "ar": "في الساعة السابعة مساءً. أراكِ يوم السبت!" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What time is it now?", "options": ["It's quarter to four.", "It's quarter past four.", "It's half past four.", "It's four o'clock."], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "When is Hind's English class?", "options": ["Every day", "On Mondays and Wednesdays", "On Saturdays", "On Tuesdays and Thursdays"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What time is the party?", "options": ["At 4:30", "At 7 a.m.", "At 7 p.m.", "At 10 p.m."], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "Laila's busy week",
+    "intro": "اقرأ عن أسبوع ليلى. ضع دائرة حول كل وقت، وخطًا تحت كل يوم وشهر. لاحظ `at` و `on` و `in`.",
+    "paragraphs": [
+      { "en": "Laila is a student in Tunis. Her week is very busy. She has classes from Monday to Friday.", "ar": "ليلى طالبة في تونس. أسبوعها مزدحم جدًا. عندها حصص من الإثنين إلى الجمعة." },
+      { "en": "On Mondays and Thursdays, she has English at nine o'clock in the morning. On Tuesdays, she has maths at quarter past ten.", "ar": "أيام الإثنين والخميس عندها الإنجليزية في الساعة التاسعة صباحًا. وأيام الثلاثاء عندها الرياضيات في العاشرة والربع." },
+      { "en": "On Wednesday evenings, she works in a café from six o'clock to half past nine.", "ar": "في مساء الأربعاء تعمل في مقهى من الساعة السادسة إلى التاسعة والنصف." },
+      { "en": "Her weekend is Saturday and Sunday. She doesn't work at the weekend. In July and August she is on holiday, and she visits her grandparents in Sousse.", "ar": "عطلتها السبت والأحد. لا تعمل في عطلة نهاية الأسبوع. وفي يوليو وأغسطس تكون في إجازة، فتزور جدّيها في سوسة." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What time is Laila's English class?", "options": ["At 9:00 a.m.", "At 10:15 a.m.", "At 6:00 p.m.", "At 9:30 p.m."], "answer": 0 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "When does Laila have maths?", "options": ["On Mondays", "On Tuesdays", "On Wednesdays", "On Saturdays"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "What time does she finish work at the café?", "options": ["At 6:00", "At 9:00", "At 9:30", "At 10:15"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "When does she visit her grandparents in Sousse?", "options": ["In January", "On Wednesdays", "In July and August", "On Mondays"], "answer": 2 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن الأسئلة بجمل كاملة. انظر إلى ساعتك أو هاتفك وقل الوقت الحقيقي بالطريقتين، ثم سجّل وقارن.",
+    "prompts": [
+      { "question": { "en": "What time is it now?", "ar": "كم الساعة الآن؟" }, "model": { "en": "It's half past five. It's five thirty.", "ar": "إنها الخامسة والنصف." } },
+      { "question": { "en": "What day is it today?", "ar": "ما اليوم؟" }, "model": { "en": "It's Tuesday. Tomorrow is Wednesday.", "ar": "إنه الثلاثاء. غدًا الأربعاء." } },
+      { "question": { "en": "When is your birthday?", "ar": "متى عيد ميلادك؟" }, "model": { "en": "My birthday is in March.", "ar": "عيد ميلادي في مارس (آذار)." } },
+      { "question": { "en": "What's your favourite day?", "ar": "ما يومك المفضل؟" }, "model": { "en": "My favourite day is Friday. I don't work on Fridays.", "ar": "يومي المفضل الجمعة. لا أعمل أيام الجمعة." } }
+    ],
+    "phrases": [
+      { "en": "What time is it?", "ar": "كم الساعة؟" },
+      { "en": "See you on Monday!", "ar": "أراك يوم الإثنين!" },
+      { "en": "I'm free on Sunday.", "ar": "أنا متفرغ يوم الأحد." },
+      { "en": "Have a nice weekend!", "ar": "عطلة نهاية أسبوع سعيدة!" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. ركّز على نطق `Wednesday` و `Thursday` و `o'clock`. كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "Excuse me, what time is it? It's quarter past four.", "ar": "عفوًا، كم الساعة؟ إنها الرابعة والربع." },
+      { "en": "My class is on Mondays and Wednesdays.", "ar": "حصتي أيام الإثنين والأربعاء." },
+      { "en": "The party is at seven o'clock on Saturday.", "ar": "الحفلة في الساعة السابعة يوم السبت." },
+      { "en": "My birthday is in April.", "ar": "عيد ميلادي في أبريل." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن أسبوعك: ماذا تفعل في أيام مختلفة وفي أي ساعة؟ ومتى عيد ميلادك؟ استخدم `on` مع الأيام، و `at` مع الساعة، و `in` مع الشهر.",
+    "model": [
+      { "en": "I work from Sunday to Thursday.", "ar": "أعمل من الأحد إلى الخميس." },
+      { "en": "I start work at half past eight.", "ar": "أبدأ العمل في الثامنة والنصف." },
+      { "en": "On Tuesdays, I have English at six o'clock.", "ar": "أيام الثلاثاء عندي الإنجليزية في الساعة السادسة." },
+      { "en": "I visit my parents on Fridays.", "ar": "أزور والديّ أيام الجمعة." },
+      { "en": "My birthday is in November.", "ar": "عيد ميلادي في نوفمبر (تشرين الثاني)." }
+    ],
+    "checklist": [
+      "كتبت الأيام والشهور بحرف كبير.",
+      "استخدمت `on` مع الأيام، و `at` مع الساعة، و `in` مع الشهور.",
+      "استخدمت `o'clock` للساعة الكاملة فقط.",
+      "كتبت الوقت بطريقة صحيحة: `half past eight` أو `eight thirty`."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل الوقت بقراءته", "pairs": [
+      { "left": "3:00", "right": "three o'clock" },
+      { "left": "3:30", "right": "half past three" },
+      { "left": "3:15", "right": "quarter past three" },
+      { "left": "3:45", "right": "quarter to four" },
+      { "left": "3:10", "right": "ten past three" }
+    ] },
+    { "id": "p2", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "My class is ___ Monday.", "answers": ["on"], "bank": ["in", "on", "at"], "translation": "حصتي يوم الإثنين." },
+    { "id": "p3", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "My lesson is ___ eight o'clock.", "answers": ["at"], "bank": ["in", "on", "at"], "translation": "درسي في الساعة الثامنة." },
+    { "id": "p4", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "My birthday is ___ October.", "answers": ["in"], "bank": ["in", "on", "at"], "translation": "عيد ميلادي في أكتوبر." },
+    { "id": "p5", "type": "mcq", "prompt": "اختر الترجمة الصحيحة", "question": "«الثالثة والنصف» بالإنجليزية:", "options": ["three and half", "half past three", "half to three", "three half past"], "answer": 1 },
+    { "id": "p6", "type": "mcq", "prompt": "اقرأ الساعة", "question": "7:45", "options": ["quarter past seven", "quarter to seven", "quarter to eight", "seven quarter"], "answer": 2, "explanation": "بعد `to` نذكر الساعة القادمة: 7:45 = الثامنة إلا ربعًا." },
+    { "id": "p7", "type": "mcq", "prompt": "اختر الصحيح", "question": "Which day comes after Tuesday?", "options": ["Monday", "Thursday", "Wednesday", "Friday"], "answer": 2 },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين سؤال", "sentence": "What time is it now?", "translation": "كم الساعة الآن؟" },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "I don't work on Fridays.", "translation": "لا أعمل أيام الجمعة." },
+    { "id": "p10", "type": "mcq", "prompt": "الكتابة", "question": "اختر الكتابة الصحيحة ليوم الأربعاء:", "options": ["wednesday", "Wensday", "Wednesday", "Wendsday"], "answer": 2 },
+    { "id": "p11", "type": "fill", "prompt": "اكتب العدد بالإنجليزية", "sentence": "A week has ___ days.", "answers": ["seven", "7"], "translation": "الأسبوع فيه سبعة أيام." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بـ at أو on أو in", "sentence": "I visit my parents ___ Fridays.", "answers": ["on"], "translation": "أزور والديّ أيام الجمعة." },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بـ at أو on أو in", "sentence": "We have lunch ___ one o'clock.", "answers": ["at"], "translation": "نتناول الغداء في الساعة الواحدة." },
+    { "id": "t3", "type": "mcq", "prompt": "اقرأ الساعة", "question": "9:30", "options": ["It's nine thirty.", "It's thirty nine.", "It's half to nine.", "It's nine and half."], "answer": 0 },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الترجمة الصحيحة", "question": "«كم الساعة؟» بالإنجليزية:", "options": ["How much is the clock?", "What time is it?", "What is clock?", "How many hours?"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر الوقت", "question": "🔊 استمع واختر الوقت الصحيح:", "audioText": "It's quarter to six.", "options": ["5:45", "6:15", "6:45", "5:15"], "answer": 0 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My birthday is in April.", "translation": "عيد ميلادي في أبريل." },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الصحيح", "question": "The month after June is ___.", "options": ["May", "August", "July", "March"], "answer": 2 },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "اختر الجملة الصحيحة:", "options": ["See you on monday.", "See you in Monday.", "See you on Monday.", "See you at Monday."], "answer": 2 },
+    { "id": "t9", "type": "fill", "prompt": "اكتب الكلمة الناقصة (6:00)", "sentence": "It's six ___.", "answers": ["o'clock", "o’clock"], "translation": "إنها السادسة تمامًا." }
+  ],
+  "summary": {
+    "points": [
+      "نسأل `What time is it?` ونجيب `It's…`، ولا نقول `How much is the clock?`",
+      "`o'clock` للساعة الكاملة فقط: `It's three o'clock`.",
+      "`past` حتى 30 دقيقة، و `to` بعدها: `half past three` (3:30)، `quarter to four` (3:45).",
+      "الطريقة الرقمية أسهل: `three thirty` ، `seven forty-five`.",
+      "الأيام والشهور بحرف كبير دائمًا: `Monday` ، `January`.",
+      "`at` + الساعة، `on` + اليوم، `in` + الشهر وأجزاء اليوم."
+    ],
+    "phrases": [
+      { "en": "What time is it? It's half past two.", "ar": "كم الساعة؟ إنها الثانية والنصف." },
+      { "en": "It's quarter to nine.", "ar": "إنها التاسعة إلا ربعًا." },
+      { "en": "See you on Monday!", "ar": "أراك يوم الإثنين!" },
+      { "en": "My birthday is in May.", "ar": "عيد ميلادي في مايو." },
+      { "en": "I don't work on Fridays.", "ar": "لا أعمل أيام الجمعة." }
+    ]
+  }
+}

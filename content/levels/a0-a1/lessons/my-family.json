@@ -1,0 +1,308 @@
+{
+  "slug": "my-family",
+  "level": "a0-a1",
+  "unit": "my-world",
+  "order": 9,
+  "title": { "en": "My Family", "ar": "عائلتي" },
+  "description": "تحدّث عن عائلتك بالإنجليزية: أسماء أفراد العائلة، و `I have two brothers`، و `Who's this?`، ولماذا كلمة `uncle` تعني «عم» و«خال» معًا، و `cousin` تعني ثمانية أقارب!",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تسمّي أفراد العائلة القريبة والبعيدة: `mother, brother, aunt, cousin…`",
+    "تقول كم أخًا وأختًا لديك: `I have two brothers and one sister.`",
+    "تسأل عن شخص في صورة وتجيب: `Who's this? This is my uncle.`",
+    "تصف أفراد عائلتك بفعل الكينونة وصفات الملكية: `My sister is 15. Her name is Rana.`",
+    "تتجنب أخطاء الترجمة الحرفية مثل `We are five` و `my old brother`."
+  ],
+  "grammar": {
+    "intro": "العائلة من أهم المواضيع في أي محادثة أولى. والخبر الجيد: لديك الآن كل الأدوات التي تحتاجها! فعل الكينونة (`My father is a doctor`)، والجمع (`two brothers`)، وصفات الملكية و `'s` (`her name` ، `my mother's sister`).\n\nاليوم نضيف الكلمات، وعبارة `I have…` (لديّ)، والسؤال `Who's this?` (من هذا؟).\n\n**انتبه:** كلمات القرابة في الإنجليزية **أقل** من العربية: العربية تفرّق بين «العم» و«الخال»، أما الإنجليزية فتقول `uncle` للاثنين.",
+    "steps": [
+      {
+        "title": "العائلة القريبة",
+        "body": "تأتي كلمات العائلة غالبًا في أزواج: مذكر ومؤنث.\n\nوهناك كلمات تجمع الاثنين:\n• `parents` = الأب والأم (الوالدان)\n• `children` = الأبناء والبنات (الأولاد بالمعنى العام)\n• `grandparents` = الجد والجدة\n\nللإخوة والأخوات معًا نقول عادة `brothers and sisters`.",
+        "table": [
+          ["Male ♂", "Female ♀", "Both"],
+          ["father = أب", "mother = أم", "parents = الوالدان"],
+          ["brother = أخ", "sister = أخت", "brothers and sisters = إخوة"],
+          ["son = ابن", "daughter = ابنة", "children = أبناء"],
+          ["husband = زوج", "wife = زوجة", "-"],
+          ["grandfather = جد", "grandmother = جدة", "grandparents = الأجداد"]
+        ],
+        "examples": [
+          { "en": "My father is an engineer.", "ar": "أبي مهندس." },
+          { "en": "My parents are from Tripoli.", "ar": "والداي من طرابلس." },
+          { "en": "Her husband is a teacher.", "ar": "زوجها معلم." },
+          { "en": "Their children are at school.", "ar": "أطفالهم في المدرسة." }
+        ],
+        "tip": "في الكلام اليومي يقول الناس `mum` (بريطانيا) أو `mom` (أمريكا) و `dad` بدل `mother` و `father`، مثل «ماما» و«بابا»."
+      },
+      {
+        "title": "العائلة البعيدة: uncle و aunt و cousin",
+        "body": "هنا الفرق الكبير مع العربية:\n\n• `uncle` = العم **و** الخال (وزوج العمة أو الخالة أيضًا)\n• `aunt` = العمة **و** الخالة (وزوجة العم أو الخال أيضًا)\n• `cousin` = ابن العم، ابنة العم، ابن الخال، ابنة الخال، ابن العمة، ابنة العمة، ابن الخالة، ابنة الخالة… **كلمة واحدة لثمانية!**\n\nإذا أردت أن تكون دقيقًا استخدم `'s` الذي تعلمته في الدرس السابق:\n«عمي» = `my father's brother`\n«خالي» = `my mother's brother`",
+        "table": [
+          ["English", "العربية"],
+          ["uncle", "عم / خال"],
+          ["aunt", "عمة / خالة"],
+          ["cousin", "ابن/ابنة العم أو الخال أو العمة أو الخالة"],
+          ["nephew", "ابن الأخ / ابن الأخت"],
+          ["niece", "ابنة الأخ / ابنة الأخت"]
+        ],
+        "examples": [
+          { "en": "My uncle Hamza is my mother's brother.", "ar": "خالي حمزة هو أخو أمي." },
+          { "en": "My aunt is a nurse.", "ar": "عمتي (أو خالتي) ممرضة." },
+          { "en": "Yasmin is my cousin. She's my uncle's daughter.", "ar": "ياسمين ابنة عمي (أو خالي). هي ابنة عمي." },
+          { "en": "My sister's son is my nephew. He's three.", "ar": "ابن أختي (nephew) في الثالثة." }
+        ]
+      },
+      {
+        "title": "I have… (لديّ)",
+        "body": "لنقول كم أخًا أو أختًا أو ولدًا لدينا نستخدم `I have` + العدد + الاسم بالجمع (إذا كان أكثر من واحد):\n\n`I have two brothers and one sister.` (لديّ أخوان وأخت واحدة)\n`We have three children.` (لدينا ثلاثة أولاد)\n\nوإذا لم يكن لديك إخوة نقول: `I'm an only child.` (أنا الابن الوحيد / الابنة الوحيدة).\n\nوللسؤال نستخدم هذه العبارة الجاهزة (سنفهم تركيبها في الوحدة القادمة):\n`How many brothers and sisters do you have?` (كم أخًا وأختًا لديك؟)\n\n**لمحة:** مع `he` و `she` يصبح الفعل `has`: `She has two sons.`",
+        "examples": [
+          { "en": "I have one brother.", "ar": "لديّ أخ واحد.", "note": "واحد ← مفرد." },
+          { "en": "I have three sisters.", "ar": "لديّ ثلاث أخوات.", "note": "ثلاثة ← جمع." },
+          { "en": "We have a son and two daughters.", "ar": "لدينا ابن وابنتان." },
+          { "en": "I'm an only child.", "ar": "أنا وحيد والديّ." }
+        ]
+      },
+      {
+        "title": "Who's this? وصف أفراد العائلة",
+        "body": "عندما يريك أحدهم صورة يسأل: `Who's this?` (من هذا؟ / من هذه؟). `Who's` = `Who is`.\n\nوالإجابة: `This is my…` أو `That's my…` ثم نضيف معلومات بفعل الكينونة وصفات الملكية:\n\n`This is my sister. Her name is Rana. She's fifteen. She's a student.`\n\nوللجمع: `Who are they?` (من هؤلاء؟) ← `They're my cousins.`\n\nكلمتان مفيدتان: `married` (متزوج) و `single` (أعزب): `My brother is married. My sister is single.`",
+        "examples": [
+          { "en": "Who's this? This is my grandmother.", "ar": "من هذه؟ هذه جدتي." },
+          { "en": "Who are they? They're my cousins.", "ar": "من هؤلاء؟ إنهم أبناء عمي." },
+          { "en": "My brother is married. His wife's name is Dana.", "ar": "أخي متزوج. اسم زوجته دانة." },
+          { "en": "My grandfather is eighty. He's very kind.", "ar": "جدي في الثمانين. هو طيب جدًا." }
+        ]
+      },
+      {
+        "title": "حجم العائلة والترتيب",
+        "body": "لا تترجم «نحن خمسة» حرفيًا إلى `We are five`، فهذه غير طبيعية. قل:\n\n`We're a family of five.` (نحن عائلة من خمسة أفراد)\n`My family is big.` / `My family is small.`\n\nولترتيب الإخوة:\n• «أخي الكبير» = `my big brother` أو `my older brother` (وليس `my old brother`، فـ `old` تعني «عجوز»!)\n• «أختي الصغيرة» = `my little sister` أو `my younger sister`",
+        "examples": [
+          { "en": "We're a family of six.", "ar": "نحن عائلة من ستة أفراد." },
+          { "en": "My older brother is twenty.", "ar": "أخي الكبير في العشرين." },
+          { "en": "My little sister is five.", "ar": "أختي الصغيرة في الخامسة." },
+          { "en": "My family is very big.", "ar": "عائلتي كبيرة جدًا." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "صوت th في mother و father و brother",
+      "sound": "/ð/",
+      "body": "هذه الكلمات الثلاث فيها صوت «ذ» العربي الذي تعلمناه مع `this`. قل «مَذَر»، «فاذَر»، «بْرَذَر». لا تقل «مَزَر» أو «فادَر».",
+      "examples": [
+        { "en": "mother, father, brother", "ar": "أم، أب، أخ" },
+        { "en": "My mother and father are here.", "ar": "أمي وأبي هنا." }
+      ]
+    },
+    {
+      "title": "حرف o يُنطق مثل «أَ»",
+      "sound": "/ʌ/",
+      "body": "في `mother` ، `brother` ، `son` ، `cousin` ، `uncle` يُنطق الحرف `o` أو `ou` أو `u` صوتًا قصيرًا يشبه **الفتحة** «أَ». لذلك `son` (ابن) تُنطق تمامًا مثل `sun` (شمس): «سَن».",
+      "examples": [
+        { "en": "son, mother, brother", "ar": "ابن، أم، أخ" },
+        { "en": "my cousin and my uncle", "ar": "ابن عمي وعمي" }
+      ]
+    },
+    {
+      "title": "الحروف الصامتة في daughter",
+      "sound": "/ˈdɔːtər/",
+      "body": "في `daughter` الحرفان `gh` **صامتان** تمامًا: نقول «دوتَر». ونطق `aunt` في بريطانيا «آنت» وفي أمريكا «أَنت» مثل `ant` (نملة)، وكلاهما صحيح.",
+      "examples": [
+        { "en": "my daughter", "ar": "ابنتي" },
+        { "en": "my aunt", "ar": "عمتي / خالتي" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "We are five.",
+      "right": "We're a family of five.",
+      "why": "ترجمة حرفية من «نحن خمسة». العبارة الطبيعية `a family of five`."
+    },
+    {
+      "wrong": "I have three brother.",
+      "right": "I have three brothers.",
+      "why": "بعد أي رقم أكبر من واحد نستخدم الجمع."
+    },
+    {
+      "wrong": "my old brother",
+      "right": "my older brother / my big brother",
+      "why": "`old` تعني «كبير في السن/عجوز». لـ «أخي الأكبر» نقول `older` أو `big`."
+    },
+    {
+      "wrong": "This is my sister. He is a doctor.",
+      "right": "This is my sister. She is a doctor.",
+      "why": "الأخت أنثى ← `she` و `her`. تمهّل عند الكلام عن أفراد العائلة."
+    },
+    {
+      "wrong": "the wife of my brother",
+      "right": "my brother's wife",
+      "why": "مع الأشخاص نستخدم `'s` والمالك أولًا."
+    },
+    {
+      "wrong": "All my parents are here: my uncles, my aunts, my cousins.",
+      "right": "All my relatives are here: my uncles, my aunts, my cousins.",
+      "why": "`parents` تعني الأب والأم فقط، لا «الأهل والأقارب». الأقارب = `relatives`."
+    },
+    {
+      "wrong": "She is my cousine.",
+      "right": "She is my cousin.",
+      "why": "`cousin` كلمة واحدة للذكر والأنثى، دون `e`."
+    },
+    {
+      "wrong": "I have a one sister.",
+      "right": "I have one sister. / I have a sister.",
+      "why": "`a` تعني «واحد»، فلا نجمعها مع `one`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "family", "ipa": "/ˈfæməli/", "ar": "عائلة", "pos": "noun", "emoji": "👨‍👩‍👧‍👦", "example": { "en": "My family is from Algeria.", "ar": "عائلتي من الجزائر." } },
+    { "word": "mother", "ipa": "/ˈmʌðər/", "ar": "أم", "pos": "noun", "emoji": "👩", "example": { "en": "My mother is a doctor.", "ar": "أمي طبيبة." } },
+    { "word": "father", "ipa": "/ˈfɑːðər/", "ar": "أب", "pos": "noun", "emoji": "👨", "example": { "en": "His father is fifty.", "ar": "أبوه في الخمسين." } },
+    { "word": "brother", "ipa": "/ˈbrʌðər/", "ar": "أخ", "pos": "noun", "emoji": "👦", "example": { "en": "I have two brothers.", "ar": "لديّ أخوان." } },
+    { "word": "sister", "ipa": "/ˈsɪstər/", "ar": "أخت", "pos": "noun", "emoji": "👧", "example": { "en": "My sister is a student.", "ar": "أختي طالبة." } },
+    { "word": "son", "ipa": "/sʌn/", "ar": "ابن", "pos": "noun", "emoji": "👶", "example": { "en": "Their son is ten.", "ar": "ابنهم في العاشرة." } },
+    { "word": "daughter", "ipa": "/ˈdɔːtər/", "ar": "ابنة", "pos": "noun", "emoji": "👧", "example": { "en": "We have two daughters.", "ar": "لدينا ابنتان." } },
+    { "word": "husband", "ipa": "/ˈhʌzbənd/", "ar": "زوج", "pos": "noun", "emoji": "🤵", "example": { "en": "Her husband is from Iraq.", "ar": "زوجها من العراق." } },
+    { "word": "wife", "ipa": "/waɪf/", "ar": "زوجة", "pos": "noun", "emoji": "👰", "example": { "en": "This is my wife, Salma.", "ar": "هذه زوجتي سلمى." } },
+    { "word": "grandmother", "ipa": "/ˈɡrænmʌðər/", "ar": "جدة", "pos": "noun", "emoji": "👵", "example": { "en": "My grandmother is very kind.", "ar": "جدتي طيبة جدًا." } },
+    { "word": "grandfather", "ipa": "/ˈɡrænfɑːðər/", "ar": "جد", "pos": "noun", "emoji": "👴", "example": { "en": "My grandfather is eighty.", "ar": "جدي في الثمانين." } },
+    { "word": "uncle", "ipa": "/ˈʌŋkl/", "ar": "عم / خال", "pos": "noun", "emoji": "🧔", "example": { "en": "My uncle is my father's brother.", "ar": "عمي هو أخو أبي." } },
+    { "word": "aunt", "ipa": "/ænt/", "ar": "عمة / خالة", "pos": "noun", "emoji": "👩‍🦱", "example": { "en": "My aunt is a teacher.", "ar": "خالتي معلمة." } },
+    { "word": "cousin", "ipa": "/ˈkʌzn/", "ar": "ابن/ابنة العم أو الخال", "pos": "noun", "emoji": "🧑", "example": { "en": "Yasmin is my cousin.", "ar": "ياسمين ابنة عمي." } },
+    { "word": "married", "ipa": "/ˈmærid/", "ar": "متزوج", "pos": "adj", "emoji": "💍", "example": { "en": "My brother is married.", "ar": "أخي متزوج." } },
+    { "word": "only child", "ipa": "/ˌoʊnli ˈtʃaɪld/", "ar": "ابن وحيد / ابنة وحيدة", "pos": "phrase", "emoji": "☝️", "example": { "en": "I'm an only child.", "ar": "أنا وحيد والديّ." } }
+  ],
+  "listening": {
+    "title": "Who's this?",
+    "intro": "ليلى تُري صديقتها البريطانية إميلي صورة لعائلتها على الهاتف. استمع ولاحظ كيف تصف ليلى كل شخص.",
+    "lines": [
+      { "speaker": "Emily", "en": "Is this your family, Layla?", "ar": "هل هذه عائلتك يا ليلى؟" },
+      { "speaker": "Layla", "en": "Yes! We're a family of six.", "ar": "نعم! نحن عائلة من ستة أفراد." },
+      { "speaker": "Emily", "en": "Who's this man?", "ar": "من هذا الرجل؟" },
+      { "speaker": "Layla", "en": "That's my father. He's an engineer. And this is my mother. She's a teacher.", "ar": "ذلك أبي. هو مهندس. وهذه أمي. هي معلمة." },
+      { "speaker": "Emily", "en": "And who are these boys?", "ar": "ومن هؤلاء الأولاد؟" },
+      { "speaker": "Layla", "en": "They're my brothers, Adam and Yusuf. Adam is twenty and Yusuf is twelve.", "ar": "إنهما أخواي آدم ويوسف. آدم في العشرين ويوسف في الثانية عشرة." },
+      { "speaker": "Emily", "en": "And the woman with the baby?", "ar": "والمرأة التي معها الطفل؟" },
+      { "speaker": "Layla", "en": "That's my aunt, my mother's sister. The baby is her son, my little cousin Sami.", "ar": "تلك خالتي، أخت أمي. والطفل ابنها، ابن خالتي الصغير سامي." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is Layla's father's job?", "options": ["Teacher", "Doctor", "Engineer", "Student"], "answer": 2 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How old is Yusuf?", "options": ["Twenty", "Twelve", "Two", "Six"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Who is the woman with the baby?", "options": ["Layla's mother", "Layla's sister", "Layla's aunt", "Layla's grandmother"], "answer": 2 },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Sami is Layla's…", "options": ["brother", "cousin", "uncle", "son"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "Khalid's family",
+    "intro": "اقرأ ما كتبه خالد عن عائلته. ارسم في ذهنك شجرة العائلة وأنت تقرأ.",
+    "paragraphs": [
+      { "en": "Hi, I'm Khalid. I'm thirty-two and I'm from Kuwait. I'm married. My wife's name is Noura. She's a nurse.", "ar": "مرحبًا، أنا خالد. عمري اثنان وثلاثون عامًا وأنا من الكويت. أنا متزوج. اسم زوجتي نورة. هي ممرضة." },
+      { "en": "We have two children: a son and a daughter. Our son, Fahad, is seven. Our daughter, Dana, is four.", "ar": "لدينا طفلان: ابن وابنة. ابننا فهد في السابعة. وابنتنا دانة في الرابعة." },
+      { "en": "My parents are in Kuwait City. My father is sixty-five and my mother is sixty. They're very kind grandparents!", "ar": "والداي في مدينة الكويت. أبي في الخامسة والستين وأمي في الستين. إنهما جدّان طيبان جدًا!" },
+      { "en": "I have one sister, Hessa. Her husband is from Qatar. Their children are Fahad and Dana's cousins, of course.", "ar": "لديّ أخت واحدة، حصة. زوجها من قطر. وأطفالهما أبناء عمة فهد ودانة طبعًا." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What is Khalid's wife's job?", "options": ["Teacher", "Nurse", "Doctor", "Engineer"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "How many children do Khalid and Noura have?", "options": ["One", "Two", "Three", "Four"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Who is Hessa?", "options": ["Khalid's wife", "Khalid's daughter", "Khalid's sister", "Khalid's mother"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "For Fahad, Hessa is his…", "options": ["aunt", "cousin", "grandmother", "sister"], "answer": 0 }
+    ]
+  },
+  "speaking": {
+    "intro": "خذ صورة لعائلتك (أو تخيّل واحدة) وصف كل شخص بثلاث جمل: من هو؟ ما اسمه؟ كم عمره أو ما مهنته؟ ثم أجب عن الأسئلة.",
+    "prompts": [
+      { "question": { "en": "How many brothers and sisters do you have?", "ar": "كم أخًا وأختًا لديك؟" }, "model": { "en": "I have two brothers and one sister.", "ar": "لديّ أخوان وأخت واحدة." } },
+      { "question": { "en": "What's your mother's name?", "ar": "ما اسم أمك؟" }, "model": { "en": "Her name is Fatima.", "ar": "اسمها فاطمة." } },
+      { "question": { "en": "Are you married?", "ar": "هل أنت متزوج؟" }, "model": { "en": "No, I'm not. I'm single.", "ar": "لا. أنا أعزب." } },
+      { "question": { "en": "Who's this? (👴 in your photo)", "ar": "من هذا؟ (👴 في صورتك)" }, "model": { "en": "This is my grandfather. He's seventy-five.", "ar": "هذا جدي. هو في الخامسة والسبعين." } }
+    ],
+    "phrases": [
+      { "en": "Who's this?", "ar": "من هذا؟" },
+      { "en": "This is my family.", "ar": "هذه عائلتي." },
+      { "en": "We're a family of five.", "ar": "نحن عائلة من خمسة أفراد." },
+      { "en": "I'm an only child.", "ar": "أنا وحيد والديّ." },
+      { "en": "How many brothers and sisters do you have?", "ar": "كم أخًا وأختًا لديك؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وركّز على صوت «ذ» في `mother` و `brother`، وعلى أن `son` و `cousin` تُنطقان بفتحة قصيرة. كرّر كل سطر 5 مرات.",
+    "lines": [
+      { "en": "We're a family of six.", "ar": "نحن عائلة من ستة أفراد." },
+      { "en": "That's my father. He's an engineer.", "ar": "ذلك أبي. هو مهندس." },
+      { "en": "This is my mother. She's a teacher.", "ar": "هذه أمي. هي معلمة." },
+      { "en": "They're my brothers, Adam and Yusuf.", "ar": "إنهما أخواي آدم ويوسف." },
+      { "en": "That's my aunt, my mother's sister.", "ar": "تلك خالتي، أخت أمي." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب فقرة من **6 جمل** على الأقل عن عائلتك. اذكر حجم العائلة، وعدد إخوتك، واسم وعمر أو مهنة ثلاثة أشخاص. استخدم `I have` و `his/her` و `'s`.",
+    "model": [
+      { "en": "We're a family of five.", "ar": "نحن عائلة من خمسة أفراد." },
+      { "en": "My father's name is Majid. He's a taxi driver.", "ar": "اسم أبي ماجد. هو سائق سيارة أجرة." },
+      { "en": "My mother is a housewife. She's very kind.", "ar": "أمي ربة بيت. هي طيبة جدًا." },
+      { "en": "I have one brother and one sister.", "ar": "لديّ أخ واحد وأخت واحدة." },
+      { "en": "My older brother is married. His wife's name is Rim.", "ar": "أخي الأكبر متزوج. اسم زوجته ريم." },
+      { "en": "My little sister is nine. She's a student.", "ar": "أختي الصغيرة في التاسعة. هي طالبة." }
+    ],
+    "checklist": [
+      "استخدمت الجمع بعد الأرقام: `two brothers`.",
+      "استخدمت `he/his` للذكور و `she/her` للإناث.",
+      "كتبت `my brother's wife` وليس `the wife of my brother`.",
+      "قلت `a family of five` وليس `We are five`.",
+      "استخدمت `older/big` وليس `old` للأخ الأكبر."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "أكمل بكلمة العائلة المناسبة", "sentence": "My father's brother is my ___.", "answers": ["uncle"], "bank": ["uncle", "aunt", "cousin", "nephew"], "translation": "أخو أبي هو عمي." },
+    { "id": "p2", "type": "fill", "prompt": "أكمل بكلمة العائلة المناسبة", "sentence": "My mother's sister is my ___.", "answers": ["aunt"], "bank": ["uncle", "aunt", "cousin", "grandmother"], "translation": "أخت أمي هي خالتي." },
+    { "id": "p3", "type": "fill", "prompt": "أكمل بكلمة العائلة المناسبة", "sentence": "My uncle's son is my ___.", "answers": ["cousin"], "bank": ["brother", "cousin", "nephew", "uncle"], "translation": "ابن عمي هو ابن عمي (cousin)." },
+    { "id": "p4", "type": "fill", "prompt": "أكمل بكلمة العائلة المناسبة", "sentence": "My father's mother is my ___.", "answers": ["grandmother"], "bank": ["aunt", "mother", "grandmother", "sister"], "translation": "أم أبي هي جدتي." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب الجمع", "sentence": "I have three ___. (sister)", "answers": ["sisters"], "translation": "لديّ ثلاث أخوات." },
+    { "id": "p6", "type": "match", "prompt": "صِل الكلمة بمقابلها", "pairs": [
+      { "left": "husband", "right": "wife" },
+      { "left": "son", "right": "daughter" },
+      { "left": "brother", "right": "sister" },
+      { "left": "uncle", "right": "aunt" },
+      { "left": "grandfather", "right": "grandmother" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«نحن عائلة من أربعة أفراد»:", "options": ["We are four.", "We're a family of four.", "We're four family.", "Our family are four persons."], "answer": 1 },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«أخي الأكبر في الخامسة والعشرين»:", "options": ["My old brother is twenty-five.", "My older brother is twenty-five.", "My brother old is twenty-five.", "My brother big is twenty-five."], "answer": 1 },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الصحيح", "question": "This is my sister. ___ name is Rana.", "options": ["His", "Her", "She", "Their"], "answer": 1 },
+    { "id": "p10", "type": "mcq", "prompt": "ماذا تعني الكلمة؟", "question": "parents", "options": ["الأقارب", "الأب والأم", "الأجداد", "الإخوة"], "answer": 1 },
+    { "id": "p11", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Who's this?", "options": ["This is my aunt.", "He's my aunt.", "It's aunt.", "This my aunt."], "answer": 0 },
+    { "id": "p12", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My brother's wife is a doctor.", "translation": "زوجة أخي طبيبة." },
+    { "id": "p13", "type": "order", "prompt": "رتّب الكلمات", "sentence": "I have two brothers and one sister.", "translation": "لديّ أخوان وأخت واحدة." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بكلمة العائلة", "sentence": "My sister's son is my ___.", "answers": ["nephew"], "translation": "ابن أختي هو ابن أختي (nephew)." },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بكلمة العائلة", "sentence": "My mother and father are my ___.", "answers": ["parents"], "translation": "أمي وأبي هما والداي." },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بكلمة العائلة", "sentence": "My aunt's daughter is my ___.", "answers": ["cousin"], "translation": "ابنة خالتي هي ابنة خالتي (cousin)." },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "«زوجة أخي»:", "options": ["the wife of my brother", "my brother wife", "my brother's wife", "my wife's brother"], "answer": 2 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "I have two ___.", "options": ["daughter", "daughters", "a daughters", "daughteres"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "That's my aunt, my mother's sister.", "options": ["تلك خالتي، أخت أمي.", "تلك عمتي، أخت أبي.", "تلك أمي.", "تلك جدتي، أم أمي."], "answer": 0 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الصحيح", "question": "«عم» و«خال» بالإنجليزية:", "options": ["cousin", "nephew", "uncle", "grandfather"], "answer": 2 },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الصحيح", "question": "My brother is married. ___ wife is a nurse.", "options": ["Her", "His", "Their", "Its"], "answer": 1 },
+    { "id": "t9", "type": "order", "prompt": "رتّب الكلمات", "sentence": "We're a family of five.", "translation": "نحن عائلة من خمسة أفراد." }
+  ],
+  "summary": {
+    "points": [
+      "العائلة القريبة: `father/mother` ، `brother/sister` ، `son/daughter` ، `husband/wife`، و `parents` = الوالدان فقط.",
+      "`uncle` = عم وخال، `aunt` = عمة وخالة، `cousin` = كل أبناء وبنات الأعمام والأخوال.",
+      "`I have` + رقم + جمع: `I have two brothers`. وبدون إخوة: `I'm an only child`.",
+      "`Who's this? This is my…` و `Who are they? They're my…`",
+      "`We're a family of five` (لا `We are five`)، و `my older brother` (لا `my old brother`).",
+      "استخدم `'s` للدقة: `my mother's brother` = خالي."
+    ],
+    "phrases": [
+      { "en": "Who's this? This is my father.", "ar": "من هذا؟ هذا أبي." },
+      { "en": "I have one brother and two sisters.", "ar": "لديّ أخ واحد وأختان." },
+      { "en": "We're a family of five.", "ar": "نحن عائلة من خمسة أفراد." },
+      { "en": "My sister is married.", "ar": "أختي متزوجة." }
+    ]
+  }
+}

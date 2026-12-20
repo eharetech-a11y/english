@@ -1,0 +1,777 @@
+{
+  "slug": "travel-and-directions",
+  "level": "a2",
+  "unit": "rules-and-experiences",
+  "order": 12,
+  "title": {
+    "en": "Travel & Directions"
+  },
+  "description": "Ask for and give directions, talk about transport and buy tickets. This last A2 lesson also brings together everything you have learned in the level.",
+  "explanationLang": "en",
+  "minutes": 60,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Ask for directions politely: `Excuse me, how do I get to the station?`",
+    "Give directions: `Go straight on, take the second left, it's opposite the bank.`",
+    "Talk about transport: `by bus`, `on foot`, `It takes twenty minutes.`",
+    "Buy a ticket and ask about times: `A return ticket to Cairo, please.`",
+    "Tell a travel story using the A2 grammar: past simple, present perfect, comparatives, `should` and `going to`."
+  ],
+  "grammar": {
+    "intro": "When you travel, you need two things more than anything: to **find your way** and to **get from A to B**.\n\nIn this lesson you will learn the language for directions and transport. At the end, you will put together all the grammar from A2 to talk about a real trip.",
+    "steps": [
+      {
+        "title": "Asking for directions",
+        "body": "Always start with `Excuse me`. Then use one of these questions. They are all polite.\n\n- `How do I get to` + place?\n- `Could you tell me the way to` + place?\n- `Is there a` + place + `near here?`\n- `Is it far?` / `How far is it?`",
+        "examples": [
+          {
+            "en": "Excuse me, how do I get to the train station?"
+          },
+          {
+            "en": "Excuse me, is there a pharmacy near here?"
+          },
+          {
+            "en": "Could you tell me the way to the museum, please?"
+          }
+        ],
+        "tip": "If you don't understand, say: `Sorry, could you say that again, please?` or `Could you speak more slowly, please?`"
+      },
+      {
+        "title": "Giving directions",
+        "body": "To give directions, use the **imperative**: the base verb with no subject (`Go`, `Turn`, `Take`). Then say where the place is with a preposition of place.",
+        "table": [
+          [
+            "Actions",
+            "Where it is"
+          ],
+          [
+            "Go straight on.",
+            "It's on the left / on the right."
+          ],
+          [
+            "Turn left / right.",
+            "It's opposite the bank."
+          ],
+          [
+            "Take the first / second left.",
+            "It's next to the cafe."
+          ],
+          [
+            "Go past the park.",
+            "It's between the bank and the school."
+          ],
+          [
+            "Cross the road.",
+            "It's on the corner."
+          ],
+          [
+            "Turn right at the traffic lights.",
+            "It's at the end of the street."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Go straight on and turn left at the traffic lights."
+          },
+          {
+            "en": "Take the second right. The hotel is on your left, opposite the post office."
+          }
+        ]
+      },
+      {
+        "title": "Transport and time",
+        "body": "Use `by` + transport with no article: `by bus`, `by train`, `by car`, `by plane`. But walking is `on foot`.\n\nWith a specific vehicle, use `take`: `take the bus`, `take a taxi`. Use `get on` and `get off` for buses and trains.\n\nTo talk about how much time a journey needs, use `It takes` + time. Ask with `How long does it take?`",
+        "examples": [
+          {
+            "en": "I go to work by metro."
+          },
+          {
+            "en": "It's only five minutes on foot."
+          },
+          {
+            "en": "How long does it take to get to the airport? It takes about forty minutes."
+          },
+          {
+            "en": "Get off the bus at the third stop."
+          }
+        ]
+      },
+      {
+        "title": "Tickets and stations",
+        "body": "At a station or airport, you will hear and use these phrases. A `single` ticket is for one way only. A `return` ticket is to go and come back.",
+        "table": [
+          [
+            "You",
+            "Staff"
+          ],
+          [
+            "A return ticket to Cairo, please.",
+            "That's 40 dollars."
+          ],
+          [
+            "What time does the next train leave?",
+            "At 10:15."
+          ],
+          [
+            "Which platform is it?",
+            "Platform 3."
+          ],
+          [
+            "Do I have to change trains?",
+            "No, it's a direct train."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Excuse me, does this bus go to the city centre?"
+          },
+          {
+            "en": "What time does the plane arrive?"
+          }
+        ]
+      },
+      {
+        "title": "Putting A2 together",
+        "body": "A good travel story uses many tenses and structures. Look at how this short story uses the grammar you learned in this level:\n\n- **Past simple** for the story: `We went`, `it took`\n- **Present perfect** for experience: `I've never seen…`\n- **Comparatives and superlatives**: `faster than`, `the most beautiful`\n- **Modals**: `you have to`, `you should`\n- **Future**: `I'm going to`, `I'll`",
+        "examples": [
+          {
+            "en": "Last month we went to Aswan by train. It took twelve hours."
+          },
+          {
+            "en": "The plane is faster than the train, but the train is more interesting."
+          },
+          {
+            "en": "I've never seen a more beautiful sunset."
+          },
+          {
+            "en": "If you go, you should take a boat on the Nile. You don't have to book before."
+          },
+          {
+            "en": "Next year I'm going to visit Luxor."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Stress in place names",
+      "body": "Many place names are two nouns together. The stress is usually on the **first** word: `BUS stop`, `TRAIN station`, `POST office`, `CAR park`, `TRAFfic lights`.",
+      "examples": [
+        {
+          "en": "Where's the bus stop?"
+        },
+        {
+          "en": "Turn right at the traffic lights."
+        },
+        {
+          "en": "The post office is next to the train station."
+        }
+      ]
+    },
+    {
+      "title": "Linking in directions",
+      "sound": "/streɪtɒn/",
+      "body": "When a word ends in a consonant and the next word starts with a vowel, join them: `straight_on`, `turn_left`, `get_off`, `on_your_left`.",
+      "examples": [
+        {
+          "en": "Go straight on."
+        },
+        {
+          "en": "Get off at the next stop."
+        },
+        {
+          "en": "It's on your left."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I go to school by foot.",
+      "right": "I go to school on foot.",
+      "why": "We say `by bus`, `by car`, but walking is `on foot`."
+    },
+    {
+      "wrong": "I came by the bus.",
+      "right": "I came by bus.",
+      "why": "No `the` after `by` with transport."
+    },
+    {
+      "wrong": "Go straight and turn to right.",
+      "right": "Go straight on and turn right.",
+      "why": "Say `turn right / turn left` with no `to`."
+    },
+    {
+      "wrong": "We arrived to the airport at six.",
+      "right": "We arrived at the airport at six.",
+      "why": "Use `arrive at` a place (station, airport, hotel) and `arrive in` a city or country. Never `arrive to`."
+    },
+    {
+      "wrong": "The trip needs two hours.",
+      "right": "The trip takes two hours.",
+      "why": "For the time of a journey, English uses `take`: `It takes two hours.`"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pos": "noun",
+      "emoji": "🚉",
+      "example": {
+        "en": "The train to Rabat leaves from platform 4."
+      },
+      "definition": "the place in a station where you get on and off a train"
+    },
+    {
+      "word": "return ticket",
+      "ipa": "/rɪˈtɜːn ˌtɪkɪt/",
+      "pos": "noun",
+      "emoji": "🎫",
+      "example": {
+        "en": "A return ticket is cheaper than two singles."
+      },
+      "definition": "a ticket to go somewhere and come back"
+    },
+    {
+      "word": "opposite",
+      "ipa": "/ˈɒpəzɪt/",
+      "pos": "prep",
+      "emoji": "↔️",
+      "example": {
+        "en": "The bank is opposite the school."
+      },
+      "definition": "on the other side of the street from something, facing it"
+    },
+    {
+      "word": "straight on",
+      "ipa": "/streɪt ˈɒn/",
+      "pos": "adv",
+      "emoji": "⬆️",
+      "example": {
+        "en": "Go straight on for about 200 metres."
+      },
+      "definition": "forward, without turning left or right"
+    },
+    {
+      "word": "traffic lights",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "pos": "noun",
+      "emoji": "🚦",
+      "example": {
+        "en": "Turn left at the traffic lights."
+      },
+      "definition": "red, yellow and green lights that tell cars when to stop and go"
+    },
+    {
+      "word": "corner",
+      "ipa": "/ˈkɔːnə/",
+      "pos": "noun",
+      "emoji": "📐",
+      "example": {
+        "en": "The cafe is on the corner of the street."
+      },
+      "definition": "the place where two streets meet"
+    },
+    {
+      "word": "journey",
+      "ipa": "/ˈdʒɜːni/",
+      "pos": "noun",
+      "emoji": "🧭",
+      "example": {
+        "en": "The journey takes three hours by train."
+      },
+      "definition": "the act of travelling from one place to another"
+    },
+    {
+      "word": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pos": "noun",
+      "emoji": "🧳",
+      "example": {
+        "en": "How much luggage do you have?"
+      },
+      "definition": "the bags and suitcases you take when you travel (uncountable)"
+    }
+  ],
+  "listening": {
+    "title": "The way to the station",
+    "intro": "Ali is a tourist. He is asking a woman in the street for directions. Listen and follow the way in your head.",
+    "lines": [
+      {
+        "speaker": "Ali",
+        "en": "Excuse me, could you tell me the way to the train station?"
+      },
+      {
+        "speaker": "Woman",
+        "en": "Of course. Go straight on along this street and take the second left."
+      },
+      {
+        "speaker": "Ali",
+        "en": "The second left. OK."
+      },
+      {
+        "speaker": "Woman",
+        "en": "Then go past the bank and turn right at the traffic lights. The station is on the left, opposite a big supermarket."
+      },
+      {
+        "speaker": "Ali",
+        "en": "Is it far? Can I walk?"
+      },
+      {
+        "speaker": "Woman",
+        "en": "Yes, it's about ten minutes on foot. Or you can take the number five bus."
+      },
+      {
+        "speaker": "Ali",
+        "en": "I'll walk. I need to buy a ticket. Can I buy one at the station?"
+      },
+      {
+        "speaker": "Woman",
+        "en": "Yes, there's a ticket office next to platform one."
+      },
+      {
+        "speaker": "Ali",
+        "en": "Thank you so much!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Which street does Ali have to take first?",
+        "options": [
+          "The first left",
+          "The first right",
+          "The second left",
+          "The second right"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What is opposite the station?",
+        "options": [
+          "A bank",
+          "A big supermarket",
+          "The traffic lights",
+          "A bus stop"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Where is the ticket office?",
+        "options": [
+          "Next to platform one",
+          "Opposite the bank",
+          "On the bus",
+          "In the supermarket"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": "My first trip alone",
+    "intro": "Read Youssef's travel blog. Notice all the A2 grammar he uses: past simple, present perfect, comparatives, `should` and `going to`.",
+    "paragraphs": [
+      {
+        "en": "Last spring, I travelled alone for the first time. I took the train from Casablanca to Marrakech. The journey took about three hours, and it was more comfortable than the bus."
+      },
+      {
+        "en": "When I arrived at the station, I was lost. I asked a man, 'Excuse me, how do I get to the old city?' He said, 'You should take a taxi. It's too far to walk with all your luggage.'"
+      },
+      {
+        "en": "In Marrakech, I visited the markets and tried a lot of new food. I didn't have much money, so I stayed in a small, cheap hotel. It was the friendliest place I've ever stayed in."
+      },
+      {
+        "en": "I've travelled a lot since then, but that trip is still my favourite. My advice? You should travel alone at least once. Next year, I'm going to visit Egypt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How did Youssef travel to Marrakech?",
+        "options": [
+          "By bus",
+          "By train",
+          "By plane",
+          "By car"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why did the man tell him to take a taxi?",
+        "options": [
+          "Taxis were free.",
+          "There were no buses.",
+          "Youssef was tired.",
+          "It was too far to walk with his luggage."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is Youssef going to do next year?",
+        "options": [
+          "Visit Marrakech again",
+          "Stay at home",
+          "Visit Egypt",
+          "Buy a car"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 45–60 seconds. This is your final A2 speaking practice, so try to use different tenses and structures.",
+    "prompts": [
+      {
+        "question": {
+          "en": "How do you get from your home to the nearest shop? Give directions."
+        },
+        "model": {
+          "en": "Go out of my building and turn left. Go straight on for about a hundred metres and cross the road at the traffic lights. The shop is on the corner, next to a pharmacy. It takes about five minutes on foot."
+        }
+      },
+      {
+        "question": {
+          "en": "Tell me about the best trip you've ever had."
+        },
+        "model": {
+          "en": "The best trip I've ever had was to the mountains two years ago. We went by car with my cousins. The roads were narrower than in the city, but the views were the most beautiful I've ever seen."
+        }
+      },
+      {
+        "question": {
+          "en": "A tourist is coming to your city. What should they do there?"
+        },
+        "model": {
+          "en": "They should visit the old market and try the local food. They don't have to take taxis, because the metro is cheaper and faster. But they mustn't forget to buy a ticket before they get on!"
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Excuse me, how do I get to…?"
+      },
+      {
+        "en": "Is it far from here?"
+      },
+      {
+        "en": "How long does it take?"
+      },
+      {
+        "en": "A return ticket to…, please."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "A2 shadowing: 1) listen once and understand, 2) listen again and repeat each line after the speaker, 3) speak at the same time as the speaker, 4) record yourself and compare. Focus on linking (`straight_on`, `turn_right_at`) and on the stress in `TRAFfic lights` and `TRAIN station`.",
+    "lines": [
+      {
+        "en": "Excuse me, could you tell me the way to the train station?"
+      },
+      {
+        "en": "Go straight on along this street and take the second left."
+      },
+      {
+        "en": "Turn right at the traffic lights. The station is on the left."
+      },
+      {
+        "en": "It's about ten minutes on foot."
+      }
+    ]
+  },
+  "writing": {
+    "task": "A friend is visiting you for the first time. Write an email of **80–100 words**. Explain how to get from the station or airport to your home (transport, time, directions). Then give some advice about your city. Try to use at least one comparative, one modal (`should`, `have to`) and one sentence with `going to`.",
+    "model": [
+      {
+        "en": "Hi Sam, I can't wait to see you on Saturday!"
+      },
+      {
+        "en": "When you arrive at the airport, you should take the airport bus. It's cheaper than a taxi, and it takes about thirty minutes."
+      },
+      {
+        "en": "Get off at the last stop, Central Square."
+      },
+      {
+        "en": "Then walk straight on, go past the big mosque and take the first right."
+      },
+      {
+        "en": "My building is on the corner, opposite a small bakery."
+      },
+      {
+        "en": "On Sunday we're going to visit the old city. You have to wear comfortable shoes, because we're going to walk a lot!"
+      }
+    ],
+    "checklist": [
+      "Used `by` + transport and `on foot` correctly.",
+      "Used imperatives for directions (`Go`, `Turn`, `Take`), with no `to` after `turn`.",
+      "Used `arrive at` / `arrive in`, not `arrive to`.",
+      "Used `It takes` + time for the journey.",
+      "Used at least one comparative, one modal and one `going to`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Go straight on and ___ left at the bank.",
+      "options": [
+        "turn to",
+        "turn",
+        "turning",
+        "turns"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "I usually go to school ___ foot.",
+      "answers": [
+        "on"
+      ],
+      "bank": [
+        "on",
+        "by",
+        "with"
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        {
+          "left": "opposite",
+          "right": "on the other side of the street, facing it"
+        },
+        {
+          "left": "next to",
+          "right": "right beside it"
+        },
+        {
+          "left": "between",
+          "right": "in the middle of two places"
+        },
+        {
+          "left": "on the corner",
+          "right": "where two streets meet"
+        },
+        {
+          "left": "straight on",
+          "right": "forward, without turning"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "prompt": "Choose the correct question.",
+      "question": "Excuse me, ___ the museum?",
+      "options": [
+        "how I get to",
+        "where I can go",
+        "how do I get to",
+        "how get to"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "How long does it ___ to get to the airport?",
+      "answers": [
+        "take"
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "We arrived to the hotel at night.",
+        "We arrived at the hotel at night.",
+        "We arrived the hotel at night.",
+        "We arrived on the hotel at night."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Could you tell me the way to the station?"
+    },
+    {
+      "id": "p8",
+      "type": "fill",
+      "prompt": "Choose the correct word from the bank.",
+      "sentence": "I'd like a ___ ticket to Cairo, please. I'm coming back on Sunday.",
+      "answers": [
+        "return"
+      ],
+      "bank": [
+        "single",
+        "return"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "The bank is ___ the post office and the cafe.",
+      "options": [
+        "between",
+        "opposite",
+        "next",
+        "corner"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Complete with one word.",
+      "sentence": "We travelled to Rome ___ train.",
+      "answers": [
+        "by"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "A2 review: choose the correct option.",
+      "question": "It's ___ to take the bus than a taxi.",
+      "options": [
+        "cheap",
+        "cheaper",
+        "cheapest",
+        "more cheap"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "A2 review: choose the correct option.",
+      "question": "You ___ cross the road when the light is red. It's dangerous.",
+      "options": [
+        "don't have to",
+        "should",
+        "mustn't",
+        "have to"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "Take the second right, and the hotel is on your left.",
+      "options": [
+        "Take the second left, and the hotel is on your right.",
+        "Take the first right, and the hotel is on your left.",
+        "Take the second right, and the hotel is opposite you.",
+        "Take the second right, and the hotel is on your left."
+      ],
+      "answer": 3
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "prompt": "A2 review: write the past participle of the verb in brackets.",
+      "sentence": "Have you ever ___ (be) to Istanbul?",
+      "answers": [
+        "been"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "How far is the airport from here?"
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "A2 review: choose the correct option.",
+      "question": "Last summer we ___ to the coast by car.",
+      "options": [
+        "drive",
+        "drove",
+        "have driven",
+        "are driving"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "prompt": "A2 review: choose the correct option.",
+      "question": "We ___ visit my aunt next weekend. We bought the tickets yesterday.",
+      "options": [
+        "are going to",
+        "went to",
+        "have visited",
+        "must to"
+      ],
+      "answer": 0
+    }
+  ],
+  "summary": {
+    "points": [
+      "Ask politely: `Excuse me, how do I get to…?`, `Is there a … near here?`, `Is it far?`",
+      "Give directions with imperatives: `Go straight on`, `Turn left`, `Take the second right`, plus `opposite`, `next to`, `between`, `on the corner`.",
+      "Transport: `by bus / train / car`, but `on foot`. Time: `It takes twenty minutes.`",
+      "Tickets: `a single` (one way) or `a return` (there and back). `arrive at` a place, `arrive in` a city.",
+      "Congratulations! You have finished A2. You can now talk about the past, the present and the future, compare things, give advice and describe your experiences. You are ready for B1."
+    ],
+    "phrases": [
+      {
+        "en": "Excuse me, how do I get to the station?"
+      },
+      {
+        "en": "Go straight on and take the second left."
+      },
+      {
+        "en": "How long does it take?"
+      },
+      {
+        "en": "A return ticket, please."
+      }
+    ]
+  }
+}

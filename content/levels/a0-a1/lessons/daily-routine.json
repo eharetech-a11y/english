@@ -1,0 +1,298 @@
+{
+  "slug": "daily-routine",
+  "level": "a0-a1",
+  "unit": "daily-life",
+  "order": 13,
+  "title": { "en": "My Daily Routine", "ar": "روتيني اليومي" },
+  "description": "صِف يومك من الصباح إلى الليل! تعلّم عبارات الروتين اليومي مثل `get up` و `have breakfast` و `go to bed`، وأجزاء اليوم، وكلمات الترتيب `first, then`، وظروف التكرار `always, usually, never` ومكانها في الجملة.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تستخدم 12 عبارة للروتين اليومي: `wake up` ، `take a shower` ، `go home`…",
+    "تقول متى تفعل الشيء: `in the morning` ، `at night` ، `at seven o'clock`.",
+    "ترتّب الأحداث بـ `first` و `then` و `after that` و `finally`.",
+    "تستخدم `always, usually, often, sometimes, never` في مكانها الصحيح.",
+    "تصف يومك كاملًا في 6 جمل أو أكثر."
+  ],
+  "grammar": {
+    "intro": "تعلمت في الدرسين السابقين المضارع البسيط، وهو **زمن الروتين والعادات**. اليوم نستخدمه لنصف يومنا من الصباح إلى الليل.\n\nكثير من أفعال الروتين في الإنجليزية **عبارات من كلمتين أو ثلاث**، مثل `get up` (ينهض) و `have breakfast` (يتناول الفطور). احفظها **كاملة** ولا تترجمها كلمة كلمة.\n\nوتذكّر: مع `he / she` نضيف `-s` إلى **الفعل** لا إلى الكلمة الثانية: `She gets up` وليس `She get ups`.",
+    "steps": [
+      {
+        "title": "روتين الصباح",
+        "body": "هذه أهم عبارات الصباح بالترتيب. لاحظ أننا نقول `have breakfast` (حرفيًا: «يملك الفطور») بمعنى «يتناول الفطور»، ونقول `take a shower` (حرفيًا: «يأخذ دشًا») بمعنى «يستحم».",
+        "table": [
+          ["English", "المعنى", "مثال"],
+          ["wake up", "يستيقظ", "I wake up at six o'clock."],
+          ["get up", "ينهض من السرير", "I get up at seven o'clock."],
+          ["take a shower", "يستحم", "I take a shower every morning."],
+          ["get dressed", "يرتدي ملابسه", "I get dressed in my room."],
+          ["have breakfast", "يتناول الفطور", "I have breakfast with my family."],
+          ["go to work / school", "يذهب إلى العمل / المدرسة", "I go to work by bus."]
+        ],
+        "examples": [
+          { "en": "I wake up at six, but I get up at seven.", "ar": "أستيقظ في السادسة، لكنني أنهض من السرير في السابعة.", "note": "`wake up` = تفتح عينيك، و `get up` = تخرج من السرير." },
+          { "en": "She takes a shower and gets dressed.", "ar": "هي تستحم وترتدي ملابسها." },
+          { "en": "My brother goes to school at seven.", "ar": "أخي يذهب إلى المدرسة في السابعة." }
+        ]
+      },
+      {
+        "title": "روتين بعد الظهر والمساء",
+        "body": "انتبه إلى كلمتين خاصتين:\n\n• `go home` و `come home` **دون** `to`: نقول `I go home` وليس `I go to home`.\n• `go to bed` **دون** `the`: نقول `I go to bed` وليس `I go to the bed`.",
+        "table": [
+          ["English", "المعنى", "مثال"],
+          ["have lunch", "يتناول الغداء", "We have lunch at one o'clock."],
+          ["come home", "يعود إلى البيت", "My dad comes home at five."],
+          ["do homework", "يؤدي الواجب المنزلي", "I do my homework in the evening."],
+          ["cook dinner", "يطبخ العشاء", "My mother cooks dinner."],
+          ["have dinner", "يتناول العشاء", "We have dinner at eight."],
+          ["watch TV", "يشاهد التلفاز", "They watch TV after dinner."],
+          ["go to bed", "يذهب إلى النوم", "I go to bed at eleven."]
+        ],
+        "examples": [
+          { "en": "I go home at four o'clock.", "ar": "أذهب إلى البيت في الساعة الرابعة." },
+          { "en": "The children do their homework, then they watch TV.", "ar": "الأطفال يؤدون واجبهم، ثم يشاهدون التلفاز." },
+          { "en": "My grandmother goes to bed at nine.", "ar": "جدتي تذهب إلى النوم في التاسعة." }
+        ]
+      },
+      {
+        "title": "أجزاء اليوم: in the morning / at night",
+        "body": "لنقول **متى** نفعل الشيء:\n\n• `in the morning` = في الصباح\n• `in the afternoon` = بعد الظهر\n• `in the evening` = في المساء\n• `at night` = في الليل (**مع `at` ودون `the`**)\n\nوللساعة نستخدم `at`: `at seven o'clock` أو `at seven` فقط. ستتعلم قراءة الساعة بالتفصيل في الدرس القادم.\n\nونستخدم `every` للتكرار: `every day` ، `every morning` ، `every evening`.",
+        "examples": [
+          { "en": "I drink coffee in the morning.", "ar": "أشرب القهوة في الصباح." },
+          { "en": "She studies in the afternoon.", "ar": "هي تدرس بعد الظهر." },
+          { "en": "We read at night.", "ar": "نقرأ في الليل." },
+          { "en": "He goes to work at eight o'clock every day.", "ar": "يذهب إلى العمل في الساعة الثامنة كل يوم." }
+        ],
+        "tip": "ضع عبارة الوقت عادة **في آخر الجملة**: `I have lunch at one o'clock`."
+      },
+      {
+        "title": "ترتيب الأحداث: first, then, after that, finally",
+        "body": "لكي تحكي يومك بشكل مرتب وطبيعي، استخدم هذه الكلمات في **أول الجملة**:\n\n• `First` = أولًا\n• `Then` = ثم\n• `After that` = بعد ذلك\n• `Finally` = أخيرًا\n\nبعد `After that` و `Finally` نضع عادة فاصلة `,`.",
+        "examples": [
+          { "en": "First, I get up and take a shower.", "ar": "أولًا، أنهض وأستحم." },
+          { "en": "Then I have breakfast.", "ar": "ثم أتناول الفطور." },
+          { "en": "After that, I go to work.", "ar": "بعد ذلك، أذهب إلى العمل." },
+          { "en": "Finally, I go home at five.", "ar": "أخيرًا، أعود إلى البيت في الخامسة." }
+        ]
+      },
+      {
+        "title": "ظروف التكرار: always, usually, never…",
+        "body": "هذه الكلمات تقول **كم مرة** تفعل الشيء.\n\n**مكانها مهم جدًا:**\n• **قبل** الفعل العادي: `I always get up early.`\n• **بعد** فعل الكينونة `am / is / are`: `I'm always tired.`\n\n**انتبه:** `never` معناها منفي، فلا نضع معها `don't`: نقول `I never drink coffee` وليس `I don't never drink coffee`.",
+        "table": [
+          ["Adverb", "النسبة", "المعنى", "مثال"],
+          ["always", "100%", "دائمًا", "I always have breakfast."],
+          ["usually", "80%", "عادةً", "I usually go to work by bus."],
+          ["often", "60%", "غالبًا / كثيرًا", "We often eat fish."],
+          ["sometimes", "40%", "أحيانًا", "She sometimes cooks dinner."],
+          ["never", "0%", "أبدًا / لا… أبدًا", "He never watches TV."]
+        ],
+        "examples": [
+          { "en": "My father always reads the newspaper in the morning.", "ar": "أبي يقرأ الجريدة دائمًا في الصباح." },
+          { "en": "I'm never late for work.", "ar": "لا أتأخر عن العمل أبدًا.", "note": "`never` بعد `am`." },
+          { "en": "She is usually at home in the evening.", "ar": "هي عادةً في البيت في المساء." }
+        ],
+        "tip": "مع `he / she` يبقى ظرف التكرار كما هو، و `-s` على الفعل: `She usually gets up at seven`."
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "ربط العبارات: get up و wake up",
+      "body": "عندما تنتهي كلمة بحرف ساكن وتبدأ التالية بحرف متحرك، نربطهما ككلمة واحدة:\n• `get up` ← «غيتَب»\n• `wake up` ← «وَيْكَب»\n• `come home` تنطق «كَم هوم» وحرف `e` في `come` صامت.",
+      "examples": [
+        { "en": "I get up at six.", "ar": "أنهض في السادسة." },
+        { "en": "I wake up early.", "ar": "أستيقظ مبكرًا." },
+        { "en": "He comes home at five.", "ar": "يعود إلى البيت في الخامسة." }
+      ]
+    },
+    {
+      "title": "breakfast",
+      "sound": "/ˈbrekfəst/",
+      "body": "رغم أنها تتكون من `break` + `fast`، فإنها لا تُنطق «بريك-فاست»، بل «بريكفِست»، والمقطع الأول أقوى.",
+      "examples": [
+        { "en": "I have breakfast at seven.", "ar": "أتناول الفطور في السابعة." },
+        { "en": "Breakfast is ready!", "ar": "الفطور جاهز!" }
+      ]
+    },
+    {
+      "title": "usually",
+      "sound": "/ˈjuːʒuəli/",
+      "body": "في وسطها صوت **«ج» الناعمة** /ʒ/ مثل `j` في الفرنسية (Jour)، وليس «ز» أو «س»: «يوجوَلي».",
+      "examples": [
+        { "en": "I usually get up at seven.", "ar": "أنهض عادةً في السابعة." },
+        { "en": "She's usually busy.", "ar": "هي عادةً مشغولة." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I go to home at five.",
+      "right": "I go home at five.",
+      "why": "`home` بعد `go` و `come` لا تحتاج `to`، رغم أننا نقول في العربية «إلى البيت»."
+    },
+    {
+      "wrong": "I go to the bed at eleven.",
+      "right": "I go to bed at eleven.",
+      "why": "`go to bed` عبارة ثابتة دون `the`، ومعناها «أذهب إلى النوم»."
+    },
+    {
+      "wrong": "I always am tired.",
+      "right": "I'm always tired.",
+      "why": "ظرف التكرار يأتي **بعد** `am / is / are`، لكن **قبل** الأفعال الأخرى: `I always get up early`."
+    },
+    {
+      "wrong": "I don't never drink coffee.",
+      "right": "I never drink coffee.",
+      "why": "`never` منفية بنفسها، فلا نجمعها مع `don't`."
+    },
+    {
+      "wrong": "I read in the night.",
+      "right": "I read at night.",
+      "why": "نقول `in the morning / afternoon / evening` لكن `at night` دون `the`."
+    },
+    {
+      "wrong": "She get up at six.",
+      "right": "She gets up at six.",
+      "why": "مع `she` نضيف `-s` إلى الفعل `get`، لا إلى `up`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "wake up", "ipa": "/weɪk ʌp/", "ar": "يستيقظ", "pos": "verb", "emoji": "⏰", "example": { "en": "I wake up at six o'clock.", "ar": "أستيقظ في الساعة السادسة." } },
+    { "word": "get up", "ipa": "/ɡet ʌp/", "ar": "ينهض من السرير", "pos": "verb", "emoji": "🛏️", "example": { "en": "She gets up early.", "ar": "هي تنهض مبكرًا." } },
+    { "word": "take a shower", "ipa": "/teɪk ə ˈʃaʊər/", "ar": "يستحم", "pos": "phrase", "emoji": "🚿", "example": { "en": "I take a shower every morning.", "ar": "أستحم كل صباح." } },
+    { "word": "get dressed", "ipa": "/ɡet drest/", "ar": "يرتدي ملابسه", "pos": "phrase", "emoji": "👕", "example": { "en": "He gets dressed quickly.", "ar": "هو يرتدي ملابسه بسرعة." } },
+    { "word": "have breakfast", "ipa": "/hæv ˈbrekfəst/", "ar": "يتناول الفطور", "pos": "phrase", "emoji": "🍳", "example": { "en": "We have breakfast at seven.", "ar": "نتناول الفطور في السابعة." } },
+    { "word": "go to school", "ipa": "/ɡoʊ tə skuːl/", "ar": "يذهب إلى المدرسة", "pos": "phrase", "emoji": "🏫", "example": { "en": "My children go to school by bus.", "ar": "أطفالي يذهبون إلى المدرسة بالحافلة." } },
+    { "word": "have lunch", "ipa": "/hæv lʌntʃ/", "ar": "يتناول الغداء", "pos": "phrase", "emoji": "🥗", "example": { "en": "I have lunch at one o'clock.", "ar": "أتناول الغداء في الساعة الواحدة." } },
+    { "word": "come home", "ipa": "/kʌm hoʊm/", "ar": "يعود إلى البيت", "pos": "phrase", "emoji": "🏠", "example": { "en": "My father comes home at five.", "ar": "أبي يعود إلى البيت في الخامسة." } },
+    { "word": "do homework", "ipa": "/duː ˈhoʊmwɜːrk/", "ar": "يؤدي الواجب المنزلي", "pos": "phrase", "emoji": "✏️", "example": { "en": "She does her homework in the evening.", "ar": "هي تؤدي واجبها في المساء." } },
+    { "word": "cook dinner", "ipa": "/kʊk ˈdɪnər/", "ar": "يطبخ العشاء", "pos": "phrase", "emoji": "🍲", "example": { "en": "My husband sometimes cooks dinner.", "ar": "زوجي يطبخ العشاء أحيانًا." } },
+    { "word": "watch TV", "ipa": "/wɑːtʃ ˌtiːˈviː/", "ar": "يشاهد التلفاز", "pos": "phrase", "emoji": "📺", "example": { "en": "We watch TV after dinner.", "ar": "نشاهد التلفاز بعد العشاء." } },
+    { "word": "go to bed", "ipa": "/ɡoʊ tə bed/", "ar": "يذهب إلى النوم", "pos": "phrase", "emoji": "😴", "example": { "en": "I usually go to bed at eleven.", "ar": "أذهب إلى النوم عادةً في الحادية عشرة." } }
+  ],
+  "listening": {
+    "title": "A nurse's day",
+    "intro": "كمال يسأل صديقته سارة عن يومها، وهي ممرّضة. استمع وحاول أن تعرف: **متى تنهض؟ وأين تتناول الفطور؟ وماذا تفعل في المساء؟**",
+    "lines": [
+      { "speaker": "Kamal", "en": "What time do you get up, Sara?", "ar": "متى تنهضين يا سارة؟" },
+      { "speaker": "Sara", "en": "I get up at five o'clock. I'm a nurse, and I start work at six.", "ar": "أنهض في الساعة الخامسة. أنا ممرّضة، وأبدأ العمل في السادسة." },
+      { "speaker": "Kamal", "en": "Wow, that's early! Do you have breakfast at home?", "ar": "واو، هذا مبكر! هل تتناولين الفطور في البيت؟" },
+      { "speaker": "Sara", "en": "No, I don't. I just drink a cup of tea. I have breakfast at the hospital.", "ar": "لا. أشرب كوب شاي فقط. أتناول الفطور في المستشفى." },
+      { "speaker": "Kamal", "en": "What time do you come home?", "ar": "متى تعودين إلى البيت؟" },
+      { "speaker": "Sara", "en": "At three in the afternoon. Then I sleep for an hour.", "ar": "في الثالثة بعد الظهر. ثم أنام ساعة." },
+      { "speaker": "Kamal", "en": "And in the evening?", "ar": "وفي المساء؟" },
+      { "speaker": "Sara", "en": "I cook dinner and help my son with his homework. I always go to bed at ten.", "ar": "أطبخ العشاء وأساعد ابني في واجبه. أذهب إلى النوم دائمًا في العاشرة." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What time does Sara get up?", "options": ["At five o'clock.", "At six o'clock.", "At three o'clock.", "At ten o'clock."], "answer": 0 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where does Sara have breakfast?", "options": ["At home.", "At the hospital.", "At a café.", "At her friend's house."], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What does Sara do in the evening?", "options": ["She sleeps for an hour.", "She cooks dinner and helps her son.", "She goes to work.", "She watches TV with Kamal."], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "Rashid's day",
+    "intro": "اقرأ عن يوم رشيد، وهو طالب جامعي. ابحث عن كلمات الترتيب (`first, then…`) وظروف التكرار (`always, never…`).",
+    "paragraphs": [
+      { "en": "Rashid is a university student in Muscat. He usually wakes up at six o'clock. He gets up, takes a shower and gets dressed.", "ar": "رشيد طالب جامعي في مسقط. يستيقظ عادةً في الساعة السادسة. ينهض ويستحم ويرتدي ملابسه." },
+      { "en": "First, he has breakfast with his family: bread, eggs and tea. Then he goes to university by bus. He is never late!", "ar": "أولًا، يتناول الفطور مع عائلته: خبز وبيض وشاي. ثم يذهب إلى الجامعة بالحافلة. لا يتأخر أبدًا!" },
+      { "en": "He has lunch with his friends at one o'clock. After that, he goes to the library and studies.", "ar": "يتناول الغداء مع أصدقائه في الساعة الواحدة. بعد ذلك، يذهب إلى المكتبة ويدرس." },
+      { "en": "He comes home at five. In the evening, he sometimes watches football on TV, but he always does his homework first. Finally, he goes to bed at eleven.", "ar": "يعود إلى البيت في الخامسة. في المساء يشاهد كرة القدم على التلفاز أحيانًا، لكنه يؤدي واجبه أولًا دائمًا. أخيرًا، يذهب إلى النوم في الحادية عشرة." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What time does Rashid usually wake up?", "options": ["At five o'clock.", "At six o'clock.", "At one o'clock.", "At eleven o'clock."], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "How does Rashid go to university?", "options": ["By car.", "By bus.", "By taxi.", "By train."], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Is Rashid often late?", "options": ["Yes, he is.", "No, he's never late.", "Yes, he's always late.", "Yes, sometimes."], "answer": 1 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "What does Rashid always do in the evening?", "options": ["He watches football.", "He does his homework.", "He goes to the library.", "He takes a shower."], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن أسئلة روتينك اليومي بجمل كاملة. استخدم ظرف تكرار واحدًا على الأقل في كل إجابة، ثم سجّل وقارن.",
+    "prompts": [
+      { "question": { "en": "What time do you get up?", "ar": "متى تنهض من السرير؟" }, "model": { "en": "I usually get up at seven o'clock.", "ar": "أنهض عادةً في الساعة السابعة." } },
+      { "question": { "en": "What do you have for breakfast?", "ar": "ماذا تتناول في الفطور؟" }, "model": { "en": "I always have bread, cheese and tea.", "ar": "أتناول دائمًا خبزًا وجبنًا وشايًا." } },
+      { "question": { "en": "What do you do in the evening?", "ar": "ماذا تفعل في المساء؟" }, "model": { "en": "I cook dinner, and then I sometimes watch TV.", "ar": "أطبخ العشاء، ثم أشاهد التلفاز أحيانًا." } },
+      { "question": { "en": "Do you go to bed late?", "ar": "هل تذهب إلى النوم متأخرًا؟" }, "model": { "en": "No, I don't. I usually go to bed at ten.", "ar": "لا. أذهب إلى النوم عادةً في العاشرة." } }
+    ],
+    "phrases": [
+      { "en": "I'm always busy in the morning.", "ar": "أنا مشغول دائمًا في الصباح." },
+      { "en": "Sorry, I'm late for work!", "ar": "آسف، أنا متأخر عن العمل!" },
+      { "en": "Have a nice day!", "ar": "أتمنى لك يومًا سعيدًا!" },
+      { "en": "Good night!", "ar": "تصبح على خير!" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. اربط الكلمات في `get up` و `wake up`، وانطق `usually` بصوت «ج» الناعمة. كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "I usually get up at six o'clock.", "ar": "أنهض عادةً في الساعة السادسة." },
+      { "en": "First, I take a shower. Then I have breakfast.", "ar": "أولًا، أستحم. ثم أتناول الفطور." },
+      { "en": "After that, I go to work by bus.", "ar": "بعد ذلك، أذهب إلى العمل بالحافلة." },
+      { "en": "I come home at five, and I go to bed at eleven.", "ar": "أعود إلى البيت في الخامسة، وأذهب إلى النوم في الحادية عشرة." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **6 جمل** تصف فيها يومك العادي من الصباح إلى الليل. استخدم `first` و `then` و `after that` و `finally`، وظرفَي تكرار على الأقل (`always` ، `usually` ، `never`…).",
+    "model": [
+      { "en": "I usually wake up at six o'clock.", "ar": "أستيقظ عادةً في الساعة السادسة." },
+      { "en": "First, I take a shower and get dressed.", "ar": "أولًا، أستحم وأرتدي ملابسي." },
+      { "en": "Then I have breakfast with my sister.", "ar": "ثم أتناول الفطور مع أختي." },
+      { "en": "After that, I go to work by car. I'm never late!", "ar": "بعد ذلك، أذهب إلى العمل بالسيارة. لا أتأخر أبدًا!" },
+      { "en": "I come home at five, and I sometimes cook dinner.", "ar": "أعود إلى البيت في الخامسة، وأطبخ العشاء أحيانًا." },
+      { "en": "Finally, I go to bed at eleven.", "ar": "أخيرًا، أذهب إلى النوم في الحادية عشرة." }
+    ],
+    "checklist": [
+      "استخدمت `first` و `then` و `after that` و `finally`.",
+      "وضعت ظرف التكرار قبل الفعل العادي، وبعد `am / is / are`.",
+      "قلت `go home` و `go to bed` دون `to` أو `the` زائدة.",
+      "استخدمت `at` مع الساعة و `at night`، و `in` مع `the morning / afternoon / evening`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل العبارة بمعناها", "pairs": [
+      { "left": "get up", "right": "أنهض من السرير" },
+      { "left": "take a shower", "right": "أستحم" },
+      { "left": "get dressed", "right": "أرتدي ملابسي" },
+      { "left": "have breakfast", "right": "أتناول الفطور" },
+      { "left": "go to bed", "right": "أذهب إلى النوم" }
+    ] },
+    { "id": "p2", "type": "fill", "prompt": "اختر الفعل المناسب", "sentence": "I ___ a shower every morning.", "answers": ["take"], "bank": ["make", "take", "do"], "translation": "أستحم كل صباح." },
+    { "id": "p3", "type": "fill", "prompt": "اختر الشكل الصحيح", "sentence": "She ___ up at seven o'clock.", "answers": ["gets"], "bank": ["get", "gets", "getting"], "translation": "هي تنهض في الساعة السابعة.", "explanation": "مع `she` نضيف `-s` إلى `get`." },
+    { "id": "p4", "type": "fill", "prompt": "اختر الصحيح", "sentence": "We go ___ at five o'clock.", "answers": ["home"], "bank": ["home", "to home", "the home"], "translation": "نذهب إلى البيت في الساعة الخامسة.", "explanation": "`go home` دون `to`." },
+    { "id": "p5", "type": "mcq", "prompt": "أين نضع always؟", "question": "اختر الجملة الصحيحة:", "options": ["I always am tired in the morning.", "I am always tired in the morning.", "Always I am tired in the morning.", "I am tired always in the morning."], "answer": 1, "explanation": "ظرف التكرار بعد `am / is / are`." },
+    { "id": "p6", "type": "mcq", "prompt": "اختر ما يناسب المعنى", "question": "He ___ coffee. He only drinks tea.", "options": ["always drinks", "never drinks", "usually drinks", "often drinks"], "answer": 1 },
+    { "id": "p7", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "I read ___ night.", "answers": ["at"], "bank": ["in", "at", "on"], "translation": "أقرأ في الليل." },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "I usually have lunch at one o'clock.", "translation": "أتناول الغداء عادةً في الساعة الواحدة." },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة", "sentence": "After that, I go to work.", "translation": "بعد ذلك، أذهب إلى العمل." },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الترجمة الصحيحة", "question": "«أذهب إلى النوم في العاشرة» بالإنجليزية:", "options": ["I go to the bed at ten.", "I go to bed at ten.", "I go to bed in ten.", "I go bed at ten."], "answer": 1 },
+    { "id": "p11", "type": "fill", "prompt": "اختر الفعل المناسب", "sentence": "She ___ her homework in the evening.", "answers": ["does"], "bank": ["does", "makes", "do"], "translation": "هي تؤدي واجبها في المساء.", "explanation": "نقول `do homework`، ومع `she` ← `does`." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "اختر الشكل الصحيح", "sentence": "My father ___ to work at eight o'clock.", "answers": ["goes"], "bank": ["go", "goes", "going"], "translation": "أبي يذهب إلى العمل في الساعة الثامنة." },
+    { "id": "t2", "type": "fill", "prompt": "اختر حرف الجر", "sentence": "I watch TV ___ the evening.", "answers": ["in"], "bank": ["in", "at", "on"], "translation": "أشاهد التلفاز في المساء." },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "اختر الجملة الصحيحة:", "options": ["She never is late.", "She is never late.", "She is late never.", "Never she is late."], "answer": 1 },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الترجمة الصحيحة", "question": "«أرتدي ملابسي» بالإنجليزية:", "options": ["I get dressed.", "I take dressed.", "I make clothes.", "I wear up."], "answer": 0 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر الإجابة", "question": "🔊 استمع: متى ينهض المتحدث عادةً؟", "audioText": "I usually get up at six o'clock.", "options": ["At six o'clock.", "At seven o'clock.", "At ten o'clock.", "At two o'clock."], "answer": 0 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "He always takes a shower in the morning.", "translation": "هو يستحم دائمًا في الصباح." },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "We have dinner at seven o'clock.", "translation": "نتناول العشاء في الساعة السابعة." },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الكلمة المناسبة", "question": "100% = ___", "options": ["never", "sometimes", "usually", "always"], "answer": 3 },
+    { "id": "t9", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "I ___ go to bed late. I always go to bed at ten.", "answers": ["never", "don't"], "bank": ["never", "always", "usually"], "translation": "لا أذهب إلى النوم متأخرًا أبدًا. أذهب إلى النوم دائمًا في العاشرة." }
+  ],
+  "summary": {
+    "points": [
+      "عبارات الروتين تُحفظ كاملة: `get up` ، `take a shower` ، `have breakfast` ، `go to bed`.",
+      "`go home` دون `to`، و `go to bed` دون `the`.",
+      "`in the morning / afternoon / evening` لكن `at night`، و `at` مع الساعة.",
+      "رتّب يومك بـ `first` ، `then` ، `after that` ، `finally`.",
+      "ظرف التكرار قبل الفعل العادي (`I always get up early`) وبعد `be` (`I'm never late`).",
+      "`never` لا تحتاج `don't`: `I never drink coffee`."
+    ],
+    "phrases": [
+      { "en": "I usually get up at seven.", "ar": "أنهض عادةً في السابعة." },
+      { "en": "I have breakfast with my family.", "ar": "أتناول الفطور مع عائلتي." },
+      { "en": "After that, I go to work.", "ar": "بعد ذلك، أذهب إلى العمل." },
+      { "en": "I'm never late.", "ar": "لا أتأخر أبدًا." },
+      { "en": "I go to bed at eleven.", "ar": "أذهب إلى النوم في الحادية عشرة." }
+    ]
+  }
+}

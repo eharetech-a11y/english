@@ -1,0 +1,319 @@
+{
+  "slug": "colors-and-clothes",
+  "level": "a0-a1",
+  "unit": "my-world",
+  "order": 10,
+  "title": { "en": "Colours & Clothes", "ar": "الألوان والملابس" },
+  "description": "تعلّم الألوان وأسماء الملابس، ولماذا نقول `a red dress` لا `a dress red`، و `What colour are your shoes?`، ولماذا `jeans` و `trousers` جمع دائمًا.",
+  "explanationLang": "ar",
+  "minutes": 50,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تسمّي 11 لونًا و 10 قطع ملابس.",
+    "تضع اللون **قبل** الاسم: `a black jacket`، ولا تجمع الصفة: `black shoes`.",
+    "تسأل وتجيب: `What colour is your car? It's white.` و `What colour are your shoes? They're brown.`",
+    "تستخدم الملابس التي تأتي بالجمع دائمًا: `My jeans are blue.`",
+    "تصف ملابس شخص: `Her dress is long and green.`"
+  ],
+  "grammar": {
+    "intro": "في العربية الصفة تأتي **بعد** الموصوف وتتغير معه: «قميص **أحمر**»، «فستان **أحمر**»، «حقيبة **حمراء**»، «أحذية **حمراء**».\n\nأما في الإنجليزية فالأمر أسهل بكثير:\n1. اللون يأتي **قبل** الاسم: `a red bag`.\n2. اللون **لا يتغير أبدًا**: لا مذكر ولا مؤنث ولا جمع. `red` تبقى `red` دائمًا.\n\n`a red shirt` ، `a red dress` ، `a red bag` ، `red shoes`.",
+    "steps": [
+      {
+        "title": "الألوان",
+        "body": "هذه أهم الألوان. لاحظ أن `orange` (برتقالي) هي نفسها كلمة «برتقالة» التي تعلمناها، و `grey` تُكتب `gray` في أمريكا.\n\nوللدرجات نضيف `light` (فاتح) أو `dark` (غامق) **قبل** اللون: `light blue` (أزرق فاتح)، `dark green` (أخضر غامق).",
+        "table": [
+          ["Colour", "اللون", "Colour", "اللون"],
+          ["red", "أحمر", "black", "أسود"],
+          ["blue", "أزرق", "white", "أبيض"],
+          ["green", "أخضر", "brown", "بني"],
+          ["yellow", "أصفر", "grey", "رمادي"],
+          ["orange", "برتقالي", "pink", "وردي"],
+          ["purple", "بنفسجي", "light / dark", "فاتح / غامق"]
+        ],
+        "examples": [
+          { "en": "The sky is blue.", "ar": "السماء زرقاء." },
+          { "en": "Bananas are yellow.", "ar": "الموز أصفر." },
+          { "en": "My car is dark grey.", "ar": "سيارتي رمادية غامقة." },
+          { "en": "Her bag is light pink.", "ar": "حقيبتها وردية فاتحة." }
+        ]
+      },
+      {
+        "title": "اللون قبل الاسم، ولا يتغير",
+        "body": "تذكّر من درس `a/an`: الصفة تأتي **قبل** الاسم. والألوان صفات.\n\n• `a white car` (سيارة بيضاء) وليس `a car white`\n• `an orange T-shirt`: نستخدم `an` لأن `orange` تبدأ بصوت متحرك\n• `black shoes` (أحذية سوداء) وليس `blacks shoes`\n\nويمكن أيضًا أن يأتي اللون **بعد** فعل الكينونة: `The car is white.` و `The shoes are black.` وهنا أيضًا لا يتغير اللون.\n\nولا تقل «قميص **لونه** أزرق» حرفيًا: `a blue shirt` تكفي.",
+        "table": [
+          ["✗ Wrong", "✓ Right"],
+          ["a dress red", "a red dress"],
+          ["reds shoes", "red shoes"],
+          ["a orange bag", "an orange bag"],
+          ["a shirt blue colour", "a blue shirt"]
+        ],
+        "examples": [
+          { "en": "I have a black jacket.", "ar": "لديّ سترة سوداء." },
+          { "en": "These are my brown shoes.", "ar": "هذا حذائي البني.", "note": "`shoes` جمع، لكن `brown` لا تتغير." },
+          { "en": "It's an orange T-shirt.", "ar": "إنه قميص قطني برتقالي." },
+          { "en": "My new car is white.", "ar": "سيارتي الجديدة بيضاء.", "note": "صفتان: `new` و اللون، والاثنتان قبل الاسم أو بعد `is`." }
+        ]
+      },
+      {
+        "title": "What colour…?",
+        "body": "للسؤال عن اللون نقول:\n• مفرد: `What colour is…?` ← `It's…`\n• جمع: `What colour are…?` ← `They're…`\n\nانتبه: لا نضع `a` قبل اللون في الإجابة: `It's red.` وليس `It's a red.`\n\nملاحظة إملائية: `colour` بريطانية و `color` أمريكية، وكلاهما صحيح. نستخدم في هذا الدرس `colour`.",
+        "examples": [
+          { "en": "What colour is your car? It's white.", "ar": "ما لون سيارتك؟ إنها بيضاء." },
+          { "en": "What colour are your eyes? They're brown.", "ar": "ما لون عينيك؟ إنهما بنيتان." },
+          { "en": "What colour is Sara's dress? It's purple.", "ar": "ما لون فستان سارة؟ إنه بنفسجي." },
+          { "en": "What colour are these shoes? They're dark blue.", "ar": "ما لون هذا الحذاء؟ إنه أزرق غامق." }
+        ],
+        "tip": "`What's your favourite colour?` (ما لونك المفضل؟) سؤال شائع جدًا للتعارف. والإجابة: `My favourite colour is green.`"
+      },
+      {
+        "title": "الملابس",
+        "body": "كلمة `clothes` (ملابس) جمع دائمًا: `My clothes are new.`\n\nبعض قطع الملابس **مفردة** عادية، نستخدم معها `a` و `this` و `is`:\n`a shirt` ، `a T-shirt` ، `a dress` ، `a skirt` ، `a jacket` ، `a hat` ، `a scarf`\n\nوالأحذية عادة بالجمع لأنها زوج: `shoes`، `a shoe` = فردة واحدة فقط.",
+        "examples": [
+          { "en": "This shirt is white.", "ar": "هذا القميص أبيض." },
+          { "en": "Her skirt is long.", "ar": "تنورتها طويلة." },
+          { "en": "My scarf is warm.", "ar": "وشاحي دافئ." },
+          { "en": "These shoes are new.", "ar": "هذا الحذاء جديد.", "note": "في العربية نقول «حذاء» بالمفرد، وفي الإنجليزية `shoes` بالجمع." }
+        ]
+      },
+      {
+        "title": "ملابس بالجمع دائمًا: jeans و trousers",
+        "body": "في العربية نقول «بنطال» بالمفرد. أما في الإنجليزية فبعض الأشياء التي لها **جزءان** (رِجلان أو عدستان) تكون **جمعًا دائمًا**:\n\n`trousers` (بنطال)، `jeans` (بنطال جينز)، `shorts` (سروال قصير)، `glasses` (نظارة)\n\nلذلك نستخدم معها `these/those` و `are` و `they`:\n`These jeans are new. They're blue.`\n\nولا نقول `a trouser` ولا `a jeans`. إذا أردت العدد نقول `a pair of`: `a pair of jeans` (بنطال جينز واحد)، `two pairs of trousers` (بنطالان).",
+        "examples": [
+          { "en": "My jeans are blue.", "ar": "بنطالي الجينز أزرق." },
+          { "en": "These trousers are black.", "ar": "هذا البنطال أسود." },
+          { "en": "I have a pair of grey trousers.", "ar": "لديّ بنطال رمادي." },
+          { "en": "Are those your glasses? Yes, they are.", "ar": "هل تلك نظارتك؟ نعم." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "p و b: pink لا bink",
+      "sound": "/p/ – /b/",
+      "body": "صوت `p` غير موجود في العربية، لذلك يقول كثير من المتعلمين «بِنك» بدل `pink` و«بيربل» بدل `purple`. لنطق `p`: أغلق شفتيك ثم افتحهما بنفخة هواء **قوية دون صوت من الحلق**. ضع ورقة أمام فمك: مع `p` تتحرك الورقة، ومع `b` لا تتحرك.",
+      "examples": [
+        { "en": "pink, purple", "ar": "وردي، بنفسجي" },
+        { "en": "blue, black, brown", "ar": "أزرق، أسود، بني" },
+        { "en": "a pink bag and a purple pen", "ar": "حقيبة وردية وقلم بنفسجي" }
+      ]
+    },
+    {
+      "title": "صوت ir و ur في shirt و purple",
+      "sound": "/ɜːr/",
+      "body": "في `shirt` و `skirt` و `purple` الحروف `ir` و `ur` تُنطق صوتًا واحدًا طويلًا بين «أ» و«إ» مع لسان مرفوع قليلًا: «شِيرت»، «سْكِيرت»، «بيربل». لا تقل «شُورت» لـ `shirt`، لأن `short` كلمة أخرى (قصير).",
+      "examples": [
+        { "en": "a white shirt", "ar": "قميص أبيض" },
+        { "en": "a purple skirt", "ar": "تنورة بنفسجية" }
+      ]
+    },
+    {
+      "title": "clothes مقطع واحد",
+      "sound": "/kloʊðz/",
+      "body": "كلمة `clothes` تُنطق **مقطعًا واحدًا** «كلوذز»، وكثير من الناطقين يقولونها ببساطة مثل «كلوز». لا تقل «كلوذِس» بمقطعين. وفيها صوت «ذ» الذي نعرفه.",
+      "examples": [
+        { "en": "My clothes are in the bag.", "ar": "ملابسي في الحقيبة." },
+        { "en": "new clothes", "ar": "ملابس جديدة" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "a dress red",
+      "right": "a red dress",
+      "why": "في الإنجليزية الصفة (واللون صفة) **قبل** الاسم، عكس العربية «فستان أحمر»."
+    },
+    {
+      "wrong": "reds shoes / blacks jeans",
+      "right": "red shoes / black jeans",
+      "why": "الصفة لا تُجمع أبدًا في الإنجليزية، حتى لو كان الاسم جمعًا."
+    },
+    {
+      "wrong": "My trouser is black. / a jeans",
+      "right": "My trousers are black. / a pair of jeans",
+      "why": "`trousers` و `jeans` جمع دائمًا، فنستخدم `are` و `they`."
+    },
+    {
+      "wrong": "What colour is your shoes?",
+      "right": "What colour are your shoes?",
+      "why": "`shoes` جمع، فالفعل `are`."
+    },
+    {
+      "wrong": "It's a red.",
+      "right": "It's red.",
+      "why": "اللون وحده بعد `is` لا يأخذ `a`. نقول `a red car` (مع الاسم) لكن `It's red` (دون اسم)."
+    },
+    {
+      "wrong": "a blue colour shirt",
+      "right": "a blue shirt",
+      "why": "ترجمة حرفية لـ «قميص لونه أزرق». اللون وحده يكفي."
+    },
+    {
+      "wrong": "a orange T-shirt",
+      "right": "an orange T-shirt",
+      "why": "`orange` تبدأ بصوت متحرك، فنستخدم `an`. الأداة تتبع الكلمة التي بعدها مباشرة."
+    },
+    {
+      "wrong": "«بِنك» / «بيربل» بصوت b",
+      "right": "pink / purple بصوت p",
+      "why": "صوت `p` نفخة هواء دون صوت من الحلق، وهو مختلف عن `b`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "red", "ipa": "/red/", "ar": "أحمر", "pos": "adj", "emoji": "🔴", "example": { "en": "That's a red car.", "ar": "تلك سيارة حمراء." } },
+    { "word": "blue", "ipa": "/bluː/", "ar": "أزرق", "pos": "adj", "emoji": "🔵", "example": { "en": "My jeans are blue.", "ar": "بنطالي الجينز أزرق." } },
+    { "word": "green", "ipa": "/ɡriːn/", "ar": "أخضر", "pos": "adj", "emoji": "🟢", "example": { "en": "The trees are green.", "ar": "الأشجار خضراء." } },
+    { "word": "yellow", "ipa": "/ˈjeloʊ/", "ar": "أصفر", "pos": "adj", "emoji": "🟡", "example": { "en": "Taxis in New York are yellow.", "ar": "سيارات الأجرة في نيويورك صفراء." } },
+    { "word": "black", "ipa": "/blæk/", "ar": "أسود", "pos": "adj", "emoji": "⚫", "example": { "en": "I have a black jacket.", "ar": "لديّ سترة سوداء." } },
+    { "word": "white", "ipa": "/waɪt/", "ar": "أبيض", "pos": "adj", "emoji": "⚪", "example": { "en": "His shirt is white.", "ar": "قميصه أبيض." } },
+    { "word": "brown", "ipa": "/braʊn/", "ar": "بني", "pos": "adj", "emoji": "🟤", "example": { "en": "My eyes are brown.", "ar": "عيناي بنيتان." } },
+    { "word": "grey", "ipa": "/ɡreɪ/", "ar": "رمادي", "pos": "adj", "emoji": "🩶", "example": { "en": "The sky is grey today.", "ar": "السماء رمادية اليوم." } },
+    { "word": "pink", "ipa": "/pɪŋk/", "ar": "وردي", "pos": "adj", "emoji": "🩷", "example": { "en": "Her scarf is pink.", "ar": "وشاحها وردي." } },
+    { "word": "purple", "ipa": "/ˈpɜːrpl/", "ar": "بنفسجي", "pos": "adj", "emoji": "🟣", "example": { "en": "It's a purple dress.", "ar": "إنه فستان بنفسجي." } },
+    { "word": "shirt", "ipa": "/ʃɜːrt/", "ar": "قميص", "pos": "noun", "emoji": "👔", "example": { "en": "This shirt is new.", "ar": "هذا القميص جديد." } },
+    { "word": "T-shirt", "ipa": "/ˈtiː ʃɜːrt/", "ar": "قميص قطني (تي شيرت)", "pos": "noun", "emoji": "👕", "example": { "en": "I have an orange T-shirt.", "ar": "لديّ قميص قطني برتقالي." } },
+    { "word": "trousers", "ipa": "/ˈtraʊzərz/", "ar": "بنطال", "pos": "noun", "emoji": "👖", "example": { "en": "These trousers are grey.", "ar": "هذا البنطال رمادي." } },
+    { "word": "jeans", "ipa": "/dʒiːnz/", "ar": "بنطال جينز", "pos": "noun", "emoji": "👖", "example": { "en": "My jeans are old.", "ar": "بنطالي الجينز قديم." } },
+    { "word": "dress", "ipa": "/dres/", "ar": "فستان", "pos": "noun", "emoji": "👗", "example": { "en": "Her dress is beautiful.", "ar": "فستانها جميل." } },
+    { "word": "skirt", "ipa": "/skɜːrt/", "ar": "تنورة", "pos": "noun", "example": { "en": "This skirt is long.", "ar": "هذه التنورة طويلة." } },
+    { "word": "shoes", "ipa": "/ʃuːz/", "ar": "حذاء (زوج أحذية)", "pos": "noun", "emoji": "👞", "example": { "en": "Are these your shoes?", "ar": "هل هذا حذاؤك؟" } },
+    { "word": "jacket", "ipa": "/ˈdʒækɪt/", "ar": "سترة / جاكيت", "pos": "noun", "emoji": "🧥", "example": { "en": "Your jacket is on the chair.", "ar": "سترتك على الكرسي." } },
+    { "word": "hat", "ipa": "/hæt/", "ar": "قبعة", "pos": "noun", "emoji": "👒", "example": { "en": "That's a big hat!", "ar": "تلك قبعة كبيرة!" } },
+    { "word": "scarf", "ipa": "/skɑːrf/", "ar": "وشاح", "pos": "noun", "emoji": "🧣", "example": { "en": "My scarf is warm.", "ar": "وشاحي دافئ." } }
+  ],
+  "listening": {
+    "title": "At the clothes shop",
+    "intro": "عمر في محل ملابس يبحث عن ملابس جديدة للعمل. استمع ولاحظ: متى يقول البائع `this` و `is`، ومتى يقول `these` و `are`؟",
+    "lines": [
+      { "speaker": "Assistant", "en": "Hello! Can I help you?", "ar": "مرحبًا! هل يمكنني مساعدتك؟" },
+      { "speaker": "Omar", "en": "Yes, please. Is this shirt for men?", "ar": "نعم، من فضلك. هل هذا القميص للرجال؟" },
+      { "speaker": "Assistant", "en": "Yes, it is. It's light blue. It's nineteen pounds.", "ar": "نعم. إنه أزرق فاتح. سعره تسعة عشر جنيهًا." },
+      { "speaker": "Omar", "en": "Nice. And what colour are those trousers?", "ar": "جميل. وما لون ذلك البنطال؟" },
+      { "speaker": "Assistant", "en": "They're dark grey. And these trousers are black.", "ar": "إنه رمادي غامق. وهذا البنطال أسود." },
+      { "speaker": "Omar", "en": "The black trousers, please. How much are they?", "ar": "البنطال الأسود من فضلك. كم سعره؟" },
+      { "speaker": "Assistant", "en": "They're twenty pounds.", "ar": "سعره عشرون جنيهًا." },
+      { "speaker": "Omar", "en": "Great. The blue shirt and the black trousers, please.", "ar": "رائع. القميص الأزرق والبنطال الأسود من فضلك." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What colour is the shirt?", "options": ["Dark blue", "Light blue", "White", "Grey"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How much is the shirt?", "options": ["Nine pounds", "Nineteen pounds", "Twenty pounds", "Ninety pounds"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What colour are the trousers Omar wants?", "options": ["Dark grey", "Blue", "Black", "Brown"], "answer": 2 },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "How much are the black trousers?", "options": ["Twelve pounds", "Nineteen pounds", "Twenty pounds", "Two pounds"], "answer": 2 }
+    ]
+  },
+  "reading": {
+    "title": "My cousin's wedding",
+    "intro": "تصف دانة ملابس عائلتها في حفل زفاف ابن عمها. اقرأ وانتبه إلى مكان اللون في كل جملة.",
+    "paragraphs": [
+      { "en": "This is a photo from my cousin's wedding. Look at our beautiful clothes!", "ar": "هذه صورة من حفل زفاف ابن عمي. انظر إلى ملابسنا الجميلة!" },
+      { "en": "This is my mother. Her dress is long and green. Her scarf is white.", "ar": "هذه أمي. فستانها طويل وأخضر. ووشاحها أبيض." },
+      { "en": "That's my father. His suit is dark blue and his shoes are black. His tie is red.", "ar": "ذلك أبي. بدلته زرقاء غامقة وحذاؤه أسود. وربطة عنقه حمراء." },
+      { "en": "And this is me. My dress is pink and my shoes are white. My little brother? His jeans are old and his T-shirt is yellow. Oh, Sami!", "ar": "وهذه أنا. فستاني وردي وحذائي أبيض. وأخي الصغير؟ بنطاله الجينز قديم وقميصه القطني أصفر. آه يا سامي!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What colour is the mother's dress?", "options": ["Pink", "White", "Green", "Blue"], "answer": 2 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "What colour are the father's shoes?", "options": ["Black", "Brown", "Dark blue", "Red"], "answer": 0 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "What colour is Dana's dress?", "options": ["Green", "Yellow", "Pink", "Purple"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "What's funny about Sami's clothes?", "options": ["His suit is red.", "His jeans are old and his T-shirt is yellow.", "His shoes are pink.", "His hat is big."], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "انظر إلى ملابسك الآن وصفها بصوت عالٍ: `My T-shirt is… My trousers are…` ثم صِف ملابس شخص في صورة. انتبه إلى `is` مع المفرد و `are` مع الجمع.",
+    "prompts": [
+      { "question": { "en": "What's your favourite colour?", "ar": "ما لونك المفضل؟" }, "model": { "en": "My favourite colour is blue.", "ar": "لوني المفضل الأزرق." } },
+      { "question": { "en": "What colour are your shoes?", "ar": "ما لون حذائك؟" }, "model": { "en": "They're black.", "ar": "إنه أسود." } },
+      { "question": { "en": "What colour is your car?", "ar": "ما لون سيارتك؟" }, "model": { "en": "It's white. It's a white car.", "ar": "إنها بيضاء. إنها سيارة بيضاء." } },
+      { "question": { "en": "Describe your clothes today.", "ar": "صِف ملابسك اليوم." }, "model": { "en": "My shirt is white and my trousers are grey.", "ar": "قميصي أبيض وبنطالي رمادي." } }
+    ],
+    "phrases": [
+      { "en": "What colour is it?", "ar": "ما لونه؟" },
+      { "en": "How much is this shirt?", "ar": "كم سعر هذا القميص؟" },
+      { "en": "How much are these shoes?", "ar": "كم سعر هذا الحذاء؟" },
+      { "en": "It's too big.", "ar": "إنه كبير جدًا (أكبر من اللازم)." },
+      { "en": "My favourite colour is green.", "ar": "لوني المفضل الأخضر." }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وانتبه إلى نفخة الهواء في `p` (`pink` ، `purple` ، `please`)، وإلى صوت `shirt` الطويل. كرّر كل سطر 5 مرات.",
+    "lines": [
+      { "en": "Is this shirt for men?", "ar": "هل هذا القميص للرجال؟" },
+      { "en": "It's light blue.", "ar": "إنه أزرق فاتح." },
+      { "en": "What colour are those trousers?", "ar": "ما لون ذلك البنطال؟" },
+      { "en": "They're dark grey.", "ar": "إنه رمادي غامق." },
+      { "en": "A pink dress and a purple scarf, please.", "ar": "فستان وردي ووشاح بنفسجي، من فضلك." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **6 جمل** تصف فيها ملابسك اليوم وملابس شخص من عائلتك أو أصدقائك. استخدم 4 ألوان مختلفة على الأقل، وقطعة ملابس واحدة على الأقل من الكلمات الجمع (`jeans` ، `trousers` ، `shoes`).",
+    "model": [
+      { "en": "Today my clothes are simple.", "ar": "ملابسي اليوم بسيطة." },
+      { "en": "My T-shirt is white and my jeans are blue.", "ar": "قميصي القطني أبيض وبنطالي الجينز أزرق." },
+      { "en": "My shoes are brown.", "ar": "حذائي بني." },
+      { "en": "This is my sister, Huda.", "ar": "هذه أختي هدى." },
+      { "en": "Her dress is long and purple.", "ar": "فستانها طويل وبنفسجي." },
+      { "en": "Her scarf is light pink and her shoes are black.", "ar": "وشاحها وردي فاتح وحذاؤها أسود." }
+    ],
+    "checklist": [
+      "وضعت اللون قبل الاسم: `a pink scarf`.",
+      "لم أجمع اللون: `black shoes` وليس `blacks shoes`.",
+      "استخدمت `are` مع `jeans` و `trousers` و `shoes`.",
+      "استخدمت `an` قبل `orange` إذا جاءت بعد الأداة.",
+      "استخدمت `his` و `her` حسب صاحب الملابس."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "My jeans ___ blue.", "answers": ["are"], "bank": ["is", "are"], "translation": "بنطالي الجينز أزرق.", "explanation": "`jeans` جمع دائمًا." },
+    { "id": "p2", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "Her dress ___ red.", "answers": ["is"], "bank": ["is", "are"], "translation": "فستانها أحمر." },
+    { "id": "p3", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "What colour ___ your shoes?", "answers": ["are"], "bank": ["is", "are"], "translation": "ما لون حذائك؟" },
+    { "id": "p4", "type": "fill", "prompt": "اكتب a أو an", "sentence": "It's ___ orange T-shirt.", "answers": ["an"], "bank": ["a", "an"], "translation": "إنه قميص قطني برتقالي." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب a أو an", "sentence": "It's ___ yellow hat.", "answers": ["a"], "bank": ["a", "an"], "translation": "إنها قبعة صفراء.", "explanation": "`yellow` تبدأ بصوت «يـ» وهو صوت ساكن." },
+    { "id": "p6", "type": "match", "prompt": "صِل اللون بمعناه", "pairs": [
+      { "left": "brown", "right": "بني" },
+      { "left": "grey", "right": "رمادي" },
+      { "left": "purple", "right": "بنفسجي" },
+      { "left": "pink", "right": "وردي" },
+      { "left": "yellow", "right": "أصفر" }
+    ] },
+    { "id": "p7", "type": "match", "prompt": "صِل الصورة بالكلمة", "pairs": [
+      { "left": "👗", "right": "dress" },
+      { "left": "🧣", "right": "scarf" },
+      { "left": "🧥", "right": "jacket" },
+      { "left": "👒", "right": "hat" },
+      { "left": "👔", "right": "shirt" }
+    ] },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«لديّ سيارة بيضاء»:", "options": ["I have a car white.", "I have a white car.", "I have a whites car.", "I have white a car."], "answer": 1 },
+    { "id": "p9", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«أحذية سوداء»:", "options": ["blacks shoes", "shoes blacks", "black shoes", "a black shoes"], "answer": 2 },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "What colour is your bag?", "options": ["It's a red.", "It's red.", "They're red.", "Is red."], "answer": 1 },
+    { "id": "p11", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هذا البنطال رمادي»:", "options": ["This trouser is grey.", "These trousers is grey.", "These trousers are grey.", "This trousers are grey."], "answer": 2 },
+    { "id": "p12", "type": "order", "prompt": "رتّب الكلمات", "sentence": "What colour is your car?", "translation": "ما لون سيارتك؟" },
+    { "id": "p13", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Her dress is long and green.", "translation": "فستانها طويل وأخضر." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "These shoes ___ brown.", "answers": ["are"] },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بـ is أو are", "sentence": "My scarf ___ purple.", "answers": ["is"] },
+    { "id": "t3", "type": "fill", "prompt": "اكتب a أو an", "sentence": "It's ___ orange bag.", "answers": ["an"], "translation": "إنها حقيبة برتقالية." },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "«فستان أحمر»:", "options": ["a dress red", "a red dress", "a reds dress", "red a dress"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "What colour are your trousers?", "options": ["It's black.", "They're black.", "They're blacks.", "It's a black."], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "My jacket is dark green.", "options": ["سترتي خضراء غامقة.", "سترتي خضراء فاتحة.", "قميصي أخضر.", "وشاحي أزرق غامق."], "answer": 0 },
+    { "id": "t7", "type": "mcq", "prompt": "أي كلمة جمع دائمًا؟", "question": "اختر:", "options": ["dress", "jacket", "jeans", "skirt"], "answer": 2 },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الصحيح", "question": "«قميص أزرق»:", "options": ["a blue colour shirt", "a shirt blue", "a blue shirt", "a blues shirt"], "answer": 2 },
+    { "id": "t9", "type": "order", "prompt": "رتّب الكلمات", "sentence": "My favourite colour is purple.", "translation": "لوني المفضل البنفسجي." }
+  ],
+  "summary": {
+    "points": [
+      "الألوان: `red, blue, green, yellow, orange, purple, pink, black, white, brown, grey`، ومع `light/dark` للدرجات.",
+      "اللون قبل الاسم: `a red dress`، ولا يتغير أبدًا: `red shoes` (لا `reds`).",
+      "`What colour is…? It's…` و `What colour are…? They're…`، ولا `a` قبل اللون وحده: `It's red`.",
+      "`trousers` و `jeans` و `shorts` و `glasses` جمع دائمًا: `My jeans are blue`، و `a pair of jeans`.",
+      "`shoes` و `clothes` بالجمع عادة: `These shoes are new`.",
+      "انطق `p` بنفخة هواء: `pink` و `purple` لا «بِنك» و«بيربل»."
+    ],
+    "phrases": [
+      { "en": "What colour is it?", "ar": "ما لونه؟" },
+      { "en": "My favourite colour is blue.", "ar": "لوني المفضل الأزرق." },
+      { "en": "How much is this shirt?", "ar": "كم سعر هذا القميص؟" },
+      { "en": "These jeans are black.", "ar": "هذا البنطال الجينز أسود." }
+    ]
+  }
+}

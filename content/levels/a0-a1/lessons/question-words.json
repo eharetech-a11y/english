@@ -1,0 +1,321 @@
+{
+  "slug": "question-words",
+  "level": "a0-a1",
+  "unit": "places-and-abilities",
+  "order": 20,
+  "title": { "en": "What, Where, Who, When, How", "ar": "أدوات الاستفهام" },
+  "description": "الدرس الأخير في المستوى! تعلّم أدوات الاستفهام `What` و `Where` و `Who` و `When` و `Why` و `How`، و `How old` و `How many` و `What time`، وكيف تبني السؤال الصحيح مع `be` و `do/does` و `can`.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تعرف معنى أدوات الاستفهام: `What, Where, Who, When, Why, How`.",
+    "تستخدم العبارات: `How old` ، `How many` ، `How much` ، `What time`.",
+    "تبني السؤال مع `be`: `Where is the bank?`",
+    "تبني السؤال مع `do/does`: `Where do you live?` و `What does she do?`",
+    "تجري محادثة تعارف كاملة تراجع فيها المستوى كله."
+  ],
+  "grammar": {
+    "intro": "أدوات الاستفهام تأتي **في أول السؤال**، كما في العربية: «أين…؟» ، «متى…؟» ، «مَن…؟».\n\nالفرق الكبير: في العربية نقول «أين تسكن؟» مباشرة، أما في الإنجليزية فنحتاج **فعلًا مساعدًا** بعد أداة الاستفهام: `Where do you live?`\n\nالقاعدة الذهبية لكل الأسئلة في هذا المستوى:\n**أداة الاستفهام** + **فعل مساعد** (`is/are` أو `do/does` أو `can`) + **الفاعل** + **بقية الجملة**؟",
+    "steps": [
+      {
+        "title": "أدوات الاستفهام الأساسية",
+        "body": "احفظ هذه الكلمات، فهي مفاتيح كل محادثة. كثير منها يبدأ بـ `wh`، لذلك تُسمى **Wh- questions**.\n\n**انتبه:** في `who` لا ننطق `w`: «هو». وفي `how` الصوت «هاو».",
+        "table": [
+          ["Question word", "المعنى", "نسأل عن", "مثال"],
+          ["What", "ما / ماذا", "شيء", "What's your name?"],
+          ["Where", "أين", "مكان", "Where are you from?"],
+          ["Who", "مَن", "شخص", "Who is your teacher?"],
+          ["When", "متى", "وقت / يوم", "When is your birthday?"],
+          ["Why", "لماذا", "سبب", "Why are you tired?"],
+          ["How", "كيف", "حال / طريقة", "How are you?"],
+          ["Which", "أيّ", "اختيار بين أشياء", "Which colour do you like?"]
+        ],
+        "examples": [
+          { "en": "What's this? It's a key.", "ar": "ما هذا؟ إنه مفتاح." },
+          { "en": "Who is that woman? She's my aunt.", "ar": "مَن تلك المرأة؟ إنها خالتي." },
+          { "en": "When is the exam? It's on Monday.", "ar": "متى الامتحان؟ إنه يوم الإثنين." },
+          { "en": "Why are you happy? Because it's my birthday!", "ar": "لماذا أنت سعيد؟ لأنه عيد ميلادي!", "note": "نجيب عن `Why` بـ `Because…`." }
+        ]
+      },
+      {
+        "title": "How + كلمة: How old, How many, How much",
+        "body": "`How` تتحد مع كلمات أخرى لتصنع أسئلة مهمة:\n\n• `How old` = كم العمر: `How old are you?` (لا تقل `What is your age?` في الكلام اليومي.)\n• `How many` + **جمع** = كم (للمعدود): `How many brothers do you have?`\n• `How much` = كم (للسعر أو غير المعدود): `How much is this?` (بكم هذا؟)\n• `How often` = كم مرة: `How often do you play football?`",
+        "examples": [
+          { "en": "How old is your son? He's six.", "ar": "كم عمر ابنك؟ ست سنوات." },
+          { "en": "How many sisters do you have? I have two.", "ar": "كم أختًا لديك؟ لديّ اثنتان." },
+          { "en": "How much is this bag? It's twenty dollars.", "ar": "بكم هذه الحقيبة؟ بعشرين دولارًا." },
+          { "en": "How often do you go to the gym? Three times a week.", "ar": "كم مرة تذهب إلى النادي؟ ثلاث مرات في الأسبوع." }
+        ]
+      },
+      {
+        "title": "What + اسم: What time, What colour, What kind",
+        "body": "`What` تأتي قبل اسم لتسأل سؤالًا محددًا:\n\n• `What time` = في أي ساعة: `What time is it?` و `What time do you get up?`\n• `What colour` = ما لون: `What colour is your car?`\n• `What day` = أي يوم: `What day is it today?`\n• `What kind of` = أي نوع: `What kind of music do you like?`\n\nوسؤال المهنة المهم: `What do you do?` = ما عملك؟ (وليس «ماذا تفعل الآن؟»).",
+        "examples": [
+          { "en": "What time is it? It's half past seven.", "ar": "كم الساعة؟ إنها السابعة والنصف." },
+          { "en": "What colour is your new phone? It's black.", "ar": "ما لون هاتفك الجديد؟ إنه أسود." },
+          { "en": "What do you do? I'm a nurse.", "ar": "ما عملك؟ أنا ممرّض." },
+          { "en": "What kind of food do you like? I like Italian food.", "ar": "أي نوع من الطعام تحب؟ أحب الطعام الإيطالي." }
+        ]
+      },
+      {
+        "title": "السؤال مع be و can",
+        "body": "إذا كانت الجملة فيها `am/is/are` أو `can` فإننا **نقدّمها** على الفاعل بعد أداة الاستفهام:\n\n`Your name is Ali.` ← `What is your name?`\n`The bank is near here.` ← `Where is the bank?`\n`She can swim well.` ← `How well can she swim?`\n`You can come at five.` ← `When can you come?`\n\nلا نضيف `do` هنا أبدًا.",
+        "examples": [
+          { "en": "Where are my keys?", "ar": "أين مفاتيحي؟" },
+          { "en": "How is your mother?", "ar": "كيف حال أمك؟" },
+          { "en": "What can you see?", "ar": "ماذا ترى؟" },
+          { "en": "Where can I buy bread?", "ar": "أين يمكنني شراء الخبز؟" }
+        ]
+      },
+      {
+        "title": "السؤال مع do و does",
+        "body": "إذا كان الفعل **فعلًا عاديًا** في المضارع البسيط (`live` ، `work` ، `like`…) نضيف `do` أو `does` بعد أداة الاستفهام، كما تعلمنا في الدرس 12:\n\n• `I / you / we / they` ← `do`: `Where do you live?`\n• `he / she / it` ← `does`، **والفعل دون `-s`**: `Where does she work?` (وليس `works`).\n\nالترتيب: **Wh-** + `do/does` + **الفاعل** + **الفعل**؟",
+        "table": [
+          ["Wh-", "do/does", "Subject", "Verb", "?"],
+          ["Where", "do", "you", "live", "?"],
+          ["What", "does", "he", "do", "?"],
+          ["When", "do", "they", "get up", "?"],
+          ["What time", "does", "the shop", "open", "?"]
+        ],
+        "examples": [
+          { "en": "Where do you work? I work in a bank.", "ar": "أين تعمل؟ أعمل في بنك." },
+          { "en": "What does your brother do? He's a pilot.", "ar": "ما عمل أخيك؟ إنه طيّار." },
+          { "en": "When do you have English classes? On Sundays.", "ar": "متى عندك دروس الإنجليزية؟ أيام الأحد." },
+          { "en": "What time does the shop open? At nine.", "ar": "متى يفتح المحل؟ في التاسعة." }
+        ],
+        "tip": "اسأل نفسك: هل في الجملة `is/are/can`؟ قدّمها. هل فيها فعل عادي؟ أضف `do/does`."
+      },
+      {
+        "title": "Who: سؤال عن الفاعل",
+        "body": "حالة خاصة: إذا كان `Who` أو `What` **هو الفاعل** (نسأل عمّن يفعل الشيء)، فلا نستخدم `do/does`، ونضيف `-s` للفعل:\n\n`Who lives here?` (مَن يسكن هنا؟) وليس `Who does live here?`\n`Who speaks French?` (مَن يتكلم الفرنسية؟)\n\nقارن:\n• `Who do you love?` = مَن **تحب أنت**؟ (أنت الفاعل)\n• `Who loves you?` = مَن **يحبك**؟ (`who` هي الفاعل)",
+        "examples": [
+          { "en": "Who cooks in your family? My father cooks.", "ar": "مَن يطبخ في عائلتك؟ أبي يطبخ." },
+          { "en": "Who can help me?", "ar": "مَن يستطيع مساعدتي؟" },
+          { "en": "Who do you live with? I live with my parents.", "ar": "مع مَن تعيش؟ أعيش مع والديّ.", "note": "حرف الجر `with` يأتي في آخر السؤال." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Who و How و Where",
+      "body": "• `who` تُنطق «هو» (الـ `w` صامتة).\n• `how` تُنطق «هاو».\n• `where` تُنطق «وير».\n• `what` تُنطق «وات» أو «وَت».\nلا تخلط بين `who` (مَن) و `how` (كيف)، فالمعنى يتغير تمامًا!",
+      "examples": [
+        { "en": "Who is he?", "ar": "مَن هو؟" },
+        { "en": "How is he?", "ar": "كيف حاله؟" },
+        { "en": "Where is he?", "ar": "أين هو؟" }
+      ]
+    },
+    {
+      "title": "تنغيم أسئلة Wh- ينزل",
+      "body": "في أسئلة `Yes/No` يرتفع الصوت في آخرها (`Are you tired? ↗`). أما أسئلة **Wh-** فالصوت فيها **ينزل** في الآخر: `Where do you live? ↘`. إذا رفعت صوتك قد تبدو متفاجئًا.",
+      "examples": [
+        { "en": "Where do you live?", "ar": "أين تسكن؟" },
+        { "en": "What's your name?", "ar": "ما اسمك؟" },
+        { "en": "How old are you?", "ar": "كم عمرك؟" }
+      ]
+    },
+    {
+      "title": "do you السريعة",
+      "sound": "/dəjə/",
+      "body": "في الكلام الطبيعي تُنطق `do you` سريعة جدًا «دُيَ» أو حتى «جَ»: `Where do you live?` = «وير دُيَ لِف؟». وكذلك `What do you do?` = «وَت دُيَ دو؟».",
+      "examples": [
+        { "en": "What do you do?", "ar": "ما عملك؟" },
+        { "en": "Where do you work?", "ar": "أين تعمل؟" },
+        { "en": "When do you get up?", "ar": "متى تستيقظ؟" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "why": "مع الفعل العادي نحتاج `do/does` بعد أداة الاستفهام. العربية لا تحتاجه فننساه."
+    },
+    {
+      "wrong": "Where does she works?",
+      "right": "Where does she work?",
+      "why": "بعد `does` يكون الفعل دون `-s`، لأن `does` أخذت الـ `-s`."
+    },
+    {
+      "wrong": "Where is he works?",
+      "right": "Where does he work?",
+      "why": "لا نجمع `is` مع فعل عادي. استخدم `does`."
+    },
+    {
+      "wrong": "What is your age?",
+      "right": "How old are you?",
+      "why": "السؤال الطبيعي عن العمر هو `How old…?`"
+    },
+    {
+      "wrong": "What time it is?",
+      "right": "What time is it?",
+      "why": "في السؤال نقدّم `is` على الفاعل `it`."
+    },
+    {
+      "wrong": "How many brother do you have?",
+      "right": "How many brothers do you have?",
+      "why": "بعد `How many` يأتي الاسم جمعًا."
+    },
+    {
+      "wrong": "Who does live here?",
+      "right": "Who lives here?",
+      "why": "عندما تكون `Who` هي الفاعل لا نستخدم `do/does`."
+    },
+    {
+      "wrong": "Do you can swim? / Where you can go?",
+      "right": "Can you swim? / Where can you go?",
+      "why": "مع `can` نقدّمها على الفاعل، دون `do`."
+    }
+  ],
+  "vocabulary": [
+    { "word": "what", "ipa": "/wʌt/", "ar": "ما / ماذا", "pos": "pron", "emoji": "❓", "example": { "en": "What's your phone number?", "ar": "ما رقم هاتفك؟" } },
+    { "word": "where", "ipa": "/wer/", "ar": "أين", "pos": "adv", "emoji": "📍", "example": { "en": "Where are you from?", "ar": "من أين أنت؟" } },
+    { "word": "who", "ipa": "/huː/", "ar": "مَن", "pos": "pron", "emoji": "🧑", "example": { "en": "Who is your best friend?", "ar": "مَن صديقك المفضل؟" } },
+    { "word": "when", "ipa": "/wen/", "ar": "متى", "pos": "adv", "emoji": "📅", "example": { "en": "When is your birthday?", "ar": "متى عيد ميلادك؟" } },
+    { "word": "why", "ipa": "/waɪ/", "ar": "لماذا", "pos": "adv", "emoji": "🤔", "example": { "en": "Why do you study English?", "ar": "لماذا تدرس الإنجليزية؟" } },
+    { "word": "because", "ipa": "/bɪˈkɔːz/", "ar": "لأنّ", "pos": "phrase", "emoji": "💡", "example": { "en": "I study English because I love travelling.", "ar": "أدرس الإنجليزية لأنني أحب السفر." } },
+    { "word": "how", "ipa": "/haʊ/", "ar": "كيف", "pos": "adv", "emoji": "🙂", "example": { "en": "How do you go to work? By bus.", "ar": "كيف تذهب إلى العمل؟ بالحافلة." } },
+    { "word": "which", "ipa": "/wɪtʃ/", "ar": "أيّ (للاختيار)", "pos": "det", "emoji": "👉", "example": { "en": "Which bag is yours? The red one.", "ar": "أي حقيبة لك؟ الحمراء." } },
+    { "word": "how old", "ipa": "/haʊ oʊld/", "ar": "كم العمر", "pos": "phrase", "emoji": "🎂", "example": { "en": "How old is your grandmother?", "ar": "كم عمر جدتك؟" } },
+    { "word": "how many", "ipa": "/haʊ ˈmeni/", "ar": "كم (للعدد)", "pos": "phrase", "emoji": "🔢", "example": { "en": "How many cousins do you have?", "ar": "كم ابن عم لديك؟" } },
+    { "word": "how much", "ipa": "/haʊ mʌtʃ/", "ar": "كم (للسعر / الكمية)", "pos": "phrase", "emoji": "💰", "example": { "en": "How much is this shirt?", "ar": "بكم هذا القميص؟" } },
+    { "word": "what time", "ipa": "/wʌt taɪm/", "ar": "في أي ساعة / كم الساعة", "pos": "phrase", "emoji": "⏰", "example": { "en": "What time do you have lunch?", "ar": "متى تتناول الغداء؟" } },
+    { "word": "how often", "ipa": "/haʊ ˈɔːfn/", "ar": "كم مرة", "pos": "phrase", "emoji": "🔄", "example": { "en": "How often do you visit your grandparents?", "ar": "كم مرة تزور جدّيك؟" } },
+    { "word": "question", "ipa": "/ˈkwestʃən/", "ar": "سؤال", "pos": "noun", "emoji": "🙋", "example": { "en": "Can I ask you a question?", "ar": "هل يمكنني أن أسألك سؤالًا؟" } }
+  ],
+  "listening": {
+    "title": "Getting to know you",
+    "intro": "في أول يوم في دورة اللغة، يتعارف حسن وإيما. استمع ولاحظ كل أداة استفهام. هذا الحوار يراجع كل ما تعلمته في المستوى!",
+    "lines": [
+      { "speaker": "Hassan", "en": "Hi! I'm Hassan. What's your name?", "ar": "مرحبًا! أنا حسن. ما اسمك؟" },
+      { "speaker": "Emma", "en": "Hi, Hassan. I'm Emma. Where are you from?", "ar": "مرحبًا يا حسن. أنا إيما. من أين أنت؟" },
+      { "speaker": "Hassan", "en": "I'm from Jordan. I live in a flat near the university. And you?", "ar": "أنا من الأردن. أعيش في شقة قرب الجامعة. وأنتِ؟" },
+      { "speaker": "Emma", "en": "I'm from Canada. What do you do, Hassan?", "ar": "أنا من كندا. ما عملك يا حسن؟" },
+      { "speaker": "Hassan", "en": "I'm an engineer. Why do you study Arabic?", "ar": "أنا مهندس. لماذا تدرسين العربية؟" },
+      { "speaker": "Emma", "en": "Because I love Arabic music! How many languages can you speak?", "ar": "لأنني أحب الموسيقى العربية! كم لغة تستطيع أن تتكلم؟" },
+      { "speaker": "Hassan", "en": "Two: Arabic and English. When is our next class?", "ar": "اثنتان: العربية والإنجليزية. متى درسنا القادم؟" },
+      { "speaker": "Emma", "en": "On Tuesday, at six o'clock. See you then!", "ar": "يوم الثلاثاء، في الساعة السادسة. أراك حينها!" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where is Hassan from?", "options": ["Canada", "Jordan", "Egypt", "Morocco"], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Why does Emma study Arabic?", "options": ["Because she lives in Jordan.", "Because she is an engineer.", "Because she loves Arabic music.", "Because her family is Arab."], "answer": 2 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "When is the next class?", "options": ["On Monday at six", "On Tuesday at six", "On Tuesday at seven", "On Thursday at six"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "A message from a new pen friend",
+    "intro": "سلمى تلقت رسالة من صديقة مراسلة جديدة اسمها آنا. اقرأ الرسالة ولاحظ الأسئلة في آخرها.",
+    "paragraphs": [
+      { "en": "Hi Salma! My name is Anna and I'm twenty-two. I'm from Spain, but I live in London. I'm a student at a university here.", "ar": "مرحبًا يا سلمى! اسمي آنا وعمري اثنان وعشرون عامًا. أنا من إسبانيا، لكنني أعيش في لندن. أنا طالبة في جامعة هنا." },
+      { "en": "I live in a small flat with my friend Kate. There's a park next to our building, and I run there every morning at seven.", "ar": "أعيش في شقة صغيرة مع صديقتي كيت. توجد حديقة بجانب عمارتنا، وأجري فيها كل صباح في السابعة." },
+      { "en": "I can speak Spanish, English and a little Arabic. I study Arabic on Mondays and Wednesdays.", "ar": "أستطيع تكلّم الإسبانية والإنجليزية وقليلًا من العربية. أدرس العربية أيام الإثنين والأربعاء." },
+      { "en": "Now, tell me about you! Where do you live? What do you do? How many brothers and sisters do you have? And what's your favourite food?", "ar": "والآن، أخبريني عنك! أين تعيشين؟ ما عملك؟ كم أخًا وأختًا لديك؟ وما طعامك المفضل؟" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "How old is Anna?", "options": ["Twelve", "Twenty", "Twenty-two", "Twenty-five"], "answer": 2 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "Who does Anna live with?", "options": ["Her family", "Salma", "Her friend Kate", "Alone"], "answer": 2 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "When does Anna study Arabic?", "options": ["Every morning", "On Mondays and Wednesdays", "On Saturdays", "At seven o'clock"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "هذه مراجعة للمستوى كله! أجب عن الأسئلة بجمل كاملة. ثم **قدّم نفسك في دقيقة واحدة**: اسمك، عمرك، بلدك، بيتك، عائلتك، عملك، روتينك، وما تستطيع فعله.",
+    "prompts": [
+      { "question": { "en": "Where do you live?", "ar": "أين تعيش؟" }, "model": { "en": "I live in a flat in Casablanca, near the sea.", "ar": "أعيش في شقة في الدار البيضاء، قرب البحر." } },
+      { "question": { "en": "What do you do?", "ar": "ما عملك؟" }, "model": { "en": "I'm a teacher. I work in a primary school.", "ar": "أنا معلم. أعمل في مدرسة ابتدائية." } },
+      { "question": { "en": "How many people are there in your family?", "ar": "كم شخصًا في عائلتك؟" }, "model": { "en": "There are five: my parents, my two sisters and me.", "ar": "خمسة: والداي وأختاي وأنا." } },
+      { "question": { "en": "What time do you get up?", "ar": "متى تستيقظ؟" }, "model": { "en": "I get up at six thirty.", "ar": "أستيقظ في السادسة والنصف." } },
+      { "question": { "en": "Why do you study English?", "ar": "لماذا تدرس الإنجليزية؟" }, "model": { "en": "Because I want a good job.", "ar": "لأنني أريد وظيفة جيدة." } }
+    ],
+    "phrases": [
+      { "en": "Can I ask you a question?", "ar": "هل يمكنني أن أسألك سؤالًا؟" },
+      { "en": "What does this word mean?", "ar": "ماذا تعني هذه الكلمة؟" },
+      { "en": "How do you say this in English?", "ar": "كيف تقول هذا بالإنجليزية؟" },
+      { "en": "How do you spell it?", "ar": "كيف تتهجّاها؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. انطق `do you` سريعة «دُيَ»، واجعل صوتك **ينزل** في آخر كل سؤال. كرّر 5 مرات ثم سجّل صوتك.",
+    "lines": [
+      { "en": "What's your name? Where are you from?", "ar": "ما اسمك؟ من أين أنت؟" },
+      { "en": "What do you do?", "ar": "ما عملك؟" },
+      { "en": "How many languages can you speak?", "ar": "كم لغة تستطيع أن تتكلم؟" },
+      { "en": "When is our next class?", "ar": "متى درسنا القادم؟" }
+    ]
+  },
+  "writing": {
+    "task": "أجب عن رسالة آنا في نص القراءة! اكتب **6 جمل على الأقل** تجيب فيها عن أسئلتها، ثم اكتب **3 أسئلة** لها بثلاث أدوات استفهام مختلفة. حاول استخدام ما تعلمته في المستوى كله.",
+    "model": [
+      { "en": "Hi Anna! I'm Salma and I'm twenty-five.", "ar": "مرحبًا آنا! أنا سلمى وعمري خمسة وعشرون عامًا." },
+      { "en": "I live in a flat in Alexandria with my family.", "ar": "أعيش في شقة في الإسكندرية مع عائلتي." },
+      { "en": "I'm a nurse. I work in a big hospital.", "ar": "أنا ممرّضة. أعمل في مستشفى كبير." },
+      { "en": "I have two brothers and one sister.", "ar": "لديّ أخوان وأخت واحدة." },
+      { "en": "My favourite food is fish with rice.", "ar": "طعامي المفضل هو السمك مع الأرز." },
+      { "en": "What's your favourite food? When is your birthday? Why do you study Arabic?", "ar": "ما طعامك المفضل؟ متى عيد ميلادك؟ لماذا تدرسين العربية؟" }
+    ],
+    "checklist": [
+      "أجبت عن كل أسئلة آنا بجمل كاملة.",
+      "استخدمت `do/does` في الأسئلة مع الأفعال العادية: `Where do you live?`",
+      "قدّمت `is/are/can` في الأسئلة: `When is your birthday?`",
+      "استخدمت `How many` مع الجمع، وأنهيت كل سؤال بـ `?`"
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "match", "prompt": "صِل أداة الاستفهام بمعناها", "pairs": [
+      { "left": "Where", "right": "أين" },
+      { "left": "Who", "right": "مَن" },
+      { "left": "When", "right": "متى" },
+      { "left": "Why", "right": "لماذا" },
+      { "left": "How", "right": "كيف" }
+    ] },
+    { "id": "p2", "type": "match", "prompt": "صِل السؤال بالإجابة", "pairs": [
+      { "left": "How old are you?", "right": "I'm thirty." },
+      { "left": "Where are you from?", "right": "I'm from Libya." },
+      { "left": "What do you do?", "right": "I'm a doctor." },
+      { "left": "What time is it?", "right": "It's five o'clock." },
+      { "left": "How much is it?", "right": "It's ten pounds." }
+    ] },
+    { "id": "p3", "type": "fill", "prompt": "اختر أداة الاستفهام المناسبة", "sentence": "___ is your birthday? In May.", "answers": ["When"], "bank": ["When", "Where", "Who"], "translation": "متى عيد ميلادك؟ في مايو." },
+    { "id": "p4", "type": "fill", "prompt": "اختر أداة الاستفهام المناسبة", "sentence": "___ is that man? He's my uncle.", "answers": ["Who"], "bank": ["What", "Who", "How"], "translation": "مَن ذلك الرجل؟ إنه عمي." },
+    { "id": "p5", "type": "fill", "prompt": "اكتب do أو does", "sentence": "Where ___ your sister work?", "answers": ["does"], "bank": ["do", "does", "is"], "translation": "أين تعمل أختك؟" },
+    { "id": "p6", "type": "fill", "prompt": "اكتب do أو does أو is أو are", "sentence": "Where ___ my glasses?", "answers": ["are"], "bank": ["do", "does", "is", "are"], "translation": "أين نظارتي؟", "explanation": "لا يوجد فعل عادي هنا، و `glasses` جمع، فنقول `are`." },
+    { "id": "p7", "type": "mcq", "prompt": "أي سؤال صحيح؟", "question": "«أين تسكن؟»:", "options": ["Where you live?", "Where do you live?", "Where are you live?", "Where you do live?"], "answer": 1 },
+    { "id": "p8", "type": "mcq", "prompt": "أي سؤال صحيح؟", "question": "«كم عمرك؟»:", "options": ["What is your age?", "How many years you have?", "How old are you?", "How old you are?"], "answer": 2 },
+    { "id": "p9", "type": "mcq", "prompt": "أي سؤال صحيح؟", "question": "«ماذا يعمل أبوك؟»:", "options": ["What does your father do?", "What does your father does?", "What is your father do?", "What your father does?"], "answer": 0 },
+    { "id": "p10", "type": "order", "prompt": "رتّب الكلمات لتكوّن سؤالًا", "sentence": "What time do you get up?", "translation": "متى تستيقظ؟" },
+    { "id": "p11", "type": "order", "prompt": "رتّب الكلمات لتكوّن سؤالًا", "sentence": "How many brothers do you have?", "translation": "كم أخًا لديك؟" },
+    { "id": "p12", "type": "mcq", "prompt": "اختر السؤال المناسب للإجابة", "question": "Because I'm hungry.", "options": ["What are you eating?", "Why are you eating?", "Where are you eating?", "Who is eating?"], "answer": 1 }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بأداة الاستفهام", "sentence": "___ old is your brother? He's twelve.", "answers": ["How"] },
+    { "id": "t2", "type": "fill", "prompt": "اكتب do أو does", "sentence": "What time ___ the bank open?", "answers": ["does"] },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بكلمة واحدة", "sentence": "How ___ sisters do you have?", "answers": ["many"] },
+    { "id": "t4", "type": "mcq", "prompt": "مراجعة: فعل الكينونة", "question": "My parents ___ from Syria.", "options": ["is", "am", "are", "be"], "answer": 2 },
+    { "id": "t5", "type": "mcq", "prompt": "مراجعة: المضارع البسيط", "question": "She ___ to work by bus every day.", "options": ["go", "goes", "going", "is go"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "مراجعة: a / an", "question": "My uncle is ___ engineer.", "options": ["a", "an"], "answer": 1 },
+    { "id": "t7", "type": "mcq", "prompt": "مراجعة: There is / There are", "question": "___ two bedrooms in my flat.", "options": ["There is", "There are", "It has", "Have"], "answer": 1 },
+    { "id": "t8", "type": "mcq", "prompt": "مراجعة: الملكية", "question": "This is ___ car. (سيارة أبي)", "options": ["my father car", "my father's car", "my fathers car", "car my father"], "answer": 1 },
+    { "id": "t9", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "Where does your brother work?", "options": ["أين يسكن أخوك؟", "أين يعمل أخوك؟", "متى يعمل أخوك؟", "ماذا يعمل أخوك؟"], "answer": 1 },
+    { "id": "t10", "type": "mcq", "prompt": "اختر السؤال الصحيح", "question": "«هل تستطيع السباحة؟»:", "options": ["Do you can swim?", "Can you swim?", "Can you to swim?", "You can swim?"], "answer": 1 },
+    { "id": "t11", "type": "order", "prompt": "رتّب الكلمات لتكوّن سؤالًا", "sentence": "Where does your sister live?", "translation": "أين تعيش أختك؟" },
+    { "id": "t12", "type": "mcq", "prompt": "اختر السؤال الصحيح", "question": "«مَن يطبخ في بيتك؟»:", "options": ["Who does cook in your house?", "Who cooks in your house?", "Who cook in your house?", "Who is cook in your house?"], "answer": 1 }
+  ],
+  "summary": {
+    "points": [
+      "`What` = ما، `Where` = أين، `Who` = مَن، `When` = متى، `Why` = لماذا، `How` = كيف، `Which` = أيّ.",
+      "`How old` للعمر، `How many` + جمع للعدد، `How much` للسعر، `What time` للساعة.",
+      "مع `be` و `can`: نقدّمهما: `Where is…?` ، `What can you…?`",
+      "مع الفعل العادي: Wh- + `do/does` + الفاعل + الفعل: `Where does she work?`",
+      "إذا كانت `Who` هي الفاعل فلا `do`: `Who lives here?`",
+      "تهانينا! أنهيت مستوى A0–A1. أنت الآن تستطيع التعريف بنفسك، ووصف بيتك وعائلتك ويومك، وطرح الأسئلة."
+    ],
+    "phrases": [
+      { "en": "Where do you live?", "ar": "أين تعيش؟" },
+      { "en": "What do you do?", "ar": "ما عملك؟" },
+      { "en": "How old are you?", "ar": "كم عمرك؟" },
+      { "en": "How do you say this in English?", "ar": "كيف تقول هذا بالإنجليزية؟" }
+    ]
+  }
+}

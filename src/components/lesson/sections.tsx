@@ -337,14 +337,12 @@ export function ReadingStep({ lesson }: { lesson: Lesson }) {
   );
 }
 
-/* ------------------------------ 6. Speaking + shadowing ------------------------------ */
+/* ------------------------------ Speaking ------------------------------ */
 
 export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivity?: () => void }) {
   const { lang } = useLessonLang();
   const sp = lesson.speaking;
-  const sh = lesson.shadowing;
   const [shown, setShown] = useState<Set<number>>(new Set());
-  const [reps, setReps] = useState<Record<number, number>>({});
 
   return (
     <div className="space-y-4">
@@ -376,7 +374,19 @@ export function SpeakingStep({ lesson, onActivity }: { lesson: Lesson; onActivit
           ))}
         </div>
       </Section>
+    </div>
+  );
+}
 
+/* ------------------------------ Shadowing ------------------------------ */
+
+export function ShadowingStep({ lesson, onActivity }: { lesson: Lesson; onActivity?: () => void }) {
+  const { lang } = useLessonLang();
+  const sh = lesson.shadowing;
+  const [reps, setReps] = useState<Record<number, number>>({});
+
+  return (
+    <div className="space-y-4">
       <Section title={tr(lang, "تمرين الظل (Shadowing)", "Shadowing")}>
         <Rich text={sh.intro} className="text-muted" />
         <ol className="mt-4 space-y-3">

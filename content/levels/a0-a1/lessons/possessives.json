@@ -1,0 +1,325 @@
+{
+  "slug": "possessives",
+  "level": "a0-a1",
+  "unit": "my-world",
+  "order": 8,
+  "title": { "en": "My, Your, His… & 's", "ar": "صفات الملكية والـ 's" },
+  "description": "كيف تقول «كتابي» و«سيارة علي» بالإنجليزية؟ تعلّم صفات الملكية `my, your, his, her, its, our, their`، واللاحقة `'s`، والسؤال `Whose…?`، والفرق بين `its` و `it's`.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تستخدم صفات الملكية السبع: `my, your, his, her, its, our, their`.",
+    "تختار بين `his` و `her` حسب **المالك** لا الشيء.",
+    "تعبّر عن ملكية الأشخاص بـ `'s`: `Ali's car` (سيارة علي).",
+    "تسأل `Whose bag is this?` وتجيب `It's Sara's.`",
+    "تفرّق بين `its` و `it's`، وبين `their` و `they're`."
+  ],
+  "grammar": {
+    "intro": "في العربية نعبّر عن الملكية بضمير متصل في **آخر** الكلمة: «كتاب**ي**»، «كتاب**ك**»، «كتاب**ه**»، «كتاب**ها**».\n\nأما في الإنجليزية فنضع كلمة مستقلة **قبل** الاسم: `my book` (كتابي)، `your book` (كتابك)، `his book` (كتابه)، `her book` (كتابها).\n\nونعبّر عن «سيارة علي» بإضافة `'s` إلى المالك ووضعه **أولًا**: `Ali's car`.",
+    "steps": [
+      {
+        "title": "صفات الملكية (Possessive adjectives)",
+        "body": "لكل ضمير فاعل تعلمناه في درس فعل الكينونة صفة ملكية تقابله. احفظ الجدول كاملًا:\n\nلاحظ أن صفة الملكية **لا تتغير** مع الجمع ولا مع المذكر والمؤنث للشيء المملوك: `my book` و `my books` و `my car` كلها بـ `my`.",
+        "table": [
+          ["Subject", "Possessive", "المعنى", "مثال"],
+          ["I", "my", "ـي", "my phone = هاتفي"],
+          ["you", "your", "ـكَ / ـكِ / ـكم", "your bag = حقيبتك"],
+          ["he", "his", "ـه", "his car = سيارته"],
+          ["she", "her", "ـها", "her name = اسمها"],
+          ["it", "its", "ـه / ـها (لغير العاقل)", "its colour = لونه"],
+          ["we", "our", "ـنا", "our house = بيتنا"],
+          ["they", "their", "ـهم / ـهنّ", "their children = أطفالهم"]
+        ],
+        "examples": [
+          { "en": "My name is Hassan.", "ar": "اسمي حسن." },
+          { "en": "Is this your pen?", "ar": "هل هذا قلمك؟" },
+          { "en": "Our teacher is from Canada.", "ar": "معلمنا من كندا." },
+          { "en": "Their house is very big.", "ar": "بيتهم كبير جدًا." }
+        ]
+      },
+      {
+        "title": "his أم her؟ انظر إلى المالك",
+        "body": "نختار بين `his` و `her` حسب **صاحب الشيء**:\n\n• المالك رجل أو ولد ← `his`\n• المالك امرأة أو بنت ← `her`\n\nهذا مثل العربية تمامًا: «كتاب**ه**» لرجل و«كتاب**ها**» لامرأة. لكن المتعلمين يخلطون بينهما كثيرًا عند الكلام بسرعة، فيقولون عن أختهم `his name`. تمهّل وفكّر: من المالك؟\n\nوللأشياء والحيوانات نستخدم `its`: `This is my cat. Its name is Mishmish.`",
+        "examples": [
+          { "en": "This is Ahmed. His car is new.", "ar": "هذا أحمد. سيارته جديدة." },
+          { "en": "This is Mona. Her car is new.", "ar": "هذه منى. سيارتها جديدة.", "note": "الشيء نفسه (`car`)، لكن المالك امرأة ← `her`." },
+          { "en": "This is Mona. Her brother is a doctor.", "ar": "هذه منى. أخوها طبيب.", "note": "الأخ رجل، لكن المالكة منى ← `her`." },
+          { "en": "I have a cat. Its eyes are green.", "ar": "لديّ قطة. عيناها خضراوان." }
+        ]
+      },
+      {
+        "title": "لا أداة مع صفة الملكية",
+        "body": "صفة الملكية تأتي **مكان** `a/an/the`، فلا نجمع بينها وبين أداة:\n\n✗ `the my book` ✗ `a my friend` ✗ `my the car`\n✓ `my book` ✓ `my friend` ✓ `my car`\n\nوالصفة العادية تأتي **بين** صفة الملكية والاسم: `my new phone` (هاتفي الجديد).",
+        "examples": [
+          { "en": "This is my new phone.", "ar": "هذا هاتفي الجديد." },
+          { "en": "Her old car is small.", "ar": "سيارتها القديمة صغيرة." },
+          { "en": "These are our books.", "ar": "هذه كتبنا." }
+        ]
+      },
+      {
+        "title": "'s للأشخاص: Ali's car",
+        "body": "للتعبير عن ملكية شخص نضيف **`'s`** (فاصلة علوية + s) إلى اسمه، ونضع المالك **قبل** الشيء:\n\n«سيارة علي» = `Ali's car`\n«اسم أمي» = `my mother's name`\n«بيت المعلم» = `the teacher's house`\n\nلاحظ أن الترتيب **عكس** العربية: في العربية الشيء أولًا ثم المالك، وفي الإنجليزية المالك أولًا ثم الشيء.\n\nلا تقل `the car of Ali`، فهي ترجمة حرفية غير طبيعية للأشخاص.",
+        "table": [
+          ["العربية", "English"],
+          ["سيارة علي", "Ali's car"],
+          ["هاتف سارة", "Sara's phone"],
+          ["اسم صديقي", "my friend's name"],
+          ["حقيبة المعلم", "the teacher's bag"]
+        ],
+        "examples": [
+          { "en": "Ali's car is white.", "ar": "سيارة علي بيضاء." },
+          { "en": "This is Sara's phone.", "ar": "هذا هاتف سارة." },
+          { "en": "What's your friend's name?", "ar": "ما اسم صديقك؟" },
+          { "en": "The teacher's bag is on the chair.", "ar": "حقيبة المعلم على الكرسي." }
+        ]
+      },
+      {
+        "title": "'s مع الجمع: s'",
+        "body": "إذا كان المالك **جمعًا ينتهي بـ s** نضع الفاصلة العلوية فقط بعد `s`:\n`the students' books` (كتب الطلاب)، `my parents' house` (بيت والديّ).\n\nوإذا كان جمعًا شاذًا لا ينتهي بـ `s` نضيف `'s` عاديًا:\n`the children's room` (غرفة الأطفال)، `the women's names` (أسماء النساء).\n\nالنطق واحد تقريبًا، والفرق في الكتابة فقط.",
+        "examples": [
+          { "en": "my brother's car", "ar": "سيارة أخي (أخ واحد)" },
+          { "en": "my brothers' car", "ar": "سيارة إخوتي (أكثر من أخ)" },
+          { "en": "The children's room is big.", "ar": "غرفة الأطفال كبيرة." },
+          { "en": "The students' books are new.", "ar": "كتب الطلاب جديدة." }
+        ]
+      },
+      {
+        "title": "Whose…? (لمن…؟)",
+        "body": "للسؤال عن المالك نستخدم `Whose` + الاسم:\n\n`Whose bag is this?` (لمن هذه الحقيبة؟) ← `It's Sara's.` أو `It's Sara's bag.`\n`Whose keys are these?` (لمن هذه المفاتيح؟) ← `They're Omar's.`\n\nيمكن أن نحذف الاسم بعد `'s` إذا كان معروفًا: `It's Sara's.`",
+        "examples": [
+          { "en": "Whose phone is this? It's Karim's.", "ar": "لمن هذا الهاتف؟ إنه لكريم." },
+          { "en": "Whose glasses are these? They're my mother's.", "ar": "لمن هذه النظارة؟ إنها لأمي." }
+        ],
+        "tip": "`Whose` تُنطق «هووز» مثل `who's` تمامًا، لكن المعنى مختلف: `Who's` = `Who is` (من هو؟)."
+      },
+      {
+        "title": "كلمات تُنطق مثل بعضها",
+        "body": "انتبه إلى هذه الأزواج، فهي تُنطق بالطريقة نفسها تقريبًا لكن تُكتب بشكل مختلف:\n\n• `its` (ـه للأشياء) ≠ `it's` = `it is`\n• `your` (ـك) ≠ `you're` = `you are`\n• `their` (ـهم) ≠ `they're` = `they are` ≠ `there` (هناك)\n\nالقاعدة: إذا استطعت أن تقول `it is` أو `you are` أو `they are` مكانها، فاكتبها بالفاصلة العلوية.",
+        "examples": [
+          { "en": "It's a cat. Its name is Lulu.", "ar": "إنها قطة. اسمها لولو." },
+          { "en": "You're my friend. Your bag is here.", "ar": "أنت صديقي. حقيبتك هنا." },
+          { "en": "They're students. Their class is over there.", "ar": "هم طلاب. صفهم هناك." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "نطق 's: «س» أو «ز» أو «إز»",
+      "sound": "/s/ /z/ /ɪz/",
+      "body": "`'s` تُنطق مثل نهاية الجمع التي تعلمناها في الدرس السابق:\n\n• بعد `t, k, p, f` ← «س»: `Jack's` ، `Kate's`\n• بعد الأصوات المجهورة والمتحركة ← «ز»: `Ali's` ، `Sara's` ، `John's`\n• بعد `s, sh, ch, x` ← «إز»: `Alex's` «ألِكسِز»، `James's`",
+      "examples": [
+        { "en": "Kate's bag", "ar": "حقيبة كيت" },
+        { "en": "Ali's car", "ar": "سيارة علي", "note": "«عَليز»" },
+        { "en": "Alex's phone", "ar": "هاتف أليكس", "note": "«ألِكسِز»" }
+      ]
+    },
+    {
+      "title": "his قصيرة و he's طويلة",
+      "sound": "/hɪz/ – /hiːz/",
+      "body": "`his` (ـه) بكسرة **قصيرة** «هِز»، و `he's` (هو) بياء **طويلة** «هييز». الفرق صغير لكنه يغيّر المعنى، تمامًا مثل `this` و `these`.",
+      "examples": [
+        { "en": "His name is Adam.", "ar": "اسمه آدم." },
+        { "en": "He's Adam.", "ar": "إنه آدم." }
+      ]
+    },
+    {
+      "title": "their = there = they're",
+      "sound": "/ðer/",
+      "body": "الكلمات الثلاث تُنطق **بالطريقة نفسها** «ذير»، وتبدأ بصوت «ذ» العربي. نعرف المعنى من سياق الجملة.",
+      "examples": [
+        { "en": "Their car is over there.", "ar": "سيارتهم هناك." },
+        { "en": "They're at home.", "ar": "هم في البيت." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "the car of Ali",
+      "right": "Ali's car",
+      "why": "مع الأشخاص نستخدم `'s` ونضع المالك أولًا، عكس ترتيب العربية «سيارة علي»."
+    },
+    {
+      "wrong": "This is my sister. His name is Huda.",
+      "right": "This is my sister. Her name is Huda.",
+      "why": "المالكة امرأة، فنقول `her`. فكّر دائمًا: من صاحب الشيء؟"
+    },
+    {
+      "wrong": "the my book / my the book",
+      "right": "my book",
+      "why": "صفة الملكية تأتي مكان الأداة، فلا نجمع بينهما."
+    },
+    {
+      "wrong": "Ali car / car Ali",
+      "right": "Ali's car",
+      "why": "لا تنسَ `'s`، ولا تضع المالك بعد الشيء."
+    },
+    {
+      "wrong": "The cat is hungry. It's food is here.",
+      "right": "The cat is hungry. Its food is here.",
+      "why": "`its` للملكية دون فاصلة علوية. `it's` تعني `it is` فقط."
+    },
+    {
+      "wrong": "What's you name?",
+      "right": "What's your name?",
+      "why": "`you` ضمير فاعل، والملكية `your`."
+    },
+    {
+      "wrong": "They're house is big.",
+      "right": "Their house is big.",
+      "why": "`they're` = `they are`. للملكية نكتب `their`."
+    },
+    {
+      "wrong": "mys books / yours books",
+      "right": "my books / your books",
+      "why": "صفة الملكية لا تُجمع أبدًا."
+    }
+  ],
+  "vocabulary": [
+    { "word": "name", "ipa": "/neɪm/", "ar": "اسم", "pos": "noun", "emoji": "🏷️", "example": { "en": "Her name is Amal.", "ar": "اسمها أمل." } },
+    { "word": "surname", "ipa": "/ˈsɜːrneɪm/", "ar": "اسم العائلة", "pos": "noun", "emoji": "🪪", "example": { "en": "What's your surname?", "ar": "ما اسم عائلتك؟" } },
+    { "word": "address", "ipa": "/ˈædres/", "ar": "عنوان", "pos": "noun", "emoji": "🏠", "example": { "en": "What's your address?", "ar": "ما عنوانك؟" } },
+    { "word": "phone number", "ipa": "/ˈfoʊn ˌnʌmbər/", "ar": "رقم الهاتف", "pos": "noun", "emoji": "☎️", "example": { "en": "His phone number is 0791 234 567.", "ar": "رقم هاتفه 0791 234 567." } },
+    { "word": "email", "ipa": "/ˈiːmeɪl/", "ar": "بريد إلكتروني", "pos": "noun", "emoji": "📧", "example": { "en": "Our email is info@school.com.", "ar": "بريدنا الإلكتروني info@school.com." } },
+    { "word": "passport", "ipa": "/ˈpæspɔːrt/", "ar": "جواز سفر", "pos": "noun", "emoji": "🛂", "example": { "en": "This is my passport.", "ar": "هذا جواز سفري." } },
+    { "word": "ticket", "ipa": "/ˈtɪkɪt/", "ar": "تذكرة", "pos": "noun", "emoji": "🎫", "example": { "en": "Where's your ticket?", "ar": "أين تذكرتك؟" } },
+    { "word": "suitcase", "ipa": "/ˈsuːtkeɪs/", "ar": "حقيبة سفر", "pos": "noun", "emoji": "🧳", "example": { "en": "Whose suitcase is this?", "ar": "لمن حقيبة السفر هذه؟" } },
+    { "word": "seat", "ipa": "/siːt/", "ar": "مقعد", "pos": "noun", "emoji": "💺", "example": { "en": "This is your seat.", "ar": "هذا مقعدك." } },
+    { "word": "cat", "ipa": "/kæt/", "ar": "قطة", "pos": "noun", "emoji": "🐈", "example": { "en": "Its name is Lulu.", "ar": "اسمها لولو." } },
+    { "word": "parents", "ipa": "/ˈperənts/", "ar": "الوالدان", "pos": "noun", "emoji": "👫", "example": { "en": "My parents' house is in Fez.", "ar": "بيت والديّ في فاس." } },
+    { "word": "whose", "ipa": "/huːz/", "ar": "لمن", "pos": "pron", "emoji": "❓", "example": { "en": "Whose pen is this?", "ar": "لمن هذا القلم؟" } },
+    { "word": "our", "ipa": "/ˈaʊər/", "ar": "ـنا (ملكنا)", "pos": "det", "emoji": "🤝", "example": { "en": "Our class is small.", "ar": "صفنا صغير." } },
+    { "word": "their", "ipa": "/ðer/", "ar": "ـهم (ملكهم)", "pos": "det", "emoji": "👥", "example": { "en": "Their car is red.", "ar": "سيارتهم حمراء." } }
+  ],
+  "listening": {
+    "title": "Whose suitcase is this?",
+    "intro": "في المطار، يساعد مرشد سياحي مجموعة على إيجاد حقائبهم. استمع ولاحظ `his` و `her` و `'s`.",
+    "lines": [
+      { "speaker": "Guide", "en": "OK, everyone! Whose suitcase is this? The big black one.", "ar": "حسنًا يا جماعة! لمن حقيبة السفر هذه؟ السوداء الكبيرة." },
+      { "speaker": "Salma", "en": "Maybe it's Mr Haddad's suitcase.", "ar": "ربما هي حقيبة السيد حداد." },
+      { "speaker": "Guide", "en": "Mr Haddad, is this your suitcase?", "ar": "سيد حداد، هل هذه حقيبتك؟" },
+      { "speaker": "Mr Haddad", "en": "No, it isn't. My suitcase is small and grey. That's my wife's suitcase.", "ar": "لا. حقيبتي صغيرة ورمادية. تلك حقيبة زوجتي." },
+      { "speaker": "Guide", "en": "Great. And whose passports are these?", "ar": "ممتاز. ولمن جوازات السفر هذه؟" },
+      { "speaker": "Salma", "en": "They're our passports: my passport and my brother's.", "ar": "إنها جوازاتنا: جوازي وجواز أخي." },
+      { "speaker": "Guide", "en": "Here you are. And your tickets are in your bags, OK?", "ar": "تفضّلي. وتذاكركم في حقائبكم، حسنًا؟" },
+      { "speaker": "Salma", "en": "Yes. Thank you!", "ar": "نعم. شكرًا لك!" }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Whose is the big black suitcase?", "options": ["Salma's", "Mr Haddad's", "Mr Haddad's wife's", "The guide's"], "answer": 2 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What is Mr Haddad's suitcase like?", "options": ["Big and black", "Small and grey", "Big and grey", "Small and black"], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Whose passports are they?", "options": ["Salma's and her brother's", "Salma's and her sister's", "Mr Haddad's", "The guide's"], "answer": 0 },
+      { "id": "l4", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Where are the tickets?", "options": ["In the suitcases", "In their bags", "With the guide", "On the seats"], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "My new classmates",
+    "intro": "كتبت ريم عن زملائها الجدد في صف اللغة الإنجليزية. اقرأ وانتبه إلى صفات الملكية و `'s`.",
+    "paragraphs": [
+      { "en": "Hello! My name is Reem and I'm from Bahrain. This is my English class. Our teacher is Ms Green. Her first name is Emma.", "ar": "مرحبًا! اسمي ريم وأنا من البحرين. هذا صفي للغة الإنجليزية. معلمتنا الآنسة غرين. اسمها الأول إيما." },
+      { "en": "This is Tariq. He's from Sudan. His surname is Osman, and his phone is always in his hand!", "ar": "هذا طارق. هو من السودان. اسم عائلته عثمان، وهاتفه دائمًا في يده!" },
+      { "en": "These are Lina and Maya. They're sisters from Lebanon. Their parents are doctors.", "ar": "هاتان لينا ومايا. هما أختان من لبنان. والداهما طبيبان." },
+      { "en": "Maya's bag is red and Lina's bag is blue. Tariq's bag? It's on the floor, of course!", "ar": "حقيبة مايا حمراء وحقيبة لينا زرقاء. وحقيبة طارق؟ على الأرض طبعًا!" }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "What is the teacher's first name?", "options": ["Green", "Emma", "Reem", "Maya"], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "What is Tariq's surname?", "options": ["Sudan", "Osman", "Green", "Tariq"], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "What are Lina and Maya's parents?", "options": ["Teachers", "Students", "Doctors", "Engineers"], "answer": 2 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "Whose bag is blue?", "options": ["Maya's", "Lina's", "Tariq's", "Reem's"], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن الأسئلة عن نفسك وعن شخص تعرفه. ثم خذ صورة لأصدقائك أو عائلتك وقدّم كل شخص: `This is… His/Her name is…`",
+    "prompts": [
+      { "question": { "en": "What's your surname?", "ar": "ما اسم عائلتك؟" }, "model": { "en": "My surname is Al-Amin.", "ar": "اسم عائلتي الأمين." } },
+      { "question": { "en": "What's your best friend's name?", "ar": "ما اسم أعز أصدقائك؟" }, "model": { "en": "My best friend's name is Rami.", "ar": "اسم أعز أصدقائي رامي." } },
+      { "question": { "en": "What's your teacher's name?", "ar": "ما اسم معلمك؟" }, "model": { "en": "Her name is Ms Salem.", "ar": "اسمها الآنسة سالم." } },
+      { "question": { "en": "Whose phone is this? (Sara 📱)", "ar": "لمن هذا الهاتف؟ (سارة 📱)" }, "model": { "en": "It's Sara's phone.", "ar": "إنه هاتف سارة." } }
+    ],
+    "phrases": [
+      { "en": "What's your name?", "ar": "ما اسمك؟" },
+      { "en": "What's your phone number?", "ar": "ما رقم هاتفك؟" },
+      { "en": "Whose is this?", "ar": "لمن هذا؟" },
+      { "en": "It's mine.", "ar": "إنه لي.", "note": "عبارة جاهزة مفيدة، سنتعلم `mine` بالتفصيل لاحقًا." },
+      { "en": "Is this your seat?", "ar": "هل هذا مقعدك؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت، وانتبه إلى نطق `'s` («عَليز»، «كيتس»)، وإلى الفرق بين `his` القصيرة و `he's` الطويلة. كرّر كل سطر 5 مرات.",
+    "lines": [
+      { "en": "Whose suitcase is this?", "ar": "لمن حقيبة السفر هذه؟" },
+      { "en": "That's my wife's suitcase.", "ar": "تلك حقيبة زوجتي." },
+      { "en": "His name is Tariq.", "ar": "اسمه طارق." },
+      { "en": "Her name is Emma.", "ar": "اسمها إيما." },
+      { "en": "Their parents are doctors.", "ar": "والداهما طبيبان." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **6 جمل** عن ثلاثة أشخاص تعرفهم (زميل، صديقة، جار…). اذكر اسم كل شخص وشيئًا يملكه. استخدم `his` و `her` و `their` و `'s`.",
+    "model": [
+      { "en": "This is my friend Sami.", "ar": "هذا صديقي سامي." },
+      { "en": "His car is old but his phone is new.", "ar": "سيارته قديمة لكن هاتفه جديد." },
+      { "en": "This is Nour. Her surname is Haddad.", "ar": "هذه نور. اسم عائلتها حداد." },
+      { "en": "Nour's cat is white. Its name is Snow.", "ar": "قطة نور بيضاء. اسمها سنو." },
+      { "en": "These are my neighbours, Adam and Leila.", "ar": "هذان جاراي، آدم وليلى." },
+      { "en": "Their house is very old and beautiful.", "ar": "بيتهما قديم جدًا وجميل." }
+    ],
+    "checklist": [
+      "استخدمت `his` للرجل و `her` للمرأة حسب المالك.",
+      "كتبت `'s` بعد اسم المالك ووضعته أولًا: `Nour's cat`.",
+      "لم أضع `the` أو `a` مع صفة الملكية.",
+      "استخدمت `its` (دون فاصلة علوية) للأشياء والحيوانات.",
+      "لم أخلط بين `their` و `they're`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اختر صفة الملكية المناسبة", "sentence": "I'm Omar. ___ name is Omar.", "answers": ["My"], "bank": ["My", "His", "Her", "Your"], "translation": "أنا عمر. اسمي عمر." },
+    { "id": "p2", "type": "fill", "prompt": "اختر صفة الملكية المناسبة", "sentence": "This is Leila. ___ car is red.", "answers": ["Her"], "bank": ["His", "Her", "Its", "Their"], "translation": "هذه ليلى. سيارتها حمراء." },
+    { "id": "p3", "type": "fill", "prompt": "اختر صفة الملكية المناسبة", "sentence": "This is my brother. ___ name is Ziad.", "answers": ["His"], "bank": ["His", "Her", "Its", "Their"], "translation": "هذا أخي. اسمه زياد." },
+    { "id": "p4", "type": "fill", "prompt": "اختر صفة الملكية المناسبة", "sentence": "We are students. ___ school is big.", "answers": ["Our"], "bank": ["Our", "Their", "Your", "My"], "translation": "نحن طلاب. مدرستنا كبيرة." },
+    { "id": "p5", "type": "fill", "prompt": "اختر its أو it's", "sentence": "I have a cat. ___ name is Lulu.", "answers": ["Its"], "bank": ["Its", "It's"], "translation": "لديّ قطة. اسمها لولو.", "explanation": "ملكية ← `its`. أما `it's` فتعني `it is`." },
+    { "id": "p6", "type": "match", "prompt": "صِل الضمير بصفة الملكية", "pairs": [
+      { "left": "I", "right": "my" },
+      { "left": "he", "right": "his" },
+      { "left": "she", "right": "her" },
+      { "left": "we", "right": "our" },
+      { "left": "they", "right": "their" },
+      { "left": "it", "right": "its" }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«سيارة علي بيضاء»:", "options": ["The car of Ali is white.", "Ali car is white.", "Ali's car is white.", "Car Ali's is white."], "answer": 2 },
+    { "id": "p8", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«غرفة الأطفال»:", "options": ["the childrens' room", "the children's room", "the childs' room", "the room children"], "answer": 1, "explanation": "`children` جمع شاذ لا ينتهي بـ `s`، فنضيف `'s`." },
+    { "id": "p9", "type": "mcq", "prompt": "اختر الصحيح", "question": "___ house is big. (they)", "options": ["They're", "There", "Their", "They"], "answer": 2 },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الإجابة المناسبة", "question": "Whose keys are these?", "options": ["They're Omar's.", "It's Omar.", "Omar's is.", "They're Omar."], "answer": 0 },
+    { "id": "p11", "type": "mcq", "prompt": "أي جملة صحيحة؟", "question": "«هذا هاتفي الجديد»:", "options": ["This is the my new phone.", "This is my phone new.", "This is my new phone.", "This is a my new phone."], "answer": 2 },
+    { "id": "p12", "type": "order", "prompt": "رتّب الكلمات", "sentence": "What's your friend's name?", "translation": "ما اسم صديقك؟" },
+    { "id": "p13", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Whose bag is this?", "translation": "لمن هذه الحقيبة؟" }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بصفة الملكية", "sentence": "Mona is a teacher. ___ students are very good.", "answers": ["Her"], "translation": "منى معلمة. طلابها جيدون جدًا." },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بصفة الملكية", "sentence": "Ali and Sami are brothers. ___ father is a doctor.", "answers": ["Their"], "translation": "علي وسامي أخوان. أبوهما طبيب." },
+    { "id": "t3", "type": "fill", "prompt": "أكمل بصفة الملكية", "sentence": "What's ___ name? (you)", "answers": ["your"], "translation": "ما اسمك؟" },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الصحيح", "question": "«حقيبة المعلم»:", "options": ["the bag of the teacher's", "the teacher's bag", "the teachers bag's", "teacher bag the"], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "اختر الصحيح", "question": "This is my sister. ___ name is Huda.", "options": ["His", "Her", "She", "Its"], "answer": 1 },
+    { "id": "t6", "type": "mcq", "prompt": "استمع واختر", "question": "🔊 ماذا سمعت؟", "audioText": "That's my wife's suitcase.", "options": ["تلك حقيبة زوجتي.", "تلك حقيبتي.", "هذا جواز سفر زوجتي.", "تلك حقيبة أختي."], "answer": 0 },
+    { "id": "t7", "type": "mcq", "prompt": "اختر الصحيح", "question": "The dog is hungry. ___ food is here.", "options": ["It's", "Its", "His", "Her"], "answer": 1 },
+    { "id": "t8", "type": "mcq", "prompt": "اختر الصحيح", "question": "«بيت والديّ» (أب وأم):", "options": ["my parent's house", "my parents' house", "my parents house's", "the house my parents"], "answer": 1 },
+    { "id": "t9", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Our teacher's name is Emma.", "translation": "اسم معلمتنا إيما." }
+  ],
+  "summary": {
+    "points": [
+      "صفات الملكية: `my, your, his, her, its, our, their`، وتأتي **قبل** الاسم.",
+      "`his` للمالك الذكر، و `her` للمالكة الأنثى، و `its` للأشياء والحيوانات.",
+      "لا أداة مع صفة الملكية: `my book` لا `the my book`، وهي لا تُجمع: `my books`.",
+      "ملكية الأشخاص بـ `'s` والمالك أولًا: «سيارة علي» = `Ali's car`.",
+      "الجمع المنتهي بـ s: `my parents' house`؛ والجمع الشاذ: `the children's room`.",
+      "`Whose…?` للسؤال عن المالك. و `its ≠ it's` ، `their ≠ they're`."
+    ],
+    "phrases": [
+      { "en": "What's your name?", "ar": "ما اسمك؟" },
+      { "en": "Her name is Emma.", "ar": "اسمها إيما." },
+      { "en": "Whose bag is this? It's Sara's.", "ar": "لمن هذه الحقيبة؟ إنها لسارة." },
+      { "en": "This is Ali's car.", "ar": "هذه سيارة علي." }
+    ]
+  }
+}

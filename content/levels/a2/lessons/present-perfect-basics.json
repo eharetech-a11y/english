@@ -1,0 +1,767 @@
+{
+  "slug": "present-perfect-basics",
+  "level": "a2",
+  "unit": "rules-and-experiences",
+  "order": 11,
+  "title": {
+    "en": "Have You Ever…?"
+  },
+  "description": "Your first steps with the present perfect: talk about life experiences with `ever` and `never`, and about recent things with `already` and `yet`.",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "shadowing"
+  ],
+  "objectives": [
+    "Form the present perfect: `have / has` + past participle.",
+    "Ask and answer about experiences: `Have you ever been to Egypt? Yes, I have.`",
+    "Say what you have never done: `I've never eaten sushi.`",
+    "Use `already` and `yet`: `I've already paid.` / `I haven't finished yet.`",
+    "Give details of an experience in the past simple: `I went there in 2022.`"
+  ],
+  "grammar": {
+    "intro": "You already know the past simple: `I went`, `I saw`, `I ate`. We use it when we say **when** something happened.\n\nThe **present perfect** also talks about the past, but the time is **not important** or not finished. We use it for experiences in our life (`Have you ever…?`) and for things that are done or not done **up to now** (`already`, `yet`).",
+    "steps": [
+      {
+        "title": "Form: have / has + past participle",
+        "body": "Use `have` (I, you, we, they) or `has` (he, she, it) + the **past participle** of the verb.\n\nFor regular verbs, the past participle is the same as the past simple: `visit → visited`, `try → tried`.\n\nMany irregular verbs have a special past participle. Learn them in three columns: `go – went – gone`.",
+        "table": [
+          [
+            "Verb",
+            "Past simple",
+            "Past participle"
+          ],
+          [
+            "be",
+            "was / were",
+            "been"
+          ],
+          [
+            "see",
+            "saw",
+            "seen"
+          ],
+          [
+            "eat",
+            "ate",
+            "eaten"
+          ],
+          [
+            "do",
+            "did",
+            "done"
+          ],
+          [
+            "buy",
+            "bought",
+            "bought"
+          ],
+          [
+            "meet",
+            "met",
+            "met"
+          ],
+          [
+            "fly",
+            "flew",
+            "flown"
+          ]
+        ],
+        "examples": [
+          {
+            "en": "I've visited Rome.",
+            "note": "I've = I have"
+          },
+          {
+            "en": "She's seen that film.",
+            "note": "She's = She has"
+          },
+          {
+            "en": "We haven't met before.",
+            "note": "haven't = have not"
+          }
+        ]
+      },
+      {
+        "title": "Experiences: ever and never",
+        "body": "To ask about a person's life experiences, use `Have you ever` + past participle? `ever` means 'at any time in your life'.\n\nAnswer with a short answer: `Yes, I have.` / `No, I haven't.`\n\nTo say 'not at any time in my life', use `never`. `never` is already negative, so the verb stays positive: `I've never…`",
+        "table": [
+          [
+            "",
+            "Example"
+          ],
+          [
+            "?",
+            "Have you ever been to Turkey?"
+          ],
+          [
+            "Short answers",
+            "Yes, I have. / No, I haven't."
+          ],
+          [
+            "+",
+            "I've been to Turkey twice."
+          ],
+          [
+            "never",
+            "I've never been to Turkey."
+          ]
+        ],
+        "examples": [
+          {
+            "en": "Has your brother ever flown in a plane?"
+          },
+          {
+            "en": "I've never seen snow."
+          },
+          {
+            "en": "Have you ever eaten camel meat? Yes, I have."
+          }
+        ],
+        "tip": "`been` and `gone`: `She has been to Paris` = she went and came back. `She has gone to Paris` = she is in Paris now."
+      },
+      {
+        "title": "already and yet",
+        "body": "Use `already` to say something happened **sooner than expected**. It goes between `have` and the past participle.\n\nUse `yet` in **negatives and questions** to talk about something we expect to happen. It goes at the **end** of the sentence.",
+        "examples": [
+          {
+            "en": "I've already done my homework.",
+            "note": "already: between have and the participle"
+          },
+          {
+            "en": "I haven't finished my homework yet.",
+            "note": "yet: at the end, negative"
+          },
+          {
+            "en": "Has the bus arrived yet?",
+            "note": "yet: at the end, question"
+          },
+          {
+            "en": "Not yet.",
+            "note": "a short answer"
+          }
+        ]
+      },
+      {
+        "title": "Experience first, details in the past simple",
+        "body": "Start a conversation about an experience with the present perfect. When you give details (when, where, who with), change to the **past simple**.\n\nNever use the present perfect with a finished time: `yesterday`, `last year`, `in 2020`, `two days ago`.",
+        "examples": [
+          {
+            "en": "Have you ever been to Egypt? Yes, I have. I went there in 2022.",
+            "note": "experience = present perfect, detail = past simple"
+          },
+          {
+            "en": "I've met a famous footballer. I met him at the airport last summer."
+          },
+          {
+            "en": "When did you go there?",
+            "note": "Questions with `When` take the past simple."
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Contractions: I've, she's, haven't",
+      "sound": "/aɪv/ /ʃiːz/",
+      "body": "In speaking, `have` and `has` are almost always contracted: `I've`, `you've`, `we've`, `he's`, `she's`. The /v/ or /z/ sound is small, but it is the only difference between `I've seen` and `I seen`, which is wrong.",
+      "examples": [
+        {
+          "en": "I've seen it."
+        },
+        {
+          "en": "She's been to Spain."
+        },
+        {
+          "en": "We haven't finished yet."
+        }
+      ]
+    },
+    {
+      "title": "Linking in Have you ever…?",
+      "sound": "/həvjuˈevə/",
+      "body": "In questions, `have` is weak /həv/ and the three words join together: `Have-you-ever`. The stress is on `ever` and on the main verb.",
+      "examples": [
+        {
+          "en": "Have you ever been to London?"
+        },
+        {
+          "en": "Have you ever tried it?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have went to Dubai.",
+      "right": "I have been to Dubai.",
+      "why": "After `have / has`, use the past participle (`been`, `gone`, `seen`), not the past simple (`went`, `saw`)."
+    },
+    {
+      "wrong": "I have visited Paris last year.",
+      "right": "I visited Paris last year.",
+      "why": "`last year` is a finished time, so use the past simple."
+    },
+    {
+      "wrong": "I didn't finish my work yet.",
+      "right": "I haven't finished my work yet.",
+      "why": "With `yet`, use the present perfect: the time is 'up to now'."
+    },
+    {
+      "wrong": "She have seen the film.",
+      "right": "She has seen the film.",
+      "why": "Use `has` with he / she / it."
+    },
+    {
+      "wrong": "I haven't never eaten sushi.",
+      "right": "I've never eaten sushi. / I haven't ever eaten sushi.",
+      "why": "`never` is already negative. Don't use two negatives together."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pos": "noun",
+      "emoji": "🌟",
+      "example": {
+        "en": "Flying in a balloon was a great experience."
+      },
+      "definition": "something that happens to you, especially something new or interesting"
+    },
+    {
+      "word": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "pos": "adv",
+      "emoji": "✈️",
+      "example": {
+        "en": "Have you ever travelled abroad?"
+      },
+      "definition": "in or to another country"
+    },
+    {
+      "word": "ever",
+      "ipa": "/ˈevə/",
+      "pos": "adv",
+      "emoji": "❓",
+      "example": {
+        "en": "Have you ever ridden a horse?"
+      },
+      "definition": "at any time in your life (used in questions)"
+    },
+    {
+      "word": "never",
+      "ipa": "/ˈnevə/",
+      "pos": "adv",
+      "emoji": "🚫",
+      "example": {
+        "en": "I've never been to the desert."
+      },
+      "definition": "not at any time"
+    },
+    {
+      "word": "already",
+      "ipa": "/ɔːlˈredi/",
+      "pos": "adv",
+      "emoji": "✔️",
+      "example": {
+        "en": "We've already booked the tickets."
+      },
+      "definition": "before now, or sooner than expected"
+    },
+    {
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adv",
+      "emoji": "⏳",
+      "example": {
+        "en": "Has the film started yet?"
+      },
+      "definition": "until now (used in negatives and questions, at the end)"
+    },
+    {
+      "word": "twice",
+      "ipa": "/twaɪs/",
+      "pos": "adv",
+      "emoji": "✌️",
+      "example": {
+        "en": "I've been to Istanbul twice."
+      },
+      "definition": "two times; once = one time"
+    },
+    {
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "verb",
+      "emoji": "🍣",
+      "example": {
+        "en": "Have you ever tried Japanese food?"
+      },
+      "definition": "to eat, drink or do something for the first time to see what it is like"
+    }
+  ],
+  "listening": {
+    "title": "Have you ever been to London?",
+    "intro": "Emma and Yusuf are talking about travel and new experiences. Listen for the present perfect and the past simple.",
+    "lines": [
+      {
+        "speaker": "Emma",
+        "en": "Have you ever been to London, Yusuf?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "No, I haven't. But I've been to Paris."
+      },
+      {
+        "speaker": "Emma",
+        "en": "Really? When did you go there?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "I went two years ago with my brother. We saw the Eiffel Tower at night. It was amazing."
+      },
+      {
+        "speaker": "Emma",
+        "en": "Did you try any French food?"
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "Yes, I did. I ate a lot of cheese and fresh bread. What about you? Have you ever travelled abroad?"
+      },
+      {
+        "speaker": "Emma",
+        "en": "No, never. I've only been to the mountains near my town."
+      },
+      {
+        "speaker": "Yusuf",
+        "en": "You should go somewhere this summer!"
+      },
+      {
+        "speaker": "Emma",
+        "en": "I want to. I've already saved some money, but I haven't decided where to go yet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Which city has Yusuf visited?",
+        "options": [
+          "London",
+          "Paris",
+          "Rome",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "When did Yusuf go there?",
+        "options": [
+          "Last month",
+          "Last summer",
+          "Two years ago",
+          "He hasn't gone yet."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What hasn't Emma done yet?",
+        "options": [
+          "Saved some money",
+          "Decided where to go",
+          "Visited the mountains",
+          "Talked to Yusuf"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "My list of dreams",
+    "intro": "Read Rania's blog post about the things she wants to do in her life.",
+    "paragraphs": [
+      {
+        "en": "My name is Rania. I'm 24, and I love new experiences. I have a list of ten things I want to do in my life."
+      },
+      {
+        "en": "I've already done four of them. I've climbed a mountain, I've learned to swim, I've run a 10 km race, and I've visited Petra in Jordan. I went there with my university friends in 2023."
+      },
+      {
+        "en": "But I haven't done the most difficult things yet. I've never flown in a hot-air balloon, and I've never seen the Northern Lights."
+      },
+      {
+        "en": "This year, I'm saving money for a trip to Norway. Have you ever made a list like this? You should try it!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "How many things on her list has Rania done?",
+        "options": [
+          "Two",
+          "Four",
+          "Six",
+          "Ten"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "When did Rania visit Petra?",
+        "options": [
+          "In 2023",
+          "Last month",
+          "She hasn't visited it yet.",
+          "When she was a child"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What has Rania never done?",
+        "options": [
+          "Climbed a mountain",
+          "Run a race",
+          "Flown in a hot-air balloon",
+          "Learned to swim"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each question for 30–45 seconds. Start with the present perfect, then give one or two details in the past simple.",
+    "prompts": [
+      {
+        "question": {
+          "en": "Have you ever been to another country?"
+        },
+        "model": {
+          "en": "Yes, I have. I've been to Turkey once. I went there three years ago with my family. We stayed in Istanbul for a week and visited a lot of mosques and markets."
+        }
+      },
+      {
+        "question": {
+          "en": "What is something you've never done, but you want to do?"
+        },
+        "model": {
+          "en": "I've never seen snow! I live in a hot country, so it never snows here. I want to visit the mountains in winter one day."
+        }
+      },
+      {
+        "question": {
+          "en": "What have you already done today? What haven't you done yet?"
+        },
+        "model": {
+          "en": "I've already had breakfast and I've answered my emails. But I haven't been to the gym yet, and I haven't called my mother yet."
+        }
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Have you ever…?"
+      },
+      {
+        "en": "Yes, I have. / No, I haven't."
+      },
+      {
+        "en": "I've never done that before."
+      },
+      {
+        "en": "Not yet."
+      }
+    ]
+  },
+  "shadowing": {
+    "intro": "A2 shadowing: 1) listen once and understand, 2) listen again and repeat each line after the speaker, 3) speak at the same time as the speaker, 4) record yourself and compare. Focus on the contractions `I've` and `haven't`, and on linking `Have-you-ever`.",
+    "lines": [
+      {
+        "en": "Have you ever been to London?"
+      },
+      {
+        "en": "No, I haven't. But I've been to Paris."
+      },
+      {
+        "en": "I went two years ago with my brother."
+      },
+      {
+        "en": "I've already saved some money, but I haven't decided where to go yet."
+      }
+    ]
+  },
+  "writing": {
+    "task": "Write **6–8 sentences** about your experiences. Write about three things you have done (add a detail in the past simple for each one) and two things you have never done. Use `already` or `yet` at least once.",
+    "model": [
+      {
+        "en": "I've done some exciting things in my life."
+      },
+      {
+        "en": "I've been to Morocco. I went there in 2021 and visited Marrakech."
+      },
+      {
+        "en": "I've ridden a camel. It was in the desert near Merzouga, and it was very uncomfortable!"
+      },
+      {
+        "en": "I've also met a famous singer. I saw her at a cafe last year."
+      },
+      {
+        "en": "But I've never travelled to Asia, and I've never tried skiing."
+      },
+      {
+        "en": "I've already started saving money for a trip to Japan, but I haven't bought the tickets yet."
+      }
+    ],
+    "checklist": [
+      "Used `have / has` + past participle (`been`, `seen`, `eaten`).",
+      "No finished time (`last year`, `in 2021`) with the present perfect.",
+      "`already` between `have` and the participle; `yet` at the end.",
+      "No double negative with `never`."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct word.",
+      "question": "___ you ever seen a camel?",
+      "options": [
+        "Did",
+        "Have",
+        "Has",
+        "Are"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "I've never ___ (eat) sushi.",
+      "answers": [
+        "eaten"
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete with already or yet.",
+      "sentence": "Have you finished your homework ___?",
+      "answers": [
+        "yet"
+      ],
+      "bank": [
+        "already",
+        "yet"
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "match",
+      "prompt": "Match each verb with its past participle.",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "gone"
+        },
+        {
+          "left": "see",
+          "right": "seen"
+        },
+        {
+          "left": "buy",
+          "right": "bought"
+        },
+        {
+          "left": "do",
+          "right": "done"
+        },
+        {
+          "left": "be",
+          "right": "been"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I have visited Rome last year.",
+        "I have visit Rome last year.",
+        "I visited Rome last year.",
+        "I was visited Rome last year."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "prompt": "Complete with already or yet.",
+      "sentence": "We've ___ booked the hotel, so we don't have to worry.",
+      "answers": [
+        "already"
+      ],
+      "bank": [
+        "already",
+        "yet"
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Have you ever ridden a horse?"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "prompt": "Choose the correct short answer.",
+      "question": "A: Have you ever been to Turkey? B: Yes, ___.",
+      "options": [
+        "I did",
+        "I have",
+        "I've been",
+        "I has"
+      ],
+      "answer": 1
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "He ___ never been on a plane.",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "prompt": "Write the past participle of the verb in brackets.",
+      "sentence": "I haven't ___ (see) that film yet.",
+      "answers": [
+        "seen"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "We ___ to Spain in 2021.",
+      "options": [
+        "have been",
+        "have gone",
+        "went",
+        "has gone"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "prompt": "Complete with already or yet.",
+      "sentence": "The train is late. It hasn't arrived ___.",
+      "answers": [
+        "yet"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I've already eaten, thanks.",
+      "options": [
+        "I already eat, thanks.",
+        "I haven't eaten yet, thanks.",
+        "I'll eat later, thanks.",
+        "I've already eaten, thanks."
+      ],
+      "answer": 3
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I didn't finish my work yet.",
+        "I haven't finished my work yet.",
+        "I haven't finish my work yet.",
+        "I don't finished my work yet."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "I've never tried Indian food."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "A: Have you ever met a famous person? B: Yes, I met a famous footballer ___.",
+      "options": [
+        "ever",
+        "last summer",
+        "yet",
+        "never"
+      ],
+      "answer": 1,
+      "explanation": "The detail is in the past simple (`met`), so we need a finished time."
+    }
+  ],
+  "summary": {
+    "points": [
+      "Present perfect = `have / has` + past participle: `I've seen`, `she's been`.",
+      "Experiences: `Have you ever…?` → `Yes, I have. / No, I haven't.` and `I've never…`",
+      "`already` (between `have` and the participle) and `yet` (at the end, in negatives and questions).",
+      "Experience first, details in the past simple: `I've been to Egypt. I went in 2022.`",
+      "No present perfect with finished times: `yesterday`, `last year`, `ago`, `When…?`"
+    ],
+    "phrases": [
+      {
+        "en": "Have you ever been to…?"
+      },
+      {
+        "en": "I've never tried it."
+      },
+      {
+        "en": "I've already done it."
+      },
+      {
+        "en": "I haven't finished yet."
+      }
+    ]
+  }
+}

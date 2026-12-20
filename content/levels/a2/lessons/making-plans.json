@@ -1,0 +1,501 @@
+{
+  "slug": "making-plans",
+  "level": "a2",
+  "unit": "now-and-future",
+  "order": 6,
+  "title": {
+    "en": "Making Plans"
+  },
+  "description": "Invite people, make suggestions, accept or say no politely, and talk about fixed arrangements with the present continuous: `I'm meeting Ali on Friday.`",
+  "explanationLang": "en",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "Use the present continuous for future arrangements: `I'm seeing the dentist on Monday.`",
+    "Invite people: `Would you like to come…?`, `Do you want to…?`",
+    "Make suggestions: `Let's…`, `Shall we…?`, `How about…?`, `Why don't we…?`",
+    "Accept and refuse politely: `I'd love to.`, `Sorry, I can't. I'm working.`",
+    "Agree a time and place: `What time shall we meet?`, `See you at seven.`"
+  ],
+  "grammar": {
+    "intro": "In the last lesson you used `going to` for plans and `will` for quick decisions.\n\nIn this lesson you learn **the language of real arrangements**: inviting friends, suggesting ideas, saying yes or no, and fixing a time and a place.\n\nYou will also see a new use of a tense you know: the **present continuous for the future**.",
+    "steps": [
+      {
+        "title": "Present continuous for arrangements",
+        "body": "When a plan is **fixed** with other people, with a time and place (it's in your diary), we often use the present continuous: `am/is/are + verb-ing`.\n\nAlways add a **future time word** (`tonight`, `on Friday`, `next week`) so it's clear you mean the future.",
+        "table": [
+          ["Arrangement", "Meaning"],
+          ["I'm meeting Sara at six.", "We agreed the time."],
+          ["We're flying to Cairo on Monday.", "We have the tickets."],
+          ["She's seeing the doctor tomorrow.", "She has an appointment."]
+        ],
+        "examples": [
+          { "en": "What are you doing on Saturday evening?" },
+          { "en": "I'm having dinner with my parents tonight." },
+          { "en": "Are you coming to the wedding next week?" }
+        ],
+        "tip": "`going to` is also correct here: `I'm going to meet Sara at six.` The present continuous just sounds more fixed."
+      },
+      {
+        "title": "Inviting",
+        "body": "To invite someone, use `Would you like to` + base verb (polite) or `Do you want to` + base verb (informal, for friends).",
+        "table": [
+          ["Polite", "Informal"],
+          ["Would you like to come to my party?", "Do you want to come to my party?"],
+          ["Would you like to have lunch with us?", "Do you want to grab a coffee?"]
+        ],
+        "examples": [
+          { "en": "Would you like to come to dinner on Friday?" },
+          { "en": "Do you want to watch the match at my place?" }
+        ]
+      },
+      {
+        "title": "Making suggestions",
+        "body": "There are several ways to suggest an idea. Watch the verb form after each one.",
+        "table": [
+          ["Expression", "+ verb form", "Example"],
+          ["Let's…", "base verb", "Let's go to the beach."],
+          ["Shall we…?", "base verb", "Shall we take a taxi?"],
+          ["Why don't we…?", "base verb", "Why don't we eat out tonight?"],
+          ["How about / What about…?", "verb-ing", "How about going to the cinema?"]
+        ],
+        "examples": [
+          { "en": "Let's meet at the café." },
+          { "en": "How about having a picnic?", "note": "Not `How about have`." },
+          { "en": "What time shall we meet?" }
+        ]
+      },
+      {
+        "title": "Accepting and refusing",
+        "body": "When you accept, sound happy. When you say no, be polite: **say sorry, give a reason**, and if you can, **suggest another time**.",
+        "table": [
+          ["Yes", "Not sure", "No"],
+          ["I'd love to!", "Maybe. Can I tell you later?", "Sorry, I can't. I'm working."],
+          ["That's a great idea.", "I'm not sure. Let me check.", "I'd love to, but I'm busy."],
+          ["Sounds good!", "It depends on the time.", "Thanks, but I'm visiting my aunt."]
+        ],
+        "examples": [
+          { "en": "Would you like to come? I'd love to. What time?" },
+          { "en": "I'd love to, but I'm studying on Saturday. How about Sunday?" }
+        ],
+        "tip": "A short `No.` sounds rude in English. Always add a reason: `Sorry, I can't. I'm…`"
+      },
+      {
+        "title": "Fixing the time and place",
+        "body": "Finish the plan with the details. Use `at` for times and places, `on` for days, and `in` for parts of the day.",
+        "examples": [
+          { "en": "What time shall we meet? At half past seven." },
+          { "en": "Where shall we meet? Outside the station." },
+          { "en": "OK, see you on Friday at eight!" }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "Would you = /wʊdʒə/",
+      "sound": "/wʊdʒə/",
+      "body": "In fast speech, `would you` joins into /wʊdʒə/. `Would you like to` sounds like /wʊdʒə laɪk tə/. `I'd love to` has a small /d/: say /aɪd lʌv tuː/.",
+      "examples": [
+        { "en": "Would you like to come?" },
+        { "en": "I'd love to!" }
+      ]
+    },
+    {
+      "title": "Sounding friendly",
+      "body": "Suggestions with a **rising** voice sound friendly and open: `Shall we go?` ↗. When you refuse, start with a soft, falling `Oh, sorry…` before the reason.",
+      "examples": [
+        { "en": "Shall we go to the beach?" },
+        { "en": "Oh, sorry, I can't. I'm working." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "How about go to the cinema?",
+      "right": "How about going to the cinema?",
+      "why": "After `How about` and `What about`, use the `-ing` form."
+    },
+    {
+      "wrong": "Let's to go to the park.",
+      "right": "Let's go to the park.",
+      "why": "After `Let's`, use the base verb without `to`."
+    },
+    {
+      "wrong": "Would you like come with us?",
+      "right": "Would you like to come with us?",
+      "why": "`Would you like` needs `to` + base verb."
+    },
+    {
+      "wrong": "Tomorrow I meet my friends at the café.",
+      "right": "Tomorrow I'm meeting my friends at the café.",
+      "why": "For a fixed future arrangement, use the present continuous (or `going to`), not the present simple."
+    },
+    {
+      "wrong": "No, I don't want.",
+      "right": "Thanks, but I can't. I'm busy that day.",
+      "why": "A direct `I don't want` sounds rude in English. Say thank you or sorry, and give a reason."
+    },
+    {
+      "wrong": "We meet in Friday at 8.",
+      "right": "Let's meet on Friday at 8.",
+      "why": "Use `on` with days and `at` with clock times."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "verb",
+      "emoji": "✉️",
+      "example": { "en": "Sami invited me to his birthday party." },
+      "definition": "to ask someone to come to an event or to do something with you"
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "verb",
+      "emoji": "💭",
+      "example": { "en": "My sister suggested a picnic in the park." },
+      "definition": "to give an idea for other people to think about"
+    },
+    {
+      "word": "free",
+      "ipa": "/friː/",
+      "pos": "adj",
+      "emoji": "🙌",
+      "example": { "en": "Are you free on Saturday afternoon?" },
+      "definition": "not busy; with no plans"
+    },
+    {
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "noun",
+      "emoji": "🩺",
+      "example": { "en": "I have a dentist appointment at ten." },
+      "definition": "a fixed time to see a doctor, dentist or other professional"
+    },
+    {
+      "word": "eat out",
+      "ipa": "/iːt aʊt/",
+      "pos": "phrase",
+      "emoji": "🍽️",
+      "example": { "en": "Why don't we eat out tonight?" },
+      "definition": "to have a meal in a restaurant, not at home"
+    },
+    {
+      "word": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "pos": "phrase",
+      "emoji": "🚗",
+      "example": { "en": "I'll pick you up at seven." },
+      "definition": "to go and get someone in your car"
+    },
+    {
+      "word": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pos": "verb",
+      "emoji": "❌",
+      "example": { "en": "We cancelled the trip because of the rain." },
+      "definition": "to decide that a planned event will not happen"
+    },
+    {
+      "word": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pos": "adv",
+      "emoji": "🔀",
+      "example": { "en": "I can't come on Friday. Let's meet on Saturday instead." },
+      "definition": "in the place of something else"
+    }
+  ],
+  "listening": {
+    "title": "Plans for Friday",
+    "intro": "Ayoub calls his friend Meryem to make plans. Listen for invitations, suggestions, a polite refusal and the final arrangement.",
+    "lines": [
+      { "speaker": "Ayoub", "en": "Hi Meryem! Are you free on Friday evening? Would you like to see the new film at the cinema?" },
+      { "speaker": "Meryem", "en": "Oh, I'd love to, but I can't on Friday. I'm having dinner with my grandparents." },
+      { "speaker": "Ayoub", "en": "That's a shame. What are you doing on Saturday?" },
+      { "speaker": "Meryem", "en": "In the morning I'm working, but I'm free after three." },
+      { "speaker": "Ayoub", "en": "Great. Why don't we go to the cinema on Saturday instead? There's a show at six." },
+      { "speaker": "Meryem", "en": "Sounds good! How about eating something before the film?" },
+      { "speaker": "Ayoub", "en": "Good idea. Let's try that new burger place near the cinema." },
+      { "speaker": "Meryem", "en": "Perfect. What time shall we meet?" },
+      { "speaker": "Ayoub", "en": "Shall we say half past four? I'll pick you up." },
+      { "speaker": "Meryem", "en": "Great. See you on Saturday!" }
+    ],
+    "questions": [
+      {
+        "id": "l1",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "Why can't Meryem go out on Friday?",
+        "options": ["She's working.", "She's having dinner with her grandparents.", "She's ill.", "She's studying."],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "When is Meryem free on Saturday?",
+        "options": ["All day", "In the morning", "After three", "After six"],
+        "answer": 2
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What does Meryem suggest?",
+        "options": ["Watching a different film", "Eating before the film", "Meeting on Sunday", "Taking the bus"],
+        "answer": 1
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "prompt": "Choose the correct answer.",
+        "question": "What time are they going to meet?",
+        "options": ["At 3:00", "At 4:30", "At 6:00", "At 5:30"],
+        "answer": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": "Group chat: Karim's birthday",
+    "intro": "Read the messages in a group chat. Four friends are planning a surprise for Karim.",
+    "paragraphs": [
+      { "en": "Hind: Hi everyone! It's Karim's birthday next Saturday. Shall we organise a surprise party for him?" },
+      { "en": "Reda: Great idea! Why don't we have it at my flat? It's big, and my parents are travelling that weekend." },
+      { "en": "Lina: Sounds perfect. I'm working until five on Saturday, but I can come after that. How about starting at seven? I'll bring a cake." },
+      { "en": "Omar: Sorry, I can't come at seven. I'm playing in a football match. I'll come at eight. Let's not tell Karim anything! Hind, can you take him for a walk and bring him to Reda's flat at half past eight?" },
+      { "en": "Hind: OK, no problem. See you all on Saturday!" }
+    ],
+    "questions": [
+      {
+        "id": "r1",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Where is the party going to be?",
+        "options": ["At Karim's house", "At Hind's flat", "At Reda's flat", "At a restaurant"],
+        "answer": 2
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What is Lina going to bring?",
+        "options": ["Drinks", "A cake", "A present", "Music"],
+        "answer": 1
+      },
+      {
+        "id": "r3",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "Why is Omar coming late?",
+        "options": ["He's working.", "He's playing in a football match.", "He's travelling.", "He's buying a present."],
+        "answer": 1
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "prompt": "According to the text…",
+        "question": "What time is Karim going to arrive at the party?",
+        "options": ["At 5:00", "At 7:00", "At 8:00", "At 8:30"],
+        "answer": 3
+      }
+    ]
+  },
+  "speaking": {
+    "intro": "Answer each prompt out loud. Use the language for inviting, suggesting, accepting and refusing. Then compare with the model answer.",
+    "prompts": [
+      {
+        "question": { "en": "What are you doing this weekend?" },
+        "model": { "en": "On Saturday morning I'm visiting my grandmother. In the evening I'm meeting some friends in town. On Sunday I'm not doing anything special." }
+      },
+      {
+        "question": { "en": "Invite a friend to do something with you on Friday." },
+        "model": { "en": "Hi! Are you free on Friday evening? Would you like to go for a walk by the sea and then eat out? Let's meet at seven." }
+      },
+      {
+        "question": { "en": "Your friend invites you to a party, but you are busy. Say no politely and suggest another time." },
+        "model": { "en": "Oh, thanks for inviting me! I'd love to, but I'm working that evening. How about meeting for coffee on Sunday instead?" }
+      }
+    ],
+    "phrases": [
+      { "en": "Are you free on Saturday?" },
+      { "en": "Would you like to come?" },
+      { "en": "I'd love to!" },
+      { "en": "Sorry, I can't. I'm busy." },
+      { "en": "What time shall we meet?" }
+    ]
+  },
+  "shadowing": {
+    "intro": "Shadow each line. Join `would you` into /wʊdʒə/, and use a friendly rising voice for the suggestions.",
+    "lines": [
+      { "en": "Are you free on Friday evening?" },
+      { "en": "Oh, I'd love to, but I can't on Friday." },
+      { "en": "Why don't we go to the cinema on Saturday instead?" },
+      { "en": "What time shall we meet?" },
+      { "en": "Great. See you on Saturday!" }
+    ]
+  },
+  "writing": {
+    "task": "Write a message (**60–80 words**) to a friend. Invite them to do something, suggest a time and a place, and say what you're doing before or after (present continuous). Then write a short reply that **politely refuses** and suggests another day.",
+    "model": [
+      { "en": "Hi Nora! Would you like to go to the new art exhibition on Saturday?" },
+      { "en": "I'm working in the morning, but I'm free after lunch." },
+      { "en": "How about meeting outside the museum at three? After that, we can eat out. Let me know!" },
+      { "en": "Reply: Hi! Thanks for inviting me. I'd love to, but I'm visiting my cousins on Saturday." },
+      { "en": "Why don't we go on Sunday instead?" }
+    ],
+    "checklist": [
+      "Used `Would you like to` / `Do you want to` + base verb.",
+      "Used `How about` + `-ing` and `Let's` / `Why don't we` + base verb.",
+      "Used the present continuous with a future time word for arrangements.",
+      "The refusal says sorry or thanks and gives a reason."
+    ],
+    "minSentences": 6
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "How about ___ to the beach on Sunday?",
+      "options": ["go", "to go", "going", "goes"],
+      "answer": 2
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "Let's ___ a pizza tonight.",
+      "options": ["order", "to order", "ordering", "orders"],
+      "answer": 0
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "prompt": "Complete the invitation with one word.",
+      "sentence": "Would you like ___ come to my house for dinner?",
+      "answers": ["to"]
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "prompt": "Write the verb in the present continuous for an arrangement.",
+      "sentence": "I can't come on Monday. I ___ (see) the doctor.",
+      "answers": ["am seeing", "'m seeing"]
+    },
+    {
+      "id": "p5",
+      "type": "match",
+      "prompt": "Match each invitation or suggestion with the best reply.",
+      "pairs": [
+        { "left": "Would you like to come to my party?", "right": "I'd love to. Thanks!" },
+        { "left": "What time shall we meet?", "right": "At about seven." },
+        { "left": "Where shall we meet?", "right": "Outside the station." },
+        { "left": "Are you free on Friday?", "right": "Sorry, I'm working on Friday." }
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "prompt": "Choose the most polite answer.",
+      "question": "Your colleague invites you to lunch, but you have a meeting. You say:",
+      "options": ["No.", "I don't want.", "Thanks, but I can't. I have a meeting. Maybe tomorrow?", "No, I'm busy, bye."],
+      "answer": 2
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "prompt": "Complete with on, at or in.",
+      "sentence": "Let's meet ___ Saturday at the café.",
+      "answers": ["on"],
+      "bank": ["on", "at", "in"]
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Why don't we eat out tonight?"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "prompt": "Choose the correct option.",
+      "question": "___ we go for a walk after lunch?",
+      "options": ["Shall", "Let's", "Are", "Would"],
+      "answer": 0
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "question": "Choose the correct sentence:",
+      "options": ["Let's to meet at six.", "How about meet at six?", "Why don't we meet at six?", "Would you like meet at six?"],
+      "answer": 2
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "prompt": "Write the -ing form.",
+      "sentence": "What about ___ (have) a picnic in the park?",
+      "answers": ["having"]
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "prompt": "Choose the best answer.",
+      "question": "What are you doing tomorrow evening?",
+      "options": ["I usually play tennis.", "I'm meeting my cousins in town.", "I met my cousins.", "Yes, I am."],
+      "answer": 1
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "prompt": "Listen and choose what you heard.",
+      "question": "🔊 Listen:",
+      "audioText": "I'd love to, but I'm working on Saturday.",
+      "options": ["I love it, but I work on Saturday.", "I'd love to, but I'm working on Saturday.", "I'd like to, and I'm free on Saturday.", "I'd love to. I'm not working on Saturday."],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "prompt": "Complete the question with one word.",
+      "sentence": "What time ___ we meet?",
+      "answers": ["shall", "should"]
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "prompt": "Choose the best reply.",
+      "question": "Do you want to come to the concert with us on Friday?",
+      "options": ["Sounds great! What time does it start?", "Yes, I came.", "I'm going to the concert yesterday.", "No, thank you, I don't."],
+      "answer": 0
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "prompt": "Put the words in order.",
+      "sentence": "Are you free on Friday evening?"
+    }
+  ],
+  "summary": {
+    "points": [
+      "Fixed arrangements: present continuous + future time word: `I'm meeting Ali on Friday.`",
+      "Invite: `Would you like to…?` (polite), `Do you want to…?` (friends).",
+      "Suggest: `Let's / Shall we / Why don't we` + base verb; `How about / What about` + `-ing`.",
+      "Accept: `I'd love to!`, `Sounds good!` Refuse: `Sorry, I can't. I'm…` + suggest another time.",
+      "Details: `What time shall we meet?` `on` + day, `at` + time."
+    ],
+    "phrases": [
+      { "en": "Are you free on Saturday?" },
+      { "en": "Would you like to come?" },
+      { "en": "How about going to the cinema?" },
+      { "en": "I'd love to, but I'm busy." },
+      { "en": "See you on Friday!" }
+    ]
+  }
+}

@@ -19,22 +19,20 @@ import { inline } from "../Rich";
 import { ExerciseSet } from "../exercises/ExerciseSet";
 import { IconCheck, IconClock } from "../Icons";
 import { LessonLangProvider } from "./LessonLang";
-import { ExplanationStep, ListeningStep, ReadingStep, SpeakingStep, VocabularyStep, WritingStep } from "./sections";
+import { ExplanationStep, ListeningStep, ReadingStep, ShadowingStep, SpeakingStep, VocabularyStep, WritingStep } from "./sections";
+import { LEGACY_STEP, LESSON_STEPS, type LessonStepId } from "@/lib/lessonSteps";
 import { t } from "./strings";
 
-const STEPS = [
-  { id: "explain", ar: "الشرح", en: "Lesson" },
-  { id: "vocab", ar: "المفردات", en: "Vocabulary" },
-  { id: "listen", ar: "الاستماع", en: "Listening" },
-  { id: "read", ar: "القراءة", en: "Reading" },
+const STEPS = LESSON_STEPS;
+type StepId = LessonStepId;
+
+/** The Review step runs in three parts: practice, then the test, then the summary. */
+const REVIEW_PARTS = [
   { id: "practice", ar: "التدريب", en: "Practice" },
-  { id: "speak", ar: "المحادثة", en: "Speaking" },
-  { id: "write", ar: "الكتابة", en: "Writing" },
   { id: "test", ar: "الاختبار", en: "Test" },
   { id: "summary", ar: "الملخّص", en: "Summary" },
 ] as const;
-
-type StepId = (typeof STEPS)[number]["id"];
+type ReviewPart = (typeof REVIEW_PARTS)[number]["id"];
 
 export function LessonPlayer({
   lesson,
@@ -48,15 +46,18 @@ export function LessonPlayer({
   const lang = lesson.explanationLang;
   const key = lessonKey(lesson.level, lesson.slug);
   const lp = useProgress((p) => p.lessons[key]);
-  const [step, setStep] = useState<StepId>("explain");
+  const [step, setStep] = useState<StepId>("grammar");
+  const [part, setPart] = useState<ReviewPart>("practice");
 
   // Keep the current step in the URL hash so refresh/back returns to the same place.
   useEffect(() => {
     const sync = () => {
-      const fromHash = window.location.hash.slice(1) as StepId;
+      const raw = window.location.hash.slice(1);
+      const fromHash = (LEGACY_STEP[raw] ?? raw) as StepId;
       if (STEPS.some((s) => s.id === fromHash)) {
         stopSpeaking();
         setStep(fromHash);
+        if (raw === "test" || raw === "summary") setPart(raw);
       }
     };
     sync();
@@ -72,7 +73,7 @@ export function LessonPlayer({
   }
 
   const index = STEPS.findIndex((s) => s.id === step);
-  const done = new Set(lp?.steps ?? []);
+  const done = new Set<string>((lp?.steps ?? []).map((s) => (s === "explain" ? "grammar" : s === "test" ? "review" : s)));
   const title = lang === "ar" && lesson.title.ar ? lesson.title.ar : lesson.title.en;
 
   function finishStep() {
@@ -137,7 +138,7 @@ export function LessonPlayer({
           </ol>
         </nav>
 
-        {step === "explain" && (
+        {step === "grammar" && (
           <section className="card mb-4">
             <p className="eyebrow mb-2">{tr(lang, "أهداف الدرس", "Objectives")}</p>
             <ul className="space-y-1.5">
@@ -153,11 +154,36 @@ export function LessonPlayer({
 
         {/* Step content */}
         <div key={step}>
-          {step === "explain" && <ExplanationStep lesson={lesson} />}
+          {step === "grammar" && <ExplanationStep lesson={lesson} />}
           {step === "vocab" && <VocabularyStep lesson={lesson} />}
-          {step === "listen" && <ListeningStep lesson={lesson} />}
-          {step === "read" && <ReadingStep lesson={lesson} />}
-          {step === "practice" && (
+          {step === "listen" && (
+            <div className="space-y-4">
+              <ListeningStep lesson={lesson} />
+              <ReadingStep lesson={lesson} />
+            </div>
+          )}
+          {step === "shadow" && <ShadowingStep lesson={lesson} />}
+          {step === "speak" && <SpeakingStep lesson={lesson} />}
+          {step === "write" && <WritingStep lesson={lesson} />}
+          {step === "review" && (
+            <div className="mb-4 flex gap-1 rounded-xl bg-soft p-1" role="tablist">
+              {REVIEW_PARTS.map((r) => (
+                <button
+                  key={r.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={part === r.id}
+                  onClick={() => setPart(r.id)}
+                  className={`flex-1 rounded-lg px-2 py-1.5 text-sm font-semibold transition ${
+                    part === r.id ? "bg-surface text-ink shadow-sm" : "text-muted hover:text-ink"
+                  }`}
+                >
+                  {r[lang]}
+                </button>
+              ))}
+            </div>
+          )}
+          {step === "review" && part === "practice" && (
             <section className="card">
               <ExerciseSet
                 items={lesson.practice}
@@ -170,17 +196,15 @@ export function LessonPlayer({
                     <button className="btn-ghost" onClick={restart}>
                       {t("retry", lang)}
                     </button>
-                    <button className="btn-primary" onClick={() => go("speak")}>
-                      {t("next", lang)} {arrow(lang)}
+                    <button className="btn-primary" onClick={() => { setPart("test"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+                      {REVIEW_PARTS[1][lang]} {arrow(lang)}
                     </button>
                   </div>
                 )}
               />
             </section>
           )}
-          {step === "speak" && <SpeakingStep lesson={lesson} />}
-          {step === "write" && <WritingStep lesson={lesson} />}
-          {step === "test" && (
+          {step === "review" && part === "test" && (
             <section className="card">
               <h2 className="section-title">{tr(lang, "اختبار نهاية الدرس", "End-of-lesson test")}</h2>
               <p className="mt-1 mb-5 text-sm text-muted">
@@ -195,7 +219,7 @@ export function LessonPlayer({
                 items={lesson.test}
                 onFinish={(score) => {
                   saveTestScore(lesson.level, lesson.slug, score);
-                  completeStep(lesson.level, lesson.slug, "test");
+                  completeStep(lesson.level, lesson.slug, "review");
                 }}
                 renderResult={(score, restart) => (
                   <div className="mt-4">
@@ -206,8 +230,8 @@ export function LessonPlayer({
                       <button className="btn-ghost" onClick={restart}>
                         {t("retry", lang)}
                       </button>
-                      <button className="btn-primary" onClick={() => go("summary")}>
-                        {STEPS[8][lang]} {arrow(lang)}
+                      <button className="btn-primary" onClick={() => { setPart("summary"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+                        {REVIEW_PARTS[2][lang]} {arrow(lang)}
                       </button>
                     </div>
                   </div>
@@ -215,7 +239,7 @@ export function LessonPlayer({
               />
             </section>
           )}
-          {step === "summary" && (
+          {step === "review" && part === "summary" && (
             <div className="space-y-4">
               <section className="card">
                 <h2 className="section-title mb-3">{tr(lang, "ملخّص الدرس", "Summary")}</h2>
@@ -259,7 +283,7 @@ export function LessonPlayer({
         </div>
 
         {/* Bottom controls (steps with their own flow have none) */}
-        {step !== "practice" && step !== "test" && step !== "summary" && (
+        {step !== "review" && (
           <div className="mt-6 flex items-center justify-between gap-2">
             <button className="btn-ghost" onClick={() => index > 0 && go(STEPS[index - 1].id)} disabled={index === 0}>
               {arrowBack(lang)} {t("prev", lang)}

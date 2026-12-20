@@ -1,0 +1,303 @@
+{
+  "slug": "present-simple-negative-questions",
+  "level": "a0-a1",
+  "unit": "daily-life",
+  "order": 12,
+  "title": { "en": "Present Simple: Negatives & Questions", "ar": "المضارع البسيط: النفي والسؤال" },
+  "description": "كيف تقول «لا أفهم» و«هل تتكلم الإنجليزية؟» تعلّم الفعل المساعد `do / does`، والنفي بـ `don't / doesn't`، والسؤال والإجابة القصيرة، والفرق المهم بين `Are you…?` و `Do you…?`.",
+  "explanationLang": "ar",
+  "minutes": 55,
+  "skills": ["grammar", "vocabulary", "listening", "speaking", "reading", "writing", "shadowing"],
+  "objectives": [
+    "تنفي مع `I / you / we / they`: `I don't like fish`.",
+    "تنفي مع `he / she / it`: `She doesn't eat meat`، والفعل بعدها دون `-s`.",
+    "تسأل: `Do you speak English?` و `Does he drive?`.",
+    "تجيب إجابة قصيرة: `Yes, I do.` / `No, she doesn't.`",
+    "تفرّق بين `Are you…?` (مع الصفات والأسماء) و `Do you…?` (مع الأفعال)."
+  ],
+  "grammar": {
+    "intro": "في العربية ننفي بوضع «لا» قبل الفعل: «لا أعمل»، ونسأل بـ «هل»: «هل تعمل؟». أما في الإنجليزية فالمضارع البسيط يحتاج **فعلًا مساعدًا** هو `do` (أو `does` مع `he / she / it`).\n\n«لا أعمل» = `I don't work`.\n«هل تعمل؟» = `Do you work?`\n\nالفعل المساعد `do` هنا **لا يُترجم**، تمامًا مثل `am` في `I am a student`، لكنه **ضروري**. وهو الذي يأخذ `-s` بدلًا من الفعل الأصلي.",
+    "steps": [
+      {
+        "title": "النفي مع I / you / we / they: don't",
+        "body": "نضع `don't` (اختصار `do not`) **قبل** الفعل، والفعل يبقى كما هو:\n\n`I work` ← `I don't work`\n`They live here` ← `They don't live here`\n\nفي الكلام اليومي نستخدم دائمًا تقريبًا الشكل المختصر `don't`.",
+        "table": [
+          ["Subject", "don't + verb", "مثال", "الترجمة"],
+          ["I", "don't like", "I don't like fish.", "لا أحب السمك."],
+          ["you", "don't know", "You don't know my sister.", "أنت لا تعرف أختي."],
+          ["we", "don't live", "We don't live in Cairo.", "لا نسكن في القاهرة."],
+          ["they", "don't speak", "They don't speak French.", "هم لا يتكلمون الفرنسية."]
+        ],
+        "examples": [
+          { "en": "I don't understand.", "ar": "لا أفهم." },
+          { "en": "My parents don't drink coffee.", "ar": "والداي لا يشربان القهوة.", "note": "`my parents` = `they` ← `don't`." },
+          { "en": "We don't have a car.", "ar": "ليس عندنا سيارة." }
+        ]
+      },
+      {
+        "title": "النفي مع he / she / it: doesn't",
+        "body": "مع `he / she / it` والاسم المفرد نستخدم `doesn't` (اختصار `does not`).\n\n**القاعدة الأهم:** `-s` تنتقل إلى `does`، فيرجع الفعل الأصلي **دون `-s`**:\n\n`She works` ← `She doesn't work` ✔ (وليس `doesn't works` ✘)\n`He has a car` ← `He doesn't have a car` ✔",
+        "table": [
+          ["إثبات", "نفي", "الترجمة"],
+          ["She works here.", "She doesn't work here.", "هي لا تعمل هنا."],
+          ["He drives.", "He doesn't drive.", "هو لا يقود السيارة."],
+          ["Ali eats meat.", "Ali doesn't eat meat.", "علي لا يأكل اللحم."],
+          ["It has a garden.", "It doesn't have a garden.", "ليس له حديقة."]
+        ],
+        "examples": [
+          { "en": "My brother doesn't like tea.", "ar": "أخي لا يحب الشاي." },
+          { "en": "Sara doesn't know the answer.", "ar": "سارة لا تعرف الإجابة." },
+          { "en": "The cat doesn't eat bread.", "ar": "القطة لا تأكل الخبز." }
+        ],
+        "tip": "فكّر في `-s` كأنها عملة واحدة فقط: إذا أخذتها `does` فلا يبقى شيء للفعل."
+      },
+      {
+        "title": "السؤال: Do / Does + الفاعل + الفعل؟",
+        "body": "للسؤال نضع `Do` أو `Does` **في أول الجملة**، ثم الفاعل، ثم الفعل **دون `-s`**:\n\n`You speak English.` ← `Do you speak English?`\n`She works here.` ← `Does she work here?`\n\nوالإجابة القصيرة تكرر الفعل المساعد، **لا الفعل الأصلي**:\n• `Yes, I do.` / `No, I don't.`\n• `Yes, she does.` / `No, she doesn't.`\n• `Yes, they do.` / `No, they don't.`",
+        "table": [
+          ["السؤال", "نعم", "لا"],
+          ["Do you cook?", "Yes, I do.", "No, I don't."],
+          ["Does he drive?", "Yes, he does.", "No, he doesn't."],
+          ["Do they live here?", "Yes, they do.", "No, they don't."],
+          ["Does your mother work?", "Yes, she does.", "No, she doesn't."]
+        ],
+        "examples": [
+          { "en": "Do you like coffee? Yes, I do.", "ar": "هل تحب القهوة؟ نعم." },
+          { "en": "Does Omar speak English? No, he doesn't.", "ar": "هل يتكلم عمر الإنجليزية؟ لا." },
+          { "en": "Do your friends live in Rabat? Yes, they do.", "ar": "هل يسكن أصدقاؤك في الرباط؟ نعم." }
+        ],
+        "tip": "لا تجب بـ `Yes, I like` أو `Yes, I speak`. الإجابة القصيرة الطبيعية هي `Yes, I do`."
+      },
+      {
+        "title": "Are you…? أم Do you…?",
+        "body": "هذا من أصعب الأمور على المتحدثين بالعربية، لأن العربية تستخدم «هل» للحالتين. القاعدة:\n\n• مع **الصفات والأسماء والأماكن** نستخدم فعل الكينونة `be`: `Are you tired?` ، `Is she a doctor?`\n• مع **الأفعال العادية** نستخدم `do / does`: `Do you work?` ، `Does she drive?`\n\n**لا نجمع بينهما أبدًا:** `Are you work?` ✘ ← `Do you work?` ✔\n\nوالنفي كذلك: `I'm not tired` لكن `I don't work`.",
+        "table": [
+          ["مع be", "مع do"],
+          ["Are you a student?", "Do you study English?"],
+          ["Is he hungry?", "Does he eat meat?"],
+          ["I'm not busy.", "I don't work on Fridays."],
+          ["She isn't at home.", "She doesn't live here."]
+        ],
+        "examples": [
+          { "en": "Are you a teacher? No, I'm not.", "ar": "هل أنت معلّم؟ لا." },
+          { "en": "Do you teach? No, I don't.", "ar": "هل تدرّس؟ لا." },
+          { "en": "Is your sister married? Yes, she is.", "ar": "هل أختك متزوجة؟ نعم." },
+          { "en": "Does your sister have children? Yes, she does.", "ar": "هل لأختك أطفال؟ نعم." }
+        ]
+      },
+      {
+        "title": "أسئلة شائعة: What / Where + do / does",
+        "body": "نستطيع أن نضع كلمة استفهام قبل `do / does`، والترتيب نفسه:\n\n**كلمة الاستفهام + do / does + الفاعل + الفعل؟**\n\nسؤالان مهمان جدًا تحتاجهما من اليوم:\n• `Where do you live?` = أين تسكن؟\n• `What do you do?` = ماذا تعمل؟ (أي: ما مهنتك؟)\n\nستتعلم كلمات الاستفهام بالتفصيل في الوحدة القادمة.",
+        "examples": [
+          { "en": "Where do you live? I live in Tripoli.", "ar": "أين تسكن؟ أسكن في طرابلس." },
+          { "en": "Where does your brother work? He works in a bank.", "ar": "أين يعمل أخوك؟ يعمل في بنك." },
+          { "en": "What do you do? I'm a nurse.", "ar": "ماذا تعمل؟ أنا ممرّض.", "note": "`do` الأولى مساعدة، و `do` الثانية فعل بمعنى «يفعل»." },
+          { "en": "What does your father do? He's a driver.", "ar": "ماذا يعمل أبوك؟ هو سائق." }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "title": "don't و doesn't",
+      "sound": "/doʊnt/ /ˈdʌznt/",
+      "body": "`don't` تُنطق «دونت» بصوت «و» طويل، وليس «دُنْت». و `doesn't` تُنطق «دَزِنْت» مقطعين، وصوت `t` في آخرهما خفيف جدًا وقد لا يُسمع.",
+      "examples": [
+        { "en": "I don't know.", "ar": "لا أعرف." },
+        { "en": "She doesn't drive.", "ar": "هي لا تقود السيارة." },
+        { "en": "We don't understand.", "ar": "لا نفهم." }
+      ]
+    },
+    {
+      "title": "Do you…? تُنطق بسرعة",
+      "sound": "/də jə/",
+      "body": "في الكلام السريع لا ينطق الناس `Do you` كلمتين واضحتين، بل «دُيَه» تقريبًا. تعوّد على سماعها، فهي في أول أسئلة كثيرة.",
+      "examples": [
+        { "en": "Do you speak English?", "ar": "هل تتكلم الإنجليزية؟" },
+        { "en": "Do you like tea?", "ar": "هل تحب الشاي؟" }
+      ]
+    },
+    {
+      "title": "نغمة السؤال: ترتفع أم تنخفض؟",
+      "body": "في أسئلة `Yes/No` مثل `Do you cook?` ترتفع النبرة ↗ في آخر السؤال. أما في الأسئلة التي تبدأ بكلمة استفهام مثل `Where do you live?` فتنخفض النبرة ↘ في الآخر.",
+      "examples": [
+        { "en": "Do you cook?", "ar": "هل تطبخ؟ (النبرة ترتفع)" },
+        { "en": "Where do you live?", "ar": "أين تسكن؟ (النبرة تنخفض)" }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She doesn't works here.",
+      "right": "She doesn't work here.",
+      "why": "بعد `doesn't` يرجع الفعل إلى أصله دون `-s`، لأن `does` أخذت `-s`."
+    },
+    {
+      "wrong": "He don't like coffee.",
+      "right": "He doesn't like coffee.",
+      "why": "مع `he / she / it` نستخدم `doesn't`، أما `don't` فمع `I / you / we / they`."
+    },
+    {
+      "wrong": "I no speak French.",
+      "right": "I don't speak French.",
+      "why": "ترجمة حرفية لـ «لا أتكلم». في الإنجليزية لا نضع `no` أو `not` وحدها قبل الفعل، بل `don't`."
+    },
+    {
+      "wrong": "Are you work here?",
+      "right": "Do you work here?",
+      "why": "`work` فعل عادي، فنسأل بـ `Do`. نستخدم `Are` مع الصفات والأسماء فقط: `Are you tired?`"
+    },
+    {
+      "wrong": "Does she likes tea?",
+      "right": "Does she like tea?",
+      "why": "في السؤال أيضًا الفعل دون `-s` بعد `Does`."
+    },
+    {
+      "wrong": "Yes, I like.",
+      "right": "Yes, I do.",
+      "why": "الإجابة القصيرة تكرر الفعل المساعد `do`: `Yes, I do` أو `No, I don't`."
+    },
+    {
+      "wrong": "You like tea?",
+      "right": "Do you like tea?",
+      "why": "في العربية نسأل أحيانًا بنبرة الصوت فقط، أما في الإنجليزية فنحتاج `Do` في أول السؤال."
+    }
+  ],
+  "vocabulary": [
+    { "word": "like", "ipa": "/laɪk/", "ar": "يحب / يعجبه", "pos": "verb", "emoji": "👍", "example": { "en": "I don't like fish.", "ar": "لا أحب السمك." } },
+    { "word": "love", "ipa": "/lʌv/", "ar": "يحب كثيرًا / يعشق", "pos": "verb", "emoji": "❤️", "example": { "en": "My sister loves cats.", "ar": "أختي تحب القطط كثيرًا." } },
+    { "word": "want", "ipa": "/wɑːnt/", "ar": "يريد", "pos": "verb", "emoji": "🙋", "example": { "en": "Do you want tea?", "ar": "هل تريد شايًا؟" } },
+    { "word": "need", "ipa": "/niːd/", "ar": "يحتاج", "pos": "verb", "emoji": "🆘", "example": { "en": "He doesn't need a car.", "ar": "هو لا يحتاج سيارة." } },
+    { "word": "know", "ipa": "/noʊ/", "ar": "يعرف", "pos": "verb", "emoji": "💡", "example": { "en": "I don't know his name.", "ar": "لا أعرف اسمه." } },
+    { "word": "understand", "ipa": "/ˌʌndərˈstænd/", "ar": "يفهم", "pos": "verb", "emoji": "🤔", "example": { "en": "Do you understand?", "ar": "هل تفهم؟" } },
+    { "word": "drive", "ipa": "/draɪv/", "ar": "يقود (سيارة)", "pos": "verb", "emoji": "🚗", "example": { "en": "Does your mother drive?", "ar": "هل تقود أمك السيارة؟" } },
+    { "word": "cook", "ipa": "/kʊk/", "ar": "يطبخ / طبّاخ", "pos": "verb", "emoji": "🍳", "example": { "en": "My father cooks on Fridays.", "ar": "أبي يطبخ أيام الجمعة." } },
+    { "word": "help", "ipa": "/help/", "ar": "يساعد", "pos": "verb", "emoji": "🤝", "example": { "en": "Do you help your mother at home?", "ar": "هل تساعد أمك في البيت؟" } },
+    { "word": "meat", "ipa": "/miːt/", "ar": "لحم", "pos": "noun", "emoji": "🥩", "example": { "en": "Ali doesn't eat meat.", "ar": "علي لا يأكل اللحم." } },
+    { "word": "here", "ipa": "/hɪr/", "ar": "هنا", "pos": "adv", "emoji": "📍", "example": { "en": "Does she work here?", "ar": "هل تعمل هنا؟" } },
+    { "word": "every day", "ipa": "/ˈevri deɪ/", "ar": "كل يوم", "pos": "phrase", "emoji": "📆", "example": { "en": "Do you study every day?", "ar": "هل تدرس كل يوم؟" } }
+  ],
+  "listening": {
+    "title": "A new colleague",
+    "intro": "آدم يتعرّف على زميلة جديدة اسمها هدى. استمع وركّز على `do / does` و `don't / doesn't`: **أين تسكن هدى؟ وماذا يعمل زوجها؟**",
+    "lines": [
+      { "speaker": "Adam", "en": "Hi! Do you work here?", "ar": "مرحبًا! هل تعملين هنا؟" },
+      { "speaker": "Huda", "en": "Yes, I do. I'm Huda. I work in this office.", "ar": "نعم. أنا هدى. أعمل في هذا المكتب." },
+      { "speaker": "Adam", "en": "Nice to meet you. Do you live in the city?", "ar": "تشرفت بمعرفتك. هل تسكنين في المدينة؟" },
+      { "speaker": "Huda", "en": "No, I don't. I live in a small town, and I drive to work every day.", "ar": "لا. أسكن في بلدة صغيرة، وأقود السيارة إلى العمل كل يوم." },
+      { "speaker": "Adam", "en": "Does your husband work here too?", "ar": "هل يعمل زوجك هنا أيضًا؟" },
+      { "speaker": "Huda", "en": "No, he doesn't. He's a cook. He works in a restaurant.", "ar": "لا. هو طبّاخ. يعمل في مطعم." },
+      { "speaker": "Adam", "en": "Do you drink coffee? This coffee is very good.", "ar": "هل تشربين القهوة؟ هذه القهوة جيدة جدًا." },
+      { "speaker": "Huda", "en": "No, thanks. I don't drink coffee. I like tea.", "ar": "لا، شكرًا. لا أشرب القهوة. أحب الشاي." }
+    ],
+    "questions": [
+      { "id": "l1", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Does Huda live in the city?", "options": ["Yes, she does.", "No, she doesn't.", "Yes, she is.", "No, she isn't."], "answer": 1 },
+      { "id": "l2", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "What does Huda's husband do?", "options": ["He's a teacher.", "He's a cook.", "He's a driver.", "He's a doctor."], "answer": 1 },
+      { "id": "l3", "type": "mcq", "prompt": "اختر الإجابة الصحيحة", "question": "Does Huda drink coffee?", "options": ["Yes, she does.", "No, she doesn't. She likes tea.", "Yes, she do.", "No, she don't."], "answer": 1 }
+    ]
+  },
+  "reading": {
+    "title": "Two very different brothers",
+    "intro": "اقرأ النص عن أخوين مختلفين جدًا. ابحث عن كل `doesn't` ولاحظ أن الفعل بعدها **دون `-s`**.",
+    "paragraphs": [
+      { "en": "Yusuf and Bilal are brothers. They live in Algiers, but they are very different.", "ar": "يوسف وبلال أخوان. يسكنان في الجزائر العاصمة، لكنهما مختلفان جدًا." },
+      { "en": "Yusuf is a doctor. He works in a hospital. He doesn't have a car, so he walks to work.", "ar": "يوسف طبيب. يعمل في مستشفى. ليس عنده سيارة، لذلك يمشي إلى العمل." },
+      { "en": "Bilal doesn't work in an office. He's a taxi driver, so he drives all day. He doesn't like sport.", "ar": "بلال لا يعمل في مكتب. هو سائق سيارة أجرة، لذلك يقود طوال اليوم. لا يحب الرياضة." },
+      { "en": "Yusuf doesn't eat meat, but Bilal loves meat. Do they cook? Yes, they do. They cook dinner together every evening.", "ar": "يوسف لا يأكل اللحم، لكن بلال يحب اللحم كثيرًا. هل يطبخان؟ نعم. يطبخان العشاء معًا كل مساء." }
+    ],
+    "questions": [
+      { "id": "r1", "type": "mcq", "prompt": "حسب النص", "question": "Does Yusuf have a car?", "options": ["Yes, he does.", "No, he doesn't.", "Yes, he is.", "No, he isn't."], "answer": 1 },
+      { "id": "r2", "type": "mcq", "prompt": "حسب النص", "question": "What does Bilal do?", "options": ["He's a doctor.", "He's a taxi driver.", "He's a cook.", "He's a teacher."], "answer": 1 },
+      { "id": "r3", "type": "mcq", "prompt": "حسب النص", "question": "Who doesn't eat meat?", "options": ["Yusuf", "Bilal", "Yusuf and Bilal", "Their father"], "answer": 0 },
+      { "id": "r4", "type": "mcq", "prompt": "حسب النص", "question": "Do the brothers cook?", "options": ["No, they don't.", "Yes, they do.", "Yes, they are.", "No, they aren't."], "answer": 1 }
+    ]
+  },
+  "speaking": {
+    "intro": "أجب عن الأسئلة بإجابة قصيرة (`Yes, I do` / `No, I don't`) ثم أضف جملة كاملة. سجّل صوتك وقارن بالنموذج.",
+    "prompts": [
+      { "question": { "en": "Do you like coffee?", "ar": "هل تحب القهوة؟" }, "model": { "en": "No, I don't. I don't like coffee. I like tea.", "ar": "لا. لا أحب القهوة. أحب الشاي." } },
+      { "question": { "en": "Do you speak French?", "ar": "هل تتكلم الفرنسية؟" }, "model": { "en": "Yes, I do. I speak Arabic and French.", "ar": "نعم. أتكلم العربية والفرنسية." } },
+      { "question": { "en": "Does your mother work?", "ar": "هل تعمل أمك؟" }, "model": { "en": "Yes, she does. She works in a school.", "ar": "نعم. تعمل في مدرسة." } },
+      { "question": { "en": "Where do you live?", "ar": "أين تسكن؟" }, "model": { "en": "I live in Sousse, in Tunisia.", "ar": "أسكن في سوسة، في تونس." } }
+    ],
+    "phrases": [
+      { "en": "I don't understand.", "ar": "لا أفهم." },
+      { "en": "I don't know.", "ar": "لا أعرف." },
+      { "en": "Do you speak English?", "ar": "هل تتكلم الإنجليزية؟" },
+      { "en": "What do you do?", "ar": "ماذا تعمل؟" }
+    ]
+  },
+  "shadowing": {
+    "intro": "ردّد مع الصوت. ركّز على نطق `don't` و `doesn't`، وعلى النبرة التي **ترتفع** في آخر `Do you…?`. كرّر كل جملة 5 مرات ثم سجّل.",
+    "lines": [
+      { "en": "Do you work here? Yes, I do.", "ar": "هل تعمل هنا؟ نعم." },
+      { "en": "I don't live in the city.", "ar": "لا أسكن في المدينة." },
+      { "en": "Does your husband work here? No, he doesn't.", "ar": "هل يعمل زوجك هنا؟ لا." },
+      { "en": "I don't drink coffee. I like tea.", "ar": "لا أشرب القهوة. أحب الشاي." }
+    ]
+  },
+  "writing": {
+    "task": "اكتب **5 جمل** عن نفسك وعن صديق: جملتان منفيتان على الأقل (`don't` / `doesn't`)، ثم اكتب **سؤالين** تريد أن تسألهما لشخص جديد.",
+    "model": [
+      { "en": "I live in Mosul, but I don't work there.", "ar": "أسكن في الموصل، لكنني لا أعمل هناك." },
+      { "en": "I don't drink coffee.", "ar": "لا أشرب القهوة." },
+      { "en": "My friend Ahmed doesn't like sport.", "ar": "صديقي أحمد لا يحب الرياضة." },
+      { "en": "Do you speak English?", "ar": "هل تتكلم الإنجليزية؟" },
+      { "en": "Where do you work?", "ar": "أين تعمل؟" }
+    ],
+    "checklist": [
+      "استخدمت `don't` مع `I / you / we / they`، و `doesn't` مع `he / she / it`.",
+      "الفعل بعد `doesn't` و `Does` دون `-s`.",
+      "بدأت أسئلتي بـ `Do` أو `Does` (أو بكلمة استفهام ثم `do / does`).",
+      "لم أستخدم `Are you` مع فعل عادي."
+    ],
+    "minSentences": 5
+  },
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "اختر don't أو doesn't", "sentence": "I ___ like fish.", "answers": ["don't", "do not"], "bank": ["don't", "doesn't"], "translation": "لا أحب السمك." },
+    { "id": "p2", "type": "fill", "prompt": "اختر don't أو doesn't", "sentence": "She ___ eat meat.", "answers": ["doesn't", "does not"], "bank": ["don't", "doesn't"], "translation": "هي لا تأكل اللحم." },
+    { "id": "p3", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "___ you speak Arabic?", "answers": ["Do"], "bank": ["Do", "Does", "Are"], "translation": "هل تتكلم العربية؟" },
+    { "id": "p4", "type": "fill", "prompt": "اختر الكلمة المناسبة", "sentence": "___ your brother drive?", "answers": ["Does"], "bank": ["Do", "Does", "Is"], "translation": "هل يقود أخوك السيارة؟", "explanation": "`your brother` = `he` ← `Does`." },
+    { "id": "p5", "type": "mcq", "prompt": "اختر الصحيح", "question": "He doesn't ___ in a bank.", "options": ["works", "work", "working", "is work"], "answer": 1, "explanation": "بعد `doesn't` الفعل دون `-s`." },
+    { "id": "p6", "type": "match", "prompt": "صِل السؤال بالإجابة القصيرة المناسبة", "pairs": [
+      { "left": "Do you like tea?", "right": "Yes, I do." },
+      { "left": "Does she cook?", "right": "No, she doesn't." },
+      { "left": "Do they live here?", "right": "Yes, they do." },
+      { "left": "Are you tired?", "right": "No, I'm not." },
+      { "left": "Is he a doctor?", "right": "Yes, he is." }
+    ] },
+    { "id": "p7", "type": "mcq", "prompt": "أي سؤال صحيح؟", "question": "«هل تعمل هنا؟» بالإنجليزية:", "options": ["Are you work here?", "Do you work here?", "Does you work here?", "You work here?"], "answer": 1 },
+    { "id": "p8", "type": "order", "prompt": "رتّب الكلمات لتكوين سؤال", "sentence": "Where does your sister live?", "translation": "أين تسكن أختك؟" },
+    { "id": "p9", "type": "order", "prompt": "رتّب الكلمات لتكوين جملة نفي", "sentence": "My father doesn't drink coffee.", "translation": "أبي لا يشرب القهوة." },
+    { "id": "p10", "type": "mcq", "prompt": "اختر الإجابة القصيرة الصحيحة", "question": "Do you understand?", "options": ["Yes, I am.", "Yes, I do.", "Yes, I does.", "Yes, I don't."], "answer": 1 },
+    { "id": "p11", "type": "fill", "prompt": "اكتب النفي من الفعل like", "sentence": "Tom ___ football.", "answers": ["doesn't like", "does not like"], "translation": "توم لا يحب كرة القدم.", "explanation": "`Tom` = `he` ← `doesn't like` (دون `-s`)." }
+  ],
+  "test": [
+    { "id": "t1", "type": "fill", "prompt": "أكمل بالنفي", "sentence": "We ___ live in Rabat. We live in Fes.", "answers": ["don't", "do not"], "translation": "لا نسكن في الرباط. نسكن في فاس." },
+    { "id": "t2", "type": "fill", "prompt": "أكمل بـ Do أو Does", "sentence": "___ Leila work in a hospital?", "answers": ["Does"], "translation": "هل تعمل ليلى في مستشفى؟" },
+    { "id": "t3", "type": "mcq", "prompt": "اختر الصحيح", "question": "Does your mother cook? No, she ___.", "options": ["don't", "doesn't", "isn't", "not"], "answer": 1 },
+    { "id": "t4", "type": "mcq", "prompt": "اختر الجملة الصحيحة", "question": "«لا أفهم» بالإنجليزية:", "options": ["I no understand.", "I don't understand.", "I doesn't understand.", "I am not understand."], "answer": 1 },
+    { "id": "t5", "type": "mcq", "prompt": "استمع واختر الإجابة المناسبة", "question": "🔊 استمع إلى السؤال:", "audioText": "Do you drive?", "options": ["Yes, I do.", "Yes, I am.", "Yes, she does.", "Yes, I drive is."], "answer": 0 },
+    { "id": "t6", "type": "order", "prompt": "رتّب الكلمات", "sentence": "Do they speak English?", "translation": "هل يتكلمون الإنجليزية؟" },
+    { "id": "t7", "type": "order", "prompt": "رتّب الكلمات", "sentence": "She doesn't know my name.", "translation": "هي لا تعرف اسمي." },
+    { "id": "t8", "type": "mcq", "prompt": "اختر السؤال الصحيح", "question": "اختر السؤال الصحيح:", "options": ["Does he likes tea?", "Does he like tea?", "Do he like tea?", "Is he like tea?"], "answer": 1 },
+    { "id": "t9", "type": "fill", "prompt": "أكمل السؤال", "sentence": "What ___ your brother do? He's an engineer.", "answers": ["does"], "translation": "ماذا يعمل أخوك؟ هو مهندس." }
+  ],
+  "summary": {
+    "points": [
+      "النفي: `I / you / we / they` + `don't`، و `he / she / it` + `doesn't`.",
+      "بعد `doesn't` و `Does` يرجع الفعل دون `-s`: `She doesn't work` ، `Does he drive?`",
+      "السؤال: `Do / Does` + الفاعل + الفعل؟ ← `Do you speak English?`",
+      "الإجابة القصيرة: `Yes, I do.` / `No, she doesn't.` وليس `Yes, I like`.",
+      "`Are you…?` مع الصفات والأسماء، و `Do you…?` مع الأفعال. لا تقل `Are you work?`",
+      "لا تقل `I no speak`، بل `I don't speak`."
+    ],
+    "phrases": [
+      { "en": "I don't understand.", "ar": "لا أفهم." },
+      { "en": "She doesn't eat meat.", "ar": "هي لا تأكل اللحم." },
+      { "en": "Do you speak English? Yes, I do.", "ar": "هل تتكلم الإنجليزية؟ نعم." },
+      { "en": "Where do you live?", "ar": "أين تسكن؟" },
+      { "en": "What do you do?", "ar": "ماذا تعمل؟" }
+    ]
+  }
+}
